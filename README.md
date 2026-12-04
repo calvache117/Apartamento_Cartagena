@@ -1,1 +1,28 @@
 # Apartamento Cartagena
+
+Busqueda de apartamento para comprar y vivir en Cartagena.
+
+## Decisiones confirmadas (2026-12-04)
+
+- Objetivo principal comprar para vivir, al menos 4 a 5 anos.
+- Plan B arrendar 6 meses desde enero si la compra no alcanza a cerrarse.
+- Escenario conservador, precio cerca de 400 M COP mas gastos de cierre. Se planea comprar carro mas adelante.
+- Fuentes de dinero. Mama 150 M (100 prestamo puente que se devuelve en julio con la venta del apto actual, 50 como propiedad), hermana 50 M como propiedad, cesantias Caja Honor 80 M, credito hipotecario cerca de 132 M.
+- Mama y hermana quedan como copropietarias y pueden firmar la hipoteca. Se les compensa mensualmente segun su participacion.
+- Apartamento actual sin hipoteca. Subsidio de vivienda ya usado.
+- Solo entrega inmediata, usado o nuevo. Minimo 1 parqueadero. Deseable vista o cercania al mar, piscina, gimnasio cerca.
+- Trabajo en COTECMAR, planta Mamonal.
+
+## Zonas de busqueda
+
+1. Manga
+2. Crespo, Marbella, El Cabrero
+3. Zona Norte (Serena del Mar, Barcelona de Indias, Morros, Cielo Mar). Por la Variante, 40 a 50 min a Mamonal.
+4. El Bosque, Alto Bosque, Ceballos
+5. Oriente (Parque Heredia) y Turbaco
+
+## Estructura
+
+- `finanzas/simulador.py` simulador de credito y flujo de caja. Genera `finanzas/analisis_financiero.md`.
+- `data/raw/` resultados de los agentes de busqueda por zona.
+- `data/` consolidado de opciones, puntuacion y registro de contactos.
