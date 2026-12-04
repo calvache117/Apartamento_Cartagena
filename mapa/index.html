@@ -55,6 +55,7 @@ label.chk{display:flex;gap:7px;align-items:center;font-size:14px;color:var(--mut
 .bars s{display:block;height:9px;border-radius:5px;background:var(--rule);text-decoration:none}
 .flags{color:var(--acc);font-size:14px;padding-left:18px}
 .box{background:var(--panel);border:1px solid var(--rule);border-radius:10px;padding:14px;margin-top:14px}
+.back{position:sticky;top:env(safe-area-inset-top,0px);z-index:2;margin-bottom:14px;box-shadow:0 0 0 6px var(--bg)}
 .log{list-style:none;padding:0;margin:8px 0}
 .log li{border-left:3px solid var(--teal);padding:4px 10px;margin:8px 0;font-size:14px}
 .log small{color:var(--mute)}
@@ -183,7 +184,7 @@ function detail(){
   const bars=r.detalle?Object.entries(CRIT).map(([k,l])=>{const v=r.detalle[k]??0;return `<div><span>${esc(l)}</span><span style="display:flex"><i style="width:${v*10}%"></i><s style="width:${100-v*10}%"></s></span><span>${esc(v)}</span></div>`}).join(""):"";
   const log=(r.contactos||[]).slice().reverse().map(c=>`<li><small>${esc(c.fecha)} · ${esc(c.medio)}</small><br>${esc(c.nota)}${c.respuesta?`<br><b>Respuesta</b> ${esc(c.respuesta)}`:""}</li>`).join("")||`<li class="note" style="border:none">Sin contactos registrados.</li>`;
   const dis=canWrite?"":" disabled";
-  el.innerHTML=`<div class="head"><div><h2>${esc(r.barrio||r.zona)} · ${esc(fmtP(r))}</h2><p class="sub">${esc(r.titulo||"")} ${url?`· <a href="${esc(url)}" target="_blank" rel="noopener">ver anuncio en ${esc(r.fuente||"el portal")}</a>`:""}</p></div>
+  el.innerHTML=`<button class="ghost back" id="dBack">← Volver a la lista</button><div class="head"><div><h2>${esc(r.barrio||r.zona)} · ${esc(fmtP(r))}</h2><p class="sub">${esc(r.titulo||"")} ${url?`· <a href="${esc(url)}" target="_blank" rel="noopener">ver anuncio en ${esc(r.fuente||"el portal")}</a>`:""}</p></div>
    ${r.puntaje?`<div class="fig"><b>${esc(r.puntaje.toFixed(1))}</b><span>puntaje de 100</span></div>`:""}</div>
    <div class="dgrid" style="margin-top:14px"><div>
      <dl class="facts">${facts.filter(f=>f[1]!=null&&f[1]!=="").map(([k,v])=>`<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("")}</dl>
@@ -203,6 +204,7 @@ function detail(){
        <button class="full"${dis}>Agregar contacto</button></form>
        <p class="note" id="dMsg">${canWrite?"":"Solo lectura para este visitante."}</p></div>
    </div></div>`;
+  $("dBack").onclick=volver;
   $("dEstado").onchange=e=>save(r,{estado:e.target.value});
   $("dStars").onclick=e=>{const n=+e.target.dataset.n;if(n)save(r,{mi_puntaje:r.mi_puntaje===n?null:n})};
   $("dSave").onclick=()=>save(r,{comentario:$("dCom").value});
@@ -219,7 +221,9 @@ function save(r,patch){
 
 function render(){figs();list();draw();detail()}
 ["fTipo","fZona","fEstado","fOrden","fDesc","fBudget"].forEach(id=>$(id).addEventListener("change",()=>{if(id==="fTipo"){$("fZona").value="";zonas()}render()}));
-const pick=id=>{if(!id)return;sel=id;render();if(innerWidth<860)$("detail").scrollIntoView({behavior:"smooth"})};
+const pick=id=>{if(!id)return;sel=id;render();$("detail").scrollIntoView({behavior:"smooth"})};
+const volver=()=>{sel=null;render();window.scrollTo({top:0,behavior:"smooth"})};
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&sel)volver()});
 $("list").onclick=e=>pick(e.target.closest(".row")?.dataset.id);
 $("svg").onclick=e=>pick(e.target.closest(".pin")?.dataset.id);
 
