@@ -26,3 +26,9 @@ Busqueda de apartamento para comprar y vivir en Cartagena.
 - `finanzas/simulador.py` simulador de credito y flujo de caja. Genera `finanzas/analisis_financiero.md`.
 - `data/raw/` resultados de los agentes de busqueda por zona.
 - `data/` consolidado de opciones, puntuacion y registro de contactos.
+
+## Mapa y registro de contactos
+
+https://claude.ai/artifact/S7R4m32FbChGFneYSC6u8i (privado, en tu cuenta de claude.ai)
+
+El estado, mi puntaje, comentarios y contactos se guardan en la base de datos del mapa, no en este repositorio. `mapa/index.html` es el codigo fuente de la pagina.

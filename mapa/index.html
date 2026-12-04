@@ -1,0 +1,240 @@
+<title>Apartamento Cartagena</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work, a personal decision tool
+   IDEA a harbour chart of Cartagena with pins, like a buyer's annotated nautical map
+   PICTURE schematic map of the bay, coast and Cienaga with every option pinned, coloured by score
+   COLOUR white ground, deep sea teal leading, pale sea fields, raspberry accent for the selected pin
+   TYPE Libre Caslon Text titles + Inter text
+   LAYOUT laptop map left 58% and ranked list right; phone title, map, list, detail */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1416);--ink:light-dark(#14161a,#e8eef0);--mute:light-dark(#5b6770,#93a3ab);--rule:light-dark(#dfe5e8,#24323a);--sea:light-dark(#d4e8ef,#10303b);--land:light-dark(#f5f4ef,#182024);--lagoon:light-dark(#c3dde6,#16404c);--teal:light-dark(#0b5d63,#62bcc2);--teal2:light-dark(#9fd0d3,#2b6f75);--acc:light-dark(#c2185b,#f06292);--panel:light-dark(#f6f9fa,#121c20)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif;margin:0;overflow-x:clip}
+.band{padding-block:clamp(20px,3vw,40px);padding-left:max(4vw,16px,env(safe-area-inset-left,0px));padding-right:max(4vw,16px,env(safe-area-inset-right,0px));max-width:1320px;margin:0 auto}
+h1{font:700 clamp(30px,4vw,44px)/1.05 "Libre Caslon Text",Georgia,serif;letter-spacing:-.02em;margin:0 0 6px}
+h2{font:700 22px/1.2 "Libre Caslon Text",Georgia,serif;margin:0 0 10px}
+.sub{color:var(--mute);margin:0}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;align-items:flex-end}
+.figs{display:grid;grid-template-columns:repeat(4,auto);gap:4px 26px}
+.fig b{display:block;font:700 28px/1 "Libre Caslon Text",Georgia,serif;color:var(--teal)}
+.fig span{font-size:13px;color:var(--mute);white-space:nowrap}
+.grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:22px;margin-top:18px}
+.map{position:relative;background:var(--sea);border:1px solid var(--rule);border-radius:10px;overflow:hidden;min-height:560px}
+.map svg{position:absolute;inset:0;width:100%;height:100%}
+.map svg text{paint-order:stroke;stroke:var(--land);stroke-width:4px;font:13px Inter,sans-serif;fill:var(--mute)}
+.map svg text.w{stroke:var(--sea);font-style:italic}
+.pin{cursor:pointer}
+.legend{position:absolute;left:10px;bottom:8px;font-size:13px;color:var(--mute);background:color-mix(in srgb,var(--land) 88%,transparent);padding:6px 9px;border-radius:6px}
+.side{display:flex;flex-direction:column;gap:10px;max-height:640px}
+.filters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+select,input,textarea,button{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--rule);border-radius:7px;padding:7px 9px}
+button{cursor:pointer;background:var(--teal);color:var(--bg);border-color:var(--teal);font-weight:600}
+button.ghost{background:var(--bg);color:var(--teal)}
+label.chk{display:flex;gap:7px;align-items:center;font-size:14px;color:var(--mute)}
+.list{overflow:auto;border-top:1px solid var(--rule);flex:1}
+.row{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:10px;padding:10px 4px;border-bottom:1px solid var(--rule);cursor:pointer;align-items:center}
+.row:hover{background:var(--panel)}
+.row.sel{background:color-mix(in srgb,var(--acc) 10%,var(--bg))}
+.score{font:700 18px/1 "Libre Caslon Text",serif;color:var(--teal);text-align:center}
+.row .t{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.row .m{font-size:13px;color:var(--mute)}
+.price{font-weight:600;white-space:nowrap;text-align:right}
+.tag{display:inline-block;font-size:12px;padding:1px 7px;border-radius:10px;background:var(--panel);border:1px solid var(--rule);color:var(--mute);margin-left:4px}
+.tag.d{text-decoration:line-through}
+.detail{border-top:2px solid var(--teal);margin-top:26px;padding-top:20px}
+.dgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:26px}
+.facts{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;font-size:14px}
+.facts dt{color:var(--mute)}
+.facts dd{margin:0}
+.bars div{display:grid;grid-template-columns:110px minmax(0,1fr) 36px;gap:8px;align-items:center;font-size:13px;margin:4px 0}
+.bars i{display:block;height:9px;border-radius:5px;background:var(--teal)}
+.bars s{display:block;height:9px;border-radius:5px;background:var(--rule);text-decoration:none}
+.flags{color:var(--acc);font-size:14px;padding-left:18px}
+.box{background:var(--panel);border:1px solid var(--rule);border-radius:10px;padding:14px;margin-top:14px}
+.log{list-style:none;padding:0;margin:8px 0}
+.log li{border-left:3px solid var(--teal);padding:4px 10px;margin:8px 0;font-size:14px}
+.log small{color:var(--mute)}
+.form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.form textarea,.form .full{grid-column:1/-1}
+.stars button{background:none;border:none;color:var(--rule);font-size:24px;padding:0 3px}
+.stars button.on{color:var(--teal)}
+.note{color:var(--mute);font-size:13px}
+.err{color:var(--acc)}
+a{color:var(--teal)}
+@media(max-width:860px){.grid,.dgrid{grid-template-columns:minmax(0,1fr)}.map{min-height:440px}.side{max-height:none}.list{max-height:520px}.figs{grid-template-columns:repeat(2,auto)}}
+</style>
+
+<div class="band">
+  <div class="head">
+    <div>
+      <h1>Apartamento Cartagena</h1>
+      <p class="sub" id="lead">Opciones encontradas por los agentes, con puntaje, estado y registro de contactos.</p>
+    </div>
+    <div class="figs" id="figs"></div>
+  </div>
+
+  <div class="grid">
+    <div class="map" id="map"><svg id="svg" role="img" aria-label="Mapa esquemático de Cartagena con las opciones"></svg>
+      <div class="legend">Mapa esquemático. Ubicación aproximada por barrio. Color = puntaje.</div></div>
+    <div class="side">
+      <div class="filters">
+        <select id="fTipo"><option value="compra">Compra</option><option value="arriendo">Arriendo temporal</option></select>
+        <select id="fZona"><option value="">Todas las zonas</option></select>
+        <select id="fEstado"><option value="">Todos los estados</option></select>
+        <select id="fOrden"><option value="puntaje">Ordenar por puntaje</option><option value="precio">Ordenar por precio</option><option value="mio">Ordenar por mi puntaje</option></select>
+        <label class="chk"><input type="checkbox" id="fDesc" checked> Ocultar descartados</label>
+        <label class="chk"><input type="checkbox" id="fBudget"> Solo dentro de presupuesto</label>
+      </div>
+      <div class="list" id="list"><p class="note" style="padding:12px">Cargando opciones…</p></div>
+    </div>
+  </div>
+
+  <section class="detail" id="detail" hidden></section>
+</div>
+
+<script>
+{
+const ESTADOS=["nuevo","por contactar","contactado","visita programada","visitado","en negociación","descartado"];
+const MEDIOS=["WhatsApp","Llamada","Correo","Portal","Visita"];
+const CRIT={precio:"Precio",desplazamiento:"Desplazamiento",espacio:"Espacio",amenidades:"Amenidades",valor_m2:"Valor por m²",confiabilidad:"Confiabilidad"};
+const COT={lon:-75.508,lat:10.335};
+const B={x0:-75.566,x1:-75.394,y0:10.314,y1:10.532};
+const LAND=[[-75.394,10.532],[-75.458,10.532],[-75.47,10.512],[-75.486,10.49],[-75.5,10.47],[-75.512,10.455],[-75.527,10.442],[-75.545,10.432],[-75.553,10.42],[-75.558,10.405],[-75.556,10.392],[-75.548,10.395],[-75.545,10.402],[-75.535,10.398],[-75.528,10.388],[-75.523,10.37],[-75.518,10.35],[-75.513,10.33],[-75.512,10.314],[-75.394,10.314]];
+const LAGOON=[[-75.502,10.452],[-75.49,10.468],[-75.478,10.49],[-75.468,10.492],[-75.466,10.47],[-75.478,10.448],[-75.494,10.438],[-75.504,10.442]];
+const ISLAND=[[-75.566,10.392],[-75.558,10.378],[-75.56,10.35],[-75.566,10.34]];
+const LABELS=[["Mar Caribe",-75.535,10.475,"w"],["Bahía de Cartagena",-75.548,10.36,"w"],["Ciénaga de la Virgen",-75.484,10.462,"w"],["Manga",-75.535,10.418],["Crespo",-75.508,10.45],["Bosque",-75.51,10.4],["Serena del Mar",-75.46,10.51],["Parque Heredia",-75.462,10.4],["Turbaco",-75.418,10.352],["Mamonal",-75.5,10.348]];
+let db=null,canWrite=true,rows=[],sel=null,loaded=false;
+const $=id=>document.getElementById(id);
+const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
+const safeUrl=u=>typeof u==="string"&&u.startsWith("https://")?u:null;
+const today=()=>{const d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")};
+const precio=r=>r.tipo==="arriendo"?r.canon_m:r.precio_m;
+const fmtP=r=>r.tipo==="arriendo"?`${String(r.canon_m).replace(".",",")} M/mes`:`${Math.round(r.precio_m)} M`;
+const scoreCol=s=>`color-mix(in srgb,var(--teal) ${Math.round(Math.max(15,Math.min(100,(s-45)/35*100)))}%,var(--teal2))`;
+
+$("fEstado").innerHTML+=ESTADOS.map(e=>`<option>${esc(e)}</option>`).join("");
+
+function visible(){
+  const t=$("fTipo").value,z=$("fZona").value,e=$("fEstado").value,o=$("fOrden").value;
+  let v=rows.filter(r=>r.tipo===t&&(!z||r.zona===z)&&(!e||r.estado===e)&&!($("fDesc").checked&&r.estado==="descartado"&&e!=="descartado")&&!($("fBudget").checked&&r.sobre_presupuesto));
+  v.sort(o==="precio"?(a,b)=>precio(a)-precio(b):o==="mio"?(a,b)=>(b.mi_puntaje||0)-(a.mi_puntaje||0)||(b.puntaje||0)-(a.puntaje||0):(a,b)=>(b.puntaje||0)-(a.puntaje||0));
+  return v;
+}
+
+function figs(){
+  const c=rows.filter(r=>r.tipo==="compra");
+  const cont=rows.filter(r=>(r.contactos||[]).length).length;
+  const vis=rows.filter(r=>["visita programada","visitado","en negociación"].includes(r.estado)).length;
+  const best=c.reduce((m,r)=>Math.max(m,r.puntaje||0),0);
+  $("figs").innerHTML=[[c.length,"opciones de compra"],[rows.length-c.length,"de arriendo"],[cont,"contactadas"],[vis,"visitas o negociación"]].map(([n,l])=>`<div class="fig"><b>${esc(n)}</b><span>${esc(l)}</span></div>`).join("");
+  $("lead").textContent=`Mejor puntaje actual ${best.toFixed(1)} de 100. Toca un punto o una fila para ver detalle y registrar contactos.`;
+}
+
+function zonas(){
+  const t=$("fTipo").value,cur=$("fZona").value;
+  const zs=[...new Set(rows.filter(r=>r.tipo===t).map(r=>r.zona))].sort();
+  $("fZona").innerHTML=`<option value="">Todas las zonas</option>`+zs.map(z=>`<option${z===cur?" selected":""}>${esc(z)}</option>`).join("");
+}
+
+function list(){
+  const v=visible();
+  if(!v.length){$("list").innerHTML=`<p class="note" style="padding:12px">${loaded?"Ninguna opción con estos filtros.":"Cargando opciones…"}</p>`;return}
+  $("list").innerHTML=v.map(r=>`<div class="row${r.id===sel?" sel":""}" data-id="${esc(r.id)}">
+    <div class="score">${r.tipo==="arriendo"?"·":esc((r.puntaje||0).toFixed(0))}</div>
+    <div><div class="t">${esc(r.barrio||r.zona)}</div><div class="m">${esc(r.area_m2?Math.round(r.area_m2)+" m² · ":"")}${esc(r.habitaciones??"?")} hab${r.piscina?" · piscina":""}${r.gimnasio?" · gym":""}${r.mi_puntaje?" · "+"★".repeat(r.mi_puntaje):""}
+      <span class="tag${r.estado==="descartado"?" d":""}">${esc(r.estado)}</span></div></div>
+    <div class="price">${esc(fmtP(r))}</div></div>`).join("");
+}
+
+const draw=()=>{
+  const s=$("svg"),W=s.clientWidth,H=s.clientHeight;if(!W)return;
+  const k=Math.min(W/(B.x1-B.x0),H/((B.y1-B.y0)*1.0));
+  const ox=(W-k*(B.x1-B.x0))/2,oy=(H-k*(B.y1-B.y0))/2;
+  const P=(lon,lat)=>[ox+(lon-B.x0)*k,oy+(B.y1-lat)*k];
+  const poly=a=>a.map(p=>P(...p).map(n=>n.toFixed(1)).join(",")).join(" ");
+  const v=visible().filter(r=>r.lat!=null&&r.lon!=null);
+  const seen={};
+  const pts=v.map(r=>{let [x,y]=P(r.lon,r.lat);const key=Math.round(x/6)+":"+Math.round(y/6);const n=seen[key]=(seen[key]||0)+1;if(n>1){const a=n*2.4,d=6*Math.sqrt(n);x+=Math.cos(a)*d;y+=Math.sin(a)*d}return {r,x,y}});
+  pts.sort((a,b)=>(a.r.id===sel)-(b.r.id===sel));
+  const [cx,cy]=P(COT.lon,COT.lat);
+  s.innerHTML=`<rect width="${W}" height="${H}" fill="var(--sea)"/>
+   <polygon points="${poly(LAND)}" fill="var(--land)" stroke="var(--rule)"/>
+   <polygon points="${poly(ISLAND)}" fill="var(--land)" stroke="var(--rule)"/>
+   <polygon points="${poly(LAGOON)}" fill="var(--lagoon)"/>
+   ${LABELS.map(([t,lo,la,c])=>{const [x,y]=P(lo,la);return `<text x="${x}" y="${y}" text-anchor="middle" class="${c||""}">${esc(t)}</text>`}).join("")}
+   <g><rect x="${cx-7}" y="${cy-7}" width="14" height="14" fill="var(--ink)"/><text x="${cx+12}" y="${cy+5}" style="fill:var(--ink);font-weight:600">COTECMAR</text></g>
+   ${pts.map(({r,x,y})=>{const on=r.id===sel,d=r.estado==="descartado";const f=r.tipo==="arriendo"?"var(--teal)":scoreCol(r.puntaje||50);
+     return `<g class="pin" data-id="${esc(r.id)}" opacity="${d?0.35:1}"><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${on?10:7}" fill="${f}" stroke="${on?"var(--acc)":"var(--bg)"}" stroke-width="${on?3:1.5}"/><title>${esc((r.barrio||"")+" · "+fmtP(r))}</title></g>`}).join("")}`;
+};
+const ro=new ResizeObserver(draw);ro.observe($("svg"));
+
+function detail(){
+  const r=rows.find(x=>x.id===sel),el=$("detail");
+  if(!r){el.hidden=true;return}
+  el.hidden=false;
+  const url=safeUrl(r.url);
+  const facts=r.tipo==="arriendo"
+   ?[["Canon",fmtP(r)],["Admin incluida",r.admin_incluida==null?"?":r.admin_incluida?"sí":"no"],["Amoblado",r.amoblado?"sí":r.amoblado===false?"no":"?"],["Habitaciones",r.habitaciones],["Parqueadero",r.parqueaderos?"sí":"?"],["Plazo mínimo",r.plazo_min?r.plazo_min+" meses":"?"],["Disponible",r.disponible],["Contacto",[r.contacto,r.telefono].filter(Boolean).join(" · ")]]
+   :[["Precio",fmtP(r)+(r.sobre_presupuesto?" (sobre presupuesto)":"")],["Área",r.area_m2?r.area_m2+" m²":"?"],["Precio por m²",r.area_m2?(r.precio_m/r.area_m2).toFixed(2)+" M":"?"],["Habitaciones / baños",`${r.habitaciones??"?"} / ${r.banos??"?"}`],["Parqueaderos",r.parqueaderos??"?"],["Administración",r.admin?Math.round(r.admin/1000)+" mil":"?"],["Estrato",r.estrato],["Piso",r.piso],["Antigüedad",r.antiguedad],["Amenidades",[r.piscina&&"piscina",r.gimnasio&&"gimnasio",r.vista_mar&&"vista al mar",r.cerca_mar&&"cerca al mar"].filter(Boolean).join(", ")||"ninguna confirmada"],["A COTECMAR",r.minutos_cotecmar?"~"+r.minutos_cotecmar+" min hora pico (estimado)":null],["Contacto",[r.contacto,r.telefono].filter(Boolean).join(" · ")],["Fecha anuncio",r.fecha_anuncio]];
+  const bars=r.detalle?Object.entries(CRIT).map(([k,l])=>{const v=r.detalle[k]??0;return `<div><span>${esc(l)}</span><span style="display:flex"><i style="width:${v*10}%"></i><s style="width:${100-v*10}%"></s></span><span>${esc(v)}</span></div>`}).join(""):"";
+  const log=(r.contactos||[]).slice().reverse().map(c=>`<li><small>${esc(c.fecha)} · ${esc(c.medio)}</small><br>${esc(c.nota)}${c.respuesta?`<br><b>Respuesta</b> ${esc(c.respuesta)}`:""}</li>`).join("")||`<li class="note" style="border:none">Sin contactos registrados.</li>`;
+  const dis=canWrite?"":" disabled";
+  el.innerHTML=`<div class="head"><div><h2>${esc(r.barrio||r.zona)} · ${esc(fmtP(r))}</h2><p class="sub">${esc(r.titulo||"")} ${url?`· <a href="${esc(url)}" target="_blank" rel="noopener">ver anuncio en ${esc(r.fuente||"el portal")}</a>`:""}</p></div>
+   ${r.puntaje?`<div class="fig"><b>${esc(r.puntaje.toFixed(1))}</b><span>puntaje de 100</span></div>`:""}</div>
+   <div class="dgrid" style="margin-top:14px"><div>
+     <dl class="facts">${facts.filter(f=>f[1]!=null&&f[1]!=="").map(([k,v])=>`<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("")}</dl>
+     ${bars?`<div class="box bars"><b>Desglose del puntaje</b>${bars}</div>`:""}
+     ${(r.alertas||[]).length?`<div class="box"><b>Alertas</b><ul class="flags">${r.alertas.map(a=>`<li>${esc(a)}</li>`).join("")}</ul></div>`:""}
+     ${r.notas?`<div class="box"><b>Notas del agente</b><p style="margin:6px 0 0;font-size:14px">${esc(r.notas)}</p></div>`:""}
+   </div><div>
+     <div class="box" style="margin-top:0"><div class="form">
+       <label>Estado<br><select id="dEstado"${dis}>${ESTADOS.map(e=>`<option${e===r.estado?" selected":""}>${esc(e)}</option>`).join("")}</select></label>
+       <div>Mi puntaje<br><span class="stars" id="dStars">${[1,2,3,4,5].map(n=>`<button data-n="${n}" class="${(r.mi_puntaje||0)>=n?"on":""}"${dis} aria-label="${n} estrellas">★</button>`).join("")}</span></div>
+       <textarea id="dCom" rows="3" placeholder="Comentarios propios"${dis}>${esc(r.comentario||"")}</textarea>
+       <button id="dSave" class="ghost full"${dis}>Guardar comentario</button></div></div>
+     <div class="box"><b>Registro de contactos</b><ul class="log">${log}</ul>
+       <form class="form" id="dForm"><input type="date" id="cFecha" value="${today()}"${dis}><select id="cMedio"${dis}>${MEDIOS.map(m=>`<option>${m}</option>`).join("")}</select>
+       <textarea id="cNota" rows="2" placeholder="Con quién hablaste y qué preguntaste" required${dis}></textarea>
+       <textarea id="cResp" rows="2" placeholder="Qué respondieron (puedes dejarlo vacío y completarlo después)"${dis}></textarea>
+       <button class="full"${dis}>Agregar contacto</button></form>
+       <p class="note" id="dMsg">${canWrite?"":"Solo lectura para este visitante."}</p></div>
+   </div></div>`;
+  $("dEstado").onchange=e=>save(r,{estado:e.target.value});
+  $("dStars").onclick=e=>{const n=+e.target.dataset.n;if(n)save(r,{mi_puntaje:r.mi_puntaje===n?null:n})};
+  $("dSave").onclick=()=>save(r,{comentario:$("dCom").value});
+  $("dForm").onsubmit=e=>{e.preventDefault();const nota=$("cNota").value.trim();if(!nota)return;
+    const c={fecha:$("cFecha").value||today(),medio:$("cMedio").value,nota,respuesta:$("cResp").value.trim()};
+    const patch={contactos:[...(r.contactos||[]),c]};if(r.estado==="nuevo"||r.estado==="por contactar")patch.estado="contactado";save(r,patch)};
+}
+
+let busy=Promise.resolve();
+function save(r,patch){
+  if(!db){$("dMsg").textContent="No hay conexión con la base de datos en esta vista.";return}
+  busy=busy.then(()=>db.collection("opciones").doc(r.id).update(patch)).then(()=>{const m=$("dMsg");if(m)m.textContent="Guardado."}).catch(e=>{const m=$("dMsg");if(m){m.className="note err";m.textContent=e&&e.code==="invalid_argument"?"No tienes permiso para editar.":"No se pudo guardar. Intenta de nuevo."}});
+}
+
+function render(){figs();list();draw();detail()}
+["fTipo","fZona","fEstado","fOrden","fDesc","fBudget"].forEach(id=>$(id).addEventListener("change",()=>{if(id==="fTipo"){$("fZona").value="";zonas()}render()}));
+const pick=id=>{if(!id)return;sel=id;render();if(innerWidth<860)$("detail").scrollIntoView({behavior:"smooth"})};
+$("list").onclick=e=>pick(e.target.closest(".row")?.dataset.id);
+$("svg").onclick=e=>pick(e.target.closest(".pin")?.dataset.id);
+
+(async()=>{
+  db=await window.claude?.use?.("db");
+  if(!db){$("list").innerHTML=`<p class="note" style="padding:12px">Abre esta página en claude.ai con tu cuenta para ver y editar las opciones.</p>`;return}
+  const user=await window.claude.use("user");
+  if(user){const c=await user.can("data.write");if(c===false)canWrite=false}
+  const timer=setTimeout(()=>{if(!loaded)$("list").innerHTML=`<p class="note" style="padding:12px">Los datos aún no responden. Revisa tu conexión.</p>`},10000);
+  db.collection("opciones").onSnapshot(snap=>{
+    rows=snap.docs.map(d=>({...d.data(),id:d.id}));
+    if(!snap.metadata.fromCache){loaded=true;clearTimeout(timer)}
+    zonas();render();
+  },err=>{clearTimeout(timer);loaded=true;$("list").innerHTML=`<p class="note err" style="padding:12px">No se pudieron cargar los datos (${esc(err.code)}).</p>`});
+})();
+render();
+}
+</script>
