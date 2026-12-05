@@ -1,0 +1,226 @@
+{
+  "searched_at": "2026-12-05",
+  "construction_cost": {
+    "obra_gris_cop_m2": "1.900.000–2.700.000 COP/m² (referencia nacional 2026, costo directo sin lote; incluye cimentación, estructura, muros, cubierta, pañetes, afinado de pisos, redes terminadas y ventanería básica) [antesdeconstruir.com, act. 20-nov-2026]. Obra negra (sin pañetes): 1.400.000–2.000.000 COP/m² [misma fuente]. No se encontró cifra de obra gris específica para Cartagena. OneEstimate indica que estructura + obra gris = 45–55% del costo total de una unifamiliar de acabado medio.",
+    "obra_blanca_cop_m2": "Sin cifra independiente verificada para Cartagena. antesdeconstruir.com equipara 'obra blanca' con casa terminada en acabados medios: 2.800.000–4.000.000 COP/m² (nacional) y 2.700.000–3.800.000 COP/m² en Barranquilla (proxy Caribe más cercano). Si se interpreta obra blanca como gris + estuco/pintura sin acabados finales, no se encontró fuente con cifra.",
+    "acabados_medios_cop_m2": "Cartagena No VIS medio (estrato 4): 2.700.000–3.600.000 COP/m², costo directo + AIU, sin lote/diseños/licencias [OneEstimate, tabla 'Costo promedio 2025', artículo de abr-2026]. Nacional obra blanca acabados medios 2.800.000–4.000.000 [antesdeconstruir]. Barranquilla unifamiliar acabado medio 1.500.000–2.000.000 según otra guía de OneEstimate 2026 (fuente con inconsistencias internas). HubService (1er sem. 2026, sin fuentes citadas) da Cartagena No VIS 4.000.000–7.000.000 incluyendo AIU y utilidad (más cercano a precio de contratista/proyecto). Tendencia: ICOCED DANE oct-2026 variación anual 7,76% total, casas 7,34%, mano de obra 14,12%.",
+    "extras": [
+      {
+        "item": "Estudios y diseños (suelos, topografía, arquitectónico, estructural NSR-10, presupuesto)",
+        "cost": "8%–12% del proyecto; ejemplo 120 m²: 18–30 M COP",
+        "source": "https://antesdeconstruir.com/guias/cuanto-cuesta-construir-una-casa-en-colombia/"
+      },
+      {
+        "item": "Estudio de suelos (por separado)",
+        "cost": "2–8 M COP (referencia general; ejemplo Bogotá 4 M)",
+        "source": "https://oneestimate.ai/es/blog/costos-construccion-vivienda-colombia-2024"
+      },
+      {
+        "item": "Diseños arquitectónico + estructural + redes (por separado)",
+        "cost": "3%–7% del presupuesto; ejemplo Bogotá 120 m²: arquitectónico 8 M, estructural 6 M, redes 5 M",
+        "source": "https://oneestimate.ai/es/blog/costos-construccion-vivienda-colombia-2024"
+      },
+      {
+        "item": "Licencia de construcción (expensas curaduría + derechos)",
+        "cost": "1%–3% del valor de obra; ejemplo 120 m²: 4–8 M COP. Otra guía: expensas 0,3%–1,5% del presupuesto. No se encontró tabla de expensas 2026 publicada por las Curadurías Urbanas 1 y 2 de Cartagena.",
+        "source": "https://antesdeconstruir.com/guias/cuanto-cuesta-construir-una-casa-en-colombia/ ; https://oneestimate.ai/es/blog/costos-construccion-por-m2-colombia-2026"
+      },
+      {
+        "item": "Impuesto de Delineación Urbana Cartagena",
+        "cost": "1,5% del valor final de la obra (dato de ene-2023; proyecto de modificación de 2024 fue retirado del Concejo). Verificar con Secretaría de Hacienda. Además estampilla Pro-Cultura (monto no encontrado).",
+        "source": "https://www.eluniversal.com.co/cartagena/2023/01/23/aproveche-empezaron-los-descuentos-para-el-pago-del-impuesto-predial/ ; https://www.eluniversal.com.co/cartagena/2024/12/06/distrito-retira-proyecto-con-el-que-buscaba-aumentar-impuestos-en-cartagena/ ; https://seguimientopot.cartagena.gov.co/sites/default/files/documentos/normativa/2026-01/licencia_0123_01100872000800011150.pdf"
+      },
+      {
+        "item": "Conexión servicios públicos (acueducto/alcantarillado Aguas de Cartagena, energía Afinia, gas)",
+        "cost": "3–8 M COP según ciudad (antesdeconstruir) u 8–25 M COP (OneEstimate 2026). No se encontraron tarifas de acometida publicadas por Aguas de Cartagena ni Afinia; Acuacar exige disponibilidad de servicio y, para conexión provisional de obra, certificado de tradición y licencia vigente; Afinia exige cumplimiento RETIE.",
+        "source": "https://antesdeconstruir.com/guias/cuanto-cuesta-construir-una-casa-en-colombia/ ; https://oneestimate.ai/es/blog/costos-construccion-por-m2-colombia-2026 ; https://mipg.cartagena.gov.co/sites/default/files/documentos/normativa/2025-03/4.a%20agua.pdf ; https://mipg.cartagena.gov.co/sites/default/files/documentos/normativa/2025-03/4.a%20AFINIA.pdf"
+      },
+      {
+        "item": "Interventoría / supervisión técnica",
+        "cost": "3%–6% de la obra",
+        "source": "https://antesdeconstruir.com/guias/cuanto-cuesta-construir-una-casa-en-colombia/"
+      },
+      {
+        "item": "Imprevistos",
+        "cost": "Mínimo 10% (antesdeconstruir); 8%–12% del presupuesto total (OneEstimate); 10%–15% recomendado por Bancolombia",
+        "source": "https://antesdeconstruir.com/guias/cuanto-cuesta-construir-una-casa-en-colombia/ ; https://oneestimate.ai/es/blog/costos-construccion-vivienda-colombia-2024 ; https://blog.bancolombia.com/educacion-financiera/como-pedir-credito-para-construir-vivienda-en-terreno-propio/"
+      },
+      {
+        "item": "AIU si se contrata constructor (administración, imprevistos, utilidad)",
+        "cost": "16%–20% del costo directo (antesdeconstruir); 20%–30% en obras privadas (OneEstimate 2026)",
+        "source": "https://antesdeconstruir.com/guias/cuanto-cuesta-construir-una-casa-en-colombia/ ; https://oneestimate.ai/es/blog/costos-construccion-por-m2-colombia-2026"
+      },
+      {
+        "item": "Cimentación profunda (pilotes) si el estudio de suelos la exige",
+        "cost": "+150.000–400.000 COP/m²",
+        "source": "https://oneestimate.ai/es/blog/costos-construccion-por-m2-colombia-2026"
+      }
+    ],
+    "coastal_notes": "Ambiente marino: el acero de refuerzo se corroe cuando los cloruros del agua/brisa de mar superan el contenido crítico en la superficie del acero (estudio Universidad de Cartagena); recubrimientos insuficientes y concreto poroso aceleran el daño. antesdeconstruir indica que en Barranquilla se requieren especificaciones anticorrosión por el clima y que hay sectores con suelos expansivos. Recomendación (no cita de norma): pedir al estructural que aplique NSR-10 Título C, capítulo C.4 (durabilidad, exposición a cloruros) con baja relación agua/cemento y recubrimientos adecuados; carpintería metálica y herrajes en aluminio/inoxidable o galvanizado; presupuestar mantenimiento de pintura y fachadas. No se obtuvo el texto de NSR-10 C.4 para citar valores mínimos de f'c ni recubrimiento.",
+    "sources": [
+      "https://antesdeconstruir.com/guias/cuanto-cuesta-construir-una-casa-en-colombia/",
+      "https://oneestimate.ai/es/blog/costos-construccion-vivienda-colombia-2024",
+      "https://oneestimate.ai/es/blog/costos-construccion-por-m2-colombia-2026",
+      "https://hubservice.io/en/blog/costo-construccion-m2-colombia-2026-precios-reales",
+      "https://www.dane.gov.co/files/operaciones/ICOCED/bol-ICOCED-oct2026.pdf",
+      "https://www.redalyc.org/pdf/1816/181643224013.pdf",
+      "https://blog.bancolombia.com/educacion-financiera/como-pedir-credito-para-construir-vivienda-en-terreno-propio/",
+      "https://www.eluniversal.com.co/cartagena/2023/01/23/aproveche-empezaron-los-descuentos-para-el-pago-del-impuesto-predial/",
+      "https://mipg.cartagena.gov.co/sites/default/files/documentos/normativa/2025-03/4.a%20agua.pdf",
+      "https://mipg.cartagena.gov.co/sites/default/files/documentos/normativa/2025-03/4.a%20AFINIA.pdf"
+    ]
+  },
+  "timeline": {
+    "design_months": "1–3 meses (estimación; no se encontró fuente con duración de diseño + estudio de suelos para vivienda unifamiliar)",
+    "license_months": "≈2–4 meses: la curaduría tiene máximo 45 días hábiles (prorrogables) desde radicación en legal y debida forma, más tiempo de radicación, actas de observaciones/correcciones y pago de expensas/delineación. Vigencia de la licencia: hasta 36 meses, prorrogable 12.",
+    "construction_months": "8–12 meses para 100–180 m² en 2 pisos: El Colombiano cita 6–9 meses para obras según magnitud; Bancolombia exige terminar en 12 meses desde el primer desembolso del Crédito Constructor; tesis U. Rosario documenta casa unifamiliar ejecutada en 12 meses.",
+    "total_months": "≈14–22 meses desde la escritura del lote hasta mudarse (suma de rangos + 1–2 meses de estudio de títulos/escrituración, aprobación de crédito y conexiones definitivas de servicios). Estimación propia a partir de las fuentes, no cifra publicada.",
+    "sources": [
+      "https://minvivienda.gov.co/ministerio-conceptos-juridicos?page=7",
+      "https://minvivienda.gov.co/sala-de-prensa/licencias-de-construccion-en-colombia-ahora-podran-tener-vigencia-de-hasta-tres-anos-minvivienda",
+      "https://www.elcolombiano.com/historico/etapas_en_las_que_se_divide_una_obra-NVec_93709",
+      "https://blog.bancolombia.com/educacion-financiera/como-pedir-credito-para-construir-vivienda-en-terreno-propio/",
+      "https://www.metrocuadrado.com/noticias/guia-de-credito/caracteristicas-de-un-credito-para-construccion-de-vivienda-3747"
+    ]
+  },
+  "financing": {
+    "lot_purchase": "Los productos hipotecarios de vivienda/constructor normalmente NO financian un lote sin construir: FNA lo excluye explícitamente ('no aplica para compra de lote'). Bancolombia indica que primero se toma un crédito distinto para el lote (su línea 'crédito diferente de vivienda' para negocios menciona compra de lote) y luego, con planos, licencia, presupuesto y cronograma, el Crédito Constructor Individual puede pagar ese crédito del lote; si también se requiere el lote, financia hasta 70% del valor proyectado (lote + construcción) con capacidad de pago suficiente. Alternativas: recursos propios, libre inversión (tasa de consumo, más alta) o cesantías si Caja Honor lo aprueba (ver caja_honor). No se encontraron condiciones de Davivienda, Banco Caja Social ni Banco Popular para compra de lote.",
+    "construction_options": [
+      {
+        "entity": "Bancolombia",
+        "product": "Crédito Constructor Individual (construir en terreno propio)",
+        "rate": "No publicada para este producto; referencia: hipotecario No VIS en pesos 15,65% EA (corte 2-oct-2026, Superfinanciera vía La República)",
+        "conditions": "Hasta 100% del costo de obra sin superar 70% del valor comercial futuro (lote + casa); desde 20 SMMLV; plazo 5–20 años; obra en 12 meses; ingresos ≥5 SMMLV (hasta 3 deudores); hipoteca de primer grado sobre el lote libre de gravámenes; CTL ≤30 días; uso de suelo residencial; verificación de riesgo (inundación, remoción, rellenos); licencia de construcción vigente de obra nueva (no sirven licencias de urbanismo/subdivisión/loteo); 3 desembolsos (0%, 40%, 80% de avance); certificado de ocupación al final.",
+        "source": "https://blog.bancolombia.com/educacion-financiera/como-pedir-credito-para-construir-vivienda-en-terreno-propio/ ; https://www.larepublica.co/finanzas/los-creditos-hipotecarios-no-vis-se-mueven-entre-tasas-de-interes-de-12-36-y-18-4503124"
+      },
+      {
+        "entity": "Fondo Nacional del Ahorro (FNA)",
+        "product": "Crédito hipotecario para construcción en sitio propio",
+        "rate": "Tasa del producto no publicada en la página; referencia hipotecario No VIS FNA 12,37% EA (corte 2-oct-2026)",
+        "conditions": "Lote, terraza o placa de propiedad del afiliado; monto 25–800 SMMLV; plazo 5–30 años en UVR o hasta 20 en pesos; requiere licencia, presupuesto y contrato de obra civil; primer desembolso = 70% del menor entre avalúo y monto aprobado; segundo tras avalúo de avance (máx. 6 meses entre desembolsos). Existe convenio FNA–Caja Honor para afiliados (enfocado en VIS/VIP).",
+        "source": "https://www.fna.gov.co/en/personas/vivienda/credito-hipotecario/construccion-en-sitio-propio ; https://www.larepublica.co/finanzas/los-creditos-hipotecarios-no-vis-se-mueven-entre-tasas-de-interes-de-12-36-y-18-4503124 ; https://www.fna.gov.co/prensa/boletines-de-prensa/Documents/Boletín%20Firma%20convenio%20Caja%20Honor.pdf"
+      },
+      {
+        "entity": "BBVA Colombia",
+        "product": "Crédito Constructor Individual / construcción de vivienda",
+        "rate": "No publicada; referencia hipotecario No VIS 15,93% EA (corte 2-oct-2026)",
+        "conditions": "Hasta 70%; solo vivienda urbana en terreno propio en zonas de alta valorización, con obras de urbanismo desarrolladas y reglamento de propiedad horizontal (es decir, lote dentro de condominio); desembolsos por avance; pide CTL, escritura del lote, presupuesto y cronograma. Página oficial devolvió 403; datos de snippets de búsqueda.",
+        "source": "https://www.bbva.com.co/personas/productos/prestamos/vivienda/construccion-de-vivienda.html ; https://www.larepublica.co/finanzas/los-creditos-hipotecarios-no-vis-se-mueven-entre-tasas-de-interes-de-12-36-y-18-4503124"
+      },
+      {
+        "entity": "Davivienda",
+        "product": "Financiación de construcción (mencionada en oferta de vivienda)",
+        "rate": "No publicada; hipotecario No VIS 15,54% EA (corte 2-oct-2026)",
+        "conditions": "Su oferta incluye 'desde la compra de casa y lote hasta la construcción' (La República 2024), pero no se encontraron requisitos ni porcentajes. Consultar directamente.",
+        "source": "https://www.larepublica.net/noticia/davivienda-le-ayuda-a-cumplir-el-sueno-de-tener-casa-propia-en-expoconstruccion-2024 ; https://www.larepublica.co/finanzas/los-creditos-hipotecarios-no-vis-se-mueven-entre-tasas-de-interes-de-12-36-y-18-4503124"
+      },
+      {
+        "entity": "Banco Caja Social / Banco Popular",
+        "product": "No verificado",
+        "rate": "Caja Social hipotecario No VIS 15,53% EA (corte 2-oct-2026); Banco Popular sin dato en la fuente",
+        "conditions": "No se encontró información pública sobre crédito de construcción en sitio propio.",
+        "source": "https://www.larepublica.co/finanzas/los-creditos-hipotecarios-no-vis-se-mueven-entre-tasas-de-interes-de-12-36-y-18-4503124"
+      },
+      {
+        "entity": "Caja Honor",
+        "product": "Crédito hipotecario / leasing habitacional para afiliados",
+        "rate": "Crédito hipotecario 9,0% EA activos (8,7% veteranos); leasing 9,5% EA activos; tasas vigentes desde 1-jun-2025 según fuente secundaria (no confirmadas en cajahonor.gov.co)",
+        "conditions": "Cuota fija en pesos por libranza, plazo 5–20 años; afiliados que ya solucionaron vivienda con Caja Honor no tienen tiempo mínimo para solicitar crédito, pero deben cumplir capacidad de pago. No se confirmó si financia construcción en sitio propio o lote; preguntar directamente.",
+        "source": "https://vivienda.com.co/subsidios-de-vivienda-para-militares-policias-2026/"
+      }
+    ],
+    "caja_honor": "cajahonor.gov.co devolvió 403 a lecturas directas y colombiaagil.gov.co 503; todo lo siguiente proviene de snippets de búsqueda y fuentes secundarias. (1) Colombia Ágil describe el retiro parcial de cesantías con destinación específica: compra de vivienda, mejoras, construcción o ampliación. (2) El Formulario Único de Caja Honor (publicado por la Armada) distingue 'construcción sobre lote propio' y exige licencia de construcción vigente y certificado de tradición y libertad del lote a nombre del afiliado o su cónyuge/compañero(a) permanente. (3) Un instructivo del Ejército menciona 'compra lote de terreno' como uso posible, sin detallar requisitos; un concepto de Función Pública concluyó que el retiro parcial de cesantías para compra de lote no es viable (régimen no identificado en el fragmento). Conclusión: construir en lote propio con cesantías parece viable una vez el lote esté escriturado a su nombre y tenga licencia; comprar el lote con cesantías es incierto y debe confirmarse por escrito con Caja Honor (Armada / punto de atención). Como ya usó el subsidio, la regla de 'no retiros para conservar el subsidio' (Ley 973 de 2005) ya no le afecta.",
+    "sources": [
+      "https://www.fna.gov.co/en/personas/vivienda/credito-hipotecario/construccion-en-sitio-propio",
+      "https://blog.bancolombia.com/educacion-financiera/como-pedir-credito-para-construir-vivienda-en-terreno-propio/",
+      "https://www.bancolombia.com/personas/creditos/locales-y-otros",
+      "https://www.bbva.com.co/personas/productos/prestamos/vivienda/construccion-de-vivienda.html",
+      "https://www.larepublica.co/finanzas/los-creditos-hipotecarios-no-vis-se-mueven-entre-tasas-de-interes-de-12-36-y-18-4503124",
+      "https://www.larepublica.co/finanzas/las-tasas-para-la-compra-de-vivienda-estan-entre-11-8-y-17-7-segun-la-superfinanciera-4431233",
+      "https://vivienda.com.co/subsidios-de-vivienda-para-militares-policias-2026/",
+      "https://www.colombiaagil.gov.co/tramites/intervenciones/retiro-parcial-de-cesantias-en-caja-honor",
+      "https://www.armada.mil.co/sites/default/files/formulario_unico_de_pago_caja_honor.pdf",
+      "https://www.ejercito.mil.co/enio/recurso_user/doc_contenido_pagina_web/800130633_4/603468/instructivo_futuro_web.pdf",
+      "https://www.funcionpublica.gov.co/eva/gestornormativo/norma_pdf.php?i=261376",
+      "https://www.aptologia.com/guias/caja-honor-vivienda-militares-policias",
+      "https://www.cajahonor.gov.co/futuro-retiro-de-cesantias/",
+      "https://www.fna.gov.co/prensa/boletines-de-prensa/Documents/Boletín%20Firma%20convenio%20Caja%20Honor.pdf"
+    ]
+  },
+  "legal_checklist": [
+    {
+      "item": "Certificado de tradición y libertad (CTL) reciente (≤30 días) y estudio de títulos de 10–20 años",
+      "why": "Verificar propietario, cadena de tradición, hipotecas, embargos, falsa tradición, afectaciones; los bancos exigen el lote libre de gravámenes y Caja Honor exige CTL a nombre del afiliado/cónyuge.",
+      "source": "https://blog.bancolombia.com/educacion-financiera/como-pedir-credito-para-construir-vivienda-en-terreno-propio/ ; https://blog.bancolombia.com/vida-cotidiana/comprar-terreno-en-colombia-gcv/"
+    },
+    {
+      "item": "Concepto de norma urbanística / uso del suelo (Secretaría de Planeación Distrital o curaduría)",
+      "why": "El POT vigente sigue siendo el Decreto 0977 de 2001 (El Universal lo escribe '097'); la Zona Norte está clasificada como suelo suburbano en el plano del POT y parte de su norma remite al Acuerdo 14 de 1994. El nuevo POT pasó concertación ambiental (oct-2026) y, al 3-dic-2026, lo analiza el Concejo Distrital, sin aprobación confirmada: la norma puede cambiar en 2027. Confirmar uso residencial, índices de ocupación/construcción, alturas, retiros y si el predio está en suelo urbano, de expansión o suburbano/rural.",
+      "source": "https://seguimientopot.cartagena.gov.co/sites/default/files/2025-07/2024.pdf ; https://seguimientopot.cartagena.gov.co/sites/default/files/2025-01/10.%20Analisis%20desarrollo%20suelo%20rural%20y%20suburbano.pdf ; https://www.eluniversal.com.co/cartagena/2026/07/24/pot-cartagena-2026-faltan-estos-dos-requisitos-para-que-sea-ley/ ; https://www.eluniversal.com.co/cartagena/2026/10/08/pot-de-cartagena-avanza-al-consejo-territorial-de-planeacion/ ; https://www.eluniversal.com.co/cartagena/2026/12/03/pot-en-cartagena-juzgado-anula-tutela-de-cano-de-loro-en-tierrabomba/"
+    },
+    {
+      "item": "Licencia de urbanismo/parcelación y subdivisión del loteo (o reglamento de propiedad horizontal del condominio)",
+      "why": "Confirma que el lote es legal y edificable con servicios; Bancolombia y BBVA no aceptan licencias de urbanismo/subdivisión como sustituto de la licencia de construcción y BBVA exige urbanismo terminado y reglamento de PH; Ciencuadras recomienda revisar resoluciones de urbanismo.",
+      "source": "https://blog.bancolombia.com/educacion-financiera/como-pedir-credito-para-construir-vivienda-en-terreno-propio/ ; https://www.bbva.com.co/personas/productos/prestamos/vivienda/construccion-de-vivienda.html ; https://www.ciencuadras.com/blog/?p=106383"
+    },
+    {
+      "item": "Verificar que no sea playa, terreno de bajamar o zona de DIMAR",
+      "why": "Playas marítimas y terrenos de bajamar son bienes de uso público, imprescriptibles y no susceptibles de propiedad privada; DIMAR recupera ocupaciones en Cartagena y ha habido litigios por certificaciones en Punta Canoas. Pedir concepto a la Capitanía de Puerto de Cartagena si el lote está cerca de la línea de costa o ciénaga.",
+      "source": "https://www.dimar.mil.co/sites/default/files/informes/86._c.e._sentencia_del_18.07.2012.pdf ; https://www.dimar.mil.co/4574-m2-de-bienes-de-uso-publico-han-sido-recuperados-este-ano-en-cartagena-dimar ; https://www.dimar.mil.co/sites/default/files/informes/13001-23-31-000-2010-00827-01.pdf"
+    },
+    {
+      "item": "Territorios colectivos (Consejo Comunitario de La Boquilla y otras comunidades negras de la Zona Norte)",
+      "why": "El Consejo de Estado (2025) ratificó el título colectivo de La Boquilla (≈39 ha); la ANT lo califica como 'territorio colectivo titulado'. Comprar 'derechos' o lotes dentro de un título colectivo es de alto riesgo (las tierras colectivas son inalienables según Ley 70 de 1993; dato de conocimiento general, verificar con abogado). La Boquilla queda como Unidad de Planificación Rural en el nuevo POT.",
+      "source": "https://www.eluniversal.com.co/cartagena/2025/05/16/nuestro-titulo-esta-vivo-la-boquilla-celebra-fallo-del-consejo-de-estado/ ; https://www.eluniversal.com.co/cartagena/2025/06/08/fallo-del-consejo-de-estado-sobre-la-boquilla-una-leccion-para-el-pot/ ; https://www.eluniversal.com.co/cartagena/2026/07/24/pot-cartagena-2026-faltan-estos-dos-requisitos-para-que-sea-ley/"
+    },
+    {
+      "item": "Gestión del riesgo: inundación, erosión costera, rellenos",
+      "why": "Bancolombia exige verificar riesgo de inundación, remoción y cercanía a rellenos antes de prestar; el nuevo POT de Cartagena busca gestionar riesgo por inundaciones y erosión costera.",
+      "source": "https://blog.bancolombia.com/educacion-financiera/como-pedir-credito-para-construir-vivienda-en-terreno-propio/ ; https://www.eluniversal.com.co/cartagena/2026/07/24/pot-cartagena-2026-faltan-estos-dos-requisitos-para-que-sea-ley/"
+    },
+    {
+      "item": "Servidumbres, accesos y linderos (levantamiento topográfico vs. escritura y catastro)",
+      "why": "Un lote sin acceso adecuado o servicios pierde valor; confirmar servidumbres de paso, redes eléctricas o acueducto inscritas en el CTL y que el área real coincida.",
+      "source": "https://www.ciencuadras.com/blog/?p=106383"
+    },
+    {
+      "item": "Disponibilidad de servicios públicos (Aguas de Cartagena, Afinia, gas)",
+      "why": "Acuacar emite conceptos de disponibilidad sujetos a condiciones técnicas; Afinia condiciona la conexión a RETIE; los subsidios/créditos suelen pedir prueba de disponibilidad.",
+      "source": "https://mipg.cartagena.gov.co/sites/default/files/documentos/normativa/2025-03/4.a%20agua.pdf ; https://mipg.cartagena.gov.co/sites/default/files/documentos/normativa/2025-03/4.a%20AFINIA.pdf"
+    },
+    {
+      "item": "Paz y salvo de impuesto predial y de contribución de valorización",
+      "why": "Requisito para escriturar; las deudas pueden seguir al predio. No se encontró fuente específica de Cartagena sobre valorización 2026 (requisito notarial de conocimiento general, verificar con notaría/Secretaría de Hacienda).",
+      "source": "https://www.eluniversal.com.co/cartagena/2023/01/23/aproveche-empezaron-los-descuentos-para-el-pago-del-impuesto-predial/"
+    },
+    {
+      "item": "Avalúo comercial y coherencia con avalúo catastral",
+      "why": "El formulario de Caja Honor indica que el valor de compraventa no puede ser superior o inferior a dos veces el avalúo catastral; los bancos calculan el 70% sobre el avalúo.",
+      "source": "https://www.armada.mil.co/sites/default/files/formulario_unico_de_pago_caja_honor.pdf ; https://blog.bancolombia.com/educacion-financiera/como-pedir-credito-para-construir-vivienda-en-terreno-propio/"
+    }
+  ],
+  "lot_vs_apartment": {
+    "points": [
+      "Presupuesto: con ~400 M COP, una casa de 120 m² en acabados medios a 2,7–3,6 M/m² (Cartagena, OneEstimate) cuesta ~324–432 M solo en obra, más 15–25% en diseños, licencia, delineación, conexiones e imprevistos; esto deja poco o nada para el lote. Lotes en Zona Norte en oferta: Szenza/Serena del Mar ~0,9 M/m² (lotes de 230 m² desde 189 M, preventa), Manzanillo ~0,45 M/m², condominio Palma Real ~0,85 M/m². Cálculo propio: lote + casa de 100–180 m² terminada supera 400 M salvo lote muy barato y casa pequeña o entrega por etapas (obra gris primero).",
+      "Liquidez: no se encontró dato de tiempos de venta de lotes vs apartamentos en Cartagena; las fuentes generales señalan que el lote no genera renta y depende de ubicación y acceso, mientras un apartamento terminado puede arrendarse (0,5%–1% mensual del valor, fuentes comerciales).",
+      "Financiación: el lote se financia peor (no hipotecario de vivienda; FNA lo excluye), el crédito de construcción exige 30% de aporte, licencia y desembolsos por avance; el apartamento accede a hipotecario/leasing estándar y a crédito Caja Honor (9,0% EA) más directamente.",
+      "Valorización Zona Norte: Observatorio Inmobiliario de Catastro reporta Serena del Mar a ~9 M COP/m² construido (oct-2025) como 'uno de los sectores con mayor proyección'; Crespo ~6 M/m². No se encontraron tasas de valorización de lotes publicadas.",
+      "Riesgos específicos del lote en Zona Norte: norma en transición (nuevo POT en el Concejo), títulos colectivos, bajamar/DIMAR, servicios no garantizados, sobrecostos (mano de obra +14,12% anual según ICOCED oct-2026) y corrosión marina. El apartamento traslada el riesgo de obra y licencia al constructor, pero implica cuota de administración.",
+      "Ventaja del lote + casa: diseño a la medida, posibilidad de construir por etapas y menor costo de tenencia anual que un inmueble terminado (Ciencuadras), siempre que el lote esté en loteo/condominio legal con servicios."
+    ],
+    "sources": [
+      "https://oneestimate.ai/es/blog/costos-construccion-vivienda-colombia-2024",
+      "https://antesdeconstruir.com/guias/cuanto-cuesta-construir-una-casa-en-colombia/",
+      "https://www.metrocuadrado.com/inmueble/venta-lote-cartagena-de-indias-zona-norte-serena-del-mar/16525-M6632466",
+      "https://colombiamove.com/anuncio/oportunidad-zona-norte-lote-de-2191-m-en-manzanillo-cerca-77d4e078",
+      "https://www.eluniversal.com.co/economica/2025/10/22/asi-estan-los-precios-del-metro-cuadrado-en-la-zona-costera-de-cartagena/",
+      "https://www.ciencuadras.com/blog/?p=106383",
+      "https://blog.bancolombia.com/vida-cotidiana/comprar-terreno-en-colombia-gcv/",
+      "https://www.eluniversal.com.co/especial/construccion/2025/07/24/comprar-lote-campestre-en-2025-inversion-o-riesgo/",
+      "https://www.dane.gov.co/files/operaciones/ICOCED/bol-ICOCED-oct2026.pdf",
+      "https://www.fna.gov.co/en/personas/vivienda/credito-hipotecario/construccion-en-sitio-propio",
+      "https://vivienda.com.co/subsidios-de-vivienda-para-militares-policias-2026/"
+    ]
+  },
+  "uncertainties": "1) No hay fuente oficial (Camacol/DANE) de costo absoluto por m² para Cartagena; las cifras vienen de guías comerciales (OneEstimate, antesdeconstruir, HubService) con discrepancias amplias (2,7–7,0 M/m² para No VIS); el ICCV fue reemplazado por el ICOCED, que solo da variaciones, y el dato de Cartagena solo aparece en un gráfico/anexo no extraído. 2) No se encontraron tablas de expensas 2026 de las curadurías de Cartagena ni la tarifa de delineación vigente (último dato 1,5%, 2023). 3) No hay tarifas públicas de acometidas de Aguas de Cartagena ni Afinia. 4) cajahonor.gov.co bloqueó la lectura (403); el uso de cesantías para COMPRA de lote es contradictorio entre fuentes y las tasas de crédito Caja Honor son de una fuente secundaria (vigentes desde jun-2025). 5) Las tasas citadas son de crédito de compra No VIS (corte 2-oct-2026); las de crédito constructor no se publican. 6) Estado del POT: en análisis del Concejo al 3-dic-2026, sin aprobación confirmada. 7) Los plazos de diseño y total son estimaciones derivadas, no cifras publicadas. 8) Precios de lotes son de oferta en portales, no de transacciones. 9) No se obtuvo el texto de NSR-10 C.4 para valores mínimos de recubrimiento o f'c en ambiente marino."
+}
