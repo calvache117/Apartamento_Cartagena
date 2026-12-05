@@ -32,3 +32,11 @@ Busqueda de apartamento para comprar y vivir en Cartagena.
 https://claude.ai/artifact/S7R4m32FbChGFneYSC6u8i (privado, en tu cuenta de claude.ai)
 
 El estado, mi puntaje, comentarios y contactos se guardan en la base de datos del mapa, no en este repositorio. `mapa/index.html` es el codigo fuente de la pagina.
+
+## Cambio de plan (2026-12-05)
+
+- El lote en condominio de la Zona Norte reemplaza la compra del apartamento. Casa de 2 plantas.
+- Se arrienda 1 año o mas mientras se compra el lote, se tramita la licencia y se construye.
+- Desplazamiento de 40 a 50 min a Mamonal es aceptable (los agentes estiman 50 a 65 min desde Serena del Mar, falta medirlo).
+- Idea de financiacion. Mama (y hermana) pagan el lote, el lote queda a nombre propio, el credito de construccion lo toma el, y se suma la venta del apto actual y las cesantias.
+- `finanzas/simulador_lote.py` compara tamanos de casa, credito y cuotas. `data/puntuar_lotes.py` puntua los lotes.

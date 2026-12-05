@@ -1,14 +1,14 @@
 """Consolida los lotes de la Zona Norte y calcula su puntaje.
 
 Uso   python3 data/puntuar_lotes.py   genera data/lotes.json y data/ranking_lotes.md
-Pesos PROVISIONALES hasta que se confirmen. Suman 100.
+Pesos ajustados a la preferencia por condominio. Suman 100.
 """
 import json
 from pathlib import Path
 
 BASE = Path(__file__).parent
-PESOS = {"precio": 20, "juridico": 20, "servicios": 15, "desplazamiento": 15,
-         "mar": 15, "tamano": 10, "confiabilidad": 5}
+PESOS = {"precio": 25, "juridico": 20, "servicios": 15, "desplazamiento": 10,
+         "mar": 15, "tamano": 10, "confiabilidad": 5}  # ajustados 2026-12-05: prefiere condominio, acepta 40-50 min
 # minutos estimados a COTECMAR Mamonal (estimaciones de los agentes, sin medir)
 MINUTOS = [("boquilla", 50), ("cielo mar", 50), ("morros", 50), ("serena", 57), ("szenza", 57),
            ("manzanillo", 57), ("tierra baja", 55), ("anillo vial", 55), ("pontezuela", 62),
@@ -36,8 +36,8 @@ def puntuar(x):
     area = x.get("area_m2") or 0
     t = texto(x)
     s = {}
-    s["precio"] = clamp((330 - p) / 230 * 10, lo=-10)  # resta puntos a lotes muy caros
-    j = 8 if x.get("in_condominium") else 6
+    s["precio"] = clamp((300 - p) / 150 * 10, lo=-10)  # resta puntos a lotes muy caros
+    j = 8 if x.get("in_condominium") else 4
     if "cesión" in t or "cesion" in t or "posesión" in t or "posesion" in t or "sin escritura" in t:
         j -= 5
     if "sobre planos" in t or "en construcción" in t or "preventa" in t or "entrega 20" in t:
@@ -90,7 +90,7 @@ def main():
             })
     lotes.sort(key=lambda o: -o["puntaje"])
     (BASE / "lotes.json").write_text(json.dumps(lotes, ensure_ascii=False, indent=1), encoding="utf-8")
-    L = ["# Ranking de lotes Zona Norte\n", "Pesos provisionales " + ", ".join(f"{k} {v}" for k, v in PESOS.items()) + ".\n",
+    L = ["# Ranking de lotes Zona Norte\n", "Pesos " + ", ".join(f"{k} {v}" for k, v in PESOS.items()) + ".\n",
          "| # | Puntaje | Id | Lugar | Precio M | m2 | M/m2 | Alertas |", "|---|---|---|---|---|---|---|---|"]
     for i, o in enumerate(lotes, 1):
         pm = f"{o['precio_m'] / o['area_m2']:.2f}" if o["area_m2"] else "?"
