@@ -83,7 +83,7 @@ a{color:var(--teal)}
       <div class="legend">Mapa esquemático. Ubicación aproximada por barrio. Color = puntaje.</div></div>
     <div class="side">
       <div class="filters">
-        <select id="fTipo"><option value="compra">Compra</option><option value="arriendo">Arriendo temporal</option></select>
+        <select id="fTipo"><option value="compra">Compra</option><option value="arriendo">Arriendo temporal</option><option value="lote">Lotes Zona Norte</option></select>
         <select id="fZona"><option value="">Todas las zonas</option></select>
         <select id="fEstado"><option value="">Todos los estados</option></select>
         <select id="fOrden"><option value="puntaje">Ordenar por puntaje</option><option value="precio">Ordenar por precio</option><option value="mio">Ordenar por mi puntaje</option></select>
@@ -102,12 +102,13 @@ a{color:var(--teal)}
 const ESTADOS=["nuevo","por contactar","contactado","visita programada","visitado","en negociación","descartado"];
 const MEDIOS=["WhatsApp","Llamada","Correo","Portal","Visita"];
 const CRIT={precio:"Precio",desplazamiento:"Desplazamiento",espacio:"Espacio",amenidades:"Amenidades",valor_m2:"Valor por m²",confiabilidad:"Confiabilidad"};
+const CRIT_L={precio:"Precio",juridico:"Seguridad jurídica",servicios:"Servicios públicos",desplazamiento:"Desplazamiento",mar:"Cercanía al mar",tamano:"Tamaño",confiabilidad:"Confiabilidad"};
 const COT={lon:-75.508,lat:10.335};
-const B={x0:-75.566,x1:-75.394,y0:10.314,y1:10.532};
-const LAND=[[-75.394,10.532],[-75.458,10.532],[-75.47,10.512],[-75.486,10.49],[-75.5,10.47],[-75.512,10.455],[-75.527,10.442],[-75.545,10.432],[-75.553,10.42],[-75.558,10.405],[-75.556,10.392],[-75.548,10.395],[-75.545,10.402],[-75.535,10.398],[-75.528,10.388],[-75.523,10.37],[-75.518,10.35],[-75.513,10.33],[-75.512,10.314],[-75.394,10.314]];
+const B0={x0:-75.566,x1:-75.394,y0:10.314,y1:10.532},BL={x0:-75.575,x1:-75.355,y0:10.314,y1:10.665};let B=B0;
+const LAND=[[-75.35,10.67],[-75.39,10.67],[-75.43,10.63],[-75.47,10.6],[-75.497,10.575],[-75.5,10.56],[-75.49,10.545],[-75.482,10.53],[-75.47,10.512],[-75.486,10.49],[-75.5,10.47],[-75.512,10.455],[-75.527,10.442],[-75.545,10.432],[-75.553,10.42],[-75.558,10.405],[-75.556,10.392],[-75.548,10.395],[-75.545,10.402],[-75.535,10.398],[-75.528,10.388],[-75.523,10.37],[-75.518,10.35],[-75.513,10.33],[-75.512,10.314],[-75.35,10.314]];
 const LAGOON=[[-75.502,10.452],[-75.49,10.468],[-75.478,10.49],[-75.468,10.492],[-75.466,10.47],[-75.478,10.448],[-75.494,10.438],[-75.504,10.442]];
 const ISLAND=[[-75.566,10.392],[-75.558,10.378],[-75.56,10.35],[-75.566,10.34]];
-const LABELS=[["Mar Caribe",-75.535,10.475,"w"],["Bahía de Cartagena",-75.548,10.36,"w"],["Ciénaga de la Virgen",-75.484,10.462,"w"],["Manga",-75.535,10.418],["Crespo",-75.508,10.45],["Bosque",-75.51,10.4],["Serena del Mar",-75.46,10.51],["Parque Heredia",-75.462,10.4],["Turbaco",-75.418,10.352],["Mamonal",-75.5,10.348]];
+const LABELS=[["Mar Caribe",-75.535,10.475,"w"],["Bahía de Cartagena",-75.548,10.36,"w"],["Ciénaga de la Virgen",-75.484,10.462,"w"],["Manga",-75.535,10.418],["Crespo",-75.508,10.45],["Bosque",-75.51,10.4],["Serena del Mar",-75.46,10.51],["Parque Heredia",-75.462,10.4],["Turbaco",-75.418,10.352],["Mamonal",-75.5,10.348],["Punta Canoa",-75.515,10.585],["Pontezuela",-75.405,10.5],["Arroyo de Piedra",-75.385,10.61]];
 let db=null,canWrite=true,rows=[],sel=null,loaded=false;
 const $=id=>document.getElementById(id);
 const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
@@ -131,7 +132,7 @@ function figs(){
   const cont=rows.filter(r=>(r.contactos||[]).length).length;
   const vis=rows.filter(r=>["visita programada","visitado","en negociación"].includes(r.estado)).length;
   const best=c.reduce((m,r)=>Math.max(m,r.puntaje||0),0);
-  $("figs").innerHTML=[[c.length,"opciones de compra"],[rows.length-c.length,"de arriendo"],[cont,"contactadas"],[vis,"visitas o negociación"]].map(([n,l])=>`<div class="fig"><b>${esc(n)}</b><span>${esc(l)}</span></div>`).join("");
+  $("figs").innerHTML=[[c.length,"apartamentos"],[rows.filter(r=>r.tipo==="lote").length,"lotes"],[rows.filter(r=>r.tipo==="arriendo").length,"arriendos"],[cont,"contactadas"]].map(([n,l])=>`<div class="fig"><b>${esc(n)}</b><span>${esc(l)}</span></div>`).join("");
   $("lead").textContent=`Mejor puntaje actual ${best.toFixed(1)} de 100. Toca un punto o una fila para ver detalle y registrar contactos.`;
 }
 
@@ -146,13 +147,14 @@ function list(){
   if(!v.length){$("list").innerHTML=`<p class="note" style="padding:12px">${loaded?"Ninguna opción con estos filtros.":"Cargando opciones…"}</p>`;return}
   $("list").innerHTML=v.map(r=>`<div class="row${r.id===sel?" sel":""}" data-id="${esc(r.id)}">
     <div class="score">${r.tipo==="arriendo"?"·":esc((r.puntaje||0).toFixed(0))}</div>
-    <div><div class="t">${esc(r.barrio||r.zona)}</div><div class="m">${esc(r.area_m2?Math.round(r.area_m2)+" m² · ":"")}${esc(r.habitaciones??"?")} hab${r.piscina?" · piscina":""}${r.gimnasio?" · gym":""}${r.mi_puntaje?" · "+"★".repeat(r.mi_puntaje):""}
+    <div><div class="t">${esc(r.barrio||r.zona)}</div><div class="m">${esc(r.area_m2?Math.round(r.area_m2)+" m² · ":"")}${r.tipo==="lote"?esc((r.area_m2?(r.precio_m/r.area_m2).toFixed(2)+" M/m² · ":"")+(r.zona==="Condominio"?"condominio":"abierto")):esc(r.habitaciones??"?")+" hab"}${r.piscina?" · piscina":""}${r.gimnasio?" · gym":""}${r.mi_puntaje?" · "+"★".repeat(r.mi_puntaje):""}
       <span class="tag${r.estado==="descartado"?" d":""}">${esc(r.estado)}</span></div></div>
     <div class="price">${esc(fmtP(r))}</div></div>`).join("");
 }
 
 const draw=()=>{
   const s=$("svg"),W=s.clientWidth,H=s.clientHeight;if(!W)return;
+  B=$("fTipo").value==="lote"?BL:B0;
   const k=Math.min(W/(B.x1-B.x0),H/((B.y1-B.y0)*1.0));
   const ox=(W-k*(B.x1-B.x0))/2,oy=(H-k*(B.y1-B.y0))/2;
   const P=(lon,lat)=>[ox+(lon-B.x0)*k,oy+(B.y1-lat)*k];
@@ -178,10 +180,12 @@ function detail(){
   if(!r){el.hidden=true;return}
   el.hidden=false;
   const url=safeUrl(r.url);
-  const facts=r.tipo==="arriendo"
+  const facts=r.tipo==="lote"
+   ?[["Precio",fmtP(r)+(r.sobre_presupuesto?" (sobre presupuesto)":"")],["Área",r.area_m2?r.area_m2+" m²":"?"],["Precio por m²",r.area_m2?(r.precio_m/r.area_m2).toFixed(2)+" M":"?"],["Tipo",r.zona],["Sector",r.sector],["Servicios confirmados",(r.servicios||[]).join(", ")||"ninguno confirmado"],["Sin confirmar",(r.servicios_desconocidos||[]).join(", ")],["Uso del suelo",r.uso_suelo],["Título",r.titulo_estado||"sin información, pedir certificado de tradición"],["Administración",r.admin?Math.round(r.admin/1000)+" mil":"?"],["Reglas de construcción",r.reglas],["Cerca al mar",r.vista_mar?"vista al mar":r.cerca_mar?"sí":"no"],["A COTECMAR",r.minutos_cotecmar?"~"+r.minutos_cotecmar+" min hora pico (estimado)":null],["Contacto",[r.contacto,r.telefono].filter(Boolean).join(" · ")],["Fecha anuncio",r.fecha_anuncio]]
+   :r.tipo==="arriendo"
    ?[["Canon",fmtP(r)],["Admin incluida",r.admin_incluida==null?"?":r.admin_incluida?"sí":"no"],["Amoblado",r.amoblado?"sí":r.amoblado===false?"no":"?"],["Habitaciones",r.habitaciones],["Parqueadero",r.parqueaderos?"sí":"?"],["Plazo mínimo",r.plazo_min?r.plazo_min+" meses":"?"],["Disponible",r.disponible],["Contacto",[r.contacto,r.telefono].filter(Boolean).join(" · ")]]
    :[["Precio",fmtP(r)+(r.sobre_presupuesto?" (sobre presupuesto)":"")],["Área",r.area_m2?r.area_m2+" m²":"?"],["Precio por m²",r.area_m2?(r.precio_m/r.area_m2).toFixed(2)+" M":"?"],["Habitaciones / baños",`${r.habitaciones??"?"} / ${r.banos??"?"}`],["Parqueaderos",r.parqueaderos??"?"],["Administración",r.admin?Math.round(r.admin/1000)+" mil":"?"],["Estrato",r.estrato],["Piso",r.piso],["Antigüedad",r.antiguedad],["Amenidades",[r.piscina&&"piscina",r.gimnasio&&"gimnasio",r.vista_mar&&"vista al mar",r.cerca_mar&&"cerca al mar"].filter(Boolean).join(", ")||"ninguna confirmada"],["A COTECMAR",r.minutos_cotecmar?"~"+r.minutos_cotecmar+" min hora pico (estimado)":null],["Contacto",[r.contacto,r.telefono].filter(Boolean).join(" · ")],["Fecha anuncio",r.fecha_anuncio]];
-  const bars=r.detalle?Object.entries(CRIT).map(([k,l])=>{const v=r.detalle[k]??0;return `<div><span>${esc(l)}</span><span style="display:flex"><i style="width:${v*10}%"></i><s style="width:${100-v*10}%"></s></span><span>${esc(v)}</span></div>`}).join(""):"";
+  const bars=r.detalle?Object.entries(r.tipo==="lote"?CRIT_L:CRIT).map(([k,l])=>{const v=r.detalle[k]??0;return `<div><span>${esc(l)}</span><span style="display:flex"><i style="width:${v*10}%"></i><s style="width:${100-v*10}%"></s></span><span>${esc(v)}</span></div>`}).join(""):"";
   const log=(r.contactos||[]).slice().reverse().map(c=>`<li><small>${esc(c.fecha)} · ${esc(c.medio)}</small><br>${esc(c.nota)}${c.respuesta?`<br><b>Respuesta</b> ${esc(c.respuesta)}`:""}</li>`).join("")||`<li class="note" style="border:none">Sin contactos registrados.</li>`;
   const dis=canWrite?"":" disabled";
   el.innerHTML=`<button class="ghost back" id="dBack">← Volver a la lista</button><div class="head"><div><h2>${esc(r.barrio||r.zona)} · ${esc(fmtP(r))}</h2><p class="sub">${esc(r.titulo||"")} ${url?`· <a href="${esc(url)}" target="_blank" rel="noopener">ver anuncio en ${esc(r.fuente||"el portal")}</a>`:""}</p></div>
