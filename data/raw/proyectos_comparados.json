@@ -1097,6 +1097,236 @@
         "https://realestateluishernandez.com/proyectos/vantto.html",
         "TikTok GD Negocios Inmobiliarios (solo snippet de buscador, no consultado)"
       ]
+    },
+    {
+      "name_given": "LOOM Luxury Residence / Luwana Alma Beach",
+      "real_name": "Dos condominios de lotes contiguos de la misma 'familia' Alma Beach, comercializados por Patrimofy: LUWANA Alma Beach (etapa anterior, 'recta final de ventas') y LOOM Luxury Residence by Alma Beach (prelanzamiento 'Lista Cero', 327 lotes segun masterplan). Comparten marca y club de playa privado 'Alma Beach', sala de ventas (Manga, Calle 24A # 20-59), constructora anunciada (International Construction Group, ICG) y arquitecto (Gary Michell Ardila / Maadga Group). Coordenadas de Metrocuadrado separadas ~250 m. No se encontro documento que confirme un unico masterplan/licencia comun; cada uno tiene su propia promotora (SPV). 'Loom Luxury by Alma Beach' del comprador = LOOM Luxury Residence.",
+      "developer": "Promotoras vehiculo: 'PROMOTORA RUBIK 5 SAS' (LOOM; nombre en perfil de constructora de Metrocuadrado id 14909 y logo 'RUBIK5' en loomluxuryresidence.com) y 'RUBIK 2' (logo en patrimofy.com/es/luwana); Fincaraiz las publica como 'PROMOTORA RUBIK'. Entidad registrada encontrada: PROMOTORA RUBIK S.A.S., NIT 901.820.324(-8), constituida 08-04-2024, matricula activa, CIIU 6810 (inmobiliarias con bienes propios), microempresa, direccion Calle 24A # 20-59 Cartagena (misma que la oficina de Patrimofy); einforma: ventas 2024 entre 1.000 y 2.000 M COP, patrimonio neto ~10 M COP. 'Rubik 2 SAS' y 'Rubik 5 SAS': no encontradas en directorios publicos (verificar en RUES). Constructora anunciada: International Construction Group (ICG) - sin rastro publico encontrado. Comercializador: Patrimofy Real Estate S.A.S. (CEO anunciado: Olimpo Paternina; NIT no encontrado), que tambien vende Palma de Mallorca, Vista Kanoa, Anaiwa, La Bendicion (Arjona) y Baru Beach. Track record (proyectos entregados) de Rubik/ICG: no encontrado. Quejas/demandas: no encontradas. Fiduciaria: Alianza Fiduciaria (fiducia de parqueo/administracion) declarada solo para Luwana.",
+      "location": "Zona Norte rural de Cartagena, frente al mar Caribe, sobre la Via al Mar Cartagena-Barranquilla: 'Km 23, sector Arroyo de Piedra / Arroyo Grande' (sitio LOOM). Metrocuadrado: LOOM en 'Arroyo de Piedra - Zona Norte', Luwana en 'Arroyo Grande - Zona Norte'; Fincaraiz pone ambos en Arroyo Grande (Localidad 2 'De la Virgen y Turistica', nombre administrativo). Municipio: Distrito de Cartagena segun todos los portales (no Santa Catalina); limite exacto de corregimiento no verificado. Coordenadas = las publicadas por Metrocuadrado para LOOM (Luwana: 10.638236, -75.418785), no oficiales.",
+      "lat": 10.639411,
+      "lon": -75.42065,
+      "sells": "Lotes urbanizados en condominio (unicamente). La casa se construye despues en contrato aparte: modelos de autor ofrecidos (LUXURY / GARDEN) o diseno propio. No vende apartamentos ni casas terminadas.",
+      "lot_sizes_m2": "LOOM: 253-861,97 m2 (Metrocuadrado texto; ficha 253-648,35; sitio web dice 242-494 m2 - datos inconsistentes). Luwana: 232,24-234,09 m2 (Metrocuadrado) / 232,24-260 m2 (patrimofy.com).",
+      "lot_price": "LOOM: desde 250.470.000 hasta 778.020.000 COP (Metrocuadrado; 253 m2 a 250,47 / 293,48 / 328,90 / 366,85 M segun ubicacion; 330 m2 a 326,7 M; 648,35 m2 a 778,02 M); precio promedio 314,75 M (pagina de partners Patrimofy). Luwana: Metrocuadrado 273.885.300 (234,09 m2), 325.136.000 y 336.748.000 (232,24 m2); patrimofy.com ya dice 'desde 341.392.800'; Fincaraiz 'desde 260 M' (texto); promedio 306,48 M (partners).",
+      "lot_price_m2": "LOOM: ~0,99-1,45 M COP/m2 (calculo propio; sitio: 'desde 990.000/m2', precio 'Lista Cero' que sube en Lista 1). Luwana: ~1,17-1,45 M COP/m2 en portales; 1,47 M COP/m2 en patrimofy.com (precio actual mas alto).",
+      "house_sizes_m2": "Modelos de Maadga Group / Gary Michell Ardila: LUXURY 353 m2, 3 niveles (altillo, jacuzzi, piscina privada); GARDEN 274 m2, 2 niveles (biofilico). La calculadora de Luwana usa una casa de 95 m2. No queda claro si 353/274 m2 son area construida o del lote.",
+      "house_price": "No publicado para LOOM. Calculadora de Luwana (patrimofy.com): construccion 95 m2 = 375.250.000 (~3,95 M COP/m2) + piscina 60 M + amoblamiento 50 M + lote 234 m2 334,62 M = inversion total 819,87 M COP (ilustrativo).",
+      "price_dates_and_sources": [
+        "Metrocuadrado LOOM 24325-C0001-01..06 (precios por unidad embebidos en la pagina; entrega 30-06-2030; sobre planos; estrato 5); consultado 2026-12-06",
+        "Metrocuadrado Luwana 24325-C0002-01..03 (entrega 28-02-2028; sobre planos); consultado 2026-12-06",
+        "Fincaraiz LOOM 15018770: 250.470.000, 253 m2, publicado 2026-08-05; consultado 2026-12-06",
+        "Fincaraiz Luwana 15018223: metadato 273.885.300, texto 'desde 260 M', 232 m2, publicado 2026-02-11; consultado 2026-12-06",
+        "loomluxuryresidence.com: desde 250.470.000, 990.000/m2; consultado 2026-12-06",
+        "patrimofy.com/es/luwana: desde 341.392.800, 1.470.000/m2, 232,24-260 m2; consultado 2026-12-06",
+        "patrimofy.com/es/partners: precio promedio Luwana 306.482.394; Loom 314.751.401; consultado 2026-12-06"
+      ],
+      "status": "LOOM: sobre planos, 'Prelanzamiento (Lista Cero)'; avance de urbanismo no publicado. Luwana: Metrocuadrado 'sobre planos', Fincaraiz 'en construccion', patrimofy 'recta final de ventas'; avance real de obra no encontrado. % vendido: no encontrado (contadores del sitio en 0 al cargar).",
+      "delivery": "LOOM: 30-06-2030 (Metrocuadrado), 2030 (Fincaraiz), 'mediados de 2029' (sitio web) - inconsistente. Luwana: 28-02-2028 (Metrocuadrado), 2028 (Fincaraiz). Entrega = lote urbanizado + escritura; la casa es posterior.",
+      "titled": "Luwana: 'lote matriz aportado en fiducia de parqueo/administracion de activos con Alianza Fiduciaria' y 'escrituracion inmediata' (afirmaciones del comercializador, sin numero de contrato ni matricula). LOOM: escritura contra el 10% final; fiducia no mencionada en el sitio de LOOM (si en una copia del FAQ alojada en la pagina de Luwana: inconsistente). Folio de matricula, estudio de titulos: no publicados ('se comparten bajo solicitud').",
+      "land_use_license": "NO VERIFICADO. Comercializador: Luwana con 'licencia de parcelacion mixta y permisos ambientales totalmente aprobados'; LOOM 'normativa de uso flexible', 'licencia mixta (residencial y rentas cortas)'. Numero de resolucion/curaduria: no encontrado (Vista Kanoa, otro proyecto de Patrimofy, si cita Curaduria 2; estos no). Contexto normativo: conceptos de Planeacion Distrital para predios de Arroyo de Piedra los ubican en suelo SUBURBANO (otros en rural o mixto), con usos principales 'Turistica, Residencial, Vivienda temporal' y unidad minima de actuacion de 2 ha para parcelaciones/condominios (POT Dec. 0977/2001; POT en actualizacion); algunos predios con areas de proteccion de plano aluvial y de infraestructura vial. Pedir licencia de parcelacion, certificado de uso del suelo y matricula del lote matriz.",
+      "short_term_rental": "Segun el comercializador SI: 'Si, 100% permitido' (FAQ LOOM), Fincaraiz 'posibilidad de renta corta'; Patrimofy etiqueta ambos 'Turistico / Residencial / Vivienda temporal' y en partners llama a Loom 'lotes turisticos para renta corta'. Operador obligatorio: no encontrado; LOOM dice 'libre de comision operadora' y la calculadora de Luwana asume 15% de operador turistico (supuesto, no obligacion). Reglamento de PH: no publicado. Proyecciones de rentabilidad muy agresivas (cap rate 16-21,5% en LOOM; 32-53% anual en Luwana) - marketing, no verificadas. Recordar registro RNT obligatorio para renta turistica.",
+      "utilities": "No encontrado en ninguna fuente del proyecto (ni agua, ni alcantarillado, ni energia). Contexto de zona: Arroyo Grande no tenia acueducto en 2021, agua subterranea no apta y abastecimiento con carrotanques del Distrito/Aguas de Cartagena (El Universal 2021-03-16); Arroyo de Piedra y urbanizaciones de la Via al Mar aparecen en racionamientos de Aguas de Cartagena en 2026 (El Universal 2026-05-22), lo que sugiere red pero con interrupciones. Sin evidencia de alcantarillado: probablemente PTAR/sistema propio (no confirmado). Energia: no encontrado. MUY IMPORTANTE pedir disponibilidad de servicios por escrito (Acuacar/Afinia) antes de pagar.",
+      "construction_rules": "Compra en dos etapas: 1) lote urbanizado; 2) construccion de la villa con modelos LUXURY (3 niveles) o GARDEN (2 niveles) de Maadga Group, o diseno propio 'respetando las normas arquitectonicas del condominio'. Una casa de 2 pisos parece compatible. Altura maxima, indice de ocupacion/construccion, retiros, plazo obligatorio para construir, constructor obligatorio y costo de aprobacion de diseno: no encontrados.",
+      "admin_fee": "No publicado. La calculadora de Luwana asume 1.300.000 COP/mes de administracion (cifra ilustrativa del comercializador). LOOM: no encontrado.",
+      "amenities": [
+        "Club de playa privado Alma Beach (Ocean & Sunset Dining, piscinas tipo oasis, Sunset Spa, cabanas), solo residentes",
+        "LOOM: Loom Oasis, corredor de nado, piscina, spa, cancha de padel, canchas deportivas, cuerpo de agua, ocean lounge, club house, senderos Nature Walk, coworking, porteria 24/7",
+        "Luwana: piscinas con asoleadoras, corredor de nado, piscina lounge, bar, fogata, zonas de descanso con vegetacion nativa, porteria"
+      ],
+      "distance_to_sea": "Anunciado como 'frente al mar' / 'salida directa al mar' a traves del club Alma Beach ('playas a 0 km'). Distancia de cada lote a la playa: no publicada (en un condominio de 327 lotes muchos estaran a cientos de metros). Riesgo de erosion: Arroyo de Piedra figura entre los puntos de Cartagena mas afectados por erosion costera (U. Nacional via El Espectador); INVEMAR describe el sector Galerazamba-Punta Canoa con franjas alternas de acrecion y erosion fuerte y desplomes de acantilado en Punta de Piedra. Estudio de amenaza costera del proyecto: no encontrado.",
+      "commute_cotecmar_min_estimate": "ESTIMACION (no medida): Km ~23 Via al Mar -> Cartagena (~23 km) -> cruce de ciudad (Anillo Vial/Pedro de Heredia o Perimetral) -> Mamonal Km ~9: ~45-50 km. ~65-75 min sin trafico y ~85-100 min en hora pico (alternativa Bayunca-Turbaco-Variante Mamonal similar o mayor). Excede claramente el objetivo de 40-50 min.",
+      "red_flags": [
+        "Promotoras vehiculo muy recientes y pequenas: Promotora Rubik S.A.S. constituida 08-04-2024, microempresa con patrimonio neto ~10 M COP (einforma 2024); 'Rubik 2' y 'Rubik 5' no encontradas en directorios; constructora ICG sin rastro publico; sin proyectos entregados verificables.",
+        "LOOM en 'Lista Cero' (prelanzamiento) cobrando separacion, 20% a 3 meses y 70% en 48 cuotas directas sin bancos antes de entrega (2029-2030): pagarias casi todo el lote antes de recibirlo. Fiducia de recaudo/preventas no acreditada para LOOM; Luwana cita solo 'fiducia de parqueo' con Alianza (no es fiducia de preventas con punto de equilibrio).",
+        "Licencias 'aprobadas' sin numero de resolucion ni curaduria publicados; suelo suburbano con unidad minima de 2 ha y restricciones a parcelaciones en conceptos de Planeacion para Arroyo de Piedra.",
+        "Servicios publicos no documentados en zona historicamente sin acueducto (Arroyo Grande) y con racionamientos (Arroyo de Piedra).",
+        "Datos inconsistentes entre fuentes (areas 242-494 vs 253-861,97 m2; entrega 2029 vs 2030; Luwana 'en construccion' vs 'sobre planos'; LOOM ubicado en Arroyo Grande vs Arroyo de Piedra) y promesas de rentabilidad/plusvalia 'garantizada' (+40% en 3 anos, ROI 32-53%) propias de marketing agresivo.",
+        "Zona con erosion costera documentada (Arroyo de Piedra).",
+        "Sin noticias en El Universal ni quejas encontradas (ausencia de informacion, no prueba de buen desempeno)."
+      ],
+      "listings": [
+        {
+          "source": "metrocuadrado",
+          "url": "https://www.metrocuadrado.com/proyecto/loom-luxury-residence/24325-C0001-01",
+          "price_cop": 250470000,
+          "area_m2_lot": 253,
+          "price_m2_cop": 990000,
+          "status": "sobre planos",
+          "delivery": "2030-06-30",
+          "date_seen": "2026-12-06"
+        },
+        {
+          "source": "metrocuadrado",
+          "url": "https://www.metrocuadrado.com/proyecto/loom-luxury-residence/24325-C0001-02",
+          "price_cop": 293480000,
+          "area_m2_lot": 253,
+          "price_m2_cop": 1160000,
+          "status": "sobre planos",
+          "delivery": "2030-06-30",
+          "date_seen": "2026-12-06"
+        },
+        {
+          "source": "metrocuadrado",
+          "url": "https://www.metrocuadrado.com/proyecto/loom-luxury-residence/24325-C0001-03",
+          "price_cop": 328900000,
+          "area_m2_lot": 253,
+          "price_m2_cop": 1300000,
+          "status": "sobre planos",
+          "delivery": "2030-06-30",
+          "date_seen": "2026-12-06"
+        },
+        {
+          "source": "metrocuadrado",
+          "url": "https://www.metrocuadrado.com/proyecto/loom-luxury-residence/24325-C0001-04",
+          "price_cop": 366850000,
+          "area_m2_lot": 253,
+          "price_m2_cop": 1450000,
+          "status": "sobre planos",
+          "delivery": "2030-06-30",
+          "date_seen": "2026-12-06"
+        },
+        {
+          "source": "metrocuadrado",
+          "url": "https://www.metrocuadrado.com/proyecto/loom-luxury-residence/24325-C0001-05",
+          "price_cop": 326700000,
+          "area_m2_lot": 330,
+          "price_m2_cop": 990000,
+          "status": "sobre planos",
+          "delivery": "2030-06-30",
+          "date_seen": "2026-12-06"
+        },
+        {
+          "source": "metrocuadrado",
+          "url": "https://www.metrocuadrado.com/proyecto/loom-luxury-residence/24325-C0001-06",
+          "price_cop": 778020000,
+          "area_m2_lot": 648.35,
+          "price_m2_cop": 1200000,
+          "status": "sobre planos",
+          "delivery": "2030-06-30",
+          "date_seen": "2026-12-06"
+        },
+        {
+          "source": "metrocuadrado",
+          "url": "https://www.metrocuadrado.com/proyecto/luwana-alma-beach/24325-C0002-01",
+          "price_cop": 273885300,
+          "area_m2_lot": 234.09,
+          "price_m2_cop": 1170000,
+          "status": "sobre planos",
+          "delivery": "2028-02-28",
+          "date_seen": "2026-12-06"
+        },
+        {
+          "source": "metrocuadrado",
+          "url": "https://www.metrocuadrado.com/proyecto/luwana-alma-beach/24325-C0002-02",
+          "price_cop": 325136000,
+          "area_m2_lot": 232.24,
+          "price_m2_cop": 1400000,
+          "status": "sobre planos",
+          "delivery": "2028-02-28",
+          "date_seen": "2026-12-06"
+        },
+        {
+          "source": "metrocuadrado",
+          "url": "https://www.metrocuadrado.com/proyecto/luwana-alma-beach/24325-C0002-03",
+          "price_cop": 336748000,
+          "area_m2_lot": 232.24,
+          "price_m2_cop": 1450000,
+          "status": "sobre planos",
+          "delivery": "2028-02-28",
+          "date_seen": "2026-12-06"
+        },
+        {
+          "source": "fincaraiz",
+          "url": "https://www.fincaraiz.com.co/proyectos-vivienda/loom-luxury-residence-lotes-en-venta-en-arroyo-grande-cartagena/15018770",
+          "price_cop": 250470000,
+          "area_m2_lot": 253,
+          "price_m2_cop": 990000,
+          "status": "sobre planos",
+          "delivery": "2030",
+          "published": "2026-08-05",
+          "date_seen": "2026-12-06",
+          "payment_plan": "Separacion 5 M; 20% cuota inicial (a 3 meses); 70% credito directo 0% interes hasta 48 cuotas; 10% contra escritura/entrega"
+        },
+        {
+          "source": "fincaraiz",
+          "url": "https://www.fincaraiz.com.co/proyectos-vivienda/luwana-alma-beach-lotes-en-venta-en-arroyo-grande-cartagena/15018223",
+          "price_cop": 273885300,
+          "area_m2_lot": 232,
+          "status": "en construccion (segun Fincaraiz)",
+          "delivery": "2028",
+          "published": "2026-02-11",
+          "date_seen": "2026-12-06",
+          "payment_plan": "Separacion 5 M; 20% cuota inicial (a 3 meses); 60% financiacion directa 0% interes hasta 36 meses; 20% contra entrega/escritura"
+        },
+        {
+          "source": "patrimofy",
+          "url": "https://patrimofy.com/es/luwana",
+          "price_cop": 341392800,
+          "area_m2_lot": 232.24,
+          "price_m2_cop": 1470000,
+          "status": "recta final de ventas",
+          "date_seen": "2026-12-06"
+        }
+      ],
+      "subprojects": [
+        {
+          "name": "LUWANA Alma Beach",
+          "type": "lotes",
+          "promoter": "Rubik 2 (logo); Fincaraiz: Promotora Rubik",
+          "status": "sobre planos / en construccion; recta final de ventas",
+          "delivery": "2028-02-28 (Metrocuadrado)",
+          "sizes_m2": "232,24-260",
+          "price": "273,9-341,4 M COP",
+          "price_m2": "1,17-1,47 M COP/m2",
+          "payment": "5 M + 20% en 3 meses + 60% a 36 meses 0% + 20% contra entrega",
+          "notes": "Fiducia de parqueo con Alianza Fiduciaria y licencia de parcelacion mixta (segun comercializador). Coordenadas Metrocuadrado 10.638236, -75.418785.",
+          "sources": [
+            "https://www.metrocuadrado.com/proyecto/luwana-alma-beach/24325-C0002",
+            "https://www.fincaraiz.com.co/proyectos-vivienda/luwana-alma-beach-lotes-en-venta-en-arroyo-grande-cartagena/15018223",
+            "https://patrimofy.com/es/luwana"
+          ]
+        },
+        {
+          "name": "LOOM Luxury Residence by Alma Beach",
+          "type": "lotes",
+          "promoter": "PROMOTORA RUBIK 5 SAS",
+          "status": "prelanzamiento 'Lista Cero', sobre planos",
+          "delivery": "2030-06-30 (Metrocuadrado) / mediados 2029 (sitio)",
+          "sizes_m2": "253-861,97 (portal) / 242-494 (sitio)",
+          "price": "250,47-778,02 M COP",
+          "price_m2": "0,99-1,45 M COP/m2",
+          "payment": "5 M + 20% en 3 meses + 70% a 48 meses 0% + 10% contra escritura",
+          "notes": "327 lotes en masterplan; Km 23 Via al Mar.",
+          "sources": [
+            "https://www.metrocuadrado.com/proyecto/loom-luxury-residence/24325-C0001",
+            "https://www.fincaraiz.com.co/proyectos-vivienda/loom-luxury-residence-lotes-en-venta-en-arroyo-grande-cartagena/15018770",
+            "https://www.loomluxuryresidence.com/"
+          ]
+        }
+      ],
+      "sources": [
+        "https://www.fincaraiz.com.co/proyectos-vivienda/loom-luxury-residence-lotes-en-venta-en-arroyo-grande-cartagena/15018770",
+        "https://www.fincaraiz.com.co/proyectos-vivienda/luwana-alma-beach-lotes-en-venta-en-arroyo-grande-cartagena/15018223",
+        "https://www.fincaraiz.com.co/luwana-alma-beach-lote-en-venta-en-arroyo-grande-cartagena/193385884",
+        "https://www.metrocuadrado.com/proyecto/loom-luxury-residence/24325-C0001",
+        "https://www.metrocuadrado.com/proyecto/loom-luxury-residence/24325-C0001-01 ... -06",
+        "https://www.metrocuadrado.com/proyecto/luwana-alma-beach/24325-C0002",
+        "https://www.metrocuadrado.com/proyecto/luwana-alma-beach/24325-C0002-01 ... -03",
+        "https://www.metrocuadrado.com/constructora/promotora-rubik-5-sas/14909",
+        "https://www.loomluxuryresidence.com/",
+        "https://patrimofy.com/es/luwana",
+        "https://patrimofy.com/es",
+        "https://patrimofy.com/es/partners",
+        "https://www.datacreditoempresas.com.co/directorio/promotora-rubik-sas.html",
+        "https://directorio-empresas.einforma.co/informacion-empresa/promotora-rubik-sas",
+        "https://empresas.larepublica.co/colombia/bolivar/cartagena/promotora-rubik-s-a-s-901820324",
+        "https://www.eluniversal.com.co/cartagena/arroyo-grande-reclama-por-agua-potable-HM4349081",
+        "https://www.eluniversal.com.co/cartagena/2026/05/22/racionamiento-de-agua-en-cartagena-50000-usuarios-afectados-del-25-al-30-de-mayo-barrios-y-horarios/",
+        "https://seguimientopot.cartagena.gov.co/sites/default/files/documentos/normativa/2025-06/EXT-AMC-23-0055733_AMC-OFI-0084723-2023_000100030347000.pdf (snippet: suelo suburbano, Arroyo de Piedra)",
+        "https://seguimientopot.cartagena.gov.co/sites/default/files/documentos/normativa/2025-08/RESP_GENACUS25000001165_000100030388000.pdf (snippet)",
+        "https://www.elespectador.com/ambiente/la-erosion-costera-esta-amenazando-a-cartagena-article-884635/",
+        "https://www.invemar.org.co/redcostera1/invemar/docs/604720080501_DErosionCaribeContinentalColombia.pdf (snippet)"
+      ]
     }
   ]
 }
