@@ -938,6 +938,88 @@
         "https://offpeaktrip.com/en/guide/cartagena/granja-los-abuelos-cartagena",
         "https://colettayfazzi.com/prado-verde-village-beach/ (proyecto distinto, Tubara)"
       ]
+    },
+    {
+      "name_given": "Playa Escondida (variantes revisadas: Playa Escondida Cartagena, Condominio Playa Escondida, Playa Escondida Beach)",
+      "real_name": "PLAYA ESCONDIDA - 'Resort Residencial' de apartamentos en Manzanillo del Mar (Cartagena). Homonimos NO relevantes: sector 'Playa Escondida' de Bello Horizonte en Santa Marta (alli AR Construcciones vende Reserva del Mar Bello Horizonte); 'Playa Escondida Resort & Marina' en Colon, Panama; y el hotel 'Playa Scondida' en Isla Baru (no es proyecto residencial). No se encontro ningun 'Condominio Playa Escondida' de lotes ni 'Playa Escondida Beach' en Cartagena.",
+      "developer": "Etapas I y II: FLORMORADO (Constructora Flormorado S.A.S., NIT 800.018.771-1 segun una resolucion de Curaduria 2 sobre la parcelacion 'Bahia Santorini' en La Boquilla; relacion con este predio no confirmada) y AR CONSTRUCCIONES (Fincaraiz lo publica bajo el perfil de AR). Desarrollador/promotor de etapas III-VI: no encontrado. Track record AR: fundada 1978 (La Republica), ~46 anos, >2.400 unidades en Santa Marta y ~2.500 unidades de 'vivienda turistica' en 12 anos (Reserva del Mar I/II, Bello Horizonte, Puerto Gaira, Santua Autograph con Marriott); ventas ~700.000 M COP/ano (Valora Analitik, jun-2024, que ya menciona 'nuevo proyecto en Manzanillo'). Track record Flormorado: no encontrado (sin proyectos entregados verificables). Fiduciaria: no encontrado. El sitio arconstrucciones.com menciona Cartagena pero no lista el proyecto (consultado 2026-12-06).",
+      "location": "Zona Norte de Cartagena, Manzanillo del Mar (corregimiento de La Boquilla; Fincaraiz lo ubica en la 'Localidad 2 de la Virgen y Turistica', que es el nombre administrativo de la localidad, no un uso del suelo). Licencia de sala de ventas: predio en La Boquilla, lotes denominados 'Manzanillo' y 'Mar Caribe'. Lote total segun anuncio: 240.000 m2. Direccion exacta y km sobre Anillo Vial: no encontrado. Coordenadas aproximadas inferidas de la ubicacion de Manzanillo del Mar, no oficiales.",
+      "lat": 10.52,
+      "lon": -75.48,
+      "sells": "apartamentos (unicamente; torres de 6 pisos en 6 etapas). No vende lotes ni casas.",
+      "lot_sizes_m2": "No aplica (no vende lotes)",
+      "lot_price": "No aplica",
+      "lot_price_m2": "No aplica",
+      "house_sizes_m2": "Apartamentos de 1 y 2 habitaciones (2-3 banos), 1 parqueadero; area construida 48-117,5 m2 / privada 40,5-107,5 m2 (Metrocuadrado). Fichas vistas: 60,5 m2 const./53 m2 priv.; 78,5 m2 const./70 m2 priv.; 48 m2 (Fincaraiz, 1 hab, 2 banos).",
+      "house_price": "Desarrollador (sobre planos): desde 749 M COP (60,5 m2 const./53 m2 priv. = ~12,4 M/m2 construido, ~14,1 M/m2 privado, calculo propio); 963 M COP (78,5/70 m2 = ~12,3 M/m2 const., ~13,8 M/m2 priv.); Fincaraiz indica 829 M COP en el texto (area de la unidad no clara). Precio de la unidad de 48 m2 y de las de 2 hab/117,5 m2: no encontrado. Reventa/cesion: no encontrada.",
+      "price_dates_and_sources": [
+        "Metrocuadrado 1572-C0061 (ficha -08): 'Desde $749.000.000', 48-117,5 m2 const., entrega 30-01-2028, estrato 6; fecha de actualizacion no indicada; consultado 2026-12-06",
+        "Metrocuadrado 1572-C0061-02: 749.000.000, 60,5 m2 const./53 m2 priv.; consultado 2026-12-06",
+        "Metrocuadrado 1572-C0061-05: 963.000.000, 78,5 m2 const./70 m2 priv.; consultado 2026-12-06",
+        "Fincaraiz proyecto 10966619: 829.000.000 en texto, unidad 48 m2 1 hab/2 banos precio 'Consultar'; ingresado 2024-06-07; consultado 2026-12-06"
+      ],
+      "status": "Sobre planos (Metrocuadrado y Fincaraiz). Existe licencia de obra nueva para sala de ventas y apartamento modelo (Curaduria Urbana 2, radicado 13001-2-23-0301; resolucion aparentemente de feb-2024, fecha no confirmada). Avance de obra de torres y % vendido: no encontrado.",
+      "delivery": "30-01-2028 (Metrocuadrado, probablemente Etapas I-II); Fincaraiz no indica fecha. Etapas III-VI: no encontrado.",
+      "titled": "No aplica (apartamento; escritura individual a la entrega). Fiducia/fideicomiso: no encontrado. Licencia de construccion de las torres: no encontrada (solo la de sala de ventas).",
+      "land_use_license": "NO CONFIRMADO. Unica licencia encontrada = obra nueva de sala de ventas y apartamento modelo (Curaduria 2, rad. 13001-2-23-0301), sin uso de las torres visible. Indicios: los portales lo listan como 'vivienda' estrato 6 y Metrocuadrado ofrece simulador de credito (no prueba uso residencial); en contra, AR Construcciones se especializa en 'vivienda turistica' y dice que desde la licencia define si el edificio es turistico (Valora Analitik 2024), y el producto (1 hab con 2 banos, 'resort') es tipico de renta corta. Verificar en la licencia de construccion de la etapa y en el reglamento de PH si el uso es residencial (requisito usual para Caja Honor/credito hipotecario) o turistico/hotelero.",
+      "short_term_rental": "No encontrado especificamente para Playa Escondida. Modelo general de AR: proyectos con licencia turistica que permiten renta corta (Airbnb/Booking) o administracion por operador; amoblamiento y gestion de alquiler por un tercero no nombrado (Valora Analitik, 2024-06-30). Operador obligatorio: no encontrado.",
+      "utilities": "no encontrado",
+      "construction_rules": "No aplica (apartamentos; no hay lotes)",
+      "admin_fee": "no encontrado",
+      "amenities": [
+        "'Resort residencial' en lote de 240.000 m2 con vista a playa y mar (anuncios)",
+        "Lista de zonas comunes: no encontrada"
+      ],
+      "distance_to_sea": "No indicada; los anuncios prometen 'la mejor vista de la playa y el mar' (Manzanillo del Mar es frente de playa). Distancia exacta: no encontrado.",
+      "commute_cotecmar_min_estimate": "ESTIMACION (no medida): Manzanillo del Mar (norte, ~10-12 km al norte del aeropuerto) a COTECMAR Mamonal Km ~9 (sur): ~30-35 km por Anillo Vial/Av. Pedro de Heredia o Perimetral/Mamonal. ~45-55 min sin trafico y ~60-80 min en hora pico; probablemente excede el limite de 40-50 min en horas punta.",
+      "red_flags": [
+        "Precio minimo publicado (749 M COP) supera el tope de presupuesto (620 M); ~12-14 M COP/m2 es alto para 53-70 m2 privados.",
+        "Uso del suelo/licencia de las torres no encontrados; desarrollador con perfil de vivienda turistica: riesgo de que no sea elegible para cesantias Caja Honor o credito hipotecario de vivienda.",
+        "Proyecto sobre planos con entrega ene-2028 y 6 etapas; sin fiduciaria, avance ni % vendido publicados; reparto de responsabilidades entre Flormorado y AR poco claro y sin promotor identificado para etapas III-VI.",
+        "Sin noticias en El Universal ni quejas encontradas (ausencia de informacion, no evidencia de buen desempeno)."
+      ],
+      "listings": [
+        {
+          "source": "metrocuadrado",
+          "url": "https://www.metrocuadrado.com/proyecto/playa-escondida/1572-C0061-02",
+          "price_cop": 749000000,
+          "area_m2_built": 60.5,
+          "area_m2_private": 53,
+          "status": "sobre planos",
+          "date_seen": "2026-12-06"
+        },
+        {
+          "source": "metrocuadrado",
+          "url": "https://www.metrocuadrado.com/proyecto/playa-escondida/1572-C0061-05",
+          "price_cop": 963000000,
+          "area_m2_built": 78.5,
+          "area_m2_private": 70,
+          "status": "sobre planos",
+          "date_seen": "2026-12-06"
+        },
+        {
+          "source": "fincaraiz",
+          "url": "https://www.fincaraiz.com.co/proyectos-vivienda/playa-escondida-apartamentos-en-venta-en-2-localidad-de-la-virgen-y-turistica-cartagena/10966619",
+          "price_cop": 829000000,
+          "area_m2_built": 48,
+          "area_note": "precio y area posiblemente de unidades distintas",
+          "status": "sobre planos",
+          "date_seen": "2026-12-06",
+          "published": "2024-06-07"
+        }
+      ],
+      "sources": [
+        "https://www.metrocuadrado.com/proyecto/playa-escondida/1572-C0061",
+        "https://www.metrocuadrado.com/proyecto/playa-escondida/1572-C0061-02",
+        "https://www.metrocuadrado.com/proyecto/playa-escondida/1572-C0061-05",
+        "https://www.fincaraiz.com.co/proyectos-vivienda/playa-escondida-apartamentos-en-venta-en-2-localidad-de-la-virgen-y-turistica-cartagena/10966619",
+        "https://seguimientopot.cartagena.gov.co/sites/default/files/documentos/normativa/2025-11/licencia_0082_130010001000000020810000000000385.pdf (bloqueado por Cloudflare; contenido solo via snippet de busqueda)",
+        "https://seguimientopot.cartagena.gov.co/sites/default/files/documentos/normativa/2025-07/licencia_0009_000100020810000671.pdf (Flormorado, NIT, parcelacion Bahia Santorini; snippet)",
+        "https://www.valoraanalitik.com/ar-construcciones-proyecta-cerrar-el-2024-con-un-crecimiento-del-30/",
+        "https://www.larepublica.co/empresas/grupo-ar-inicia-millonaria-inversion-en-santa-marta-4428965 (snippet: AR fundada 1978)",
+        "https://www.arconstrucciones.com/ (consultado 2026-12-06; no lista el proyecto)",
+        "https://www.metrocuadrado.com/inmueble/venta-apartamento-santa-marta-playa-escondida-1-habitaciones-2-banos/175-M5858375 (homonimo Santa Marta)"
+      ]
     }
   ]
 }
