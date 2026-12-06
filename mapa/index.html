@@ -83,7 +83,7 @@ a{color:var(--teal)}
       <div class="legend">Mapa esquemático. Ubicación aproximada por barrio. Color = puntaje.</div></div>
     <div class="side">
       <div class="filters">
-        <select id="fTipo"><option value="compra">Compra</option><option value="arriendo">Arriendo temporal</option><option value="lote">Lotes Zona Norte</option></select>
+        <select id="fTipo"><option value="compra">Compra</option><option value="arriendo">Arriendo temporal</option><option value="lote">Lotes Zona Norte</option><option value="proyecto">Proyectos Zona Norte</option></select>
         <select id="fZona"><option value="">Todas las zonas</option></select>
         <select id="fEstado"><option value="">Todos los estados</option></select>
         <select id="fOrden"><option value="puntaje">Ordenar por puntaje</option><option value="precio">Ordenar por precio</option><option value="mio">Ordenar por mi puntaje</option></select>
@@ -115,7 +115,7 @@ const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&
 const safeUrl=u=>typeof u==="string"&&u.startsWith("https://")?u:null;
 const today=()=>{const d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")};
 const precio=r=>r.tipo==="arriendo"?r.canon_m:r.precio_m;
-const fmtP=r=>r.tipo==="arriendo"?`${String(r.canon_m).replace(".",",")} M/mes`:`${Math.round(r.precio_m)} M`;
+const fmtP=r=>r.tipo==="proyecto"?(r.precio_m?`desde ${Math.round(r.precio_m)} M`:"sin precio"):r.tipo==="arriendo"?`${String(r.canon_m).replace(".",",")} M/mes`:`${Math.round(r.precio_m)} M`;
 const scoreCol=s=>`color-mix(in srgb,var(--teal) ${Math.round(Math.max(15,Math.min(100,(s-45)/35*100)))}%,var(--teal2))`;
 
 $("fEstado").innerHTML+=ESTADOS.map(e=>`<option>${esc(e)}</option>`).join("");
@@ -123,7 +123,7 @@ $("fEstado").innerHTML+=ESTADOS.map(e=>`<option>${esc(e)}</option>`).join("");
 function visible(){
   const t=$("fTipo").value,z=$("fZona").value,e=$("fEstado").value,o=$("fOrden").value;
   let v=rows.filter(r=>r.tipo===t&&(!z||r.zona===z)&&(!e||r.estado===e)&&!($("fDesc").checked&&r.estado==="descartado"&&e!=="descartado")&&!($("fBudget").checked&&r.sobre_presupuesto));
-  v.sort(o==="precio"?(a,b)=>precio(a)-precio(b):o==="mio"?(a,b)=>(b.mi_puntaje||0)-(a.mi_puntaje||0)||(b.puntaje||0)-(a.puntaje||0):(a,b)=>(b.puntaje||0)-(a.puntaje||0));
+  v.sort(o==="precio"?(a,b)=>precio(a)-precio(b):o==="mio"?(a,b)=>(b.mi_puntaje||0)-(a.mi_puntaje||0)||(b.puntaje||0)-(a.puntaje||0):(a,b)=>(b.puntaje||b.orden||0)-(a.puntaje||a.orden||0)||(precio(a)||9999)-(precio(b)||9999));
   return v;
 }
 
@@ -132,7 +132,7 @@ function figs(){
   const cont=rows.filter(r=>(r.contactos||[]).length).length;
   const vis=rows.filter(r=>["visita programada","visitado","en negociación"].includes(r.estado)).length;
   const best=c.reduce((m,r)=>Math.max(m,r.puntaje||0),0);
-  $("figs").innerHTML=[[c.length,"apartamentos"],[rows.filter(r=>r.tipo==="lote").length,"lotes"],[rows.filter(r=>r.tipo==="arriendo").length,"arriendos"],[cont,"contactadas"]].map(([n,l])=>`<div class="fig"><b>${esc(n)}</b><span>${esc(l)}</span></div>`).join("");
+  $("figs").innerHTML=[[c.length,"apartamentos"],[rows.filter(r=>r.tipo==="lote").length,"lotes"],[rows.filter(r=>r.tipo==="proyecto").length,"proyectos"],[cont,"contactadas"]].map(([n,l])=>`<div class="fig"><b>${esc(n)}</b><span>${esc(l)}</span></div>`).join("");
   $("lead").textContent=`Mejor puntaje actual ${best.toFixed(1)} de 100. Toca un punto o una fila para ver detalle y registrar contactos.`;
 }
 
@@ -146,15 +146,15 @@ function list(){
   const v=visible();
   if(!v.length){$("list").innerHTML=`<p class="note" style="padding:12px">${loaded?"Ninguna opción con estos filtros.":"Cargando opciones…"}</p>`;return}
   $("list").innerHTML=v.map(r=>`<div class="row${r.id===sel?" sel":""}" data-id="${esc(r.id)}">
-    <div class="score">${r.tipo==="arriendo"?"·":esc((r.puntaje||0).toFixed(0))}</div>
-    <div><div class="t">${esc(r.barrio||r.zona)}</div><div class="m">${esc(r.area_m2?Math.round(r.area_m2)+" m² · ":"")}${r.tipo==="lote"?esc((r.area_m2?(r.precio_m/r.area_m2).toFixed(2)+" M/m² · ":"")+(r.zona==="Condominio"?"condominio":"abierto")):esc(r.habitaciones??"?")+" hab"}${r.piscina?" · piscina":""}${r.gimnasio?" · gym":""}${r.mi_puntaje?" · "+"★".repeat(r.mi_puntaje):""}
+    <div class="score">${r.tipo==="proyecto"?(r.finalista?"✓":"·"):r.tipo==="arriendo"?"·":esc((r.puntaje||0).toFixed(0))}</div>
+    <div><div class="t">${esc(r.barrio||r.zona)}</div><div class="m">${esc(r.area_m2?Math.round(r.area_m2)+" m² · ":"")}${r.tipo==="proyecto"?esc(r.zona+" · entrega "+(r.entrega||"?")):r.tipo==="lote"?esc((r.area_m2?(r.precio_m/r.area_m2).toFixed(2)+" M/m² · ":"")+(r.zona==="Condominio"?"condominio":"abierto")):esc(r.habitaciones??"?")+" hab"}${r.piscina?" · piscina":""}${r.gimnasio?" · gym":""}${r.mi_puntaje?" · "+"★".repeat(r.mi_puntaje):""}
       <span class="tag${r.estado==="descartado"?" d":""}">${esc(r.estado)}</span></div></div>
     <div class="price">${esc(fmtP(r))}</div></div>`).join("");
 }
 
 const draw=()=>{
   const s=$("svg"),W=s.clientWidth,H=s.clientHeight;if(!W)return;
-  B=$("fTipo").value==="lote"?BL:B0;
+  B=["lote","proyecto"].includes($("fTipo").value)?BL:B0;
   const k=Math.min(W/(B.x1-B.x0),H/((B.y1-B.y0)*1.0));
   const ox=(W-k*(B.x1-B.x0))/2,oy=(H-k*(B.y1-B.y0))/2;
   const P=(lon,lat)=>[ox+(lon-B.x0)*k,oy+(B.y1-lat)*k];
@@ -170,7 +170,7 @@ const draw=()=>{
    <polygon points="${poly(LAGOON)}" fill="var(--lagoon)"/>
    ${LABELS.map(([t,lo,la,c])=>{const [x,y]=P(lo,la);return `<text x="${x}" y="${y}" text-anchor="middle" class="${c||""}">${esc(t)}</text>`}).join("")}
    <g><rect x="${cx-7}" y="${cy-7}" width="14" height="14" fill="var(--ink)"/><text x="${cx+12}" y="${cy+5}" style="fill:var(--ink);font-weight:600">COTECMAR</text></g>
-   ${pts.map(({r,x,y})=>{const on=r.id===sel,d=r.estado==="descartado";const f=r.tipo==="arriendo"?"var(--teal)":scoreCol(r.puntaje||50);
+   ${pts.map(({r,x,y})=>{const on=r.id===sel,d=r.estado==="descartado";const f=r.tipo==="arriendo"?"var(--teal)":r.tipo==="proyecto"?scoreCol(r.finalista?80:45):scoreCol(r.puntaje||50);
      return `<g class="pin" data-id="${esc(r.id)}" opacity="${d?0.35:1}"><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${on?10:7}" fill="${f}" stroke="${on?"var(--acc)":"var(--bg)"}" stroke-width="${on?3:1.5}"/><title>${esc((r.barrio||"")+" · "+fmtP(r))}</title></g>`}).join("")}`;
 };
 const ro=new ResizeObserver(draw);ro.observe($("svg"));
@@ -180,7 +180,9 @@ function detail(){
   if(!r){el.hidden=true;return}
   el.hidden=false;
   const url=safeUrl(r.url);
-  const facts=r.tipo==="lote"
+  const facts=r.tipo==="proyecto"
+   ?[["Vende",r.zona],["Precio",r.precio_txt],["Tamaños",r.tamano_txt],["Estado",r.estado_obra],["Entrega",r.entrega],["Constructora",r.titulo],["Finalista para tu plan",r.finalista?"sí":"no"]]
+   :r.tipo==="lote"
    ?[["Precio",fmtP(r)+(r.sobre_presupuesto?" (sobre presupuesto)":"")],["Área",r.area_m2?r.area_m2+" m²":"?"],["Precio por m²",r.area_m2?(r.precio_m/r.area_m2).toFixed(2)+" M":"?"],["Tipo",r.zona],["Sector",r.sector],["Servicios confirmados",(r.servicios||[]).join(", ")||"ninguno confirmado"],["Sin confirmar",(r.servicios_desconocidos||[]).join(", ")],["Uso del suelo",r.uso_suelo],["Título",r.titulo_estado||"sin información, pedir certificado de tradición"],["Administración",r.admin?Math.round(r.admin/1000)+" mil":"?"],["Reglas de construcción",r.reglas],["Cerca al mar",r.vista_mar?"vista al mar":r.cerca_mar?"sí":"no"],["A COTECMAR",r.minutos_cotecmar?"~"+r.minutos_cotecmar+" min hora pico (estimado)":null],["Contacto",[r.contacto,r.telefono].filter(Boolean).join(" · ")],["Fecha anuncio",r.fecha_anuncio]]
    :r.tipo==="arriendo"
    ?[["Canon",fmtP(r)],["Admin incluida",r.admin_incluida==null?"?":r.admin_incluida?"sí":"no"],["Amoblado",r.amoblado?"sí":r.amoblado===false?"no":"?"],["Habitaciones",r.habitaciones],["Parqueadero",r.parqueaderos?"sí":"?"],["Plazo mínimo",r.plazo_min?r.plazo_min+" meses":"?"],["Disponible",r.disponible],["Contacto",[r.contacto,r.telefono].filter(Boolean).join(" · ")]]
