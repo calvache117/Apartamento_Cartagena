@@ -548,6 +548,60 @@
         "https://www.ciencuadras.com/inmueble/casa-en-venta-en-cartagena-cartagena-2978998",
         "https://www.cartagenainmuebles.com/edificios/doral/273"
       ]
+    },
+    {
+      "name_given": "Heritage",
+      "real_name": "Heritage Cartagena Luxury Lofts (at Karibana). Unico proyecto 'Heritage' residencial encontrado en Cartagena; no se encontro ningun 'Heritage Condominio', 'Heritage Serena del Mar' ni 'Heritage Barcelona de Indias' de lotes o casas.",
+      "developer": "Inconsistente entre fuentes: LaHaus indica 'Bahia II Construcciones'; Habitar Caribe indica 'Construcciones Karibana Etapa 2 S.A.S.'. Operador de renta corta: Wellcome (Semana 2023). Fiducia: Alianza Fiduciaria (LaHaus). No se pudo verificar en RUES.",
+      "location": "Zona Norte de Cartagena, dentro de Karibana Golf & Club Condominio (Karibana Beach & Golf, ~145 ha), Km 12 del Anillo Vial, entre Manzanillo del Mar y Punta Canoa; lote esquinero del condominio; ~20 min del Centro Historico (segun anunciantes). Estrato 6.",
+      "lat": 10.51,
+      "lon": -75.47,
+      "sells": "apartamentos (lofts amoblados para renta corta / propiedad manejada); NO vende lotes ni casas",
+      "lot_sizes_m2": "No aplica",
+      "lot_price": "No aplica",
+      "lot_price_m2": "No aplica",
+      "house_sizes_m2": "Apartamentos: Tipo A 39,38 m2 (1 alcoba, 1 bano); Tipo B 73,12 m2 (2 alcobas, 2 banos). Totalmente amoblados.",
+      "house_price": "Desarrollador/agentes: Tipo A desde 649 M (sitio oficial, snippet) a 673,4 M (LaHaus); Tipo B desde 1.206 M (sitio oficial/Habitar Caribe) a 1.243 M (LaHaus). ~16,5-17,3 M COP/m2 (calculo propio). Reventa: no encontrada (proyecto sin entregar).",
+      "price_dates_and_sources": [
+        "LaHaus (consultado 2026-12-06): A 39 m2 673.398.000; B 73 m2 1.243.040.000; separacion 10 M, 18 cuotas, saldo final ~60% a la entrega; penalidad retiro 15%.",
+        "karibanacartagena.com/heritage-cartagena (snippet de busqueda 2026-12-06; la pagina bloquea bots): A desde 649.000.000; B desde 1.206.000.000.",
+        "Fincaraiz 191744027 (Habitar Caribe SAS, publicado 2024-11-29): loft 39,38 m2 piso 3, 669.000.000.",
+        "habitarcaribe.com codigo 7124286 (consultado 2026-12-06): 669.000.000; B ~1.206 M.",
+        "OG Realty Partners (snippet, fecha no indicada, version antigua): desde 631 M."
+      ],
+      "status": "En construccion / sobre planos (LaHaus lo marca 'Lanzamiento'; Habitar Caribe 'en construccion'). 1 etapa.",
+      "delivery": "Fecha corrida entre fuentes: 1er semestre 2026 (OG Realty, antiguo) -> diciembre 2026 (Properati, snippet) -> julio 2027 (LaHaus, 'sujeta a cambios').",
+      "titled": "No aplica (apartamento; escritura individual a la entrega). Licencia de construccion: no encontrada. Licencia de vivienda turistica/renta corta: anunciada por los agentes.",
+      "utilities": "no encontrado",
+      "construction_rules": "No aplica (no se venden lotes).",
+      "admin_fee": "Estimada ~275.660 COP/mes para Tipo A (LaHaus), mayor en Tipo B. Ademas cuotas del condominio Karibana: no encontrado si estan incluidas.",
+      "amenities": [
+        "Proyecto: 3 piscinas, jacuzzi, pool bar, gimnasio, coworking, pet zone, lavanderia, parqueadero comun (privados en venta segun disponibilidad), lobby doble altura, lago con playa y muelle",
+        "Karibana: campo de golf 18 hoyos (Nicklaus Design), club house, spa, Hotel Dreams, tenis, ciclovias, porteria 24 h, beach club con ~1 km de playa concesionada"
+      ],
+      "distance_to_sea": "Frente al mar / primera linea dentro de Karibana, con playa privada del condominio (distancia exacta en metros no encontrada)",
+      "commute_cotecmar_min_estimate": "ESTIMACION (no medida): Karibana (Km 12 Anillo Vial) a COTECMAR Mamonal (Km ~9) ~35-40 km atravesando la ciudad (Anillo Vial/Perimetral/Pedro de Heredia o Av. Pedro Romero/Mamonal); ~55-80 min en hora pico, ~45 min en horas valle. Supera el limite de 40-50 min del comprador en hora pico.",
+      "red_flags": [
+        "No encaja con la busqueda: vende lofts de 39-73 m2 pensados para renta corta, no lotes ni casas.",
+        "Fecha de entrega corrida al menos dos veces (1S-2026 -> dic-2026 -> jul-2027).",
+        "Desarrollador nombrado de forma distinta segun la fuente (Bahia II Construcciones vs Construcciones Karibana Etapa 2 S.A.S.); verificar en RUES y con Alianza Fiduciaria.",
+        "Precio alto: ~17 M COP/m2; ~60% del precio se paga a la entrega; penalidad de 15% por desistimiento.",
+        "Publicidad principal es contenido patrocinado (Semana, mayo 2023). No se encontraron quejas ni noticias negativas especificas en El Universal sobre Heritage o Karibana."
+      ],
+      "listings": [
+        "https://www.fincaraiz.com.co/apartamento-en-venta-en-cartagena-de-indias-cartagena/191744027",
+        "https://habitarcaribe.com/apartamento-venta-karibana-golf-and-club-condominio-cartagena-de-indias/7124286",
+        "https://www.lahaus.com/pd/cartagena/heritage-cartagena-luxury-lofts-at-karibana"
+      ],
+      "sources": [
+        "https://www.karibanacartagena.com/heritage-cartagena (bloquea bots; solo snippet)",
+        "https://www.lahaus.com/pd/cartagena/heritage-cartagena-luxury-lofts-at-karibana",
+        "https://www.fincaraiz.com.co/apartamento-en-venta-en-cartagena-de-indias-cartagena/191744027",
+        "https://habitarcaribe.com/apartamento-venta-karibana-golf-and-club-condominio-cartagena-de-indias/7124286",
+        "https://www.semana.com/hablan-las-marcas/articulo/de-lujo-un-proyecto-de-apartamentos-en-cartagena-que-lo-tiene-todo/202300/",
+        "https://www.properati.com.co/proyecto/14032-32-6e27-960d9b82a48f-ad7623a9-a721-4501 (403; solo snippet)",
+        "https://ogrealtypartners.com/heritage-at-karibana/ (pagina vacia al consultar; solo snippet)"
+      ]
     }
   ]
 }
