@@ -883,6 +883,61 @@
         "https://www.worldconstructionnetwork.com/marketdata/construction-botanika-ciudadela-alameda-residential-towers (homonimo Zipaquira)",
         "https://www.emis.cn/php/company-profile/CO/Botanika_Constructora_SAS_en_3918451.html (homonimo Medellin)"
       ]
+    },
+    {
+      "name_given": "Le Perle (variantes revisadas: Le Perla, Les Perles, La Perle, Le Perle Cartagena, Le Perle Serena del Mar)",
+      "real_name": "Prado Verde Le Perle - Villas Mediterraneas (tambien 'PradoVerde Le Perle', 'Conjunto Le Perle'). No se encontro otro proyecto con nombre parecido en Cartagena ('La Perla' solo devuelve un restaurante; nada en Serena del Mar). La misma marca tiene un proyecto distinto, 'Prado Verde Village Beach', en Tubara (Atlantico), km 77 via al mar, que NO esta en Cartagena.",
+      "developer": "Marca Prado Verde (Instagram @pradoverdeproyectos). La ficha del proyecto esta en el sitio de Especialmente S.A.S. (diseno, gerencia y desarrollo inmobiliario; constituida 2012-01-18 segun directorio; oficina Bocagrande Cra 3 #6-128, Edif. Centro de Negocios, Of. 301). En la misma direccion figura Promotora Grupo Prado Verde S.A.S. (NIT 900936297-2, construccion de edificios residenciales, ventas 2025 entre 10.000 y 20.000 M COP segun einforma). Coletta & Fazzi (gerencia de proyectos) tambien lo publica en su portafolio. Track record: otros proyectos de la marca = Prado Verde Village Beach (Tubara); no se encontro historial de entregas verificable.",
+      "location": "Zona Norte de Cartagena, via a Manzanillo del Mar, 'frente a la Granja de los Abuelos' (anuncio Llave Maestra). Una guia ubica la Granja Los Abuelos en Via Manzanillo del Mar km 1 (fuente unica, no verificada). Fincaraiz lo etiqueta 'Barcelona de Indias'. Coordenadas aproximadas inferidas, no oficiales.",
+      "lat": 10.505,
+      "lon": -75.485,
+      "sells": "casas (villas de 2 pisos construidas por el proyecto). Una guia de corredor habla de 'lotes/casas'; no se encontro venta de lote suelto confirmada.",
+      "lot_sizes_m2": "~450-600 m2 'lotes/casas' (referencia de cartagenafincaraiz.com, 2026; no queda claro si es area de lote). Area de lote en anuncios: no encontrado.",
+      "lot_price": "no encontrado (si la referencia de ~1,5 M/m2 aplica a lote: ~675-900 M COP para 450-600 m2; calculo propio, no confirmado)",
+      "lot_price_m2": "~1,5 M COP/m2 'referencia suministrada' (cartagenafincaraiz.com, actualizado 2026; no es precio de lista del desarrollador)",
+      "house_sizes_m2": "280 m2 construidos, 2 pisos, 5 habitaciones, 6 banos, piscina privada 8x4, 2 parqueaderos cubiertos (unico anuncio encontrado)",
+      "house_price": "Reventa: 2.550 M COP por casa de 280 m2 (~9,1 M COP/m2 construido, calculo propio), estrato 6, 'usado', antiguedad 1-8 anos. Precio de desarrollador: no encontrado.",
+      "price_dates_and_sources": [
+        "Fincaraiz 193848596: venta 2.550.000.000 COP, 280 m2, ingresado 2026-06-06 por Llave Maestra Inmobiliaria (consultado 2026-12-06)",
+        "Llave Maestra LMLM 313: mismo inmueble, 2.550 M, 'Disponible', fotos jul-ago 2026 (consultado 2026-12-06)",
+        "Fincaraiz 194277918: misma casa en arriendo 14.000.000 COP (periodo no indicado), publicado 2026-09-18, ya 'No disponible'",
+        "cartagenafincaraiz.com: referencia ~1,5 M/m2 para lotes/casas 450-600 m2 (2026, sin fecha exacta)"
+      ],
+      "status": "Al menos parcialmente construido y habitado: hay casa terminada en reventa/arriendo ('casa nueva para estrenar', antiguedad 1-8 anos). Imagenes del sitio del desarrollador de 2020-2022. Numero total de villas, etapas y disponibilidad directa: no encontrado.",
+      "delivery": "no encontrado",
+      "titled": "no encontrado (fiducia y licencia de construccion tampoco encontradas)",
+      "utilities": "Fibra optica (internet, TV, telefono) y Wi-Fi en todo el proyecto; planta electrica de respaldo total; sistema contra incendios; paneles solares y reuso de agua de aires para riego (sitio desarrollador). Acueducto/alcantarillado/gas: no encontrado.",
+      "construction_rules": "No aplica/no encontrado: el proyecto entrega villas de diseno uniforme mediterraneo; no se encontro venta de lote para diseno propio ni reglamento.",
+      "admin_fee": "no encontrado (anuncio indica 'incluye administracion' sin valor)",
+      "amenities": [
+        "Conjunto cerrado, vigilancia 24 h, concierge y porteria",
+        "Parque lineal con senderos, zona de juegos y mascotas",
+        "Cancha multiple, cancha de tenis, gimnasio",
+        "Piscina tipo laguna con juegos infantiles",
+        "Parqueaderos de visitantes, zona de relajacion con Wi-Fi"
+      ],
+      "distance_to_sea": "no encontrado ('cercania al mar'); ESTIMACION ~1-2 km a la playa de Manzanillo del Mar si esta en km 1 de la via Manzanillo",
+      "commute_cotecmar_min_estimate": "ESTIMACION (no medida): ~30-35 km por Anillo Vial/Perimetral/Pedro de Heredia/Variante o Av. Pedro Velez hasta Mamonal km ~9; ~45-55 min fuera de pico, 60-80 min en hora pico. Probablemente excede el limite de 40-50 min en hora pico.",
+      "red_flags": [
+        "Muy poca informacion publica: sin precios, numero de unidades, licencia, fiducia ni fechas en el sitio del desarrollador.",
+        "Entidades relacionadas poco claras (Especialmente S.A.S., Promotora Grupo Prado Verde S.A.S., Coletta & Fazzi); verificar en Camara de Comercio cual es el vendedor y titular del predio.",
+        "No se encontraron quejas, demandas ni noticias en El Universal sobre Le Perle o Prado Verde (busqueda 2026-12-06); ausencia de noticias no es garantia.",
+        "El unico anuncio mezcla venta y arriendo y acepta permuta (apartamento/camioneta); precio muy por encima del mercado de casas en la zona para el presupuesto."
+      ],
+      "listings": [
+        "https://www.fincaraiz.com.co/casa-en-venta-en-cartagena/193848596",
+        "https://www.fincaraiz.com.co/casa-en-arriendo-en-cartagena/194277918",
+        "https://llavemaestrainmobiliaria.com.co/property/se-vende-lujosa-casa-en-el-exclusivo-conjunto-le-perle-zona-norte-cartagena/"
+      ],
+      "sources": [
+        "https://especialmente.com.co/prado-verde-le-perle/",
+        "https://colettayfazzi.com/prado-verde-le-perle-villas-mediterraneas/",
+        "https://cartagenafincaraiz.com/vivir-zona-norte-cartagena-altorena/",
+        "https://directorio-empresas.einforma.co/informacion-empresa/promotora-grupo-prado-verde-sas",
+        "https://directorio-empresas.einforma.co/informacion-empresa/especialmente-sas",
+        "https://offpeaktrip.com/en/guide/cartagena/granja-los-abuelos-cartagena",
+        "https://colettayfazzi.com/prado-verde-village-beach/ (proyecto distinto, Tubara)"
+      ]
     }
   ]
 }
