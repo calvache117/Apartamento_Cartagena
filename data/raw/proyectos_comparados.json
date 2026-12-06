@@ -1,0 +1,489 @@
+{
+  "searched_at": "2026-12-06",
+  "notes": "Coordenadas lat/lon son aproximaciones inferidas de descripciones (no oficiales); null = no encontrado. Tiempos a COTECMAR son estimaciones, no mediciones. Precios en COP.",
+  "projects": [
+    {
+      "name_given": "Lagos de Mozambique",
+      "real_name": "Lagos de Mozambique (desarrollo residencial + Club Deportivo Lagos de Mozambique)",
+      "developer": "No encontrado con certeza. Vinculado al Grupo Empresarial Diaz (familia Diaz, Toño Diaz); Jorge Diaz figura como gerente/propietario del club deportivo. Constructora de las casas: no encontrado.",
+      "location": "Zona Norte de Cartagena, corredor Ruta 90 (no se encontro km exacto). Un anuncio de Finca Raiz lo describe como 'vecino de Azul de Arena'. Desarrollo de 14 ha, 4 ha deportivas.",
+      "lat": null,
+      "lon": null,
+      "sells": "casas",
+      "lot_sizes_m2": "no encontrado (no se encontro venta de lotes sueltos)",
+      "lot_price": "no encontrado",
+      "lot_price_m2": "no encontrado",
+      "house_sizes_m2": "no encontrado ('casas amplias y exclusivas')",
+      "house_price": "no encontrado",
+      "price_dates_and_sources": [
+        "Sin precios publicados en las fuentes consultadas (El Universal 2026-06-19 y 2026-10-18)."
+      ],
+      "status": "En construccion: vias internas en desarrollo y primeras 14 casas en terminacion (El Universal, 2026-06-19). Desarrollo por fases. Construccion de cada casa: 1 ano desde el abono inicial del 30%.",
+      "delivery": "Primeras casas: junio 2027 (segun voceros del proyecto)",
+      "titled": "no encontrado",
+      "utilities": "no encontrado (El Universal 2026-10-30 senala el suministro electrico como preocupacion general de la Zona Norte)",
+      "construction_rules": "No aplica/no encontrado: el proyecto construye las casas (no se encontro venta de lote para diseno propio).",
+      "admin_fee": "no encontrado",
+      "amenities": [
+        "Club deportivo (14 ha totales, 4 deportivas): cancha 11 grama natural (entrena Real Cartagena), cancha sintetica, canchas 5 y 7, padel",
+        "Zonas verdes, seguridad, areas sociales (generico)"
+      ],
+      "distance_to_sea": "no encontrado",
+      "commute_cotecmar_min_estimate": "ESTIMACION (no medida): COTECMAR Mamonal (Km ~9) esta al sur de la ciudad y la Zona Norte al lado opuesto; ~30-35 km por vias urbanas (Perimetral/Pedro de Heredia/Anillo Vial). Ubicacion exacta desconocida sobre Ruta 90: ~50-75 min en hora pico.",
+      "red_flags": [
+        "Casi todo lo publicado es contenido promocional/publirreportaje (El Universal 'especial publicidad'); sin sitio web, precios ni constructora identificada.",
+        "Columnas de opinion (724 Noticias, citadas por Las2orillas 2026-11-06) acusan al 'Clan Diaz' de una red de 26-31 empresas con socios/contadores comunes; no son decisiones judiciales y el grupo lo niega.",
+        "Pago 30% de abono antes de iniciar construccion; verificar fiducia y licencia (no encontradas)."
+      ],
+      "listings": [],
+      "sources": [
+        "https://www.eluniversal.com.co/economica/2026/06/19/asi-nace-el-proyecto-que-impulsara-la-gran-transformacion-de-la-ruta-90-de-cartagena/",
+        "https://www.eluniversal.com.co/cartagena/2026/10/18/lagos-de-mozambique-apuesta-por-el-deporte-y-el-crecimiento-urbano-en-cartagena/",
+        "https://www.eluniversal.com.co/cartagena/2026/10/30/invertir-en-la-zona-norte-de-cartagena-lo-que-debe-saber/",
+        "https://www.las2orillas.co/ellos-son-la-familia-diaz-que-busca-quedarse-con-el-real-cartagena-tras-anos-de-intentos-por-venderlo/",
+        "https://www.fincaraiz.com.co/lote-en-venta-en-bayunca-cartagena/194119069 (snippet de busqueda; pagina ya da 404)",
+        "Instagram @cdlagosdemozambique (citado por El Universal, no consultado)"
+      ]
+    },
+    {
+      "name_given": "Crystal Blue -> aclarado por el comprador como 'Bahia Cristal'",
+      "real_name": "Baia Kristal (escrito tambien 'Baia Kristal Cartagena', 'Bahia Kristal'); primer proyecto con laguna Crystal Lagoons en Colombia",
+      "developer": "AED Constructores (en alianza con Crystal Lagoons)",
+      "location": "Zona Norte de Cartagena, sobre Anillo Vial / via a Barranquilla, sector Manzanillo del Mar - Serena del Mar (segun URLs/fichas de corredores). Km exacto no encontrado. Coordenadas aproximadas inferidas.",
+      "lat": 10.52,
+      "lon": -75.47,
+      "sells": "apartamentos",
+      "lot_sizes_m2": "No aplica (no vende lotes ni casas)",
+      "lot_price": "No aplica",
+      "lot_price_m2": "No aplica",
+      "house_sizes_m2": "Apartamentos/apartaestudios de 1 a 4 alcobas; reventas vistas de 76 a 177 m2",
+      "house_price": "Reventa: ~700 M (82,8 m2) a 1.805 M (177 m2, Prive); ~8,5-11,5 M COP/m2 (calculo propio). Promedio zona ~11,25 M/m2 (jun-2026, snippet). Precio de desarrollador: no encontrado (ventas originales agotadas en <12 meses).",
+      "price_dates_and_sources": [
+        "nicanorcarazorealtor.com anuncios 700 M (82,8 m2), 930 M (81 m2), 1.805 M (177 m2): snippets consultados 2026-12-06, fecha de publicacion no indicada",
+        "Anuncio 119 m2 a 1.279 M y 76,26 m2 a 795 M (snippets, 2026-12-06)",
+        "Fincaraiz: apartamento Cubo 850 M (sin area)"
+      ],
+      "status": "PARCIALMENTE ENTREGADO y parcialmente en construccion: la laguna (~7,9 acres / ~3,2 ha) se inauguro en 2023; hay unidades de Prive en reventa 'nuevo para estrenar', arriendos y Airbnb activos (indica unidades entregadas); el sitio del proyecto aun muestra Etapas 1, 2 y 3 'en construccion' y AED anuncio inicio de entregas de Prive y Kabo (Etapa 1) y avance de etapas 2, 3 y Vela Village. Ventas directas del desarrollador: aparentemente agotadas; oferta actual = reventa/cesion.",
+      "delivery": "Etapa 1 (Prive, Kabo): en entrega (fecha exacta no encontrada); etapas 2-3 y Vela Village: en construccion, fecha no encontrada",
+      "titled": "No aplica (apartamento; escritura individual al entregar cada unidad)",
+      "utilities": "no encontrado",
+      "construction_rules": "No aplica (apartamentos)",
+      "admin_fee": "no encontrado",
+      "amenities": [
+        "Laguna Crystal Lagoons ~3,2 ha con playas de arena blanca",
+        "Beach club, isla privada, lazy river",
+        "Tennis club, kids club, golf (Kala Golf)",
+        "Lap pool, TRX, sendero ecologico 1,5 km y sendero lago 1,2 km",
+        "Etapas turisticas (renta corta) y residenciales (Prive, Kala)"
+      ],
+      "distance_to_sea": "Cerca de Manzanillo del Mar; distancia exacta no encontrada",
+      "commute_cotecmar_min_estimate": "ESTIMACION (no medida): COTECMAR Mamonal (Km ~9) esta al sur de la ciudad y la Zona Norte al lado opuesto; ~30-35 km por vias urbanas (Perimetral/Pedro de Heredia/Anillo Vial). ~50-75 min en hora pico.",
+      "red_flags": [
+        "Es APARTAMENTO, no lote/casa; precio por m2 ~8,5-11,5 M COP: un apto de 80 m2 ya cuesta ~700-930 M, por encima del presupuesto total.",
+        "Estado mixto: parte entregado, parte en obra; confirmar etapa exacta antes de comprar una cesion.",
+        "Fuerte enfoque en renta turistica (ruido/rotacion de huespedes en etapas turisticas)."
+      ],
+      "listings": [
+        {
+          "title": "Venta apartamento 2 alcobas en Baia Kristal Cartagena",
+          "url": "https://nicanorcarazorealtor.com/apartamento-venta-zona-norte-via-anillo-vial-cartagena-barranquilla-cartagena-de-indias/7414804",
+          "price_cop": 700000000,
+          "area_m2": 82.8,
+          "type": "apartamento"
+        },
+        {
+          "title": "Venta apartamento de 4 alcobas Baia Kristal (Prive)",
+          "url": "https://nicanorcarazorealtor.com/apartamento-venta-zona-norte-manzanillo-del-mar-cartagena-de-indias/9328131",
+          "price_cop": 1805000000,
+          "area_m2": 177,
+          "type": "apartamento"
+        },
+        {
+          "title": "Apartamento Baia Kristal (Fincaraiz, Cubo)",
+          "url": "https://www.fincaraiz.com.co/apartamento-en-venta-en-bahia-kristal-cartagena/192734656",
+          "price_cop": 850000000,
+          "area_m2": null,
+          "type": "apartamento"
+        }
+      ],
+      "sources": [
+        "https://www.baiakristal.info/baia-kristal-cartagena-con-la-primera-crystal-lagoons-en-colombia-un-paraiso-de-aguas-cristalinas-y-playas-de-arena-blanca-a-cartagena-de-indias-google",
+        "https://co.linkedin.com/company/baia-kristal-cartagena",
+        "https://www.crystal-lagoons.com/?p=12231",
+        "https://fernandofischmann.com/?p=23152",
+        "https://www.crystal-lagoons.com/crystal-lagoons-baia-kristal-project-revolutionizes-the-colombian-real-estate-market/",
+        "https://www.properati.com.co/s/baia-kristal/apartamento/venta",
+        "https://www.metrocuadrado.com/apartamentos/arriendo/cartagena-de-indias/baia-kristal/"
+      ]
+    },
+    {
+      "name_given": "Crystal Blue (proyecto separado con nombre casi identico: Kristal Blu)",
+      "real_name": "Kristal Blu (dentro del macroproyecto Azul de Arenas). Nota: no confundir con Baia Kristal (AED, apartamentos, vecino) ni con BluVille (casas, mismo macroproyecto).",
+      "developer": "Arquitectura & Concreto (Azul de Arenas); fiduciaria Alianza segun logos del sitio",
+      "location": "Azul de Arenas, Km 12 Anillo Vial, Zona Norte de Cartagena; ~12 min del Centro Historico y 8 min del aeropuerto (segun desarrollador). Coordenadas aproximadas inferidas, no oficiales. El Universal (2024-04-29) ubica el lote de Azul de Arenas (207 ha) en la esquina de la Via del Mar con Ruta 90, frente a la entrada de Manzanillo del Mar.",
+      "lat": 10.51,
+      "lon": -75.47,
+      "sells": "apartamentos",
+      "lot_sizes_m2": "No aplica (no vende lotes)",
+      "lot_price": "No aplica",
+      "lot_price_m2": "No aplica",
+      "house_sizes_m2": "Apartamentos 35-136 m2 (apartaestudio 35, 1 alc 60, 2 alc 90 m2)",
+      "house_price": "Desarrollador (micasaaldia): desde 377-395 M (35 m2), 611 M (60 m2), 871 M-1.070 M (90 m2). Reventa/cesion de derechos: 930 M (48,68 m2), 1.030 M (90 m2, ~11,4 M/m2).",
+      "price_dates_and_sources": [
+        "micasaaldia.com/proyecto/kristal-blu, consultado 2026-12-06 (fecha de lista no indicada)",
+        "gmyasesoria.com cesion de derechos 930 M, consultado 2026-12-06 (snippet)",
+        "Promedio zona Baia Kristal ~11,25 M/m2 a jun-2026 (snippet portal estadistico)"
+      ],
+      "status": "En construccion (sobre planos/cesiones de derechos).",
+      "delivery": "Contradictorio: 2do semestre 2026 (micasaaldia, probablemente desactualizado); reventa indica 1er semestre 2028; macroproyecto Azul de Arenas proyectado a 1er semestre 2029.",
+      "titled": "No aplica / no encontrado",
+      "utilities": "no encontrado",
+      "construction_rules": "No aplica (apartamentos)",
+      "admin_fee": "no encontrado",
+      "amenities": [
+        "Laguna Crystal Lagoons con playa de arena blanca",
+        "Club house/beach lounge",
+        "Spa",
+        "Club de raquetas, tenis",
+        "Lap pool, jacuzzi",
+        "Gimnasio, coworking",
+        "Kids club, cine al aire libre",
+        "Normatividad turistica (renta corta permitida)"
+      ],
+      "distance_to_sea": "no encontrado exacto; Manzanillo del Mar ~7 km/10 min segun listados de Azul de Arenas",
+      "commute_cotecmar_min_estimate": "ESTIMACION (no medida): COTECMAR Mamonal (Km ~9) esta al sur de la ciudad y la Zona Norte al lado opuesto; ~30-35 km por vias urbanas (Perimetral/Pedro de Heredia/Anillo Vial). ~50-75 min en hora pico.",
+      "red_flags": [
+        "Es APARTAMENTO (no lote/casa) y de enfoque renta corta; precio por m2 ~10-11 M COP, muy por encima del presupuesto por m2.",
+        "Fechas de entrega inconsistentes (2026 vs 2028); macroproyecto con cierre financiero via Aval Banca de Inversion y entrega proyectada 2029.",
+        "Muchas ofertas son cesiones de derechos (comprar posicion contractual, no inmueble escriturado)."
+      ],
+      "listings": [
+        {
+          "title": "Venta apartamento Kristal Blu Cartagena Cesion de Derechos",
+          "url": "https://gmyasesoria.com/apartamento-venta-serena-del-mar-cartagena-de-indias/9961492",
+          "price_cop": 930000000,
+          "area_m2": 48.68,
+          "type": "apartamento"
+        },
+        {
+          "title": "Proyecto en venta Zona Norte Cartagena - Kristal Blu (enlace ya caido, HTTP 410)",
+          "url": "https://juanbobadillagi.com/apartamento-venta-kristal-blu-cartagena-de-indias/7070233",
+          "price_cop": 337500000,
+          "area_m2": null,
+          "type": "apartamento"
+        }
+      ],
+      "sources": [
+        "https://arquitecturayconcreto.com/proyectos/caribe/kristal-blu/",
+        "https://www.micasaaldia.com/proyecto/kristal-blu",
+        "https://www.eluniversal.com.co/informe-empresarial/2025/04/21/arquitectura-y-concreto-transforma-cartagena-con-kristal-malls-bluville-y-kristal-blu/",
+        "https://www.crystal-lagoons.com/es/crystal-lagoons-se-expande-en-colombia-con-nuevo-proyecto-inmobiliario/",
+        "https://es-us.noticias.yahoo.com/aval-banca-inversi%C3%B3n-sum%C3%B3-megaproyecto-224000307.html",
+        "https://www.vancasta.com/es/noticias/kristal-blu-cartagena-rentas-cortas"
+      ]
+    },
+    {
+      "name_given": "Palma de Mallorca",
+      "real_name": "Palma de Mallorca Condominio (tambien escrito 'Palmas de Mallorca')",
+      "developer": "EGP Ingenieria & Construcciones S.A.S. (oficina C.C. Las Ramblas local 511). Comercializadores: Terra Area, Patrimofy, Inmobiliaria Edifika, laspalmasctg.",
+      "location": "Zona Norte de Cartagena, cerca de Serena del Mar / Hospital Serena del Mar (5 min) y aeropuerto; un snippet de ficha lo ubica 'detras del Hospital Serena del Mar, acceso por Ruta 90/Cordialidad' (no verificado en pagina). Km exacto no publicado ('solicitar ubicacion exacta'). Coordenadas aproximadas inferidas.",
+      "lat": 10.49,
+      "lon": -75.46,
+      "sells": "ambos",
+      "lot_sizes_m2": "161-407 m2 (otras fuentes: desde 207 m2); 316-361 lotes",
+      "lot_price": "Desde 244.260.000 COP (207 m2); otra fuente 254 M. Rango estimado 190 M (161 m2) - 480 M (407 m2) a 1,18 M/m2 (calculo propio)",
+      "lot_price_m2": "1.180.000 COP/m2 (precio base lista de desarrollador)",
+      "house_sizes_m2": "Casa Tipo 1: 101 m2 (3 alc/2 banos); Casa Tipo 2: 137 m2 (4 alc/3 banos), construidas por EGP sobre el lote",
+      "house_price": "no encontrado (casa se paga en 5 cuotas del 20%, obra gris u obra blanca)",
+      "price_dates_and_sources": [
+        "1,18 M/m2: El Universal 2026-01-14 (lanzamiento 17-18 ene 2026)",
+        "Desde 244.260.000: mallorca.patrimofy.com y terraarea.com.co, consultados 2026-12-06",
+        "Lotes 161-407 m2 a 1,18 M/m2: mallorca.laspalmasctg.com, consultado 2026-12-06"
+      ],
+      "status": "Sobre planos / lanzamiento (enero 2026). Plan de pago: separacion 2 M, 20% al mes, 70% en 48 cuotas sin interes, 10% en mes 49.",
+      "delivery": "no encontrado",
+      "titled": "no encontrado (plan de 49 meses sugiere escritura al final del pago; verificar)",
+      "utilities": "Segun desarrollador: agua, energia y alcantarillado instalados, gas; vias pavimentadas (laspalmasctg). Otras fichas: 'factibilidad de conexion' a servicios. Contradiccion: verificar.",
+      "construction_rules": "Vivienda unifamiliar hasta 2 pisos + altillo. Opcion de casa tipo construida por EGP. Area min/max, plazo para construir y si se permite arquitecto propio: no encontrado.",
+      "admin_fee": "no encontrado",
+      "amenities": [
+        "Club de playa con membresia vitalicia para propietarios (piscinas, camas balinesas, acceso al mar) - ubicacion del club no precisada",
+        "Piscinas adultos/ninos",
+        "Gimnasio, cancha, yoga, parque infantil",
+        "Cicloruta, senderos, zona mascotas",
+        "Porteria con control de acceso, cerramiento",
+        "Salon social, BBQ, planta electrica"
+      ],
+      "distance_to_sea": "Playas del norte/Manzanillo/Punta Canoa a ~5-10 min en carro (no frente al mar)",
+      "commute_cotecmar_min_estimate": "ESTIMACION (no medida): COTECMAR Mamonal (Km ~9) esta al sur de la ciudad y la Zona Norte al lado opuesto; ~30-35 km por vias urbanas (Perimetral/Pedro de Heredia/Anillo Vial). ~50-70 min en hora pico.",
+      "red_flags": [
+        "Inconsistencias entre comercializadores (316 vs 361 lotes; desde 161 vs 207 m2; 244 vs 254 M; servicios 'instalados' vs 'factibilidad').",
+        "Proyecto lanzado ene-2026, sin fecha de entrega publicada; financiacion directa sin fiducia mencionada.",
+        "La imagen del club de playa en la web de EGP esta rotulada con otro proyecto (Isla Baru); ubicacion del club no clara.",
+        "No se encontraron quejas publicas contra EGP (busqueda limitada)."
+      ],
+      "listings": [
+        {
+          "title": "Palma de Mallorca - lote desde 207 m2 (Patrimofy)",
+          "url": "https://mallorca.patrimofy.com/",
+          "price_cop": 244260000,
+          "area_m2": 207,
+          "type": "lote"
+        },
+        {
+          "title": "Palma de Mallorca - Terra Area",
+          "url": "https://terraarea.com.co/proyectos/palma-de-mallorca",
+          "price_cop": 244000000,
+          "area_m2": 207,
+          "type": "lote"
+        }
+      ],
+      "sources": [
+        "https://www.eluniversal.com.co/informe-empresarial/2026/01/14/palma-de-mallorca-asi-es-el-nuevo-proyecto-de-lotes-en-la-zona-norte-de-cartagena/",
+        "https://terraarea.com.co/proyectos/palma-de-mallorca",
+        "https://egpiconstrucciones.com/mallorca/",
+        "https://mallorca.laspalmasctg.com/",
+        "https://mallorca.patrimofy.com/",
+        "https://proyectos.egpiconstrucciones.com/mallorca/cliente"
+      ]
+    },
+    {
+      "name_given": "Altorena",
+      "real_name": "Altorena Condominio ('Altorena Elevated Living'), parte del Masterplan La Reserva",
+      "developer": "Promotora Altorena Condominio S.A.S. (NIT 902006925, empresa MICRO segun RUES/La Republica); constructor San Martin Group; arquitectura B04STUDIO",
+      "location": "Zona Norte de Cartagena, Masterplan La Reserva (430 ha), cerca de la antigua reserva San Simeon; ~5-7 min de Serena del Mar, 7 min U. de los Andes, acceso a Kristal Malls 3 min (segun corredor). Km exacto no publicado. Coordenadas aproximadas inferidas.",
+      "lat": 10.49,
+      "lon": -75.45,
+      "sells": "lotes",
+      "lot_sizes_m2": "201-630 m2 (otra fuente hasta 651 m2; promedio ~230 m2); 648 lotes en 3 etapas, 26 ha",
+      "lot_price": "Desde 210 M (Semana, sep-2026); otras fuentes 180,9 M (201 m2), 231 M (235 m2), 236 M",
+      "lot_price_m2": "~0,9-1,17 M COP/m2 (calculo propio a partir de 180,9 M/201 m2 y 236 M/201 m2); no publicado oficialmente",
+      "house_sizes_m2": "Casas de referencia (no se venden aun): Tipo 1 154 m2 (3 alc), Tipo 2 306 m2 (5 alc)",
+      "house_price": "no encontrado (desarrollador 'en reuniones' sobre construccion de casas)",
+      "price_dates_and_sources": [
+        "Desde 210 M, separacion 2 M, 20% cuota inicial, 54 meses sin interes, 15% final: Semana 2026-09-29 (contenido patrocinado)",
+        "236 M: cartagenafincaraiz.com (Nicanor Carazo), consultado 2026-12-06",
+        "180,9 M (201 m2) y 231 M (235 m2): snippets de valoricemos.com.co / invierteinmobiliaria"
+      ],
+      "status": "Sobre planos. Etapa 1 (234 lotes) en venta, 30% vendida (sep-2026).",
+      "delivery": "Contradictorio: 2030-01-01 en ficha; memoria tecnica 'entrega total proyectada 2031'. 10% final se paga a la entrega del lote.",
+      "titled": "no encontrado (lotes no entregados aun)",
+      "utilities": "'Lotes urbanizados' (anunciado); detalle de acueducto/alcantarillado/energia/gas no encontrado",
+      "construction_rules": "Hasta 2 pisos + altillo; fachadas en tonos arena/beige, ventanales con marco oscuro, vidrio en terrazas; retiros/materiales segun manual del proyecto. Desarrollador ofrece diseno de casa y tramite de licencia (costos a cargo del comprador). Plazo para construir y area min/max: no encontrado.",
+      "admin_fee": "no publicado",
+      "amenities": [
+        "Gimnasio interior 300 m2 y exterior",
+        "Padel (2), tenis (2), cancha multiple",
+        "Pilates, turco, masajes, capilla",
+        "Por etapa: piscinas adultos/ninos, 3 jacuzzis, rooftop bar, BBQ, salon de eventos, parque infantil",
+        "Porteria principal + porteria por etapa",
+        "Cicloruta, senderos, parque mascotas"
+      ],
+      "distance_to_sea": "Manzanillo del Mar ~7 km (10-15 min); no tiene acceso a playa",
+      "commute_cotecmar_min_estimate": "ESTIMACION (no medida): COTECMAR Mamonal (Km ~9) esta al sur de la ciudad y la Zona Norte al lado opuesto; ~30-35 km por vias urbanas (Perimetral/Pedro de Heredia/Anillo Vial). ~50-70 min en hora pico.",
+      "red_flags": [
+        "Promotora recien constituida (NIT serie 902) y de tamano MICRO; SIN fiduciaria segun corredor (financiacion directa).",
+        "Entrega del lote hasta 2030-2031: 4-5 anos de espera antes de poder construir y de obtener credito de construccion.",
+        "Datos contradictorios entre fuentes (648 vs 300 lotes; 3 vs 4 etapas; precios 180-236 M; 2030 vs 2031).",
+        "Cobertura de prensa es patrocinada (Semana 'Hablan las marcas'); rentabilidad 8% anual es afirmacion comercial.",
+        "No se encontraron quejas publicas (busqueda limitada)."
+      ],
+      "listings": [
+        {
+          "title": "Altorena: Lotes en Zona Norte (Nicanor Carazo)",
+          "url": "https://cartagenafincaraiz.com/proyectos/altorena-condominio-cartagena/",
+          "price_cop": 236000000,
+          "area_m2": null,
+          "type": "lote"
+        }
+      ],
+      "sources": [
+        "https://www.semana.com/hablan-las-marcas/articulo/altorena-el-proyecto-de-lotes-residenciales-que-transforma-la-zona-norte-de-cartagena-bajo-el-concepto-de-elevated-living/202647/",
+        "https://altorenacartagena.com/",
+        "https://cartagenafincaraiz.com/proyectos/altorena-condominio-cartagena/",
+        "https://empresas.larepublica.co/colombia/bolivar/cartagena/promotora-altorena-condominio-s-a-s-902006925",
+        "https://valoricemos.com.co/proyectos/altorena/",
+        "https://invierteinmobiliaria.com.co/proyecto/altoarena-elevated-living/"
+      ]
+    },
+    {
+      "name_given": "Reserva 90",
+      "real_name": "Reserva 90 (vendido) y Reserva 90 NUO (nuevo lanzamiento)",
+      "developer": "Mejia Villegas Constructores S.A.; con fiducia (entidad no nombrada en texto)",
+      "location": "Zona Norte de Cartagena, sobre la via 90A, con conexion a la Via al Mar; sala de ventas Pie de la Popa Cr 20A #29B-91. Km exacto no encontrado.",
+      "lat": null,
+      "lon": null,
+      "sells": "apartamentos",
+      "lot_sizes_m2": "No aplica",
+      "lot_price": "No aplica",
+      "lot_price_m2": "No aplica",
+      "house_sizes_m2": "Apto tipo 60,88 m2 construidos (54,16 privados), 2-3 alcobas, 2 banos; altillo 51,91 m2 + terraza 19,43 m2. 192 aptos, 4 torres de 5 pisos + altillo.",
+      "house_price": "Desde 270-320 M COP segun fuente (NUO desde 280 M en reserva90.com/nuo); parqueadero privado 40 M. Posible VIS: valor = menor entre precio pactado y tope VIS 150 SMMLV.",
+      "price_dates_and_sources": [
+        "reserva90.com/nuo: desde 280 M, consultado 2026-12-06",
+        "reserva90.com/inicio: NUO desde 270 M",
+        "mejiavillegas.com/proyectos/reserva-90: desde 320 M (encabezado) y 270 M (tipologia), consultado 2026-12-06"
+      ],
+      "status": "Reserva 90: sin disponibilidad (vendido). Reserva 90 NUO: nuevo lanzamiento, sobre planos (lista de espera).",
+      "delivery": "no encontrado",
+      "titled": "No aplica (apartamento; escritura al entregar)",
+      "utilities": "no encontrado",
+      "construction_rules": "No aplica",
+      "admin_fee": "no encontrado",
+      "amenities": [
+        "Piscina adultos y ninos",
+        "Salon social",
+        "Parque infantil",
+        "Cancha multiple",
+        "Gimnasio",
+        "Solarium",
+        "Senderos biosaludables",
+        "Conjunto cerrado"
+      ],
+      "distance_to_sea": "no encontrado (ficha dice 'Via al mar - Cordialidad 800 mts', ambiguo)",
+      "commute_cotecmar_min_estimate": "ESTIMACION (no medida): COTECMAR Mamonal (Km ~9) esta al sur de la ciudad y la Zona Norte al lado opuesto; ~30-35 km por vias urbanas (Perimetral/Pedro de Heredia/Anillo Vial). ~50-70 min en hora pico.",
+      "red_flags": [
+        "Es APARTAMENTO VIS/tope VIS de ~61 m2 en torres de 5 pisos: no cumple el objetivo de lote/casa de 2 pisos.",
+        "Precios inconsistentes entre paginas (270/280/299/320 M); entrega de NUO no publicada.",
+        "No se encontraron quejas publicas contra Mejia Villegas en esta busqueda (no se busco a fondo)."
+      ],
+      "listings": [],
+      "sources": [
+        "https://reserva90.com/inicio/",
+        "https://reserva90.com/nuo/",
+        "https://mejiavillegas.com/proyectos/reserva-90/",
+        "https://mejiavillegas.com/reserva-90/"
+      ]
+    },
+    {
+      "name_given": "Blue Ville (Blueville)",
+      "real_name": "BluVille (casas en Azul de Arenas)",
+      "developer": "Arquitectura & Concreto (Azul de Arenas); Fiduciaria Bancolombia segun corredor",
+      "location": "Azul de Arenas, Zona Norte de Cartagena, junto a Kristal Malls (Km ~12 Anillo Vial, mismo macroproyecto que Kristal Blu). Coordenadas aproximadas inferidas. El Universal (2024-04-29) ubica el lote de Azul de Arenas (207 ha) en la esquina de la Via del Mar con Ruta 90, frente a la entrada de Manzanillo del Mar.",
+      "lat": 10.51,
+      "lon": -75.47,
+      "sells": "casas",
+      "lot_sizes_m2": "Lotes privados incluidos con la casa: ~190-276 m2 (no se venden lotes solos)",
+      "lot_price": "No aplica (se vende casa+lote)",
+      "lot_price_m2": "No aplica",
+      "house_sizes_m2": "123-241 m2 construidos, 2 niveles (tipos A 241/273 lote, B 197/195, D 123/190-198, E 241/273, F 156/190-276)",
+      "house_price": "Desde 1.651 M (123 m2) hasta ~2.686 M (241 m2) - precios desarrollador via corredor; un anuncio en 1.457 M",
+      "price_dates_and_sources": [
+        "nicanorcarazorealtor.com blog 2026-09-11: D 1.651 M, F 1.973-2.034 M, B 2.160 M, A 2.639 M, E 2.686 M",
+        "promotoradreamhouse.com: desde 1.651 M (241 m2 segun ficha), consultado 2026-12-06",
+        "habitarcaribe.com: 1.457 M (snippet, fecha no indicada)"
+      ],
+      "status": "Sobre planos / en desarrollo, 4 etapas. Plan: 2% separacion, 30% cuota inicial en cuotas, 70% a la entrega.",
+      "delivery": "Etapa 1 ~2028 (ficha: 2028-02-10); Etapa 2 ~2029",
+      "titled": "Escritura a la entrega (no aplica antes)",
+      "utilities": "no encontrado",
+      "construction_rules": "No aplica (casa construida por A&C)",
+      "admin_fee": "Referencia 10.000-12.000 COP/m2 (no definitivo) => ~1,2-2,9 M/mes (calculo propio)",
+      "amenities": [
+        "Acceso a Kristal Malls y su Crystal Lagoon",
+        "Piscinas adultos/ninos, jacuzzi, juegos de agua",
+        "Club house, coworking",
+        "Gimnasio interior/exterior",
+        "Padel/pickleball, cancha multiple, mini golf",
+        "Ciclovia, trote, parque natural, picnic, parque mascotas",
+        "Porteria 24/7"
+      ],
+      "distance_to_sea": "Manzanillo del Mar ~7 km/10 min segun corredor; laguna artificial en el macroproyecto",
+      "commute_cotecmar_min_estimate": "ESTIMACION (no medida): COTECMAR Mamonal (Km ~9) esta al sur de la ciudad y la Zona Norte al lado opuesto; ~30-35 km por vias urbanas (Perimetral/Pedro de Heredia/Anillo Vial). ~50-75 min en hora pico.",
+      "red_flags": [
+        "Precio desde 1.651 M COP: ~2,7-4 veces el presupuesto total del comprador (480-620 M). Fuera de alcance.",
+        "Entrega 2028-2029; depende del avance del macroproyecto Azul de Arenas (entrega proyectada 1S-2029).",
+        "Rentabilidad 0,8% mensual es afirmacion comercial."
+      ],
+      "listings": [
+        {
+          "title": "BLUEVILLE - Casa (Promotora Dream House)",
+          "url": "https://promotoradreamhouse.com/proyecto/blueville/",
+          "price_cop": 1651000000,
+          "area_m2": 241.38,
+          "type": "casa"
+        },
+        {
+          "title": "Casas en Venta en Blue Ville en Azul de Arenas",
+          "url": "https://habitarcaribe.com/casa-venta-zona-norte-cartagena-de-indias/7170137",
+          "price_cop": 1457000000,
+          "area_m2": null,
+          "type": "casa"
+        },
+        {
+          "title": "BLUVILLE Cartagena (Nicanor Carazo)",
+          "url": "https://cartagenafincaraiz.com/proyectos/bluville-cartagena/",
+          "price_cop": 1651000000,
+          "area_m2": 123,
+          "type": "casa"
+        }
+      ],
+      "sources": [
+        "https://nicanorcarazorealtor.com/blog/bluville-cartagena-casas-en-azul-de-arenas-zona-norte-precios-y-guia-2026/29283",
+        "https://cartagenafincaraiz.com/proyectos/bluville-cartagena/",
+        "https://promotoradreamhouse.com/proyecto/blueville/",
+        "https://www.eluniversal.com.co/informe-empresarial/2025/04/21/arquitectura-y-concreto-transforma-cartagena-con-kristal-malls-bluville-y-kristal-blu/"
+      ]
+    },
+    {
+      "name_given": "Mayakoba",
+      "real_name": "Mayacoba (desarrollo en Zona Norte; proyectos conocidos: Kabah de Constructora Bolivar y Palmaia). No confundir con Ciudad Mayakoba, Playa del Carmen (Mexico).",
+      "developer": "Kabah: Constructora Bolivar. Palmaia: no encontrado (comercializado por Casa en Casa / MultiHomes). Desarrollador del masterplan Mayacoba: no encontrado.",
+      "location": "Zona Norte, Playa Manzanillo / Via a Barranquilla - Serena del Mar (segun anuncios). Coordenadas publicadas en la ficha de Kabah ~10.5296, -75.4636.",
+      "lat": 10.5296,
+      "lon": -75.4636,
+      "sells": "apartamentos",
+      "lot_sizes_m2": "No aplica (no se encontraron lotes ni casas en Mayacoba)",
+      "lot_price": "No aplica",
+      "lot_price_m2": "No aplica",
+      "house_sizes_m2": "Kabah (VIS): tipo 50 m2 construidos/44 privados (2 alc, 1 bano); altillo+terraza 1 alc. Palmaia: ~40-87 m2.",
+      "house_price": "Kabah: desde 340.030.000 (tipo 50) y 317.358.980 (altillo); otro portal 352.600.000. Palmaia: ~489.519.907 (portal).",
+      "price_dates_and_sources": [
+        "constructorabolivar.com/proyectos-vivienda/cartagena/kabah consultado 2026-12-06 (lanzamiento)",
+        "ciencuadras.com Kabah 352,6 M (snippet, 2026-12-06)",
+        "Palmaia 489,5 M (snippet portal, 2026-12-06)"
+      ],
+      "status": "Kabah: lanzamiento / sobre planos (5 torres de 6 pisos, VIS, certificacion EDGE). Palmaia: en venta, licencia de rentas cortas segun intermediario; estado de obra no encontrado.",
+      "delivery": "Kabah: 2029 segun anuncio de ciencuadras (snippet); Palmaia: no encontrado",
+      "titled": "No aplica (apartamentos)",
+      "utilities": "no encontrado (El Universal abr-2026: Manzanillo del Mar aun con proyectos pendientes de alcantarillado y agua potable)",
+      "construction_rules": "No aplica",
+      "admin_fee": "no encontrado",
+      "amenities": [
+        "Kabah: piscinas, coworking, voley playa, terraza, gimnasio, circuito de trote, kioscos",
+        "Palmaia: piscinas tipo playa y de nado, jacuzzis, padel, gimnasio, coworking, salon de juegos"
+      ],
+      "distance_to_sea": "Cerca de Playa Manzanillo; distancia exacta no encontrada",
+      "commute_cotecmar_min_estimate": "ESTIMACION (no medida): COTECMAR Mamonal (Km ~9) esta al sur de la ciudad y la Zona Norte al lado opuesto; ~30-35 km por vias urbanas (Perimetral/Pedro de Heredia/Anillo Vial). ~50-75 min en hora pico.",
+      "red_flags": [
+        "Es APARTAMENTO (VIS pequeno en Kabah), no lote/casa.",
+        "Entrega lejana (2029) y desarrollador del masterplan no identificado; datos de Palmaia solo de intermediarios (paginas caidas 404).",
+        "Infraestructura de servicios en Manzanillo del Mar aun en obras segun El Universal (abr-2026)."
+      ],
+      "listings": [
+        {
+          "title": "Kabah - Apartamento tipo 50 (Constructora Bolivar)",
+          "url": "https://www.constructorabolivar.com/proyectos-vivienda/cartagena/kabah",
+          "price_cop": 340030000,
+          "area_m2": 50,
+          "type": "apartamento"
+        },
+        {
+          "title": "Proyecto KABAH (ciencuadras)",
+          "url": "https://www.ciencuadras.com/proyecto-de-vivienda/constructora-bolivar-kabah-cartagena-2875",
+          "price_cop": 352600000,
+          "area_m2": null,
+          "type": "apartamento"
+        }
+      ],
+      "sources": [
+        "https://www.constructorabolivar.com/proyectos-vivienda/cartagena/kabah",
+        "https://www.ciencuadras.com/proyecto-de-vivienda/constructora-bolivar-kabah-cartagena-2875",
+        "https://casaencasa-co.com/proyectos/mayacoba-palmaia/ (404 al consultar)",
+        "https://multihomes.co/propiedades/palmaia-mayacoba/ (404 al consultar)",
+        "https://www.constructorabolivar.com/blog/finca-raiz/invertir-en-la-costa-caribe-en-2026-sectores-con-potencial",
+        "https://www.eluniversal.com.co/cartagena/2026/04/25/anuncian-inversiones-y-solucion-de-alcantarillado-para-manzanillo-del-mar/"
+      ]
+    }
+  ]
+}
