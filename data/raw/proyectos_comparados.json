@@ -484,6 +484,70 @@
         "https://www.constructorabolivar.com/blog/finca-raiz/invertir-en-la-costa-caribe-en-2026-sectores-con-potencial",
         "https://www.eluniversal.com.co/cartagena/2026/04/25/anuncian-inversiones-y-solucion-de-alcantarillado-para-manzanillo-del-mar/"
       ]
+    },
+    {
+      "name_given": "Doral Country / Doral Cartagena",
+      "real_name": "Doral Cartagena = marca paraguas (Promotora Doral; Grupo Brieva en alianza con Grupo Rincon). 'Doral Country' es UNO de sus proyectos (apartamentos). Otros: Doral DC (casas, entregado), Doral West (casas + lotes, en construccion), Doral Suites (aptos renta). No es lo mismo que el conjunto 'Doral' de Punta Canoa Km 13 Anillo Vial (otro proyecto).",
+      "developer": "Grupo Brieva en alianza con Grupo Rincon (Promotora Doral segun LinkedIn); fiducia no mencionada",
+      "location": "Zona Norte de Cartagena, Via al Mar (Ruta 90A); anuncios ubican Doral West en Arroyo de Piedra / El Cobrero, cerca de Laguna Club. Km exacto no encontrado. Doral DC: ~14 min del Centro y 10 min del aeropuerto (segun desarrollador).",
+      "lat": null,
+      "lon": null,
+      "sells": "ambos",
+      "lot_sizes_m2": "Doral West lotes: ej. 256 m2 (otros tamanos no encontrados); casas Doral West sobre ~128-150 m2; Doral DC 112 m2 (8x14)",
+      "lot_price": "Doral West: lote 256 m2 a 320 M (reventa) vs 332 M precio constructora",
+      "lot_price_m2": "~1,25-1,30 M COP/m2 (calculo propio sobre 256 m2)",
+      "house_sizes_m2": "Doral West: casa 1 piso 53-64 m2 (ampliable), casa 2 pisos 100 m2 (3 alc/3 banos, ampliable a 3er piso). Doral DC: 88 m2 en 2 pisos. Doral Country (aptos): 42-70 m2, 6 torres de 5 pisos+altillo.",
+      "house_price": "Doral West casa 100 m2: 575 M (reventa, entrega inmediata) / 590 M constructora; otro anuncio 775,6 M. Doral Country: precio no encontrado ('precios de lanzamiento').",
+      "price_dates_and_sources": [
+        "Fincaraiz 193984247 (Habitar Caribe, publicado 2026-07-13): lote 256 m2 320 M, constructora 332 M, entrega dic-2026",
+        "Ciencuadras 2978998: casa 100 m2 575 M, constructora 590 M, admin ~600.000/mes (fecha no indicada)",
+        "Habitar Caribe/Fincaraiz: casa 100 m2 775,6 M (snippet, 2026-12-06)"
+      ],
+      "status": "Doral DC: finalizado y entregado (>390 viviendas). Doral West: en construccion (casas y lotes; reventa con 'entrega inmediata' en algunas casas). Doral Country: lanzamiento sobre planos. Doral Suites: ultimas unidades.",
+      "delivery": "Lotes Doral West: diciembre 2026 (anuncio); Doral Country: no encontrado",
+      "titled": "no encontrado (lote con entrega dic-2026; verificar escritura individual)",
+      "utilities": "no encontrado",
+      "construction_rules": "Lotes Doral West: 'libre construccion' con lineamientos esteticos del conjunto; ejemplo de anuncio ~269 m2 + terrazas en 3 pisos (100/119/50 m2). Plazo para construir y admin: no encontrado.",
+      "admin_fee": "~600.000 COP/mes en casa Doral West (anuncio Ciencuadras)",
+      "amenities": [
+        "Doral Country: piscina, deck social, zonas verdes, parque infantil, salon social, cancha multiple, ascensor por torre",
+        "Doral West: zonas sociales, areas verdes, conjunto cerrado con seguridad"
+      ],
+      "distance_to_sea": "no encontrado (sitio dice 'cerca de la playa')",
+      "commute_cotecmar_min_estimate": "ESTIMACION (no medida): COTECMAR Mamonal (Km ~9) esta al sur de la ciudad y la Zona Norte al lado opuesto; ~30-35 km por vias urbanas (Perimetral/Pedro de Heredia/Anillo Vial). Via al Mar mas al norte (Arroyo de Piedra/Laguna Club): ~60-85 min en hora pico.",
+      "red_flags": [
+        "Casas Doral West son pequenas (100 m2 en lotes de ~128-150 m2): densidad alta, tipo vivienda economica.",
+        "Ubicacion mas lejana al norte (Arroyo de Piedra), aumenta el trayecto a Mamonal.",
+        "Sin fiducia ni licencia publicadas; precios solo por WhatsApp; no se encontraron quejas publicas (busqueda limitada).",
+        "A favor: desarrollador con proyecto previo entregado (Doral DC, >390 casas); lote 256 m2 a ~320-332 M encaja en el presupuesto total (lote + casa)."
+      ],
+      "listings": [
+        {
+          "title": "Lote en venta en Doral West (256 m2)",
+          "url": "https://www.fincaraiz.com.co/lote-en-venta-en-cartagena-de-indias-cartagena/193984247",
+          "price_cop": 320000000,
+          "area_m2": 256,
+          "type": "lote"
+        },
+        {
+          "title": "Casa conjunto en venta en Doral West Cartagena",
+          "url": "https://www.ciencuadras.com/inmueble/casa-en-venta-en-cartagena-cartagena-2978998",
+          "price_cop": 575000000,
+          "area_m2": 100,
+          "type": "casa"
+        }
+      ],
+      "sources": [
+        "https://www.doralcartagena.com/",
+        "https://www.doralcartagena.com/country/",
+        "https://www.doralcartagena.com/doral-west/",
+        "https://www.doralcartagena.com/doral-dc/",
+        "https://www.doralcartagena.com/lotes/",
+        "https://wilsonfranco.co/blog/doral-west-cartagena/27580",
+        "https://www.fincaraiz.com.co/lote-en-venta-en-cartagena-de-indias-cartagena/193984247",
+        "https://www.ciencuadras.com/inmueble/casa-en-venta-en-cartagena-cartagena-2978998",
+        "https://www.cartagenainmuebles.com/edificios/doral/273"
+      ]
     }
   ]
 }
