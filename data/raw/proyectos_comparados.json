@@ -820,6 +820,69 @@
           ]
         }
       ]
+    },
+    {
+      "name_given": "Botanika (tambien Botánika / Botanika Cartagena / Botanika Serena del Mar / Botanika Condominio)",
+      "real_name": "Botanika Serena del Mar (escrito tambien 'Botánika'); conjunto cerrado multifamiliar. Homonimos NO en Cartagena: Botanika Ciudadela Alameda (torres en Zipaquira), Botanika Biopark (Usaquen, Bogota, OCEISA) y la empresa Botanika Constructora S.A.S. (Medellin, sin relacion encontrada). El unico en la Zona Norte de Cartagena es Botanika Serena del Mar.",
+      "developer": "Grupo DAER (fundado 2014, Cartagena; socio David Espinosa) via la sociedad Promotora Botanika S.A.S. Trayectoria segun su web: Condominio San Jose (Cartagena, 408 unidades, 100% entregado), Altana (Serena del Mar, 380 unidades; #1 en ventas estrato 4-6 en 2019; reventas 'entrega inmediata'), Palma Grande (Fusagasuga, en construccion), colegio Avante. Sin datos de solvencia encontrados.",
+      "location": "Serena del Mar (parcelacion Serena del Mar, corregimiento La Boquilla), Zona El Coral / zona del Gran Canal, Zona Norte de Cartagena, junto a la via al Mar (Anillo Vial). Direccion exacta: no encontrada. Coordenadas aproximadas inferidas (no oficiales).",
+      "lat": 10.5,
+      "lon": -75.475,
+      "sells": "apartamentos (solo). No vende lotes ni casas.",
+      "lot_sizes_m2": "No aplica (no vende lotes)",
+      "lot_price": "No aplica",
+      "lot_price_m2": "No aplica",
+      "house_sizes_m2": "Apartamentos 2 habitaciones + espacio multiple/estudio, 2 banos: area privada ~68-71 m2; area construida total desde 82,98 m2 (tipo B1: 82,98 construida total / 74,41 construida / 68,46 privada). Un anuncio del promotor: 86 m2 construidos / 71 m2 privados, 3 alcobas. Proyecto total ~600 unidades, 4 etapas, 65.000 m2.",
+      "house_price": "Desarrollador (etapa 4, preventa): 583-609 M COP (tipos B2, B, A2, A) y 897-915 M COP (tipos F, E, probablemente pisos altos/vista) en Lahaus; ~8,4-8,7 M COP/m2 privado para los tipos base y ~12,9-13,2 M/m2 para F/E (calculo propio). Web oficial: 'desde 650 M COP', cuotas desde 5,99 M/mes. Precios antiguos: desde 522-545 M. Reventa de Botanika: no encontrada.",
+      "price_dates_and_sources": [
+        "Lahaus (consultado 2026-12-06): B2 68 m2 583.152.378; B 68 m2 592.090.820; A2 71 m2 599.497.288; A 71 m2 608.931.226; F 68 m2 897.005.988; E 71 m2 915.018.746 COP; separacion 7 M, 3 cuotas, saldo final ~70% (simulacion)",
+        "botanikaserenadelmar.com (consultado 2026-12-06): 'desde $650 Millones COP', etapa 4 lanzamiento oficial; nota: precios no incluyen parqueadero (contradice 'parqueadero incluido')",
+        "Fincaraiz anuncio 192715640 publicado 2025-08-04 por PROMOTORA BOTANIKA: 583 M, 86 m2 construidos/71 m2 privados, en construccion (aparece 'no disponible')",
+        "inmobiliariagrg.com (fecha no indicada, (c)2026): desde 522 M, 80 m2",
+        "camarr.com (ficha ~558 dias de antiguedad segun snippet): desde 522 M, desde 82 m2"
+      ],
+      "status": "En construccion por etapas, con etapa 4 en lanzamiento/preventa (2026). Guia Domus (2026-11-25) lo clasifica 'en construccion, en entrega y en venta'. La web de Grupo DAER aun lo muestra como 'pre-lanzamiento' (desactualizada). No se encontro confirmacion explicita de entrega de la etapa 1.",
+      "delivery": "Etapa 1: originalmente prevista 2S-2025 (lista VIP oficial); si se cumplio: no encontrado. Etapa 4: diciembre 2027 estimado (Lahaus, segun constructor) / 2S-2027 en otro anuncio.",
+      "titled": "No aplica (apartamentos; escritura individual a la entrega). Fiducia: Alianza Fiduciaria (Lahaus). Licencia: Curaduria Urbana No. 2, licencia de obra nueva etapas 3 y 4 'proyecto multifamiliar Botanika', fideicomiso con Promotora Botanika S.A.S. (documento publicado 2025-09 en seguimientopot.cartagena.gov.co; PDF bloqueado, numero/fecha exactos no leidos).",
+      "utilities": "no encontrado (servicios generales de Serena del Mar; El Universal 2026-10-30 senala el suministro electrico como preocupacion general de la Zona Norte)",
+      "construction_rules": "No aplica (no vende lotes)",
+      "admin_fee": "~539.370 COP/mes estimado para el area minima (Lahaus); estrato 4 estimado",
+      "amenities": [
+        "33+ amenidades, +11.000 m2 de areas sociales y zonas verdes",
+        "Club Tower: gimnasio, spa, sauna, turco, piscina infinita en rooftop, coworking",
+        "Corazon Verde: club house, piscina familiar y de ninos, parque acuatico/splash zone, cancha multiple, cancha sintetica F5, parque infantil",
+        "Circuito de arte, teatro semicircular, paseo peatonal junto al canal, parque de mascotas, yoga, calistenia, BBQ/tiki bar",
+        "Entorno Serena del Mar: hospital, Universidad de los Andes sede Caribe, Plaza Serena del Mar"
+      ],
+      "distance_to_sea": "~700 m del Mar Caribe (cerca de Playa Muralla), segun el promotor y El Universal 2023; acceso a playa concesionada",
+      "commute_cotecmar_min_estimate": "ESTIMACION (no medida): ~28-32 km desde Serena del Mar a Mamonal Km ~9 cruzando la ciudad (Anillo Vial / Perimetral / Pedro de Heredia o Av. del Bosque / Mamonal). ~35-45 min sin trafico, 50-70 min en hora pico. El promotor anuncia '26 minutos a la Zona Industrial de Mamonal' (optimista).",
+      "red_flags": [
+        "NO encaja con el objetivo del comprador: solo vende apartamentos de 68-71 m2 privados, no lotes ni casas.",
+        "Fechas que se mueven: etapa 1 prometida para 2S-2025; no se encontro confirmacion de entrega; etapa 4 estimada dic-2027.",
+        "Informacion inconsistente: web de DAER dice 'pre-lanzamiento'; precio 'desde 650 M' vs 583 M en Lahaus; 'parqueadero incluido' vs nota de que el precio no lo incluye.",
+        "Penalidad por desistimiento 9% en preventa y 20% al pasar a fase constructiva (Lahaus).",
+        "Prensa encontrada es publirreportaje (El Universal 'informe empresarial' 2023); no se hallaron quejas ni noticias negativas en El Universal, pero tampoco reportes independientes de avance.",
+        "Desarrollador mediano con pocos proyectos entregados (San Jose 100%; Altana con entregas)."
+      ],
+      "listings": [
+        "https://www.lahaus.com/pd/cartagena/botanika-serena-del-mar",
+        "https://www.fincaraiz.com.co/botanika-serena-del-mar-apartamento-en-venta-en-la-boquilla-cartagena/192715640",
+        "https://inmobiliariagrg.com/apartamento-venta-cartagena-de-indias/8237314",
+        "https://camarr.com/property/aguavida-2/"
+      ],
+      "sources": [
+        "https://botanikaserenadelmar.com/",
+        "https://botanikaserenadelmar.com/grupo-daer-botanika-serena-del-mar/",
+        "https://botanikaserenadelmar.com/listavip-etapa2/confirmado/ (snippet)",
+        "https://grupodaer.com/",
+        "https://www.lahaus.com/pd/cartagena/botanika-serena-del-mar",
+        "https://www.eluniversal.com.co/informe-empresarial/2023/05/02/botanika-el-proyecto-100-residencial-mas-innovador-en-serena-del-mar/",
+        "https://seguimientopot.cartagena.gov.co/sites/default/files/documentos/normativa/2025-09/licencia_0063_000100020001882711.pdf (403; contenido via snippet de busqueda)",
+        "https://domusinmobiliaria.vip/blog/proyectos-serena-del-mar-cartagena/",
+        "https://benjaminfercher.at/bautraeger-index/projekt/pr-co-0015-botanika/",
+        "https://www.worldconstructionnetwork.com/marketdata/construction-botanika-ciudadela-alameda-residential-towers (homonimo Zipaquira)",
+        "https://www.emis.cn/php/company-profile/CO/Botanika_Constructora_SAS_en_3918451.html (homonimo Medellin)"
+      ]
     }
   ]
 }
