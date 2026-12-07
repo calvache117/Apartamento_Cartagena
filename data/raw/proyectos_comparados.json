@@ -714,39 +714,40 @@
     },
     {
       "name_given": "Doral Country / Doral Cartagena",
-      "real_name": "Doral Cartagena = marca paraguas (Promotora Doral; Grupo Brieva en alianza con Grupo Rincon). 'Doral Country' es UNO de sus proyectos (apartamentos). Otros: Doral DC (casas, entregado), Doral West (casas + lotes, en construccion), Doral Suites (aptos renta). No es lo mismo que el conjunto 'Doral' de Punta Canoa Km 13 Anillo Vial (otro proyecto).",
-      "developer": "Grupo Brieva en alianza con Grupo Rincon (Promotora Doral segun LinkedIn); fiducia no mencionada",
-      "location": "Zona Norte de Cartagena, Via al Mar (Ruta 90A); anuncios ubican Doral West en Arroyo de Piedra / El Cobrero, cerca de Laguna Club. Km exacto no encontrado. Doral DC: ~14 min del Centro y 10 min del aeropuerto (segun desarrollador).",
-      "lat": null,
-      "lon": null,
+      "real_name": "Doral Cartagena = marca paraguas (Grupo Brieva en alianza con Grupo Rincon segun la web; socio desarrollador publico: Arturo Cepeda Faciolince, fundador de Constructora Barajas S.A.). Proyectos en el mismo predio 'Parcelacion Doral DC Cartagena' (Bayunca, sector Los Cerezos, Km 13 Anillo Vial / Via al Mar 90A, cerca del cruce a Punta Canoa): Doral DC (casas, entregado), Doral Suites (aparta-suites + locales, en operacion), Doral West (casas 1 y 2 pisos + lotes, en construccion), Doral Country (aptos, lanzamiento). CORRECCION 2026-12-07: el 'Conjunto Residencial Doral, Anillo Vial Km 13, Punta Canoa' SI es Doral DC (anuncio fincaraiz 194040809 lo llama 'Conjunto Residencial Doral D.C.'), no otro proyecto.",
+      "developer": "Sociedades por proyecto (Datacredito Empresas): DC Doral Cartagena S.A.S. NIT 901.373.487 (constituida 2-mar-2020, CIIU 4111, tamano 'Grande', Cra 32 # 96-28 Cartagena) para Doral DC; Doral West S.A.S. NIT 901.641.288 (constituida 5-oct-2022, CIIU 4290, microempresa, Km 10 Via al Mar Plaza Comercial Ramblas local 101); Doral Suites S.A.S. NIT 901.602.295 (8-jun-2022, microempresa). 'Promotora Doral' como razon social: no encontrada. Representantes legales: no encontrados (RUES/einforma bloquean bots). Sin fiducia (comercializador: 'No cuenta con fiduciaria').",
+      "location": "Pontezuela/Bayunca (rural), sector Los Cerezos, Km 13 Anillo Vial (Via al Mar, Ruta 90A), costado occidental de la via, ~0,5 km al sur del cruce a Punta de Canoa (Terpel Jamaica, Policia de Transito). Doral West = sector occidental del mismo conjunto de Doral DC (foto aerea oficial y satelite ene-2026). ~1,7 km al NE de Laguna Club; NO en Arroyo de Piedra (6 km al norte) aunque algunos portales lo etiquetan asi o 'El Cobrero'. Comercializadores dicen 'al lado de Serena del Mar' (impreciso: Serena del Mar esta ~5-8 km al sur).",
+      "lat": 10.5549,
+      "lon": -75.4606,
       "sells": "ambos",
-      "lot_sizes_m2": "Doral West lotes: ej. 256 m2 (otros tamanos no encontrados); casas Doral West sobre ~128-150 m2; Doral DC 112 m2 (8x14)",
-      "lot_price": "Doral West: lote 256 m2 a 320 M (reventa) vs 332 M precio constructora",
+      "lot_sizes_m2": "Doral West lotes para construir: 256 a 288 m2 (Nicanor Carazo Realtors; anuncio 256 m2). Casas Doral West: lote 150 m2 (1 piso) y 128 m2 (2 pisos) segun brochure jun-2025. Doral DC: 112 m2 (8x14).",
+      "lot_price": "Lote 256 m2: 332 M precio constructora / 320 M cesion de derechos (reventa, Habitar Caribe, publicado 2026-07-13, actualizado 2026-10-24). Precio oficial de la constructora: no publicado (solo por WhatsApp).",
       "lot_price_m2": "~1,25-1,30 M COP/m2 (calculo propio sobre 256 m2)",
-      "house_sizes_m2": "Doral West: casa 1 piso 53-64 m2 (ampliable), casa 2 pisos 100 m2 (3 alc/3 banos, ampliable a 3er piso). Doral DC: 88 m2 en 2 pisos. Doral Country (aptos): 42-70 m2, 6 torres de 5 pisos+altillo.",
-      "house_price": "Doral West casa 100 m2: 575 M (reventa, entrega inmediata) / 590 M constructora; otro anuncio 775,6 M. Doral Country: precio no encontrado ('precios de lanzamiento').",
+      "house_sizes_m2": "Doral West casa 1 piso: 53 m2 (brochure) o 64 m2 construidos/56,6 m2 ocupacion (web), 2 hab/2 banos, ampliable a 2 pisos. Casa 2 pisos: 100 m2 construidos sobre lote 128 m2, 3 hab/2 banos + social (web dice 3 banos), ampliable a 3 pisos. Doral DC: 88-90 m2 en 2 pisos. Doral Country: 42-70 m2.",
+      "house_price": "Doral West casa 2 pisos: 590 M constructora / 575 M cesion (Ciencuadras 2978998, fecha no indicada); 'desde 445 M' en Feria de Vivienda El Universal (ficha 2022, desactualizada). Casa 1 piso: precio no encontrado. Anuncio 775,6 M no verificado. Reventas Doral DC 2026: 545-690 M (90-145 m2).",
       "price_dates_and_sources": [
         "Fincaraiz 193984247 (Habitar Caribe, publicado 2026-07-13): lote 256 m2 320 M, constructora 332 M, entrega dic-2026",
         "Ciencuadras 2978998: casa 100 m2 575 M, constructora 590 M, admin ~600.000/mes (fecha no indicada)",
         "Habitar Caribe/Fincaraiz: casa 100 m2 775,6 M (snippet, 2026-12-06)"
       ],
-      "status": "Doral DC: finalizado y entregado (>390 viviendas). Doral West: en construccion (casas y lotes; reventa con 'entrega inmediata' en algunas casas). Doral Country: lanzamiento sobre planos. Doral Suites: ultimas unidades.",
-      "delivery": "Lotes Doral West: diciembre 2026 (anuncio); Doral Country: no encontrado",
-      "titled": "no encontrado (lote con entrega dic-2026; verificar escritura individual)",
-      "utilities": "no encontrado",
-      "construction_rules": "Lotes Doral West: 'libre construccion' con lineamientos esteticos del conjunto; ejemplo de anuncio ~269 m2 + terrazas en 3 pisos (100/119/50 m2). Plazo para construir y admin: no encontrado.",
-      "admin_fee": "~600.000 COP/mes en casa Doral West (anuncio Ciencuadras)",
+      "status": "Doral DC: entregado 100% (clausura oficial oct-2025). Doral Suites: en operacion (Agoda lista '90A Doral Suites'). Doral West: en construccion; satelite 26-ene-2026 muestra 2 hileras de casas construidas al norte y el resto del sector con vias en afirmado y lotes sin construir. Doral Country: lanzamiento.",
+      "delivery": "Doral West: brochure jun-2025 decia 'entrega a partir del segundo semestre de 2025'; anuncio de lote dice dic-2026; Nicanor Carazo indica entrega estimada 2027-08-01. Fechas se han corrido.",
+      "titled": "No. El lote de 256 m2 se vende como 'cesion' (cesion de la promesa de compraventa); escritura individual solo a la entrega. Folio de matricula del lote: no encontrado.",
+      "utilities": "Brochure: planta de tratamiento de aguas residuales propia y planta electrica de cubrimiento total. Agua: Aguas de Cartagena atiende las urbanizaciones de la Via al Mar (incluidas en racionamiento de mayo-2026); conexion especifica de Doral West no confirmada. Alcantarillado publico de Pontezuela en obra (25% oct-2026), por eso PTAR propia. Energia: Afinia (operador regional; no confirmado en documento). Gas: no encontrado.",
+      "construction_rules": "Lotes Doral West (anuncio Habitar Caribe): 'libre construccion' con lineamientos esteticos del conjunto; edificabilidad piso 1 100 m2, piso 2 119 m2, piso 3 50 m2 + terraza cubierta (~269 m2). Aislamientos, plazo para construir, arquitecto/constructor obligatorio, licencia individual: no encontrados.",
+      "admin_fee": "Doral West casa: ~600.000/mes (Ciencuadras); Nicanor Carazo: estimado 4.500 COP/m2. Doral DC (fincaraiz 2026): 350.000-515.000/mes.",
       "amenities": [
         "Doral Country: piscina, deck social, zonas verdes, parque infantil, salon social, cancha multiple, ascensor por torre",
         "Doral West: zonas sociales, areas verdes, conjunto cerrado con seguridad"
       ],
-      "distance_to_sea": "no encontrado (sitio dice 'cerca de la playa')",
-      "commute_cotecmar_min_estimate": "ESTIMACION (no medida): COTECMAR Mamonal (Km ~9) esta al sur de la ciudad y la Zona Norte al lado opuesto; ~30-35 km por vias urbanas (Perimetral/Pedro de Heredia/Anillo Vial). Via al Mar mas al norte (Arroyo de Piedra/Laguna Club): ~60-85 min en hora pico.",
+      "distance_to_sea": "~4,3 km en linea recta al pueblo de Punta de Canoa (calculo propio OSM); comercializador: 6 km / 4-6 min a playas de Manzanillo.",
+      "commute_cotecmar_min_estimate": "OSRM 2026-12-07: 40,0 km, 45 min sin trafico (Pontezuela-Bayunca-Variante de Cartagena-Mamonal). Hora pico estimada 58-72 min. Ruta por la ciudad: 40,5 km, 69 min sin trafico.",
       "red_flags": [
-        "Casas Doral West son pequenas (100 m2 en lotes de ~128-150 m2): densidad alta, tipo vivienda economica.",
-        "Ubicacion mas lejana al norte (Arroyo de Piedra), aumenta el trayecto a Mamonal.",
-        "Sin fiducia ni licencia publicadas; precios solo por WhatsApp; no se encontraron quejas publicas (busqueda limitada).",
-        "A favor: desarrollador con proyecto previo entregado (Doral DC, >390 casas); lote 256 m2 a ~320-332 M encaja en el presupuesto total (lote + casa)."
+        "SIN FIDUCIA: los pagos van directo a la promotora (Doral West S.A.S., microempresa de 2022).",
+        "Licencia de Doral West no encontrada; el predio es una 'parcelacion' en Bayunca (suelo rural/suburbano, codigo catastral rural 00-01-0002-488x).",
+        "Lote se vende por cesion de promesa, sin escritura; fecha de entrega corrida (2S-2025 -> dic-2026 -> ago-2027 segun fuente).",
+        "Trayecto a COTECMAR ~45 min sin trafico y ~1 h en pico, por encima del rango aceptable de 40-50 min.",
+        "A favor: Doral DC entregado (300-390+ casas) con mercado de reventa activo y sin quejas publicas encontradas; vias y casas de Doral West visibles en satelite ene-2026."
       ],
       "listings": [
         {
@@ -765,16 +766,153 @@
         }
       ],
       "sources": [
+        "https://cartagenafincaraiz.com/proyectos/proyecto-doral-west-zona-norte-cartagena/",
+        "https://seguimientopot.cartagena.gov.co/normativa/resolucion-032-2024-6835",
+        "https://wilsonfranco.co/blog/doral-west-cartagena/27580",
+        "https://www.cartagenainmuebles.com/edificios/doral/273",
+        "https://www.ciencuadras.com/inmueble/casa-en-venta-en-cartagena-cartagena-2978998",
+        "https://www.datacreditoempresas.com.co/directorio/dc-doral-cartagena-sas.html",
+        "https://www.datacreditoempresas.com.co/directorio/doral-west-sas.html",
         "https://www.doralcartagena.com/",
         "https://www.doralcartagena.com/country/",
-        "https://www.doralcartagena.com/doral-west/",
         "https://www.doralcartagena.com/doral-dc/",
+        "https://www.doralcartagena.com/doral-west/",
         "https://www.doralcartagena.com/lotes/",
-        "https://wilsonfranco.co/blog/doral-west-cartagena/27580",
-        "https://www.fincaraiz.com.co/lote-en-venta-en-cartagena-de-indias-cartagena/193984247",
-        "https://www.ciencuadras.com/inmueble/casa-en-venta-en-cartagena-cartagena-2978998",
-        "https://www.cartagenainmuebles.com/edificios/doral/273"
-      ]
+        "https://www.doralcartagena.com/wp-content/uploads/2025/07/brochure-doral-cartagena-JUNIO25.pdf",
+        "https://www.doralcartagena.com/wp-json/wp/v2/pages?slug=doral-west (contenido de /doral-west/, la pagina HTML bloquea bots)",
+        "https://www.fincaraiz.com.co/casa-en-venta-en-punta-canoa-cartagena/194040809",
+        "https://www.fincaraiz.com.co/lote-en-venta-en-cartagena-de-indias-cartagena/193984247"
+      ],
+      "verificacion_2026_12_07": {
+        "1_promotora_constructora": {
+          "resultado": "Marca Doral Cartagena (web: 'Grupo Brieva en Alianza con Grupo Rincon'; fundada 2020). Sociedades: Doral West S.A.S. NIT 901.641.288, constituida 05-10-2022, CIIU 4290, MICROEMPRESA, direccion Km 10 Via al Mar Plaza Comercial Ramblas local 101. DC Doral Cartagena S.A.S. NIT 901.373.487, constituida 02-03-2020, CIIU 4111, tamano Grande (desarrollo Doral DC). Doral Suites S.A.S. NIT 901.602.295 (08-06-2022, microempresa). Socio desarrollador publico: Arturo Cepeda Faciolince (Constructora Barajas S.A.). Credito estructurado por Crowe con Key Capital Banca de Inversion (jul-2025). Grupo Brieva S.A.S. NIT 900.944.683 existe pero su CIIU es 7310 Publicidad (vinculo no confirmado). 'Promotora Doral' y Grupo Rincon como razon social: no encontrados. Representante legal: no encontrado (RUES/einforma bloquean bots). Un fragmento de busqueda de la licencia 0032 de 2025 cita NIT 901.648.973-1 asociado a DC Doral Cartagena (no coincide con Datacredito; posible otra sociedad, no verificado).",
+          "fuentes": [
+            "https://www.datacreditoempresas.com.co/directorio/doral-west-sas.html",
+            "https://www.datacreditoempresas.com.co/directorio/dc-doral-cartagena-sas.html",
+            "https://www.datacreditoempresas.com.co/directorio/doral-suites-sas.html",
+            "https://www.datacreditoempresas.com.co/directorio/grupo-brieva-sas.html",
+            "https://www.doralcartagena.com/premio-vida-y-obra-al-empresario-arturo-cepeda-faciolince-por-su-trayectoria-en-el-desarrollo-inmobiliario-de-la-region-caribe/",
+            "https://www.doralcartagena.com/doral-cartagena-proyecto-de-desarrollo-urbano/",
+            "https://seguimientopot.cartagena.gov.co/sites/default/files/documentos/normativa/2025-08/licencia_0032_000100024880000352.pdf (solo fragmento de busqueda; PDF tras Cloudflare)"
+          ]
+        },
+        "2_historial": {
+          "resultado": "Doral DC (2 pisos, 88-90 m2 sobre 112 m2): entregado; evento de clausura oficial publicado 29-oct-2025 ('Doral DC entregado al 100%'). Cifra de unidades inconsistente: brochure jun-2025 '300 viviendas entregadas', web '>390'. Reventa activa 2026 (fincaraiz: 545-690 M, admin 350-515 mil, estrato 5) y anuncios describen piscinas, gimnasio, planta electrica, vigilancia 24 h. Quejas, demandas o articulos negativos: NO encontrados (busquedas en El Universal, Facebook, foros, Rama Judicial). Resenas de Google Maps: no accesibles (Maps bloquea bots), no encontradas por buscador. Doral West ya acumula corrimiento de fechas (ver punto 8).",
+          "fuentes": [
+            "https://www.doralcartagena.com/una-noche-para-la-historia-clausura-de-doral-dc-un-proyecto-de-doral-cartagena/",
+            "https://www.doralcartagena.com/doral-dc/",
+            "https://www.doralcartagena.com/wp-content/uploads/2025/07/brochure-doral-cartagena-JUNIO25.pdf",
+            "https://www.fincaraiz.com.co/casa-en-venta-en-punta-canoa-cartagena/194040809",
+            "https://www.fincaraiz.com.co/casa-en-venta-en-cartagena-de-indias-cartagena/193535265",
+            "https://www.fincaraiz.com.co/casa-en-venta-en-cartagena-de-indias-cartagena/193638686",
+            "https://www.fincaraiz.com.co/casa-en-venta-en-arroyo-de-piedra-cartagena/192451401"
+          ]
+        },
+        "3_fiducia": {
+          "resultado": "NO tiene fiducia. Pagina de Doral West del comercializador Nicanor Carazo Realtors: 'No cuenta con fiduciaria', el proyecto avanza 'sin esquema fiduciario' con 'respaldo directo del constructor, quien dispone de musculo financiero propio'. La web oficial no menciona fiduciaria. Pagos: separacion 5 M y cuota inicial a plazos, directo a la promotora; financiacion de la obra con credito estructurado (Crowe/Key Capital), que no protege al comprador.",
+          "fiduciaria": "ninguna",
+          "fuentes": [
+            "https://cartagenafincaraiz.com/proyectos/proyecto-doral-west-zona-norte-cartagena/",
+            "https://www.doralcartagena.com/",
+            "https://www.doralcartagena.com/doral-cartagena-proyecto-de-desarrollo-urbano/"
+          ]
+        },
+        "4_licencias_y_suelo": {
+          "resultado": "Licencia de urbanismo/construccion de Doral West: NO encontrada. Si existe una 'Parcelacion Doral DC Cartagena' en Bayunca, sector Los Cerezos: Res. 032 de 2024 (Curaduria Urbana No. 2, 18-ene-2024) aprueba planos de propiedad horizontal de Doral Suites sobre 'Lote No. 2 Parcelacion Doral DC Cartagena, Parcela No. 1 (Zona Comercial)', con base en Res. 0098 de 5-abr-2023 corregida por Res. 0230 de 19-jul-2023. Otras licencias en predios con referencia catastral 00-01-0002-4880/4881 (Res. 0032 de 2025 multifamiliar Doral; Res. 0099 de 2026; Res. 0170 'Condominio Doral Este primera etapa' en Bayunca) solo vistas como titulos en buscador (PDF tras Cloudflare). Suelo: la figura de 'parcelacion' y el codigo catastral de zona rural '00' indican suelo RURAL/RURAL SUBURBANO (inferencia, no confirmado en texto). Uso: vivienda (Doral Suites con uso aprobado para renta corta segun el desarrollador).",
+          "fuentes": [
+            "https://seguimientopot.cartagena.gov.co/normativa/resolucion-032-2024-6835 (fragmento de busqueda)",
+            "https://seguimientopot.cartagena.gov.co/sites/default/files/documentos/normativa/2025-08/licencia_0032_000100024880000352.pdf",
+            "https://seguimientopot.cartagena.gov.co/sites/default/files/documentos/normativa/2026-01/licencia_0099_00010002488100011122.pdf",
+            "https://seguimientopot.cartagena.gov.co/sites/default/files/documentos/normativa/2026-02/licencia_0170_00010002488100011198.pdf"
+          ]
+        },
+        "5_terreno": {
+          "resultado": "Predio matriz 'Parcelacion Doral DC Cartagena', Bayunca/Los Cerezos, Km 13 Anillo Vial. Propietario: no confirmado (probablemente DC Doral Cartagena S.A.S., que segun fragmento de la licencia 0032 de 2025 vendio parte del terreno por escritura 1538 de la Notaria Septima de Cartagena). Gravamenes: no encontrados; posible hipoteca a favor del credito estructurado (Crowe/Key Capital) no verificada. Folio de matricula de Doral West: no encontrado.",
+          "fuentes": [
+            "https://seguimientopot.cartagena.gov.co/normativa/resolucion-032-2024-6835",
+            "https://seguimientopot.cartagena.gov.co/sites/default/files/documentos/normativa/2025-08/licencia_0032_000100024880000352.pdf (fragmento)",
+            "https://www.doralcartagena.com/doral-cartagena-proyecto-de-desarrollo-urbano/"
+          ]
+        },
+        "6_producto_precios_plan_pago": {
+          "resultado": "Tipologias Doral West: (a) Casa 1 piso: lote 150 m2, 53 m2 construidos (brochure jun-2025) o 64 m2 construidos/56,6 m2 ocupacion (web abr-2026), 2 hab, 2 banos, cocina integral, patio, parqueadero, estructura para 2.o piso; precio no encontrado. (b) Casa 2 pisos: lote 128 m2, 100 m2 construidos, 3 hab, 2 banos + social (web: 3 banos), parqueadero, estructura para 3.er piso; precio constructora 590 M (Ciencuadras 2978998, sin fecha; reventa 575 M 'entrega inmediata'); 'desde 445 M' en ficha 2022 de Feria de Vivienda El Universal (desactualizado). (c) Lotes 256-288 m2: precio constructora 332 M para 256 m2 (~1,30 M/m2), cesion a 320 M (fincaraiz 193984247, publicado 2026-07-13). El anuncio de 775,6 M no se pudo verificar. Plan de pago: separacion 5 M; cuota inicial 30% en cuotas iguales durante la construccion (brochure: hasta 40 meses); saldo 70% a la entrega/escritura. Incluye: zonas comunes del conjunto (piscinas adultos/ninos, gimnasio, sauna/turco, coworking, salon social, cancha, BBQ, cicloruta). Acabados exactos: no encontrados.",
+          "fuentes": [
+            "https://www.doralcartagena.com/wp-json/wp/v2/pages?slug=doral-west (contenido de /doral-west/, la pagina HTML bloquea bots)",
+            "https://www.doralcartagena.com/wp-content/uploads/2025/07/brochure-doral-cartagena-JUNIO25.pdf",
+            "https://cartagenafincaraiz.com/proyectos/proyecto-doral-west-zona-norte-cartagena/",
+            "https://www.fincaraiz.com.co/lote-en-venta-en-cartagena-de-indias-cartagena/193984247",
+            "https://www.ciencuadras.com/inmueble/casa-en-venta-en-cartagena-cartagena-2978998",
+            "https://portales.eluniversal.com.co/feriadevivienda/proyectos/no-vis/doral-west",
+            "https://habitarcaribe.com/lote-venta-doral-west-cartagena-de-indias/10145970"
+          ]
+        },
+        "7_reglas_construccion_lotes": {
+          "resultado": "Lotes de 256 m2 SI se ofrecen para construccion propia (pagina oficial 'Lotes' dentro de Doral West: 'construyes a tu ritmo'; reventas activas). Reglas publicadas solo en anuncio de reventa: 'libre construccion' con lineamientos esteticos del conjunto; piso 1 100 m2, piso 2 119 m2, piso 3 50 m2 + terraza cubierta (~269 m2, 3 pisos). NO encontrados: aislamientos, plazo maximo para construir, si exige arquitecto o constructor del conjunto, aprobacion de disenos, ni si cada lote necesita licencia individual (en parcelacion rural si la necesita).",
+          "fuentes": [
+            "https://www.doralcartagena.com/wp-json/wp/v2/pages?slug=lotes",
+            "https://www.fincaraiz.com.co/lote-en-venta-en-cartagena-de-indias-cartagena/193984247",
+            "https://habitarcaribe.com/lote-venta-doral-west-cartagena-de-indias/10145970"
+          ]
+        },
+        "8_estado_obra_entrega": {
+          "resultado": "Satelite Esri de 26-ene-2026: Doral DC completo; en Doral West (sector occidental) hay 2 hileras de casas construidas en el borde norte y el resto con vias en afirmado y manzanas sin construir. Reventas de casas Doral West con 'entrega inmediata' (Ciencuadras). Fechas oficiales: brochure jun-2025 'entrega a partir del segundo semestre de 2025'; lotes 'diciembre 2026' (anuncio jul-2026); Nicanor Carazo: entrega estimada 2027-08-01, en promesa de compraventa. La pagina 'Avance de obra' del sitio no tiene contenido con fechas.",
+          "fuentes": [
+            "Esri World Imagery (Vivid/Vantor, fecha de toma 2026-01-26) bbox -75.4640,10.5520,-75.4520,10.5590: https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export",
+            "https://www.doralcartagena.com/wp-content/uploads/2026/02/UN-LUGAR-UNICO-LOTES.png",
+            "https://www.doralcartagena.com/wp-content/uploads/2025/07/brochure-doral-cartagena-JUNIO25.pdf",
+            "https://www.fincaraiz.com.co/lote-en-venta-en-cartagena-de-indias-cartagena/193984247",
+            "https://cartagenafincaraiz.com/proyectos/proyecto-doral-west-zona-norte-cartagena/",
+            "https://www.doralcartagena.com/wp-json/wp/v2/pages?slug=avance-de-obra"
+          ]
+        },
+        "9_servicios_publicos": {
+          "resultado": "Brochure oficial: 'Planta de tratamiento de aguas residuales' propia y 'planta electrica de cubrimiento total' (no hay alcantarillado publico: obras de alcantarillado de Bayunca y Pontezuela al 25% en oct-2026). Agua: Aguas de Cartagena atiende las 'urbanizaciones y complejos habitacionales sobre la Via al Mar' (incluidos en racionamiento 25-30 mayo 2026); conexion de Doral West no confirmada en documento; no se hallaron reportes de carrotanque en Doral. Energia: Afinia es el operador de la region (no confirmado en documento del proyecto). Gas natural: no encontrado. Via de acceso: pavimentada desde la Ruta 90A (satelite). Inundacion: sin reportes; el satelite muestra zona humeda/cauce al sur-occidente de Doral West (verificar en sitio).",
+          "fuentes": [
+            "https://www.doralcartagena.com/wp-content/uploads/2025/07/brochure-doral-cartagena-JUNIO25.pdf",
+            "https://www.eluniversal.com.co/cartagena/2026/10/20/obras-de-alcantarillado-en-bayunca-y-pontezuela-alcanzan-25-de-ejecucion/",
+            "https://www.eluniversal.com.co/cartagena/2026/05/22/racionamiento-de-agua-en-cartagena-50000-usuarios-afectados-del-25-al-30-de-mayo-barrios-y-horarios/",
+            "Esri World Imagery (Vivid/Vantor, fecha de toma 2026-01-26) bbox -75.4640,10.5520,-75.4520,10.5590: https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export"
+          ]
+        },
+        "10_administracion_zonas_comunes_mar": {
+          "resultado": "Administracion: casa Doral West ~600.000/mes (Ciencuadras); Nicanor Carazo estima 4.500 COP/m2 (~460 mil para 100 m2; ~1,15 M si se aplicara a un lote de 256 m2, base no aclarada); Doral DC 350.000-515.000/mes (fincaraiz 2026). Zonas comunes compartidas: lobby, piscinas adultos y ninos, gimnasio, sauna, turco, coworking, salon social, baby center, cancha multiple, BBQ, parque infantil, cicloruta, zona comercial (Doral Suites). Distancia al mar: ~4,3 km en linea recta a Punta de Canoa (calculo propio OSM); comercializador: 6 km / 4-6 min a playas de Manzanillo.",
+          "fuentes": [
+            "https://www.ciencuadras.com/inmueble/casa-en-venta-en-cartagena-cartagena-2978998",
+            "https://cartagenafincaraiz.com/proyectos/proyecto-doral-west-zona-norte-cartagena/",
+            "https://www.fincaraiz.com.co/casa-en-venta-en-punta-canoa-cartagena/194040809",
+            "https://www.doralcartagena.com/wp-content/uploads/2025/07/brochure-doral-cartagena-JUNIO25.pdf",
+            "https://nominatim.openstreetmap.org/search?q=Punta+Canoa+Cartagena"
+          ]
+        },
+        "11_renta_corta": {
+          "resultado": "Solo Doral Suites esta anunciado como 'aprobado para rentas cortas' (aparta-suites de 39-63 m2; aparece en Agoda como '90A Doral Suites'). Para casas y lotes de Doral West o Doral DC: reglamento de PH no publico; permiso de renta corta, operador obligatorio y comision NO encontrados. No se hallaron anuncios de Airbnb identificados como Doral DC/West.",
+          "fuentes": [
+            "https://www.doralcartagena.com/wp-json/wp/v2/pages?slug=doral-suites",
+            "https://www.doralcartagena.com/por-que-las-rentas-cortas-en-cartagena-estan-transformando-la-forma-de-invertir-en-vivienda/",
+            "https://www.agoda.com/studio-apartment-in-cartagena-north-area/hotel/cartagena-co.html"
+          ]
+        },
+        "12_ubicacion_y_ruta": {
+          "resultado": "Coordenada Doral West 10.5549, -75.4606 (centro del sector occidental del conjunto Doral). Coincide con la coordenada del anuncio de lote de fincaraiz 193984247 (10.554837, -75.460346) y con la grilla de vias residenciales de OSM (ways 1353435220-1353435233, sin nombre) y la imagen satelital. Acceso desde Ruta 90A en ~10.5565, -75.4552. Doral DC centro ~10.5551, -75.4580. OSRM: 40,0 km y 44,9 min sin trafico, via Pontezuela-Bayunca (5,7 km rural), Via Cartagena-Bayunca/Troncal (16 km), Variante de Cartagena, Variante Mamonal-Gambote y Via Mamonal. Alternativa por la ciudad (Crespo): 40,5 km, 69 min sin trafico. Hora pico 6:00-7:30 estimada 58-72 min (x1,3-1,6). No hay datos publicos de tiempos tipicos para Pontezuela-Bayunca; la Variante Mamonal-Gambote tiene bloqueos ocasionales (mayo-2026).",
+          "fuentes": [
+            "https://www.fincaraiz.com.co/lote-en-venta-en-cartagena-de-indias-cartagena/193984247 (__NEXT_DATA__ latitude/longitude)",
+            "https://api.openstreetmap.org/api/0.6/map?bbox=-75.4660,10.5490,-75.4520,10.5610",
+            "Esri World Imagery (Vivid/Vantor, fecha de toma 2026-01-26) bbox -75.4640,10.5520,-75.4520,10.5590: https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export",
+            "https://router.project-osrm.org/route/v1/driving/-75.4606,10.5549;-75.5076226,10.3264994?overview=false",
+            "https://www.eluniversal.com.co/cartagena/2026/05/05/paro-en-la-variante-mamonal-gambote-esta-es-la-razon/"
+          ]
+        },
+        "veredicto": "Dinero NO protegido: sin fiducia, licencia de Doral West no encontrada, lote vendido por cesion de promesa sin escritura, promotora microempresa de 2022. Atenuante real: el mismo grupo entrego Doral DC. Trayecto ~45 min sin trafico y ~1 h en pico (fuera del rango 40-50 min). No recomendado como primera opcion; solo con verificacion legal previa."
+      },
+      "ruta_cotecmar": {
+        "origen_lat": 10.5549,
+        "origen_lon": -75.4606,
+        "km": 40.0,
+        "min_sin_trafico": 44.9,
+        "min_hora_pico_estimado": "58-72",
+        "supuesto": "OSRM 2026-12-07 por Pontezuela-Bayunca-Variante de Cartagena-Variante Mamonal-Gambote-Via Mamonal; hora pico 6:00-7:30 = x1,3 a x1,6 por trafico pesado de Mamonal y via rural de 2 carriles Pontezuela-Bayunca (sin datos publicos de tiempos tipicos). La ruta por la ciudad (Crespo/Perimetral) da 69 min sin trafico, peor.",
+        "fuente_coordenadas": "Centro del sector occidental (Doral West) en imagen satelital Esri 26-ene-2026 y grilla de vias OSM; coincide con coordenada del anuncio fincaraiz 193984247 (10.554837, -75.460346). No hay lugar 'Doral' etiquetado en OSM ni coordenadas en la web oficial; Google Maps no accesible."
+      }
     },
     {
       "name_given": "Heritage",
