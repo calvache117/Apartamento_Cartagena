@@ -1118,29 +1118,31 @@
     {
       "name_given": "Vanto Residencias (variantes revisadas: Vanto, Vanto Residences, Vanto Cartagena, Banto Residencias, Vento)",
       "real_name": "VANTTO Residences - Etapa 1 'Origen Collection' (escrito con doble T; concepto de marca 'Signature Living'). Unico proyecto con ese nombre encontrado en Cartagena; 'Vanto', 'Banto' y 'Vento' no dan resultados en Cartagena.",
-      "developer": "No encontrado. El sitio oficial (vanttoresidences.com) y el brochure no nombran sociedad desarrolladora, constructora ni NIT (pie: '(c) 2026 VANTTO Residences'). Comercializa 'Real Estate Luis Hernandez' (agencia de Cartagena, dice >5 anos y >50 familias asesoradas; matricula/registro no mostrado); tambien lo promociona en TikTok 'GD Negocios Inmobiliarios'. Casa modelo disenada por Marcel Mathieu Arquitectura. Track record del desarrollador: no encontrado.",
-      "location": "Zona Norte de Cartagena, tierra adentro al sureste de Serena del Mar / Universidad de los Andes / Centro Hospitalario Serena del Mar; acceso por via que sale de la Via al Mar hacia el sureste y por la Transversal Via al Mar-Cordialidad (Ruta 90), con glorieta frente al proyecto (segun mapa satelital del propio sitio). Colinda con cuerpos de agua / 'reserva natural'. Direccion, km y predio: no encontrado. Coordenadas aproximadas inferidas del mapa promocional, no oficiales.",
+      "developer": "No identificado (verificado 2026-12-07). Ninguna fuente publica nombra promotora, constructora, NIT ni representante legal. vanttoresidences.com: pie '(c) 2026 VANTTO Residences', enlaces 'Politica de Privacidad' y 'Terminos de Uso' vacios (href='#'), sitio hecho por Pixelbot (pixelbotcol.com); brochure/plano sin autor en metadatos. Comercializadores: 'Real Estate Luis Hernandez' (WhatsApp +57 320 688 0214, Instagram @lotescampestres21; sin razon social/NIT) y Terra Area Inmobiliaria S.A.S. (terraarea.com.co; NIT no encontrado), que ubica el proyecto en el 'Macroproyecto La Reserva' y dice que 'VANTTO cuenta con poder de comercializacion del Macroproyecto La Reserva'. Por tanto el suelo matriz seria del masterplan La Reserva (Colinas San Simeon S.A.S., NIT 900.076.482-8, titular de la licencia de parcelacion 0392/2025), pero la sociedad que firma los contratos de Vantto sigue sin identificarse. 'VANTTO S A S' existe en einforma (Valle del Cauca, constituida 07-04-2026, comercio de materiales de construccion): sin vinculo demostrado; probablemente homonimo. Vinculo con San Martin Group, Grupo ADOS, Patrimofy, Promotora Rubik o Coletta & Fazzi: no encontrado. Casa modelo: Marcel Mathieu Arquitectura.",
+      "location": "Zona Norte de Cartagena, 'Macroproyecto La Reserva' (Terra Area), tierra adentro al sureste de Serena del Mar / U. de los Andes; acceso por via nueva desde la Via al Mar y Transversal Via al Mar-Cordialidad (Ruta 90), con glorieta (mapa satelital del sitio). Colinda al oeste y sur con cauces/cuerpos de agua ('reserva natural'). Corregimiento: probablemente Bayunca (la licencia de parcelacion de La Reserva cubre predios 'Lote 3' y 'Lote B' en Bayunca), no confirmado para el lote de Vantto. Direccion, km, matricula y predio: no encontrado. Coordenadas aproximadas inferidas del mapa promocional (Alicante, tambien en La Reserva, publica 10.508, -75.458).",
       "lat": 10.49,
       "lon": -75.46,
       "sells": "lotes urbanizados en condominio (para construir casa propia). No vende casas ni apartamentos; muestra una casa modelo de referencia.",
       "lot_sizes_m2": "250 a 421 m2 (177 lotes en Etapa 1; 62 de los disponibles son de 250 m2 medianeros). Esquineros ~255-421 m2.",
       "lot_price": "Desarrollador (lista de precios 27-oct-2026 en el inventario del sitio): 217,5 M a 395,8 M COP; disponibles desde 222,5 M (250 m2 a 890.000/m2) hasta 395,8 M. Reventa/cesion: no encontrada.",
-      "lot_price_m2": "870.000 a 990.000 COP/m2 segun ubicacion y tipo (medianero/esquinero); disponibles 890.000-970.000 COP/m2. El sitio del comercializador aun dice 'desde 870.000/m2' (precio de lanzamiento anterior).",
+      "lot_price_m2": "870.000 a 990.000 COP/m2 segun lista oficial 27-oct-2026 (lots.js); disponibles 890.000-970.000. Terra Area publica 'desde 850.000 hasta 1.050.000/m2' y Luis Hernandez 'desde 870.000': cifras de comercializadores no coinciden con la lista oficial.",
       "house_sizes_m2": "Casa modelo (referencia, no se vende construida): 152,5 m2 construidos en 2 pisos sobre lote de 250 m2; 3 alcobas + estudio, 2 parqueaderos, piscina privada, deck y BBQ.",
       "house_price": "No aplica / no encontrado (costo de construir la casa modelo no publicado).",
       "price_dates_and_sources": [
         "vanttoresidences.com/assets/js/lots.js: inventario segun 'Lista de precios' y 'Plano urbanistico' del 27-oct-2026; estado al 2026-12-06: 96 disponibles, 6 reservados, 75 vendidos de 177.",
         "Ejemplo simulador sitio oficial: Lote 271, 250 m2, 890.000/m2 = 222.500.000 COP (consultado 2026-12-06).",
         "Plan de pagos (sitio y brochure): separacion 2 M; cuota inicial 20% en 4 cuotas mensuales; 80% restante financiado directamente hasta 48 meses 'sin intereses' (total 52 meses). Lote 271: cuota inicial 44,5 M (4 x 11,125 M) y 48 cuotas de ~3,708 M. 'No constituye una oferta comercial vinculante'.",
-        "realestateluishernandez.com: 'desde $870k por m2' (sin fecha). Snippet de buscador de listado: 'Desde $217,5 Millones'."
+        "realestateluishernandez.com: 'desde $870k por m2' (sin fecha). Snippet de buscador de listado: 'Desde $217,5 Millones'.",
+        "Verificado 2026-12-07: lots.js?v=20261106 sin cambios (177 lotes: 96 disponibles, 6 reservados [283, 332, 344, 433, 514, 579], 75 vendidos; disponibles 222,5-395,8 M).",
+        "terraarea.com.co (2026-12-07): desde 217,5 M; separacion 2 M; 20% en 4 meses; 80% hasta 48 cuotas; 52 meses sin intereses; 'descuento del 10% sobre el valor abonado por pago anticipado'."
       ],
-      "status": "En preventa / comercializacion de Etapa 1 'Primera liberacion' (75 de 177 lotes vendidos). Estado de obras de urbanismo: no encontrado.",
-      "delivery": "no encontrado (ni del urbanismo ni de escrituracion de lotes)",
-      "titled": "no encontrado (no se informa escrituracion individual, fideicomiso ni fecha de entrega del lote)",
-      "land_use_license": "Licencia de urbanismo/parcelacion: no encontrada (no aparece en sitio, brochure ni en busquedas en seguimientopot.cartagena.gov.co). Fiducia: no encontrada. Uso del suelo: no encontrado; el proyecto se presenta como residencial ('construye tu hogar'). Al estar tierra adentro al SE de Serena del Mar podria estar en suelo de expansion o rural del POT; verificar con certificado de uso del suelo y Curaduria.",
+      "status": "Preventa sobre planos de la Etapa 1 (75/177 vendidos). Segun Terra Area, el proyecto 'avanza en etapa de preingenieria': no hay obras de urbanismo iniciadas conocidas; las imagenes son renders (el brochure incluye imagenes generadas con IA segun sus metadatos).",
+      "delivery": "Sin fecha de entrega del urbanismo. Terra Area: 'La escrituracion se estima en aproximadamente 55 meses' (desde dic-2026 ~ mediados de 2031), es decir, despues de terminar de pagar el plan de 52 meses.",
+      "titled": "No: escrituracion estimada ~55 meses (Terra Area). Matricula inmobiliaria y certificado de tradicion: no encontrado.",
+      "land_use_license": "Licencia especifica de urbanismo/subdivision para Vantto: no encontrada. Unica licencia asociada al masterplan: Resolucion 0392 del 7-nov-2025, Curaduria Urbana 2, radicado 13001-2-25-0197, licencia de PARCELACION 'La Reserva' (Lote 3 y Lote B, Bayunca, ~430 ha, 43 lotes resultantes, vigencia 36 meses); titular Colinas San Simeon S.A.S. (un fragmento de busqueda menciona tambien a 'Pulsus Group S.A.S.' como titular; no verificado). Una licencia de parcelacion implica suelo rural/rural suburbano, no urbano ni de expansion. Fiducia: no encontrada.",
       "short_term_rental": "no encontrado: el sitio no menciona alquiler turistico, Airbnb ni operador obligatorio. Reglamento de propiedad horizontal no publicado. Para renta corta haria falta uso compatible y RNT; pedir reglamento antes de comprar.",
-      "utilities": "Sitio anuncia 'redes soterradas' y vias asfaltadas; empresas prestadoras y disponibilidad de servicios: no encontrado.",
-      "construction_rules": "no encontrado (sin reglas publicadas de pisos, comite de diseno, plazo para construir ni retiros). La casa modelo es de 2 niveles, compatible con el deseo del comprador, pero no confirma la norma.",
+      "utilities": "Anunciado: 'vias asfaltadas y redes soterradas' (sitio). Real: ninguna obra conocida (etapa de preingenieria). Agua: la licencia de La Reserva cita solo viabilidad de Aguas de Cartagena FA-179-24 (13-ago-2024) para 'Colinas de San Simeon'; en 2026 Acuacar 'ha venido negando factibilidades del servicio debido a la insuficiencia en la oferta de agua' en la Zona Norte (El Universal, 8-nov-2026). Alcantarillado/PTAR, energia y vias internas: no encontrado.",
+      "construction_rules": "Terra Area: 'Casas residenciales de hasta 2 pisos mas altillo, con un indice de ocupacion desde el 45% para lotes de 250 m2. Antejardin de 7 m y retiros normativos definidos.' Reglamento/manual completo, plazo para construir y comite de diseno: no encontrado.",
       "admin_fee": "no encontrado",
       "amenities": [
         "2 Owners Clubs: piscinas tipo resort y jacuzzi, gym, cowork, bar, rooftop, social kitchen, BBQ, arcade, spa, sauna, turco",
@@ -1156,7 +1158,11 @@
         "Plan de pagos 100% directo al desarrollador (separacion + 20% + 80% en 48 meses) sin fiducia visible: riesgo alto si no hay encargo fiduciario ni licencia de urbanismo vigente.",
         "Sin fecha de entrega de urbanismo ni de escrituracion; no se sabe cuando se podria construir la casa.",
         "Sin noticias en El Universal ni otros medios (ni positivas ni quejas) a 2026-12-06; proyecto aparentemente nuevo (inventario de oct-2026).",
-        "Ubicacion tierra adentro junto a humedales/'reserva natural': verificar uso del suelo, rondas hidricas e inundabilidad."
+        "Ubicacion tierra adentro junto a humedales/'reserva natural': verificar uso del suelo, rondas hidricas e inundabilidad.",
+        "Comercializado como parte del 'Macroproyecto La Reserva' (Terra Area), el mismo masterplan de Altorena: suelo con licencia solo de parcelacion (rural/suburbano) del macrolote; sin licencia especifica para 177 lotes de 250 m2.",
+        "Proyecto en 'preingenieria': se cobran 52 meses de cuotas (100% del precio) antes de la escrituracion estimada a ~55 meses; el comprador paga todo antes de recibir titulo.",
+        "Politica de privacidad y terminos de uso del sitio son enlaces vacios; ningun documento identifica al vendedor legal; cifras de precio difieren entre comercializadores.",
+        "Riesgo de agua: Acuacar niega nuevas factibilidades en la Zona Norte en 2026 por deficit de ~20.000 m3/dia (El Universal, 8-nov-2026)."
       ],
       "listings": [
         {
@@ -1189,8 +1195,97 @@
         "https://www.vanttoresidences.com/assets/media/mapa-localizacion.jpg",
         "https://realestateluishernandez.com",
         "https://realestateluishernandez.com/proyectos/vantto.html",
-        "TikTok GD Negocios Inmobiliarios (solo snippet de buscador, no consultado)"
-      ]
+        "TikTok GD Negocios Inmobiliarios (solo snippet de buscador, no consultado)",
+        "https://terraarea.com.co/proyectos/vantto",
+        "https://terraarea.com.co/proyectos/alicante",
+        "https://alicantecondominio.com/",
+        "https://seguimientopot.cartagena.gov.co/sites/default/files/documentos/normativa/2026-03/licencia_0392_000100010260000940.pdf",
+        "https://www.einforma.co/servlet/app/portal/ENTP/prod/ETIQUETA_EMPRESA/nif/1700749525800000 (VANTTO S A S, Valle; homonimo)",
+        "https://www.eluniversal.com.co/cartagena/2026/11/08/piden-agilizar-obras-para-garantizar-el-agua-potable-en-la-zona-norte-de-cartagena/",
+        "https://www.eluniversal.com.co/cartagena/2026/02/27/caso-aerocivil-constructoras-de-la-zona-norte-de-cartagena-se-pronuncian/"
+      ],
+      "verificacion_2026_12_07": {
+        "1_desarrollador": {
+          "razon_social": "no encontrado",
+          "nit": "no encontrado",
+          "fecha_constitucion": "no encontrado",
+          "tamano": "no encontrado",
+          "representante_legal": "no encontrado",
+          "revisado": "Pie del sitio ('(c) 2026 VANTTO Residences'), enlaces de privacidad/terminos (vacios, href='#'), metadatos del brochure (Illustrator, 8-may-2026, sin autor; imagenes enlazadas con nombres de archivos generados por ChatGPT/Gemini) y del plano urbanistico (24-jun-2026, modificado 27-oct-2026), JS del sitio, pagina del agente, Terra Area. No hay portal de pagos ni contrato publico. Instagram/TikTok propios de Vantto: no encontrados (solo @lotescampestres21 del agente).",
+          "comercializadores": "Real Estate Luis Hernandez (sin razon social/NIT publicados; WhatsApp +57 320 688 0214) y Terra Area Inmobiliaria S.A.S. (NIT no encontrado; administracion@terraarea.com.co).",
+          "vinculos": "La Reserva / Colinas San Simeon: SI, indirecto, por la frase de Terra Area 'poder de comercializacion del Macroproyecto La Reserva'. San Martin Group, Grupo ADOS, Patrimofy, Promotora Rubik, Coletta & Fazzi: no encontrado. Homonimo 'VANTTO S A S' (Valle, 07-04-2026, CIIU G4663): sin vinculo demostrado.",
+          "fuentes": [
+            "https://www.vanttoresidences.com/",
+            "https://www.vanttoresidences.com/assets/docs/vantto-brochure.pdf",
+            "https://realestateluishernandez.com/proyectos/vantto.html",
+            "https://terraarea.com.co/proyectos/vantto",
+            "https://www.einforma.co/servlet/app/portal/ENTP/prod/ETIQUETA_EMPRESA/nif/1700749525800000"
+          ]
+        },
+        "2_fiducia": {
+          "resultado": "No encontrada. Ninguna fuente menciona encargo fiduciario ni patrimonio autonomo; el plan es 'financiacion directa con el proyecto'. A donde van los pagos (cuenta, titular): no encontrado.",
+          "fiduciaria": "ninguna conocida",
+          "fuentes": [
+            "https://www.vanttoresidences.com/",
+            "https://terraarea.com.co/proyectos/vantto"
+          ]
+        },
+        "3_licencia_y_suelo": {
+          "licencia_vantto": "no encontrado",
+          "licencia_masterplan": "Resolucion 0392 del 7-nov-2025 (Curaduria Urbana 2, radicado 13001-2-25-0197): parcelacion 'La Reserva', Bayunca, 43 lotes, vigencia 36 meses; titular Colinas San Simeon S.A.S. (NIT 900.076.482-8); posible cotitular 'Pulsus Group S.A.S.' (solo fragmento de busqueda; einforma registra una Pulsus Group S.A.S. en Antioquia, constituida 18-07-2022, CIIU F4111). PDF bloqueado por Cloudflare.",
+          "clase_suelo": "Inferido rural / rural suburbano (licencia de parcelacion); no confirmado con certificado de uso del suelo.",
+          "masterplan": "Macroproyecto/Masterplan La Reserva (segun Terra Area); 28 ha para Vantto. Alicante (EGP Ingenieria y Construcciones S.A.S.) y Altorena tambien se anuncian en La Reserva.",
+          "fuentes": [
+            "https://terraarea.com.co/proyectos/vantto",
+            "https://seguimientopot.cartagena.gov.co/sites/default/files/documentos/normativa/2026-03/licencia_0392_000100010260000940.pdf"
+          ]
+        },
+        "4_propietario_tierra": {
+          "propietario": "Probablemente Colinas San Simeon S.A.S. (titular de la licencia del macrolote); no confirmado para el lote de Vantto.",
+          "certificado_tradicion": "no encontrado (no publico)",
+          "hipotecas_gravamenes": "no encontrado",
+          "fuentes": [
+            "https://seguimientopot.cartagena.gov.co/sites/default/files/documentos/normativa/2026-03/licencia_0392_000100010260000940.pdf"
+          ]
+        },
+        "5_servicios_y_vias": {
+          "agua": "Solo viabilidad Acuacar FA-179-24 (2024) para el macrolote; Acuacar niega nuevas factibilidades en Zona Norte en 2026 por deficit; obras de ampliacion (PTAP El Cerro modulo 2, etc.) sin cronograma.",
+          "alcantarillado": "no encontrado",
+          "energia": "no encontrado",
+          "vias": "Anunciadas vias asfaltadas; acceso por via de La Reserva (portería de Alicante 'desde la via principal de La Reserva'). Vias internas de Vantto: no construidas segun la etapa declarada.",
+          "avance_obra": "Preingenieria (Terra Area); sin fotos de obra ni noticias; el mapa satelital del sitio muestra terreno sin intervenir con el plano superpuesto.",
+          "fuentes": [
+            "https://terraarea.com.co/proyectos/vantto",
+            "https://www.vanttoresidences.com/assets/media/ubicacion-satelital.jpg",
+            "https://www.eluniversal.com.co/cartagena/2026/11/08/piden-agilizar-obras-para-garantizar-el-agua-potable-en-la-zona-norte-de-cartagena/",
+            "https://terraarea.com.co/proyectos/alicante"
+          ]
+        },
+        "6_inundacion": {
+          "resultado": "El mapa satelital del propio proyecto muestra cauces/cuerpos de agua bordeando el lote por el oeste y el sur. Mapa POT de amenaza por inundacion para ese punto: no encontrado (el POT 2025 publica estudios basicos de amenaza por inundacion 1:5.000 para suelo urbano/expansion y de avenidas torrenciales 1:25.000 para suelo rural y 1:2.000 para Bayunca/Pontezuela, pero los PDF estan bloqueados para bots). Rondas hidricas y retiros: no encontrado. Pedir certificado de amenaza/riesgo y concepto de Cardique.",
+          "fuentes": [
+            "https://www.vanttoresidences.com/assets/media/ubicacion-satelital.jpg",
+            "https://pot.cartagena.gov.co/sites/default/files/documentos/normativa/2025-10/D-A-12-07-Estudio%20B%C3%A1sico%20de%20la%20Amenaza%20por%20Avenidas%20Torrenciales%20a%20Escala%201_25.000%20para%20el%20Suelo%20Rural..pdf"
+          ]
+        },
+        "7_entrega_e_inventario": {
+          "entrega": "Sin fecha oficial de urbanismo; escrituracion estimada ~55 meses (Terra Area), ~2031.",
+          "inventario_2026_12_07": "177 lotes: 96 disponibles, 6 reservados, 75 vendidos (lista de precios 27-oct-2026, sin cambios desde 2026-12-06); disponibles 222,5 M (250 m2, 890.000/m2) a 395,8 M (421 m2).",
+          "fuentes": [
+            "https://www.vanttoresidences.com/assets/js/lots.js",
+            "https://terraarea.com.co/proyectos/vantto"
+          ]
+        },
+        "8_alertas": {
+          "quejas": "no encontrado",
+          "supersociedades_sic": "no encontrado (sin alerta especifica)",
+          "el_universal": "No encontrado sobre Vantto/La Reserva. Contexto: caso Aerocivil (feb-2026) cancelo >400 folios en Cielo Mar, Zona Norte, afectando proyectos en preventa (no La Reserva); deficit de agua en Zona Norte (nov-2026).",
+          "fuentes": [
+            "https://www.eluniversal.com.co/cartagena/2026/02/27/caso-aerocivil-constructoras-de-la-zona-norte-de-cartagena-se-pronuncian/"
+          ]
+        },
+        "veredicto": "Dinero NO protegido: vendedor legal desconocido, sin fiducia, sin licencia de urbanismo para los lotes (solo parcelacion del macrolote rural de La Reserva), obra en preingenieria, escrituracion ~55 meses y riesgo de agua. No se recomienda pagar separacion ni cuotas hasta tener por escrito: razon social y NIT del vendedor, certificado de tradicion del lote matriz, licencia de urbanismo/subdivision, encargo fiduciario y certificado de uso del suelo y amenaza."
+      }
     },
     {
       "name_given": "LOOM Luxury Residence / Luwana Alma Beach",
