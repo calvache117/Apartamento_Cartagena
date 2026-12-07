@@ -1327,6 +1327,100 @@
         "https://www.elespectador.com/ambiente/la-erosion-costera-esta-amenazando-a-cartagena-article-884635/",
         "https://www.invemar.org.co/redcostera1/invemar/docs/604720080501_DErosionCaribeContinentalColombia.pdf (snippet)"
       ]
+    },
+    {
+      "name_given": "Windsor (variantes revisadas: Windsor Cartagena, Windsor Condominio, Windsor Residences, Windsor Park)",
+      "real_name": "Windsor Villas (Instagram @windsor.villas). Unico proyecto 'Windsor' encontrado en Cartagena; no se encontraron 'Windsor Residences', 'Windsor Park' ni 'Windsor Condominio' en Cartagena.",
+      "developer": "Promotora: marca 'Windsor' (razon social y NIT no encontrados). Gerencia comercial: Coletta & Fazzi Soluciones Comerciales (Cra 5 #5-124 Cartagena; tel 316 2933976; WhatsApp del proyecto 318 873 6969), que dice nacer de la experiencia comercial con la constructora de la marca Prado Verde. Diseno de urbanismo: B04 Arquitectura; diseno de villas: 'no.' (logo). Portafolio de Coletta & Fazzi: Prado Verde Le Perle, Prado Verde Village Beach (Tubara), Corales de Baru, Tucana, Riviera del Norte, Santa Rosa del Norte, Imola Park, Primavera, Town Houses, Buganvilia (estado de entrega de cada uno: no encontrado). Entidad relacionada vista en otra investigacion: Promotora Grupo Prado Verde S.A.S. NIT 900936297-2 (einforma), sin confirmar vinculo con Windsor. RUES/NIT de Windsor y de Coletta & Fazzi: no encontrado. Tamano de empresa: no encontrado.",
+      "location": "Zona Norte de Cartagena, al occidente de la Via al Mar (Anillo Vial), entre el Colegio Britanico de Cartagena y Avante Global School, al norte de Barcelona de Indias y del C.C. Las Ramblas (mapa del brochure, abril 2026). Km aproximado ~12-14 de la via al Mar (inferido). Coordenadas aproximadas inferidas del mapa, no oficiales.",
+      "lat": 10.525,
+      "lon": -75.48,
+      "sells": "casas (68 villas de 2 pisos construidas por el proyecto, renders con piscina privada y parqueadero). No se encontro venta de lote suelto ni apartamentos.",
+      "lot_sizes_m2": "no encontrado",
+      "lot_price": "no encontrado (no se venden lotes segun lo publicado)",
+      "lot_price_m2": "no encontrado",
+      "house_sizes_m2": "no encontrado (brochure solo muestra renders y planta general de 68 unidades, sin areas)",
+      "house_price": "no encontrado (ni en sitio, brochure, fincaraiz, metrocuadrado ni prensa). Referencia de mercado, no del proyecto: casas en condominios de la via al Mar 168-190 m2 publicadas entre 1.420 y 2.453 M COP (wilsonfranco.co, fincaraiz 194645851; fechas no verificadas); villa Prado Verde Le Perle 280 m2 a 2.550 M (reventa, 2026-06).",
+      "price_dates_and_sources": [
+        "Sin precio publicado. Sitio colettayfazzi.com/windsor-villas y BROCHURE-WINDSOR.pdf (creado 2026-04-29) consultados 2026-12-07: no incluyen precios, areas ni plan de pagos.",
+        "Comparables de mercado (no del proyecto): Casa del Mar 190 m2 1.420 M COP (wilsonfranco.co); casa 168 m2 Km 10 via al Mar 2.453 M COP (fincaraiz 194645851)."
+      ],
+      "status": "Preventa/lanzamiento (brochure 'entrega 5' de abril-mayo 2026, solo renders). Avance de obra: no encontrado.",
+      "delivery": "no encontrado",
+      "titled": "no encontrado (fiducia no encontrada)",
+      "utilities": "Brochure: planta electrica en zonas comunes, vias en concreto, parqueadero. Acueducto, alcantarillado, gas, internet: no encontrado.",
+      "construction_rules": "No aplica: el proyecto entrega villas de diseno uniforme (no lote para diseno propio).",
+      "admin_fee": "no encontrado",
+      "amenities": [
+        "Club House, salon social, lobby",
+        "Piscina adultos y piscina ninos",
+        "Cancha de padel, cancha multiple",
+        "Senderos peatonales y de jogging, bulevar verde",
+        "Lago natural con mirador, espejos de agua, reading garden, relaxing lounge"
+      ],
+      "distance_to_sea": "no encontrado; ESTIMACION ~1,5-3 km a la costa (Manzanillo del Mar/Punta Canoa) segun el mapa del brochure. No es frente al mar.",
+      "commute_cotecmar_min_estimate": "ESTIMACION (no medida): Zona Norte Km ~12-14 via al Mar -> Anillo Vial/Perimetral/Pedro de Heredia/Variante -> Mamonal Km ~9: ~35-40 km; ~50-60 min fuera de pico, 65-85 min en hora pico. Probablemente excede el limite de 40-50 min.",
+      "red_flags": [
+        "Proyecto en preventa sin precios, areas, licencia, fiducia ni fecha de entrega publicadas; promotora sin razon social identificada.",
+        "Gerencia comercial ligada a la marca Prado Verde, cuyas entidades (Especialmente S.A.S., Promotora Grupo Prado Verde S.A.S., Coletta & Fazzi) son poco claras; verificar en Camara de Comercio quien vende y quien es titular del predio.",
+        "No se encontraron quejas ni noticias en El Universal sobre Windsor Villas, Coletta & Fazzi o Prado Verde (busqueda 2026-12-07); la ausencia no es garantia.",
+        "Producto (villas 2 pisos con piscina privada) muy probablemente por encima del presupuesto de 480-620 M segun comparables de la zona."
+      ],
+      "listings": [],
+      "sources": [
+        "https://colettayfazzi.com/windsor-villas/",
+        "https://colettayfazzi.com/wp-content/uploads/2026/05/BROCHURE-WINDSOR.pdf",
+        "https://colettayfazzi.com/proyectos/",
+        "https://colettayfazzi.com/servicios/",
+        "https://colettayfazzi.com/contacto/",
+        "https://wilsonfranco.co/casa-venta-casas-del-mar-cartagena-de-indias/162745 (comparable)",
+        "https://www.fincaraiz.com.co/casa-en-venta-en-cartagena-de-indias-cartagena/194645851 (comparable)",
+        "Instagram @windsor.villas (citado en brochure, no consultado)"
+      ],
+      "land_use_license": "no encontrado: sin numero de licencia de urbanismo/construccion, curaduria ni fiducia en sitio o brochure. Uso: se presenta como 'proyecto residencial' (vivienda); uso turistico no mencionado. Verificar licencia en Curadurias 1/2 y certificado de uso del suelo.",
+      "short_term_rental": "no encontrado: sin mencion de renta corta, Airbnb ni operador obligatorio; reglamento de propiedad horizontal no publicado. Al presentarse como residencial, la renta corta dependera del reglamento PH y del registro RNT."
+    },
+    {
+      "name_given": "Fisher Beach (variantes revisadas: Fisher Beach Cartagena, Fischer Beach, Fisher's Beach, Fishers Beach, Fisherman Beach, Fisher Beach Club/Resort)",
+      "real_name": "NO ENCONTRADO: ningun proyecto inmobiliario con ese nombre en Cartagena ni en la costa Caribe (busquedas 2026-12-07 en web, fincaraiz, metrocuadrado, prensa). Coincidencias solo nominales: 'Fishermans Beach' / Playa de los Pescadores = playa publica (zona de La Boquilla segun guias turisticas), no un desarrollo; 'Apartamentos Amoblados Fisher' = alojamiento en San Andres. Candidatos cercanos por sonido/concepto (sin confirmar que sea el que el comprador escucho): Fenix Beach (beach club en Tierra Bomba, no vivienda); Male Beach (ultima etapa de Male Condominio, lotes frente al mar en Punta Canoa, via al Mar; 797 m2 a 1.673,7 M y 393 m2 a 825,3 M segun metrocuadrado); LUWANA Alma Beach (lotes 232-234 m2, Arroyo Grande, ya en este archivo junto a LOOM); Prado Verde Village Beach (misma gerencia comercial que Windsor, pero en Tubara, Atlantico).",
+      "developer": "no encontrado",
+      "location": "no encontrado",
+      "lat": null,
+      "lon": null,
+      "sells": "no encontrado",
+      "lot_sizes_m2": "no encontrado",
+      "lot_price": "no encontrado",
+      "lot_price_m2": "no encontrado",
+      "house_sizes_m2": "no encontrado",
+      "house_price": "no encontrado",
+      "price_dates_and_sources": [
+        "Sin datos del proyecto. Candidato Male Beach: metrocuadrado 24366-C0002 (lote 797 m2 1.673.700.000 COP; otro anuncio 393 m2 825.300.000 COP), consultado via buscador 2026-12-07, fecha de publicacion no verificada."
+      ],
+      "status": "no encontrado",
+      "delivery": "no encontrado",
+      "titled": "no encontrado",
+      "utilities": "no encontrado",
+      "construction_rules": "no encontrado",
+      "admin_fee": "no encontrado",
+      "amenities": [],
+      "distance_to_sea": "no encontrado",
+      "commute_cotecmar_min_estimate": "no aplica (ubicacion desconocida). Referencia: cualquier proyecto 'beach' de la Zona Norte/via al Mar queda a ~35-50 km de Mamonal Km ~9, ESTIMACION 50-90 min en hora pico.",
+      "red_flags": [
+        "No existe rastro publico del nombre: pedir al comprador el nombre escrito, la cuenta de Instagram o el folleto antes de seguir.",
+        "Si fuera un proyecto que solo se vende por redes sociales sin sitio, licencia ni fiducia visibles, es senal de alerta (Corvivienda/El Universal han alertado por estafas en proyectos de vivienda en Cartagena)."
+      ],
+      "listings": [],
+      "sources": [
+        "https://sandee.com/colombia/bolivar/cartagena-de-indias/fishermans-beach",
+        "https://fenix.co/en/",
+        "https://www.metrocuadrado.com/proyecto/male-beach/24366-C0002",
+        "https://www.metrocuadrado.com/proyecto/luwana-alma-beach/24325-C0002",
+        "https://colettayfazzi.com/prado-verde-village-beach/",
+        "https://www.colombia.com/turismo/prestadores-de-servicios-turisticos/i30960/apartamentos-amoblados-fisher",
+        "https://www.eluniversal.com.co/cartagena/atencion-lanzan-alerta-por-estafas-sobre-proyectos-de-vivienda-en-cartagena-EE7413996"
+      ],
+      "land_use_license": "no encontrado",
+      "short_term_rental": "no encontrado"
     }
   ]
 }
