@@ -185,27 +185,29 @@
     {
       "name_given": "Palma de Mallorca",
       "real_name": "Palma de Mallorca Condominio (tambien escrito 'Palmas de Mallorca')",
-      "developer": "EGP Ingenieria & Construcciones S.A.S. (oficina C.C. Las Ramblas local 511). Comercializadores: Terra Area, Patrimofy, Inmobiliaria Edifika, laspalmasctg.",
-      "location": "Zona Norte de Cartagena, cerca de Serena del Mar / Hospital Serena del Mar (5 min) y aeropuerto; un snippet de ficha lo ubica 'detras del Hospital Serena del Mar, acceso por Ruta 90/Cordialidad' (no verificado en pagina). Km exacto no publicado ('solicitar ubicacion exacta'). Coordenadas aproximadas inferidas.",
-      "lat": 10.49,
-      "lon": -75.46,
+      "developer": "EGP Ingenieria & Construcciones S.A.S., NIT 901.935.452-7 (einforma: 9019354527), Cra 4 #5-67 Bocagrande segun einforma; sala de ventas C.C. Las Ramblas local 511 (Cra 4 #5-122). Constituida hacia 2025 (inferido por la serie del NIT 9019xxxxx; fecha exacta no publicada). Es la promotora/vendedora: el mapa de lotes, el cotizador y el plan de pagos son de EGP. Comercializadores externos: Terra Area, Patrimofy, Inmobiliaria Edifika. No se encontro vinculo de Promotora Rubik S.A.S. con este proyecto.",
+      "location": "Zona Norte, al ORIENTE de la via Transversal (Via al Mar - Cordialidad), justo al sureste del Centro Hospitalario Serena del Mar y al lado del condominio Las Palmas (tambien de EGP); fuera del perimetro de Serena del Mar. Coordenadas del lugar de Google Maps 'Palma de Mallorca Condominio' (coincide con el mapa del brochure de Terra Area, pag. 4).",
+      "lat": 10.5077916,
+      "lon": -75.4625555,
       "sells": "ambos",
-      "lot_sizes_m2": "161-407 m2 (otras fuentes: desde 207 m2); 316-361 lotes",
-      "lot_price": "Desde 244.260.000 COP (207 m2); otra fuente 254 M. Rango estimado 190 M (161 m2) - 480 M (407 m2) a 1,18 M/m2 (calculo propio)",
-      "lot_price_m2": "1.180.000 COP/m2 (precio base lista de desarrollador)",
+      "lot_sizes_m2": "161-407,28 m2 (promedio 207 m2); 384 lotes en el mapa publico de EGP (no 316 ni 361)",
+      "lot_price": "Inventario publico EGP 2026-12-07: 62 lotes disponibles, desde 189.980.000 (161 m2) hasta 352.784.600 (298,97 m2); 34 disponibles entre 190 y 260 M. Lote de 207 m2 a 1,18 M/m2 = 244.260.000.",
+      "lot_price_m2": "1.180.000 COP/m2 en 325 lotes; 1.240.000 en 57 lotes (esquineros/preferenciales); 1.580.000 en 2 lotes (API de EGP 2026-12-07)",
       "house_sizes_m2": "Casa Tipo 1: 101 m2 (3 alc/2 banos); Casa Tipo 2: 137 m2 (4 alc/3 banos), construidas por EGP sobre el lote",
-      "house_price": "no encontrado (casa se paga en 5 cuotas del 20%, obra gris u obra blanca)",
+      "house_price": "Cotizador web de EGP: obra gris 2.425.743 COP/m2; obra blanca 4.000.000 COP/m2. Casa Tipo 1 (101 m2): ~245,0 M gris / 404,0 M blanca. Casa Tipo 2 (137 m2): ~332,3 M gris / 548,0 M blanca. Plazos de obra 36-72 meses (la web de EGP dice 5 cuotas del 20%). Calculo propio con las tarifas del cotizador.",
       "price_dates_and_sources": [
         "1,18 M/m2: El Universal 2026-01-14 (lanzamiento 17-18 ene 2026)",
         "Desde 244.260.000: mallorca.patrimofy.com y terraarea.com.co, consultados 2026-12-06",
-        "Lotes 161-407 m2 a 1,18 M/m2: mallorca.laspalmasctg.com, consultado 2026-12-06"
+        "Lotes 161-407 m2 a 1,18 M/m2: mallorca.laspalmasctg.com, consultado 2026-12-06",
+        "Precios por lote y estado (vendido/disponible): https://proyectos.egpiconstrucciones.com/api/lotes/public?project_name=mallorca consultado 2026-12-07",
+        "Tarifas de construccion obra gris/blanca: https://mallorca.laspalmasctg.com/assets/pdm-cotizador.js consultado 2026-12-07"
       ],
-      "status": "Sobre planos / lanzamiento (enero 2026). Plan de pago: separacion 2 M, 20% al mes, 70% en 48 cuotas sin interes, 10% en mes 49.",
-      "delivery": "no encontrado",
-      "titled": "no encontrado (plan de 49 meses sugiere escritura al final del pago; verificar)",
-      "utilities": "Segun desarrollador: agua, energia y alcantarillado instalados, gas; vias pavimentadas (laspalmasctg). Otras fichas: 'factibilidad de conexion' a servicios. Contradiccion: verificar.",
-      "construction_rules": "Vivienda unifamiliar hasta 2 pisos + altillo. Opcion de casa tipo construida por EGP. Area min/max, plazo para construir y si se permite arquitecto propio: no encontrado.",
-      "admin_fee": "no encontrado",
+      "status": "Sobre planos; lanzado 17-18 ene 2026. Segun el mapa de EGP (2026-12-07): 310 vendidos, 2 reservados, 10 bloqueados, 62 disponibles de 384. Plan de pago del mapa: separacion 2 M, 20% al mes, 70% en 48 cuotas sin interes, 10% en mes 49. El cotizador web permite inicial 10-50% y 12-48 cuotas.",
+      "delivery": "no encontrado (ninguna fuente publica fecha de entrega del urbanismo ni de las casas; la web dice 'entrega garantizada' sin fecha)",
+      "titled": "No verificado. laspalmasctg afirma 'escritura publica, certificado de libertad y tradicion y licencia urbanistica vigente' y '100% legal y escriturado', pero no publica matricula inmobiliaria ni numero de licencia. Con pago a 49 meses la escritura individual llegaria al final del pago.",
+      "utilities": "Contradictorio y no verificado: laspalmasctg dice 'agua, energia y alcantarillado instalados; vias pavimentadas'; Patrimofy habla de 'certificado de factibilidad' y servicios 'disponibles o en proceso'; El Universal solo 'redes de acueducto, energia y gas' como parte del proyecto; el brochure muestra lotes en potrero. Lo mas probable: factibilidad, no redes construidas.",
+      "construction_rules": "Vivienda unifamiliar hasta 2 pisos + altillo. Casas tipo construidas por EGP (101 y 137 m2) o 60-250 m2 en el cotizador. Aislamientos, plazo para construir, arquitecto propio o constructor obligatorio: no encontrado.",
+      "admin_fee": "no encontrado para Palma de Mallorca. Referencia: Las Palmas Condominio (vecino, mismo desarrollador) anuncia administracion de 350.000 COP/mes en Metrocuadrado.",
       "amenities": [
         "Club de playa con membresia vitalicia para propietarios (piscinas, camas balinesas, acceso al mar) - ubicacion del club no precisada",
         "Piscinas adultos/ninos",
@@ -214,13 +216,17 @@
         "Porteria con control de acceso, cerramiento",
         "Salon social, BBQ, planta electrica"
       ],
-      "distance_to_sea": "Playas del norte/Manzanillo/Punta Canoa a ~5-10 min en carro (no frente al mar)",
-      "commute_cotecmar_min_estimate": "ESTIMACION (no medida): COTECMAR Mamonal (Km ~9) esta al sur de la ciudad y la Zona Norte al lado opuesto; ~30-35 km por vias urbanas (Perimetral/Pedro de Heredia/Anillo Vial). ~50-70 min en hora pico.",
+      "distance_to_sea": "~3,9-4,5 km en linea recta a la costa de Manzanillo del Mar; OSRM ~9,6 km / ~18 min en carro. Club de playa 'Mallorca' junto al Hotel Estelar Manzanillo segun el brochure, rotulado como imagen ilustrativa; titularidad del club no documentada.",
+      "commute_cotecmar_min_estimate": "MEDIDO con OSRM: 35,0 km, 37,7 min sin trafico (Transversal -> Cordialidad -> Variante de Cartagena -> Via Mamonal). Hora pico estimada 49-60 min (x1,3-1,6).",
       "red_flags": [
-        "Inconsistencias entre comercializadores (316 vs 361 lotes; desde 161 vs 207 m2; 244 vs 254 M; servicios 'instalados' vs 'factibilidad').",
-        "Proyecto lanzado ene-2026, sin fecha de entrega publicada; financiacion directa sin fiducia mencionada.",
-        "La imagen del club de playa en la web de EGP esta rotulada con otro proyecto (Isla Baru); ubicacion del club no clara.",
-        "No se encontraron quejas publicas contra EGP (busqueda limitada)."
+        "Promotora muy nueva: NIT 901.935.452-7 (serie de 2025) contra '15+ anos' (web) y '25+ anos' (El Universal); ningun proyecto entregado y escriturado comprobado.",
+        "Sin fiducia: financiacion directa 'sin bancos, sin codeudor y sin intereses'; el dinero va a la promotora.",
+        "Licencia urbanistica y matricula inmobiliaria afirmadas pero sin numeros; propietario del terreno no identificado.",
+        "Servicios: 'instalados' (web de EGP) vs 'factibilidad' (Patrimofy); brochure muestra potrero.",
+        "Sin fecha de entrega publicada.",
+        "Cifras inconsistentes entre comercializadores (316/361/384 lotes; 'desde 207' vs 161 m2).",
+        "Ritmo de ventas declarado muy alto (310 vendidos en ~11 meses); no se puede auditar.",
+        "Google Maps: 5,0 con solo 4 opiniones; no se hallaron quejas ni demandas publicas (busqueda limitada)."
       ],
       "listings": [
         {
@@ -244,8 +250,135 @@
         "https://egpiconstrucciones.com/mallorca/",
         "https://mallorca.laspalmasctg.com/",
         "https://mallorca.patrimofy.com/",
-        "https://proyectos.egpiconstrucciones.com/mallorca/cliente"
-      ]
+        "https://proyectos.egpiconstrucciones.com/mallorca/cliente",
+        "https://proyectos.egpiconstrucciones.com/api/lotes/public?project_name=mallorca",
+        "https://mallorca.laspalmasctg.com/assets/pdm-cotizador.js",
+        "https://terraarea.com.co/brochures/brochure-palmas-mallorca.pdf",
+        "https://directorio-empresas.einforma.co/informacion-empresa/egp-ingenieria-construcciones-sas",
+        "https://egpiconstrucciones.com/",
+        "https://egpiconstrucciones.com/nosotros/",
+        "https://www.metrocuadrado.com/inmueble/venta-lote-cartagena-de-indias-zona-norte-manzanillo-del-mar/14924-M5838103",
+        "https://www.google.com/maps?cid=14639429026396931515"
+      ],
+      "verificacion_2026_12_07": {
+        "1_promotora_y_constructora": {
+          "resultado": "EGP Ingenieria & Construcciones S.A.S., NIT 901.935.452-7 (einforma muestra 9019354527), actividad 'construccion de edificios residenciales', Cra 4 #5-67 Bocagrande. Fecha de constitucion, tamano, ventas y representante legal: no publicados en la ficha gratuita. La serie 901.93x indica registro en 2025 (inferencia). Antiguedad declarada contradictoria: '15+ anos' (egpiconstrucciones.com) y 'mas de 25 anos' (El Universal); seria experiencia de los socios, no de la sociedad. EGP es la promotora real: el pie de pagina, el mapa de lotes, el cotizador, el telefono (+57 301 614 6316) y el plan de pagos son de EGP. Patrimofy solo comercializa (pie 'Patrimofy. Todos los derechos reservados', sin razon social ni mencion a Promotora Rubik); Terra Area habla de una 'sociedad promotora' sin nombre y escribe 'EDP Ingenieria'. No se encontro ningun vinculo de Promotora Rubik S.A.S. (NIT 901820324) con Palma de Mallorca.",
+          "fuentes": [
+            "https://directorio-empresas.einforma.co/informacion-empresa/egp-ingenieria-construcciones-sas",
+            "https://egpiconstrucciones.com/",
+            "https://egpiconstrucciones.com/nosotros/",
+            "https://www.eluniversal.com.co/informe-empresarial/2026/01/14/palma-de-mallorca-asi-es-el-nuevo-proyecto-de-lotes-en-la-zona-norte-de-cartagena/",
+            "https://mallorca.laspalmasctg.com/",
+            "https://mallorca.patrimofy.com/",
+            "https://terraarea.com.co/proyectos/palma-de-mallorca",
+            "https://proyectos.egpiconstrucciones.com/mallorca/cliente"
+          ]
+        },
+        "2_historial_y_quejas": {
+          "resultado": "EGP lista 9 proyectos (Alicante, Marvento, Covenas Beach Club, El Nogal Santa Rosa, Baru Beach, Isla Baru, Palma de Mallorca, Las Palmas, Prado Norte), todos con lotes en venta; afirma '10+ proyectos' y '3.000+ lotes comercializados', pero no identifica ninguno como entregado o escriturado. Nota: Alicante Condominio se presenta como parte del masterplan La Reserva (Colinas San Simeon), el mismo de Altorena. Google Maps: 'Palma de Mallorca Condominio' 5,0 con solo 4 opiniones. Quejas, demandas o noticias negativas sobre EGP: no encontrado (busqueda web y El Universal).",
+          "fuentes": [
+            "https://egpiconstrucciones.com/",
+            "https://egpiconstrucciones.com/nosotros/",
+            "https://www.google.com/maps?cid=14639429026396931515 (place ChIJUWOSbwA79o4Ru4Xu8CKzKcs, enlazado desde el mapa embebido de mallorca.laspalmasctg.com)"
+          ]
+        },
+        "3_fiducia": {
+          "resultado": "No hay fiducia. El mapa de lotes de EGP dice 'Financiacion directa sin bancos, sin codeudor y sin intereses'; laspalmasctg: 'financiacion directa con la constructora, sin bancos'. Ninguna fuente nombra una fiduciaria, encargo fiduciario o patrimonio autonomo. Los pagos van directamente a la promotora (cuenta no publicada).",
+          "fiduciaria": "ninguna (no encontrado)",
+          "fuentes": [
+            "https://proyectos.egpiconstrucciones.com/mallorca/cliente",
+            "https://mallorca.laspalmasctg.com/",
+            "https://mallorca.patrimofy.com/",
+            "https://terraarea.com.co/proyectos/palma-de-mallorca",
+            "https://www.eluniversal.com.co/informe-empresarial/2026/01/14/palma-de-mallorca-asi-es-el-nuevo-proyecto-de-lotes-en-la-zona-norte-de-cartagena/"
+          ]
+        },
+        "4_licencias_y_suelo": {
+          "resultado": "laspalmasctg afirma 'licencia urbanistica vigente' sin numero, curaduria ni fecha. No se encontro en las busquedas de curadurias ni de seguimientopot.cartagena.gov.co (PDFs tras Cloudflare). Clase de suelo: no confirmada. El predio esta al oriente de la Transversal y fuera de Serena del Mar; el borrador del nuevo POT (abr-2026) propone nuevas areas de expansion en el corredor hacia Serena del Mar, lo que sugiere suelo rural/suburbano o de expansion sin plan parcial conocido (inferencia). Uso: vivienda unifamiliar segun el marketing.",
+          "licencia_encontrada": "no encontrado",
+          "fuentes": [
+            "https://mallorca.laspalmasctg.com/",
+            "https://www.eluniversal.com.co/cartagena/2026/04/13/nuevo-pot-una-expansion-ordenada-y-cierre-de-brechas-urbanas/"
+          ]
+        },
+        "5_terreno": {
+          "resultado": "Propietario inscrito, matricula inmobiliaria y gravamenes: no encontrado. Ningun sitio publica la matricula ni dice si EGP es la duena o compra a un tercero.",
+          "fuentes": [
+            "https://mallorca.laspalmasctg.com/",
+            "https://egpiconstrucciones.com/mallorca/"
+          ]
+        },
+        "6_producto_y_precio": {
+          "resultado": "API publica del mapa de EGP (2026-12-07): 384 lotes de 161-407,28 m2 (promedio 207 m2); 310 vendidos, 2 reservados, 10 bloqueados, 62 disponibles. Precio: 1.180.000/m2 (325 lotes), 1.240.000 (57), 1.580.000 (2). Disponibles desde 189.980.000 (161 m2; lotes 295, 297, 335, 336, 348, 504) hasta 352.784.600. Plan: separacion 2 M, 20% a 1 mes, 70% en 48 cuotas sin interes, 10% en mes 49 (el cotizador web permite inicial 10-50% y 12-48 cuotas). Casas: obra gris 2.425.743/m2, obra blanca 4.000.000/m2, plazos 36-72 meses. Tipo 1 (101 m2, 3 hab, 2 banos): ~245 M gris / 404 M blanca. Tipo 2 (137 m2, 4 hab, 3 banos): ~332 M gris / 548 M blanca. Lote 161 m2 + Tipo 1 obra blanca = ~594 M (dentro de 480-620 M); lote 207 m2 + Tipo 1 blanca = ~648 M (por encima).",
+          "fuentes": [
+            "https://proyectos.egpiconstrucciones.com/api/lotes/public?project_name=mallorca",
+            "https://proyectos.egpiconstrucciones.com/mallorca/cliente",
+            "https://mallorca.laspalmasctg.com/assets/pdm-cotizador.js",
+            "https://mallorca.laspalmasctg.com/",
+            "https://egpiconstrucciones.com/mallorca/"
+          ]
+        },
+        "7_reglas_construccion": {
+          "resultado": "Hasta 2 pisos + altillo, vivienda unifamiliar (brochure, Patrimofy, El Universal). Aislamientos, area minima o maxima construida, plazo para construir, arquitecto propio o constructor obligatorio: no encontrado. El cotizador ofrece casas de 60-250 m2 construidas por EGP.",
+          "fuentes": [
+            "https://terraarea.com.co/brochures/brochure-palmas-mallorca.pdf",
+            "https://mallorca.patrimofy.com/",
+            "https://www.eluniversal.com.co/informe-empresarial/2026/01/14/palma-de-mallorca-asi-es-el-nuevo-proyecto-de-lotes-en-la-zona-norte-de-cartagena/",
+            "https://mallorca.laspalmasctg.com/assets/pdm-cotizador.js"
+          ]
+        },
+        "8_obra_y_entrega": {
+          "resultado": "Fecha de entrega: no encontrado en ninguna fuente. El brochure de abril de 2026 muestra el predio como potrero con lotes dibujados encima; no hay fotos fechadas de obra ni noticias de avance. 'Entrega garantizada' de las casas sin fecha.",
+          "fuentes": [
+            "https://terraarea.com.co/brochures/brochure-palmas-mallorca.pdf",
+            "https://mallorca.laspalmasctg.com/",
+            "https://terraarea.com.co/proyectos/palma-de-mallorca",
+            "https://www.eluniversal.com.co/informe-empresarial/2026/01/14/palma-de-mallorca-asi-es-el-nuevo-proyecto-de-lotes-en-la-zona-norte-de-cartagena/"
+          ]
+        },
+        "9_servicios_publicos": {
+          "resultado": "Contradictorio: laspalmasctg dice 'agua, energia y alcantarillado instalados; vias pavimentadas'; Patrimofy: agua, energia 'certificada', gas y 'certificado de factibilidad' disponibles o en proceso; El Universal: 'redes de acueducto, energia y gas' (sin estado); Terra Area: 'punto electrico' y gas. Ningun documento de Aguas de Cartagena o Afinia publicado. Alcantarillado o tratamiento de aguas residuales: no documentado. Conclusion: factibilidad, no redes verificadas.",
+          "fuentes": [
+            "https://mallorca.laspalmasctg.com/",
+            "https://mallorca.patrimofy.com/",
+            "https://www.eluniversal.com.co/informe-empresarial/2026/01/14/palma-de-mallorca-asi-es-el-nuevo-proyecto-de-lotes-en-la-zona-norte-de-cartagena/",
+            "https://terraarea.com.co/proyectos/palma-de-mallorca"
+          ]
+        },
+        "10_administracion_y_mar": {
+          "resultado": "Administracion de Palma de Mallorca: no encontrado. Referencia: Las Palmas Condominio (vecino, EGP) anuncia 350.000 COP/mes. Amenidades en render: piscinas, gimnasio, cancha, salon social, planta electrica y club de playa con 'membresia vitalicia' junto al Hotel Estelar Manzanillo (imagen ilustrativa; lote del club, titularidad y costo no documentados). Mar: ~4 km en linea recta; ~9,6 km / 18 min en carro (OSRM) a Manzanillo del Mar.",
+          "fuentes": [
+            "https://terraarea.com.co/brochures/brochure-palmas-mallorca.pdf",
+            "https://www.metrocuadrado.com/inmueble/venta-lote-cartagena-de-indias-zona-norte-manzanillo-del-mar/14924-M5838103",
+            "https://router.project-osrm.org/route/v1/driving/-75.4625555,10.5077916;-75.4977288,10.5147299?overview=false"
+          ]
+        },
+        "11_renta_corta": {
+          "resultado": "No encontrado: ningun reglamento de propiedad horizontal publicado; ninguna mencion de Airbnb, operador ni comision. Patrimofy y Terra Area solo hablan de 'valorizacion' (laspalmasctg promete '25% de valorizacion anual', sin sustento).",
+          "fuentes": [
+            "https://mallorca.patrimofy.com/",
+            "https://terraarea.com.co/proyectos/palma-de-mallorca",
+            "https://mallorca.laspalmasctg.com/"
+          ]
+        },
+        "12_ubicacion_y_ruta": {
+          "resultado": "Lugar de Google Maps 'Palma de Mallorca Condominio' en 10.5077916, -75.4625555 (embebido en laspalmasctg). Coincide con el pin del brochure: al sureste del Centro Hospitalario Serena del Mar y al oriente de la Transversal. OSRM: 35,0 km, 37,7 min sin trafico por la Transversal Via al Mar-Cordialidad (5,7 km), Cordialidad/Via Cartagena-Bayunca (14,7 km), Variante de Cartagena y Via Mamonal. Hora pico 6:00-7:30: ~49-60 min estimados.",
+          "fuentes": [
+            "https://www.google.com/maps?cid=14639429026396931515 (place ChIJUWOSbwA79o4Ru4Xu8CKzKcs, enlazado desde el mapa embebido de mallorca.laspalmasctg.com)",
+            "https://terraarea.com.co/brochures/brochure-palmas-mallorca.pdf",
+            "https://router.project-osrm.org/route/v1/driving/-75.4625555,10.5077916;-75.5076226,10.3264994?overview=false&steps=true"
+          ]
+        }
+      },
+      "ruta_cotecmar": {
+        "origen_lat": 10.5077916,
+        "origen_lon": -75.4625555,
+        "km": 35.0,
+        "min_sin_trafico": 37.7,
+        "min_hora_pico_estimado": "49-60 (central ~55)",
+        "supuesto": "Duracion libre de OSRM x1,3-1,6 para 6:00-7:30 am. Corredor: Transversal -> Cordialidad (paso por El Pozon y cruce con la Variante) -> Variante de Cartagena -> Via Mamonal, con congestion conocida en la Cordialidad y en la entrada a Mamonal por cambio de turno. No se hallaron datos publicos de trafico tipico para este tramo. OSRM ajusto el origen a 121 m sobre la via mas cercana.",
+        "fuente_coordenadas": "Google Maps place 'Palma de Mallorca Condominio' (cid 14639429026396931515), embebido en https://mallorca.laspalmasctg.com/; consistente con el mapa del brochure de Terra Area pag. 4"
+      }
     },
     {
       "name_given": "Altorena",
