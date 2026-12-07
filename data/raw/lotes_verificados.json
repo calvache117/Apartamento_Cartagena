@@ -1,0 +1,301 @@
+{
+  "verified_at": "2026-12-07",
+  "method_note": "Verificación ligera (candidatos secundarios). Fuentes: sitios oficiales, portales (metrocuadrado, fincaraiz), brochures en PDF, sistema público de reservas de EGP, snippets de búsqueda y OSRM. RUES, einforma y Mitula no fueron accesibles o no devolvieron resultados; NIT no encontrados donde se indica.",
+  "lots": [
+    {
+      "id": "lotec-02",
+      "real_name": "Szenza (Szenza Inversión Inmobiliaria, lotes residenciales urbanizados en propiedad horizontal, etapas Zendo, Dojo y Kairyo)",
+      "listing_url": "https://www.metrocuadrado.com/inmueble/venta-lote-cartagena-de-indias-zona-norte-serena-del-mar/16525-M6632466",
+      "official_sites": [
+        "https://szenza.com/",
+        "https://szenzacartagena.com/"
+      ],
+      "promotora": {
+        "name": "Promotora Inverterra (según logo en la sección 'Promotora' de szenzacartagena.com)",
+        "nit": "no encontrado (búsqueda web de 'Promotora Inverterra S.A.S.'; sin resultados en RUES/einforma por snippets)",
+        "founded": "no encontrado",
+        "size": "no encontrado",
+        "others": "Gerencia comercial: Livun (logo en el sitio). Banco de recaudo: Bancolombia. Diseño arquitectónico: logo sin nombre legible (archivo 'Marcela-Arquitectura'). Comercializador externo: PropertiesCol / Ibra & Diana Realtors (WhatsApp 3001163462 en el anuncio). Sala de ventas: Bocagrande, Cra 2 No 11-41, Edificio Torre Empresarial Grupo Área, oficina 1607.",
+        "sources": [
+          "https://szenzacartagena.com/wp-content/uploads/2026/04/Promotora-Inver-Terra-1.png",
+          "https://szenzacartagena.com/wp-content/uploads/2026/06/BOOK_SZENZA_2026_MAY_22.pdf",
+          "https://szenza.com/"
+        ]
+      },
+      "track_record": "No se encontraron proyectos previos entregados ni quejas de Szenza o de Inverterra (búsqueda web 'Szenza Cartagena opiniones quejas', 'Promotora Inverterra'). Los sitios web se crearon en abril de 2026 (rutas de archivos wp-content/uploads/2026/04) y el brochure es de mayo de 2026: proyecto muy nuevo.",
+      "fiducia": "No se menciona fiduciaria. El sitio y el brochure solo nombran un 'Banco de Recaudo' (Bancolombia), es decir, los pagos van a una cuenta de recaudo y no a un encargo fiduciario ni a un patrimonio autónomo conocido.",
+      "fiducia_sources": [
+        "https://szenzacartagena.com/",
+        "https://szenzacartagena.com/wp-content/uploads/2026/06/BOOK_SZENZA_2026_MAY_22.pdf"
+      ],
+      "licencia": "no encontrada (búsqueda en seguimientopot.cartagena.gov.co por snippets y en los sitios del proyecto; el brochure y la política de privacidad no citan licencia ni curaduría).",
+      "clase_suelo": "no encontrada. El anuncio indica estrato 5; el mapa oficial lo ubica al oriente de la Vía al Mar, al sur de la Ruta 90, detrás de Serena del Mar (zona de expansión/rural según el sector; sin confirmar).",
+      "estado": "Sobre planos / preventa. Plan de pago del brochure (mayo 2026): separación 2 M, 17% de cuota inicial, 68% financiado a 46 meses y 15% de cuota final. Lahaus (snippet) habla de una entrega estimada en unos 50 meses. 'Fly & Buy' con bono de hasta 5 M por separar.",
+      "estado_sources": [
+        "https://szenzacartagena.com/wp-content/uploads/2026/06/BOOK_SZENZA_2026_MAY_22.pdf",
+        "https://szenzacartagena.com/fly-and-buy/"
+      ],
+      "escritura_individual_hoy": "No. Son lotes sin entregar; la escritura sería al final del plan (~4 años). No se encontró fecha oficial de entrega.",
+      "producto": {
+        "tipologias": "Tipo 1 200-220 m² desde 189 M; Tipo 2 230 m² desde 207 M; Tipo 3 240 m² desde 216 M; base 900.000 COP/m². Áreas de 200 a 300 m².",
+        "villas_referencia": "Villa tipo 1 de 135 m² (2 plantas) y villa tipo 2 de 214 m² (3 plantas), con 3 habitaciones y piscina privada en los renders.",
+        "amenidades": "Portería, Szen Park, Szen Social Club (piscinas, jacuzzi, BBQ, coworking), Szen Wellness (gimnasio, pilates, turco), Szen Sport (2 canchas de pádel, tenis, fútbol 5), parque lineal.",
+        "precio_actual": "Desde 189.000.000 COP (210 m²), publicado en szenza.com y szenzacartagena.com, consultados el 2026-12-07; moviliaria.co lo registra el 21/09/2026.",
+        "sources": [
+          "https://szenza.com/",
+          "https://szenzacartagena.com/",
+          "https://moviliaria.co/cartagena/lote-venta-serena-del-mar-cartagena-1698"
+        ]
+      },
+      "disponibilidad": "Se vende activamente ('separa tu lote con 2 M'). El inventario no es público.",
+      "servicios": "Se anuncian 'lotes urbanizados' con vías pavimentadas, acceso controlado 24/7 y paisajismo. No se especifica agua, alcantarillado, energía ni gas, ni con qué operador (no encontrado).",
+      "reglas_construccion": "No publicadas. Los renders muestran villas de 2 y 3 plantas; 'construye a tu ritmo'. Plazo, aislamientos y obligación de usar diseños aprobados: no encontrado.",
+      "admin_fee": "no encontrada",
+      "renta_corta": "no encontrada",
+      "ubicacion": {
+        "lat": 10.502604,
+        "lon": -75.46573,
+        "precision": "Pin del anuncio de PropertiesCol en metrocuadrado (aproximado). El mapa oficial lo ubica al oriente de la Vía al Mar, frente a Serena del Mar y al sur de la Ruta 90.",
+        "sources": [
+          "https://www.metrocuadrado.com/inmueble/venta-lote-cartagena-de-indias-zona-norte-serena-del-mar/16525-M6632466",
+          "https://szenzacartagena.com/wp-content/uploads/2026/04/Mesa-de-trabajo-1mapa.jpg"
+        ]
+      },
+      "ruta_cotecmar": {
+        "origen_coords": "-75.46573,10.502604",
+        "destino": "COTECMAR planta Mamonal (10.3264994, -75.5076226)",
+        "distancia_km": 46.6,
+        "duracion_sin_trafico_min": 52.7,
+        "hora_pico_estimada_min": "69-84",
+        "supuesto_hora_pico": "Factor 1,3-1,6 sobre OSRM (6:00-7:30 am). La ruta usa La Cordialidad (Vía Cartagena-Bayunca) y la Variante Mamonal-Gambote, que se congestionan en la entrada a Mamonal en hora pico; no se encontraron datos públicos de tráfico típico por tramo.",
+        "via_principal": "Vía al Mar al norte, Vía a Pontezuela, Pontezuela-Bayunca, La Cordialidad (Vía Cartagena-Bayunca), Variante Mamonal-Gambote, Vía Mamonal",
+        "fuente": "https://router.project-osrm.org/route/v1/driving/-75.46573,10.502604;-75.5076226,10.3264994?overview=false&steps=true",
+        "nota": "OSRM lleva la ruta hacia el norte por Pontezuela porque en OSM no hay conexión directa desde el pin a la Transversal Vía al Mar-Cordialidad. Si el acceso real da a esa Transversal (como en Las Palmas, que está a ~1,2 km), el trayecto sería del orden de 35-40 km y 36-45 min sin tráfico. Hay que verificarlo con el acceso real."
+      },
+      "resenas_quejas": "No se encontraron reseñas ni quejas (búsqueda web).",
+      "red_flags": [
+        "Sin fiducia: los pagos van a una cuenta de recaudo Bancolombia",
+        "Promotora (Inverterra) sin NIT ni registro encontrado",
+        "Sin licencia de urbanismo ni parcelación encontrada",
+        "Proyecto lanzado en 2026; 4 años de cuotas antes de la entrega",
+        "El brochure proyecta que el lote pasa de 189 M a 407 M en 8 años (marketing, no constituye promesa)",
+        "El anuncio de metrocuadrado lo marca como 'Usado', una inconsistencia del portal"
+      ],
+      "verdict": "NO es compra segura hoy. Es una preventa de una promotora sin identificar legalmente, sin fiducia ni licencia encontradas y con entrega a unos 4 años. Para reconsiderarla habría que pedir el certificado de existencia de la promotora, la licencia de urbanismo con número y curaduría, el folio de matrícula del lote matriz y un contrato con fiducia."
+    },
+    {
+      "id": "lotec-07",
+      "real_name": "Altorena Condominio (Masterplan La Reserva). El anuncio de RE/MAX es un lote de Altorena.",
+      "identification_evidence": "La foto 2 del anuncio de metrocuadrado 20610-M6740054 es el plano de implantación con el logo 'ALTORENA Condominio' (etapas 2 y 3, capilla, pádel, tenis, rooftop) y la foto 1 tiene el isotipo de Altorena. El plan de pago (20% de separación más cuota inicial y 70% a 54 meses sin interés) y el precio (~900.000 COP/m², desde ~210 M) coinciden con los de Altorena ya documentados en proyectos_comparados.json.",
+      "listing_url": "https://www.metrocuadrado.com/inmueble/venta-casa-lote-cartagena-de-indias-serena-del-mar/20610-M6740054",
+      "identification_sources": [
+        "https://multimedia.metrocuadrado.com/20610-M6740054/20610-M6740054_2_x.jpg",
+        "https://multimedia.metrocuadrado.com/20610-M6740054/20610-M6740054_1_x.jpg"
+      ],
+      "promotora": {
+        "name": "Promotora Altorena Condominio S.A.S.",
+        "nit": "902006925 (micro, constituida ~2025)",
+        "constructor": "San Martin Group S.A.S. (NIT 901.248.303)",
+        "dueño_tierra_licencia": "Colinas San Simeon S.A.S. (NIT 900.076.482-8), titular de la licencia de parcelación de La Reserva",
+        "sources": [
+          "/home/user/apartamento_cartagena/data/raw/proyectos_comparados.json (entrada Altorena, verificada el 2026-12-07)"
+        ]
+      },
+      "track_record": "San Martin Group S.A.S. hace lotes campestres en Santa Rosa (Condominio Campestre San Martín etapas 1-3) y Palma Rosa (aparece en el brochure de EGP). No se confirmó ningún proyecto entregado y escriturado (ver proyectos_comparados.json).",
+      "fiducia": "Sin fiduciaria. Pagos directos a la promotora (recaudo Bancolombia/ecollect), según proyectos_comparados.json.",
+      "licencia": "Solo licencia de PARCELACIÓN del macrolote La Reserva (Curaduría 2, Res. 0392 del 7-nov-2025, Colinas San Simeon S.A.S.). No hay licencia específica de los lotes de Altorena.",
+      "clase_suelo": "Rural/suburbano (parcelación), corregimiento de Bayunca. El anuncio dice 'estrato rural'.",
+      "estado": "Sobre planos. El anuncio muestra 60 m² 'construidos', pero es un lote sin casa; el campo es un error del anuncio. La entrega se proyecta para 2030-2031.",
+      "escritura_individual_hoy": "No. Lotes no entregados.",
+      "producto": {
+        "area_m2": 229.73,
+        "precio_cop": 206757000,
+        "precio_m2": 900000,
+        "plan_pago": "20% para separar e iniciar, 70% a 54 meses sin interés y el saldo a la entrega (anuncio)",
+        "precio_actual": "206.757.000 COP según el anuncio activo de metrocuadrado consultado el 2026-12-07 (sin fecha de publicación). Altorena anuncia 'desde 210-213 M' en otras fuentes."
+      },
+      "disponibilidad": "Anuncio activo; el inventario no es público.",
+      "servicios": "Solo hay viabilidad de acueducto de Aguas de Cartagena (13-ago-2024) en la licencia de parcelación. Alcantarillado, energía y gas: no encontrado.",
+      "reglas_construccion": "Hasta 2 pisos más altillo; manual de fachadas (tonos arena, ventanales con marco oscuro). Plazo para construir y área mín./máx.: no encontrado.",
+      "admin_fee": "no publicada",
+      "renta_corta": "no encontrada",
+      "ubicacion": {
+        "lat": 10.50544,
+        "lon": -75.47351,
+        "precision": "Pin del anuncio de RE/MAX (aproximado; parece ubicado junto a la Vía al Mar). Según la licencia, Altorena está en el corregimiento de Bayunca (La Reserva); el km exacto no se publica."
+      },
+      "ruta_cotecmar": {
+        "origen_coords": "-75.47351,10.50544",
+        "destino": "COTECMAR planta Mamonal (10.3264994, -75.5076226)",
+        "distancia_km": 45.7,
+        "duracion_sin_trafico_min": 48.6,
+        "hora_pico_estimada_min": "63-78",
+        "supuesto_hora_pico": "Factor 1,3-1,6 sobre OSRM (6:00-7:30 am). La ruta usa La Cordialidad (Vía Cartagena-Bayunca) y la Variante Mamonal-Gambote, que se congestionan en la entrada a Mamonal en hora pico; no se encontraron datos públicos de tráfico típico por tramo.",
+        "via_principal": "Vía al Mar al norte, Pontezuela, Pontezuela-Bayunca, La Cordialidad, Variante Mamonal-Gambote",
+        "fuente": "https://router.project-osrm.org/route/v1/driving/-75.47351,10.50544;-75.5076226,10.3264994?overview=false&steps=true",
+        "nota": "Con el pin del anuncio (aproximado). OSRM ofrece una alternativa de 30,4 km y 51,3 min por la ciudad (Vía al Mar, Crespo, Perimetral), más sensible a la congestión urbana.",
+        "alternativa": {
+          "distancia_km": 30.4,
+          "duracion_sin_trafico_min": 51.3
+        }
+      },
+      "resenas_quejas": "No se encontraron quejas específicas. Véanse las red flags de Altorena en proyectos_comparados.json.",
+      "red_flags": [
+        "Es Altorena: sin fiducia, promotora micro de 2025 y solo licencia de parcelación del macrolote",
+        "Anuncio inconsistente: 'casa-lote 60 m² construidos', 'Usado', antigüedad 0-5 años",
+        "Entrega 2030-2031"
+      ],
+      "verdict": "NO es compra segura hoy. El 'condominio campestre sin nombre' es Altorena, con los mismos riesgos ya documentados: preventa sin fiducia, promotora micro, licencia solo del macrolote y entrega hacia 2030-2031."
+    },
+    {
+      "id": "lotec-06",
+      "real_name": "Condominio Brisas de Cartagena. 'Club del Nogal' es el nombre que usa el corredor en algunos anuncios; el mismo texto aparece en acrinmobiliaria como 'Condominio Brisas de Cartagena'.",
+      "listing_url": "https://www.fincaraiz.com.co/lote-en-venta-en-cartagena-de-indias-cartagena/191487382",
+      "other_listings": [
+        "https://nicanorcarazorealtor.com/lote-terreno-venta-zona-norte-via-anillo-vial-cartagena-barranquilla-cartagena-de-indias/6068266",
+        "https://acrinmobiliaria.com/lote-en-venta-en-pontezuela-cartagena-colombia-26102.asp"
+      ],
+      "promotora": {
+        "name": "Xyon Constructora (expositor del proyecto 'Brisas de Cartagena' en la Feria de Vivienda de El Universal: casa campestre en construcción, lotes de 450 a 700 m², 4 modelos de casa de 130, 157, 185 y 205 m², 'desde 705.000.000' con casa)",
+        "nit": "no encontrado (búsqueda web 'Xyon Constructora Cartagena NIT')",
+        "founded": "no encontrado",
+        "sources": [
+          "https://portales.eluniversal.com.co/feriadevivienda/proyectos/no-vis/brisas-de-cartagena"
+        ]
+      },
+      "track_record": "El condominio aparece como construido: Mitula/Megalotes SAS (snippet) habla de 'condominio campestre ya construido, infraestructura terminada, vías asfaltadas, club house', y el corredor da 2019 como año del lote. Un portal (proyectos-inmobiliarios.com, ahora 404) decía que el proyecto se había vendido en su totalidad. No se encontraron quejas ni demandas contra Xyon o Brisas de Cartagena.",
+      "fiducia": "No aplica a una reventa de lote ya existente (se paga contra escritura). No se encontró fiducia del proyecto original.",
+      "licencia": "No se encontró el número. El anuncio describe una cesión al Distrito de 50.087,27 m² (25,85% del área bruta, cesiones tipo I y II), lo que sugiere un trámite de urbanismo o parcelación aprobado. Hay que pedir la licencia.",
+      "clase_suelo": "no confirmada. Está en el corredor Pontezuela-Bayunca (km 14), en zona rural/suburbana del Distrito; fincaraiz lo marca como estrato 4.",
+      "estado": "Entregado/construido según anuncios (infraestructura y club house terminados). Es una reventa de un lote de particular (Lote No 6, Manzana 3, Lote 42E).",
+      "escritura_individual_hoy": "Probable, pero NO verificado. Es una reventa de un lote de 2019 en un condominio construido; hay que pedir el certificado de tradición y libertad con folio de matrícula individual.",
+      "producto": {
+        "area_m2": 500,
+        "frente_x_fondo_m": "21,21 x 25",
+        "precio_cop": 200000000,
+        "precio_m2": 400000,
+        "proyecto": "138 lotes desde 500 m² sobre ~19,37 ha; casas campestres de 142-165 m²; lago artificial, playa artificial, club house (sauna, turco, piscinas, gimnasio, spa, centro de negocios)",
+        "precio_actual": "200.000.000 COP. El anuncio de fincaraiz sigue activo (active=true, created 2024-09-26, updated 2026-11-30) y el corredor Nicanor Carazo lo marca 'NOVIEMBRE 2026 - INMUEBLE DISPONIBLE'. Otros anuncios del mismo condominio: 552 m² a 240 M (fincaraiz) y 190 M (Mitula/Megalotes, agosto 2026).",
+        "sources": [
+          "https://www.fincaraiz.com.co/lote-en-venta-en-cartagena-de-indias-cartagena/191487382",
+          "https://nicanorcarazorealtor.com/lote-terreno-venta-zona-norte-via-anillo-vial-cartagena-barranquilla-cartagena-de-indias/6068266",
+          "https://www.fincaraiz.com.co/venta/lotes/cartagena/pontezuela"
+        ]
+      },
+      "disponibilidad": "Disponible a noviembre-diciembre de 2026 (fincaraiz actualizado el 2026-11-30; corredor 'noviembre 2026 disponible').",
+      "servicios": "Según el anuncio: agua, alcantarillado, energía (Afinia) y gas natural. El corredor menciona además planta eléctrica y pozo de agua natural. Falta verificar con recibos o paz y salvo de los operadores (Aguas de Cartagena o acueducto propio).",
+      "reglas_construccion": "Casas campestres de 142-165 m² según el anuncio (los modelos de Xyon son de 130-205 m²). Reglamento de PH, pisos, aislamientos y plazo: no encontrado.",
+      "admin_fee": "350.000 COP/mes (nicanorcarazorealtor.com). Otro anuncio del condominio dice 200.000.",
+      "distancia_mar": "Sin mar; unos 10 min en carro a la Vía al Mar.",
+      "renta_corta": "no encontrada",
+      "ubicacion": {
+        "lat": 10.539732632921,
+        "lon": -75.42736530304,
+        "precision": "Coordenadas del anuncio de fincaraiz (pin de dirección 'Pontezuela, Condominio Club del Nogal, Manzana 3 Lote 42E'); km 14 vía Pontezuela-Bayunca.",
+        "sources": [
+          "https://www.fincaraiz.com.co/lote-en-venta-en-cartagena-de-indias-cartagena/191487382"
+        ]
+      },
+      "ruta_cotecmar": {
+        "origen_coords": "-75.42736530304,10.539732632921",
+        "destino": "COTECMAR planta Mamonal (10.3264994, -75.5076226)",
+        "distancia_km": 32.8,
+        "duracion_sin_trafico_min": 33.5,
+        "hora_pico_estimada_min": "44-54",
+        "supuesto_hora_pico": "Factor 1,3-1,6 sobre OSRM (6:00-7:30 am). La ruta usa La Cordialidad (Vía Cartagena-Bayunca) y la Variante Mamonal-Gambote, que se congestionan en la entrada a Mamonal en hora pico; no se encontraron datos públicos de tráfico típico por tramo.",
+        "via_principal": "Vía Pontezuela-Bayunca, La Cordialidad (Vía Cartagena-Bayunca), Variante de Cartagena, Variante Mamonal-Gambote, Vía Mamonal",
+        "fuente": "https://router.project-osrm.org/route/v1/driving/-75.42736530304,10.539732632921;-75.5076226,10.3264994?overview=false&steps=true",
+        "nota": "Es el mejor trayecto de los 4: no cruza el casco urbano. Encaja en el rango de 40-50 min que acepta el comprador, salvo en días de congestión fuerte en la Variante y la entrada a Mamonal."
+      },
+      "resenas_quejas": "No se encontraron quejas (búsqueda web de Xyon y de Brisas de Cartagena).",
+      "red_flags": [
+        "Promotora/constructora (Xyon) sin NIT encontrado",
+        "El nombre del condominio difiere entre anuncios (Club del Nogal / Brisas de Cartagena)",
+        "Anuncio de 2024 todavía activo: puede haber negociación de precio, pero también un lote difícil de vender",
+        "Escritura, licencia y servicios no verificados con documentos",
+        "Suelo probablemente rural/suburbano: hay que confirmar el uso de vivienda para la licencia de construcción y el crédito"
+      ],
+      "verdict": "ES EL ÚNICO DE LOS 4 QUE PODRÍA SER SEGURO HOY, con condiciones. Es la reventa de un lote existente en un condominio ya construido, con servicios anunciados, 200 M por 500 m² y el mejor trayecto (~34 min sin tráfico). Es seguro solo si el certificado de tradición muestra un folio individual a nombre del vendedor sin gravámenes, la administración entrega el paz y salvo y el reglamento de PH, y la curaduría confirma que se puede licenciar vivienda. Antes de pagar hay que comprobar los servicios en sitio."
+    },
+    {
+      "id": "lotec-01",
+      "real_name": "Las Palmas Condominio (Etapa 1). Ojo: no está en Manzanillo del Mar. Está en Tierra Baja, sobre la Transversal Vía al Mar-Cordialidad, detrás de Serena del Mar.",
+      "listing_url": "https://www.metrocuadrado.com/inmueble/venta-lote-cartagena-de-indias-zona-norte-manzanillo-del-mar/14924-M5838103",
+      "official_sites": [
+        "https://laspalmasctg.com/",
+        "https://egpiconstrucciones.com/las-palmas/"
+      ],
+      "promotora": {
+        "name": "EGP Ingeniería & Construcciones S.A.S. ('Un proyecto de EGP', pie de laspalmasctg.com). El brochure de EGP atribuye el proyecto a 'Promotora Las Palmas S.A.S.' y Atria Group cita como constructora a P&F Construcciones S.A.S. (empresa del mismo dueño, Ing. Eder G. Pico Arias).",
+        "nit": "EGP: 901.935.452-7 (brochure EGP). Promotora Las Palmas: no confirmado. Existe una 'Promotora Las Palmas Cartagena S.A.S.' NIT 901.104.942-9, demandada en 2022 en un ejecutivo de 43 M en el Juzgado 1 Promiscuo de Turbaco (rad. 2022-00174), luego terminado 'por pago total'; no se pudo confirmar que sea la misma sociedad.",
+        "founded": "EGP: NIT de la serie 901.9xx, constituida ~2025 (estimado por la serie del NIT, no verificado en RUES).",
+        "sources": [
+          "https://laspalmasctg.com/",
+          "https://www.islabarucondominio.co/wp-content/uploads/2025/07/BROCHURE-EGP-CONSTRUCTORA.pdf",
+          "https://atriagroup.com.co/las-palmas-condominio.html",
+          "https://www.ramajudicial.gov.co/documents/36691949/120886528/AutoLibraMandamientoDePago174-2022.pdf/4ebad9a9-dd54-48fc-94bd-173e318695d7"
+        ]
+      },
+      "track_record": "El grupo de Eder Pico Arias (Inalservi SAS, P&F Construcciones SAS, EGP) ha comercializado unas 20 parcelaciones campestres (El Nogal Santa Rosa, Lagos San Cayetano, Campestre Real, San Martín, Palma Rosa, El Rancho, Isla Barú…) a 40.000-750.000 COP/m², según su brochure de 2025. No se encontró evidencia de proyectos entregados con escritura individual. EGP también desarrolla Palma de Mallorca (ya evaluado: sin fiducia). El brochure lista a San Martin Group S.A.S. (constructor de Altorena) como desarrollador aliado.",
+      "fiducia": "No se menciona. 'Financiación directa' con la constructora: separación de 1 M, cuota inicial desde 20% y saldo en 12-48 cuotas sin intereses.",
+      "fiducia_sources": [
+        "https://laspalmasctg.com/"
+      ],
+      "licencia": "no encontrada (sitios del proyecto, brochure, búsqueda en seguimientopot.cartagena.gov.co por snippets)",
+      "clase_suelo": "no confirmada. Tierra Baja, sobre la Transversal Anillo Vial-Cordialidad (ficha de corredor, snippet); el anuncio dice estrato 5.",
+      "estado": "En comercialización avanzada. El sistema de reservas público del desarrollador (2026-12-07) muestra 312 lotes: 228 vendidos, 82 disponibles y 2 bloqueados (la web dice 227 vendidos, 2 separados y 83 disponibles). Fecha de entrega: no encontrada. EGP afirma 'más de 300 lotes vendidos en pocos meses'.",
+      "estado_sources": [
+        "https://malllorca-proyecto-asesores.onrender.com/api/lotes/public?project_name=palmas",
+        "https://laspalmasctg.com/",
+        "https://egpiconstrucciones.com/las-palmas/"
+      ],
+      "escritura_individual_hoy": "No hay evidencia. Venta con financiación directa a 48 meses: lo normal es que la escritura llegue al pagar el saldo. No verificado.",
+      "producto": {
+        "lotes": "312 lotes desde 224,95 m²",
+        "precio_actual": "Desde 220.800.000 COP (230 m², 960.000 COP/m²) en 5 lotes (n.º 61, 147, 166, 192 y 193). Lotes disponibles de 960.000 a 1.038.240 COP/m² (mediana ~1.008.000). Consulta del 2026-12-07 al sistema de reservas público. En 2025 el brochure de EGP decía 690.000-750.000 COP/m²: subió ~30-40% en un año.",
+        "casas": "Opcional: casa tipo A de 101 m² o tipo B de 137 m² con altillo, en obra gris u obra blanca, pagada en 5 cuotas del 20%; el lote se cotiza aparte.",
+        "amenidades": "Portería, piscinas, salón social, solárium, gimnasio, cancha, yoga, BBQ, kiosko, parque infantil, zona de mascotas, senderos, planta eléctrica, red de gas.",
+        "sources": [
+          "https://laspalmasctg.com/",
+          "https://malllorca-proyecto-asesores.onrender.com/api/precios/public?project_name=palmas",
+          "https://www.islabarucondominio.co/wp-content/uploads/2025/07/BROCHURE-EGP-CONSTRUCTORA.pdf"
+        ]
+      },
+      "disponibilidad": "82-83 lotes disponibles al 2026-12-07.",
+      "servicios": "Según el desarrollador: 'servicios públicos garantizados', agua potable, energía eléctrica y red de gas. Alcantarillado: no especificado. Operador: no especificado.",
+      "reglas_construccion": "2 pisos más altillo (Atria Group). Modelos de casa propios opcionales. Arquitecto propio, plazo y aislamientos: no encontrado.",
+      "admin_fee": "350.000 COP/mes según el anuncio de metrocuadrado (no confirmado por el desarrollador).",
+      "distancia_mar": "No está frente al mar: 10 min en carro a Playa Manzanillo (Atria Group). Las afirmaciones de 'acceso a playa y salida directa al mar' (invierteinmobiliaria) y 'muelle privado' (laspalmasctg) no cuadran con la ubicación interior; probablemente se refieren a un club externo. Hay que verificarlo.",
+      "renta_corta": "no encontrada",
+      "ubicacion": {
+        "lat": 10.513529,
+        "lon": -75.464311,
+        "precision": "Centro del mapa de Google Maps embebido en laspalmasctg.com (lugar 'Las palmas condominio'). OSRM lo ajusta a 280 m, sobre la Transversal Vía al Mar-Cordialidad. El anuncio de metrocuadrado da 10.506315, -75.46101.",
+        "sources": [
+          "https://laspalmasctg.com/"
+        ]
+      },
+      "ruta_cotecmar": {
+        "origen_coords": "-75.464311,10.513529",
+        "destino": "COTECMAR planta Mamonal (10.3264994, -75.5076226)",
+        "distancia_km": 35.0,
+        "duracion_sin_trafico_min": 36.1,
+        "hora_pico_estimada_min": "47-58",
+        "supuesto_hora_pico": "Factor 1,3-1,6 sobre OSRM (6:00-7:30 am). La ruta usa La Cordialidad (Vía Cartagena-Bayunca) y la Variante Mamonal-Gambote, que se congestionan en la entrada a Mamonal en hora pico; no se encontraron datos públicos de tráfico típico por tramo.",
+        "via_principal": "Transversal Vía al Mar-Carretera de la Cordialidad, La Cordialidad (Vía Cartagena-Bayunca), Variante de Cartagena, Variante Mamonal-Gambote, Vía Mamonal",
+        "fuente": "https://router.project-osrm.org/route/v1/driving/-75.464311,10.513529;-75.5076226,10.3264994?overview=false&steps=true",
+        "nota": "Con el pin del anuncio de metrocuadrado (10.506315, -75.46101), OSRM da 47,4 km y 54,7 min porque ese pin no conecta con la Transversal. El de Google Maps es más fiable."
+      },
+      "resenas_quejas": "No se encontraron quejas contra EGP o Las Palmas Condominio. El único hallazgo es el proceso ejecutivo de 2022 contra 'Promotora Las Palmas Cartagena S.A.S.' (posible homónima, pagado).",
+      "red_flags": [
+        "Sin fiducia; financiación directa con la constructora",
+        "Sin licencia encontrada",
+        "EGP es una sociedad reciente (NIT 901.935.xxx); el grupo vende muchas parcelaciones campestres simultáneas",
+        "Ubicación mal rotulada en el anuncio ('Manzanillo del Mar') y promesas de 'salida al mar/muelle' dudosas",
+        "Número de lotes inconsistente entre comercializadores (259, 312 o 315)",
+        "Fecha de entrega no publicada"
+      ],
+      "verdict": "NO es compra segura hoy. El proyecto existe y avanza comercialmente (73% vendido, precio actual desde 220,8 M por 230 m²) y el trayecto es bueno (~36 min sin tráfico). Pero es un esquema de financiación directa sin fiducia ni licencia encontrada, de una constructora nueva y sin escritura individual en el corto plazo. Solo sería viable con licencia de urbanismo vigente, folio de matrícula del lote matriz libre de gravámenes y promesa con fecha de entrega y escritura."
+    }
+  ]
+}
