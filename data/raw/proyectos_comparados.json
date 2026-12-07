@@ -1331,16 +1331,16 @@
     {
       "name_given": "Windsor (variantes revisadas: Windsor Cartagena, Windsor Condominio, Windsor Residences, Windsor Park)",
       "real_name": "Windsor Villas (Instagram @windsor.villas). Unico proyecto 'Windsor' encontrado en Cartagena; no se encontraron 'Windsor Residences', 'Windsor Park' ni 'Windsor Condominio' en Cartagena.",
-      "developer": "Promotora: marca 'Windsor' (razon social y NIT no encontrados). Gerencia comercial: Coletta & Fazzi Soluciones Comerciales (Cra 5 #5-124 Cartagena; tel 316 2933976; WhatsApp del proyecto 318 873 6969), que dice nacer de la experiencia comercial con la constructora de la marca Prado Verde. Diseno de urbanismo: B04 Arquitectura; diseno de villas: 'no.' (logo). Portafolio de Coletta & Fazzi: Prado Verde Le Perle, Prado Verde Village Beach (Tubara), Corales de Baru, Tucana, Riviera del Norte, Santa Rosa del Norte, Imola Park, Primavera, Town Houses, Buganvilia (estado de entrega de cada uno: no encontrado). Entidad relacionada vista en otra investigacion: Promotora Grupo Prado Verde S.A.S. NIT 900936297-2 (einforma), sin confirmar vinculo con Windsor. RUES/NIT de Windsor y de Coletta & Fazzi: no encontrado. Tamano de empresa: no encontrado.",
+      "developer": "Promotora: Windsor Villas; Desarrollador: Grupo ADOS; Urbanismo: Bo4 Arquitectura; Gerencia comercial: Coletta & Fazzi (sin razon social ni NIT publicados)",
       "location": "Zona Norte de Cartagena, al occidente de la Via al Mar (Anillo Vial), entre el Colegio Britanico de Cartagena y Avante Global School, al norte de Barcelona de Indias y del C.C. Las Ramblas (mapa del brochure, abril 2026). Km aproximado ~12-14 de la via al Mar (inferido). Coordenadas aproximadas inferidas del mapa, no oficiales.",
       "lat": 10.525,
       "lon": -75.48,
-      "sells": "casas (68 villas de 2 pisos construidas por el proyecto, renders con piscina privada y parqueadero). No se encontro venta de lote suelto ni apartamentos.",
+      "sells": "casas (villa + lote)",
       "lot_sizes_m2": "no encontrado",
       "lot_price": "no encontrado (no se venden lotes segun lo publicado)",
       "lot_price_m2": "no encontrado",
-      "house_sizes_m2": "no encontrado (brochure solo muestra renders y planta general de 68 unidades, sin areas)",
-      "house_price": "no encontrado (ni en sitio, brochure, fincaraiz, metrocuadrado ni prensa). Referencia de mercado, no del proyecto: casas en condominios de la via al Mar 168-190 m2 publicadas entre 1.420 y 2.453 M COP (wilsonfranco.co, fincaraiz 194645851; fechas no verificadas); villa Prado Verde Le Perle 280 m2 a 2.550 M (reventa, 2026-06).",
+      "house_sizes_m2": "York 75.29 construidos + 51.80 terrazas (2 hab, 1 bano); Oxford 131.24 + 67.66 (3 hab, 3 banos + social); Cambridge 154.34 + 50.04 (3 hab, 3 banos + social). Todas 2 pisos, piscina privada y parqueadero. Area de lote no publicada.",
+      "house_price": "Precio fijo: York 511.740.000; Oxford 847.440.000; Cambridge 932.040.000 (windsorvillas.com.co, visto 2026-12-07)",
       "price_dates_and_sources": [
         "Sin precio publicado. Sitio colettayfazzi.com/windsor-villas y BROCHURE-WINDSOR.pdf (creado 2026-04-29) consultados 2026-12-07: no incluyen precios, areas ni plan de pagos.",
         "Comparables de mercado (no del proyecto): Casa del Mar 190 m2 1.420 M COP (wilsonfranco.co); casa 168 m2 Km 10 via al Mar 2.453 M COP (fincaraiz 194645851)."
@@ -1375,10 +1375,12 @@
         "https://colettayfazzi.com/contacto/",
         "https://wilsonfranco.co/casa-venta-casas-del-mar-cartagena-de-indias/162745 (comparable)",
         "https://www.fincaraiz.com.co/casa-en-venta-en-cartagena-de-indias-cartagena/194645851 (comparable)",
-        "Instagram @windsor.villas (citado en brochure, no consultado)"
+        "Instagram @windsor.villas (citado en brochure, no consultado)",
+        "https://windsorvillas.com.co/proyecto"
       ],
       "land_use_license": "no encontrado: sin numero de licencia de urbanismo/construccion, curaduria ni fiducia en sitio o brochure. Uso: se presenta como 'proyecto residencial' (vivienda); uso turistico no mencionado. Verificar licencia en Curadurias 1/2 y certificado de uso del suelo.",
-      "short_term_rental": "no encontrado: sin mencion de renta corta, Airbnb ni operador obligatorio; reglamento de propiedad horizontal no publicado. Al presentarse como residencial, la renta corta dependera del reglamento PH y del registro RNT."
+      "short_term_rental": "no encontrado: sin mencion de renta corta, Airbnb ni operador obligatorio; reglamento de propiedad horizontal no publicado. Al presentarse como residencial, la renta corta dependera del reglamento PH y del registro RNT.",
+      "notes_user": "El comprador vio la publicidad de la villa York por 511,7 M"
     },
     {
       "name_given": "Fisher Beach (variantes revisadas: Fisher Beach Cartagena, Fischer Beach, Fisher's Beach, Fishers Beach, Fisherman Beach, Fisher Beach Club/Resort)",
