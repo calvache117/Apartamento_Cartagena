@@ -1520,25 +1520,26 @@
     {
       "name_given": "Windsor (variantes revisadas: Windsor Cartagena, Windsor Condominio, Windsor Residences, Windsor Park)",
       "real_name": "Windsor Villas (Instagram @windsor.villas). Unico proyecto 'Windsor' encontrado en Cartagena; no se encontraron 'Windsor Residences', 'Windsor Park' ni 'Windsor Condominio' en Cartagena.",
-      "developer": "Promotora: Windsor Villas; Desarrollador: Grupo ADOS; Urbanismo: Bo4 Arquitectura; Gerencia comercial: Coletta & Fazzi (sin razon social ni NIT publicados)",
-      "location": "Zona Norte de Cartagena, al occidente de la Via al Mar (Anillo Vial), entre el Colegio Britanico de Cartagena y Avante Global School, al norte de Barcelona de Indias y del C.C. Las Ramblas (mapa del brochure, abril 2026). Km aproximado ~12-14 de la via al Mar (inferido). Coordenadas aproximadas inferidas del mapa, no oficiales.",
-      "lat": 10.525,
-      "lon": -75.48,
-      "sells": "casas (villa + lote)",
-      "lot_sizes_m2": "no encontrado",
-      "lot_price": "no encontrado (no se venden lotes segun lo publicado)",
+      "developer": "Promotora: 'Windsor Villas' (nombre comercial; la politica de privacidad del 16-ago-2026 dice textualmente 'NIT: Por confirmar'); Desarrollador: Grupo ADOS (logo 'ADOS Grupo Inmobiliario'; razon social y NIT no encontrados); Diseno de urbanismo: B04 Arquitectura (logo 'B04 Arquitectura'); Diseno de villas: estudio con logo 'no.' (nombre no identificado); Gerencia comercial: Coletta & Fazzi (colettayfazzi.com; sin razon social ni NIT publicados). Sitio hecho por 'CristiGB'.",
+      "location": "Via al Mar (Via Barranquilla-Cartagena), Zona Norte, Cartagena de Indias (codigo postal 130007). Ficha Google Maps 'Windsor Villas' en 10.5338933, -75.4753179, ~0,6 km al sur del Colegio Britanico de Cartagena (OSM 10.5398, -75.4750). NO esta en el Masterplan La Reserva (Bayunca): Altorena/Vantto quedan ~5-6 km al sureste; Le Perle ~3,4 km al sur.",
+      "lat": 10.5338933,
+      "lon": -75.4753179,
+      "sells": "lote + casa (modelo York/Oxford/Cambridge) en condominio de 68 lotes; el lote se compra y financia aparte y la casa se 'asegura' a precio fijo",
+      "lot_sizes_m2": "no publicado (el mapa del sitio muestra 68 lotes numerados sobre un render; areas no indicadas; los datos de ejemplo del mapa '500 m2/450 m2' son plantilla, no reales)",
+      "lot_price": "no publicado: el sitio vende el lote por separado ('Elige tu lote... financia el 100% de su valor directamente con nosotros, sin intereses'), pero no da su precio",
       "lot_price_m2": "no encontrado",
       "house_sizes_m2": "York 75.29 construidos + 51.80 terrazas (2 hab, 1 bano); Oxford 131.24 + 67.66 (3 hab, 3 banos + social); Cambridge 154.34 + 50.04 (3 hab, 3 banos + social). Todas 2 pisos, piscina privada y parqueadero. Area de lote no publicada.",
-      "house_price": "Precio fijo: York 511.740.000; Oxford 847.440.000; Cambridge 932.040.000 (windsorvillas.com.co, visto 2026-12-07)",
+      "house_price": "Precio fijo SOLO de la casa (segun el proceso 'Paso 01 lote / Paso 02 casa'): York 511.740.000; Oxford 847.440.000; Cambridge 932.040.000 (windsorvillas.com.co, visto 2026-12-07). El costo total = lote (precio no publicado) + casa. Que incluye el precio fijo (acabados, cocina, piscina): solo 'Extras: piscina privada y parqueadero'; resto no encontrado.",
       "price_dates_and_sources": [
-        "Sin precio publicado. Sitio colettayfazzi.com/windsor-villas y BROCHURE-WINDSOR.pdf (creado 2026-04-29) consultados 2026-12-07: no incluyen precios, areas ni plan de pagos.",
+        "2026-12-07 windsorvillas.com.co/villa/york|oxford|cambridge y /proyecto: precios fijos de casa arriba (corrige la nota previa 'sin precio publicado', que solo aplicaba al brochure de Coletta & Fazzi).",
+        "2026-12-07 windsorvillas.com.co/contacto (FAQ): lote financiado directamente a 42 meses sin intereses; lote + casa hasta 54 meses directamente con la promotora; personalizacion con arquitectos.",
         "Comparables de mercado (no del proyecto): Casa del Mar 190 m2 1.420 M COP (wilsonfranco.co); casa 168 m2 Km 10 via al Mar 2.453 M COP (fincaraiz 194645851)."
       ],
-      "status": "Preventa/lanzamiento (brochure 'entrega 5' de abril-mayo 2026, solo renders). Avance de obra: no encontrado.",
-      "delivery": "no encontrado",
-      "titled": "no encontrado (fiducia no encontrada)",
+      "status": "Preventa sobre planos: solo renders (fotos de 'galeria' del sitio son plantilla de ejemplo). Avance de obra: no encontrado.",
+      "delivery": "no encontrado (ni en sitio, FAQ, politicas ni brochure)",
+      "titled": "no encontrado; promotora sin NIT ('Por confirmar'); fiducia no mencionada",
       "utilities": "Brochure: planta electrica en zonas comunes, vias en concreto, parqueadero. Acueducto, alcantarillado, gas, internet: no encontrado.",
-      "construction_rules": "No aplica: el proyecto entrega villas de diseno uniforme (no lote para diseno propio).",
+      "construction_rules": "Casa de uno de 3 modelos del proyecto (personalizable con los arquitectos de Windsor); no es lote para diseno libre. Plazo para construir: no encontrado.",
       "admin_fee": "no encontrado",
       "amenities": [
         "Club House, salon social, lobby",
@@ -1548,12 +1549,15 @@
         "Lago natural con mirador, espejos de agua, reading garden, relaxing lounge"
       ],
       "distance_to_sea": "no encontrado; ESTIMACION ~1,5-3 km a la costa (Manzanillo del Mar/Punta Canoa) segun el mapa del brochure. No es frente al mar.",
-      "commute_cotecmar_min_estimate": "ESTIMACION (no medida): Zona Norte Km ~12-14 via al Mar -> Anillo Vial/Perimetral/Pedro de Heredia/Variante -> Mamonal Km ~9: ~35-40 km; ~50-60 min fuera de pico, 65-85 min en hora pico. Probablemente excede el limite de 40-50 min.",
+      "commute_cotecmar_min_estimate": "OSRM 2026-12-07: 44,2 km, 49,5 min sin trafico (Via al Mar -> Pontezuela -> Bayunca -> Variante -> Mamonal); hora pico estimada 64-79 min. Excede 40-50 min.",
       "red_flags": [
-        "Proyecto en preventa sin precios, areas, licencia, fiducia ni fecha de entrega publicadas; promotora sin razon social identificada.",
-        "Gerencia comercial ligada a la marca Prado Verde, cuyas entidades (Especialmente S.A.S., Promotora Grupo Prado Verde S.A.S., Coletta & Fazzi) son poco claras; verificar en Camara de Comercio quien vende y quien es titular del predio.",
-        "No se encontraron quejas ni noticias en El Universal sobre Windsor Villas, Coletta & Fazzi o Prado Verde (busqueda 2026-12-07); la ausencia no es garantia.",
-        "Producto (villas 2 pisos con piscina privada) muy probablemente por encima del presupuesto de 480-620 M segun comparables de la zona."
+        "Promotora sin persona juridica identificada: su propia politica de privacidad dice 'NIT: Por confirmar' (actualizada 16-ago-2026).",
+        "Grupo ADOS, Coletta & Fazzi y B04 Arquitectura: razon social/NIT no encontrados; sin historial de proyectos entregados verificable.",
+        "Venta sobre planos con 'financiacion directa' a 42-54 meses sin fiducia, licencia ni fecha de entrega publicadas: el dinero iria a la promotora sin proteccion.",
+        "'Precio fijo' de 511,7 M es solo la casa; el lote se paga aparte (precio no publicado), asi que York queda probablemente por encima del techo de 620 M.",
+        "Sitio con contenido de plantilla (galeria 'Imagenes de ejemplo', mapa con datos de ejemplo): proyecto en fase muy temprana.",
+        "Trayecto a COTECMAR ~50 min sin trafico y ~64-79 min en pico (OSRM).",
+        "No se encontraron quejas ni noticias sobre Windsor Villas, Grupo ADOS o Coletta & Fazzi (busqueda 2026-12-07); la ausencia no es garantia."
       ],
       "listings": [],
       "sources": [
@@ -1565,11 +1569,133 @@
         "https://wilsonfranco.co/casa-venta-casas-del-mar-cartagena-de-indias/162745 (comparable)",
         "https://www.fincaraiz.com.co/casa-en-venta-en-cartagena-de-indias-cartagena/194645851 (comparable)",
         "Instagram @windsor.villas (citado en brochure, no consultado)",
-        "https://windsorvillas.com.co/proyecto"
+        "https://windsorvillas.com.co/proyecto",
+        "https://windsorvillas.com.co/",
+        "https://windsorvillas.com.co/galeria",
+        "https://windsorvillas.com.co/map",
+        "https://windsorvillas.com.co/contacto",
+        "https://windsorvillas.com.co/politicas-privacidad",
+        "https://windsorvillas.com.co/villa/york",
+        "https://windsorvillas.com.co/villa/oxford",
+        "https://windsorvillas.com.co/villa/cambridge",
+        "https://maps.app.goo.gl/zaMSKktSkGq41YeU9 -> google.com/maps/place/Windsor+Villas/@10.5338933,-75.4753179",
+        "https://router.project-osrm.org/route/v1/driving/-75.4753179,10.5338933;-75.5076226,10.3264994?overview=false",
+        "https://nominatim.openstreetmap.org/search?q=Colegio+Britanico+de+Cartagena"
       ],
-      "land_use_license": "no encontrado: sin numero de licencia de urbanismo/construccion, curaduria ni fiducia en sitio o brochure. Uso: se presenta como 'proyecto residencial' (vivienda); uso turistico no mencionado. Verificar licencia en Curadurias 1/2 y certificado de uso del suelo.",
-      "short_term_rental": "no encontrado: sin mencion de renta corta, Airbnb ni operador obligatorio; reglamento de propiedad horizontal no publicado. Al presentarse como residencial, la renta corta dependera del reglamento PH y del registro RNT.",
-      "notes_user": "El comprador vio la publicidad de la villa York por 511,7 M"
+      "land_use_license": "no encontrado: sin numero de licencia ni curaduria en sitio, politicas, FAQ ni brochure; busqueda en seguimientopot.cartagena.gov.co sin resultados. Uso declarado: '100% residencial'. Clase de suelo: no confirmada.",
+      "short_term_rental": "no encontrado. La pagina de York la presenta como 'casa vacacional o inversion patrimonial', pero el home dice 'proyecto 100% residencial'; reglamento PH no publicado.",
+      "notes_user": "El comprador vio la publicidad de la villa York por 511,7 M",
+      "verificacion_2026_12_07": {
+        "1_promotora_y_constructora": {
+          "promotora": "Windsor Villas (nombre comercial). Politica de privacidad (ultima actualizacion 16-ago-2026): 'Responsable del tratamiento... Windsor Villas... NIT: Por confirmar', direccion solo 'Zona Norte, Cartagena', correo privacidad@windsorvillas.com.co, WhatsApp +57 317 3720932. Razon social, NIT, fecha de constitucion, representante legal: no encontrados.",
+          "desarrollador": "Grupo ADOS (logo 'ADOS Grupo Inmobiliario' en windsorvillas.com.co, archivo socios/ados.png). Razon social, NIT, antiguedad, tamano: no encontrados. Busquedas web 'Grupo ADOS' Cartagena, 'ADOS Grupo Inmobiliario', 'ADOS S.A.S.' NIT sin resultados pertinentes (solo homonimos: Constructora Grupo Adin S.A.S., Manga, 2021; Doos S.A.S.; Adosa Real Estate en Marbella) - sin vinculo demostrado. einforma e informacolombia bloquearon consultas (HTTP 429).",
+          "urbanismo": "B04 Arquitectura (logo 'B04 Arquitectura'). Altorena usa 'B04STUDIO': mismo prefijo de marca, probablemente la misma firma, NO confirmado (no se encontro web ni NIT de ninguna).",
+          "diseno_villas": "Estudio con logo 'no.' (nombre no legible/identificado).",
+          "comercial": "Coletta & Fazzi: se presenta como gerencia comercial nacida de la constructora de la marca Prado Verde; portafolio: Windsor Villas, Prado Verde (Le Perle, Primavera, Imola Park, Village Beach Tubara), Corales de Baru, Santa Rosa del Norte, Riviera del Norte, Tucana. Razon social/NIT no publicados. Entidad relacionada conocida: Promotora Grupo Prado Verde S.A.S. NIT 900936297-2 (de la entrada Le Perle), sin vinculo formal demostrado con Windsor.",
+          "fuentes": [
+            "https://windsorvillas.com.co/politicas-privacidad",
+            "https://windsorvillas.com.co/proyecto",
+            "https://colettayfazzi.com/",
+            "https://colettayfazzi.com/windsor-villas/"
+          ]
+        },
+        "2_historial_resenas_quejas": {
+          "resultado": "Proyectos entregados con escritura de Grupo ADOS: no encontrado. Quejas/demandas/resenas sobre Windsor Villas, Grupo ADOS o Coletta & Fazzi: no encontradas (busquedas web, El Universal, Trustpilot via buscador; 2026-12-07). Prado Verde Primavera (Turbaco) aparece en Feria de Vivienda El Universal 2024, sin quejas. Rama Judicial por NIT y SIC: no consultados (sin NIT). Instagram @windsor.villas: no consultable sin sesion.",
+          "fuentes": [
+            "https://www.eluniversal.com.co/cartagena/2024/04/26/atentos-la-feria-de-vivienda-tu-casa-inicia-hoy/",
+            "https://colettayfazzi.com/servicios/"
+          ]
+        },
+        "3_fiducia": {
+          "resultado": "No encontrada. El sitio solo habla de 'Financiacion directa con la promotora a 42 meses, sin intereses ni intermediarios bancarios' (lote) y 'hasta en 54 meses directamente con nosotros' (lote + casa). No se indica fiduciaria, encargo fiduciario ni patrimonio autonomo, ni a que cuenta/titular van los pagos.",
+          "fiduciaria": "ninguna conocida",
+          "fuentes": [
+            "https://windsorvillas.com.co/contacto",
+            "https://windsorvillas.com.co/proyecto"
+          ]
+        },
+        "4_licencias_y_suelo": {
+          "resultado": "No encontrado: ningun numero de licencia de urbanismo/parcelacion/construccion, curaduria ni fecha en sitio, FAQ, politicas ni brochure; busqueda en seguimientopot.cartagena.gov.co sin resultado. Clase de suelo: no confirmada (Via al Mar km ~14-15, sector donde coexisten suelo de expansion y rural suburbano segun POT; verificar). Uso declarado '100% residencial'.",
+          "fuentes": [
+            "https://windsorvillas.com.co/",
+            "https://windsorvillas.com.co/proyecto"
+          ]
+        },
+        "5_terreno": {
+          "resultado": "Propietario del predio, matricula inmobiliaria, gravamenes: no encontrados (no publicos). El 'mapa interactivo' muestra un render de 68 lotes; no hay plano catastral.",
+          "fuentes": [
+            "https://windsorvillas.com.co/map",
+            "https://windsorvillas.com.co/imgs/map-windsor.webp"
+          ]
+        },
+        "6_producto_precio_pago": {
+          "tipologias": "York 75.29 m2 construidos + 51.80 terrazas = 127.09 m2 (2 hab, 1 bano); Oxford 131.24 + 67.66 = 198.90 m2 (3 hab, 3 banos + social); Cambridge 154.34 + 50.04 = 204.38 m2 (3 hab, 3 banos + social, sala TV). Todas 2 pisos, piscina privada y parqueadero.",
+          "area_lote": "no publicada para ningun lote (68 lotes en el plano; datos '500/450 m2' del mapa son placeholders de plantilla).",
+          "precio": "Precio fijo casa (visto 2026-12-07): York 511.740.000; Oxford 847.440.000; Cambridge 932.040.000. Precio del lote: NO publicado y se paga ADEMAS de la casa.",
+          "que_incluye": "Solo se declara 'Extras: piscina privada y parqueadero'. Acabados, cocina, IVA/gastos notariales: no encontrado.",
+          "plan_pago": "Lote: 100% financiado directo, 42 meses sin intereses. Lote + casa: hasta 54 meses directo; el precio de la casa queda congelado al negociar desde el inicio. Porcentajes de separacion/cuota inicial/saldo: no publicados ('Personaliza tu plan de pagos').",
+          "fuentes": [
+            "https://windsorvillas.com.co/villa/york",
+            "https://windsorvillas.com.co/villa/oxford",
+            "https://windsorvillas.com.co/villa/cambridge",
+            "https://windsorvillas.com.co/contacto",
+            "https://windsorvillas.com.co/proyecto"
+          ]
+        },
+        "7_reglas_construccion": {
+          "resultado": "Solo se puede construir uno de los 3 modelos del proyecto (personalizable con el equipo de arquitectos de Windsor); construye el proyecto. Plazo para iniciar/terminar la casa, aislamientos: no encontrado.",
+          "fuentes": [
+            "https://windsorvillas.com.co/proyecto",
+            "https://windsorvillas.com.co/contacto"
+          ]
+        },
+        "8_obra_y_entrega": {
+          "resultado": "Fecha de entrega oficial: no encontrada. Avance: solo renders; galeria del sitio todavia con texto de plantilla ('Imagenes de ejemplo. Reemplazalas...'). Sin fotos fechadas ni noticias.",
+          "fuentes": [
+            "https://windsorvillas.com.co/galeria"
+          ]
+        },
+        "9_servicios_publicos": {
+          "resultado": "Agua (Aguas de Cartagena o carrotanque), alcantarillado, energia (Afinia), gas: no encontrado en el sitio. Brochure anterior: planta electrica en zonas comunes y vias en concreto. Contexto: Acuacar reporta deficit de agua en Zona Norte en 2026 (ver entrada Vantto).",
+          "fuentes": [
+            "https://colettayfazzi.com/wp-content/uploads/2026/05/BROCHURE-WINDSOR.pdf"
+          ]
+        },
+        "10_administracion_zonas_comunes_mar": {
+          "administracion": "no encontrado",
+          "zonas_comunes": "Club house, salon social, lobby, piscina adultos y ninos, padel, cancha multiple, senderos, lago natural, reading garden, relaxing lounge; seguridad 24/7.",
+          "distancia_mar": "Sitio: '10 minutos Playas de Manzanillo'. Estimacion por coordenadas: ~1,5-3 km a la linea de costa (no medido; Overpass no respondio). No es frente al mar.",
+          "fuentes": [
+            "https://windsorvillas.com.co/proyecto"
+          ]
+        },
+        "11_renta_corta": {
+          "resultado": "no encontrado en reglamento (no publicado). Mensaje contradictorio: York 'ideal como primera vivienda, casa vacacional o inversion patrimonial' vs. home '100% residencial'. Operador obligatorio/comision: no encontrado.",
+          "fuentes": [
+            "https://windsorvillas.com.co/villa/york",
+            "https://windsorvillas.com.co/"
+          ]
+        },
+        "12_ubicacion_y_ruta": {
+          "coordenadas": "10.5338933, -75.4753179 (ficha Google Maps 'Windsor Villas', resuelta del enlace del sitio).",
+          "contexto": "Junto a la Via al Mar, ~0,6 km al sur del Colegio Britanico (OSM). Fuera del Masterplan La Reserva (Altorena/Vantto a ~5-6 km). Nominatim: Cartagena de Indias, CP 130007.",
+          "ruta_osrm": "44,2 km / 49,5 min sin trafico por Via al Mar -> Via a Pontezuela -> Pontezuela-Bayunca -> Via Cartagena-Bayunca -> Variante de Cartagena -> Variante Mamonal-Gambote -> Via Mamonal. Ruta alternativa por la ciudad (Av. Santander/Perimetral/Pedro de Heredia/Mamonal) forzada con punto intermedio: ~35 km, ~63 min sin trafico.",
+          "hora_pico": "64-79 min (x1,3-1,6). Excede el limite de 40-50 min.",
+          "fuentes": [
+            "https://maps.app.goo.gl/zaMSKktSkGq41YeU9",
+            "https://router.project-osrm.org/route/v1/driving/-75.4753179,10.5338933;-75.5076226,10.3264994?overview=false"
+          ]
+        }
+      },
+      "ruta_cotecmar": {
+        "origen_lat": 10.5338933,
+        "origen_lon": -75.4753179,
+        "km": 44.2,
+        "min_sin_trafico": 49.5,
+        "min_hora_pico_estimado": "64-79",
+        "supuesto": "OSRM (flujo libre) x1,3-1,6 para salida 6:00-7:30 am; la ruta usa vias rurales Pontezuela-Bayunca y la Variante de Cartagena con trafico pesado de camiones hacia Mamonal; no se hallaron datos publicos de trafico tipico para este trayecto. La alternativa por la ciudad (~35 km) es mas lenta (~63 min sin trafico).",
+        "fuente_coordenadas": "Enlace Google Maps del sitio oficial (https://maps.app.goo.gl/zaMSKktSkGq41YeU9) -> ficha 'Windsor Villas' !3d10.5338933!4d-75.4753179"
+      }
     },
     {
       "name_given": "Fisher Beach (variantes revisadas: Fisher Beach Cartagena, Fischer Beach, Fisher's Beach, Fishers Beach, Fisherman Beach, Fisher Beach Club/Resort)",
