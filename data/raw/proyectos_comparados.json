@@ -250,25 +250,26 @@
     {
       "name_given": "Altorena",
       "real_name": "Altorena Condominio ('Altorena Elevated Living'), parte del Masterplan La Reserva",
-      "developer": "Promotora Altorena Condominio S.A.S. (NIT 902006925, empresa MICRO segun RUES/La Republica); constructor San Martin Group; arquitectura B04STUDIO",
-      "location": "Zona Norte de Cartagena, Masterplan La Reserva (430 ha), cerca de la antigua reserva San Simeon; ~5-7 min de Serena del Mar, 7 min U. de los Andes, acceso a Kristal Malls 3 min (segun corredor). Km exacto no publicado. Coordenadas aproximadas inferidas.",
+      "developer": "Promotora Altorena Condominio S.A.S. (NIT 902006925, empresa MICRO segun La Republica/RUES; actividad: preparacion del terreno y otras obras de ingenieria civil); constructor San Martin Group S.A.S. (NIT 901.248.303, Bocagrande, Cartagena; fundada 2019 en Santa Rosa de Lima); arquitectura B04STUDIO. Tierra matriz del Masterplan La Reserva: Colinas San Simeon S.A.S. (NIT 900.076.482-8), titular de la licencia de parcelacion",
+      "location": "Zona Norte rural de Cartagena, corregimiento de Bayunca (predios 'Lote 3' y 'Lote B' de la licencia de parcelacion 'La Reserva'), junto a la antigua reserva San Simeon; ~7 min de Serena del Mar / U. de los Andes segun comercializador. Km exacto no publicado. Coordenadas aproximadas inferidas.",
       "lat": 10.49,
       "lon": -75.45,
       "sells": "lotes",
       "lot_sizes_m2": "201-630 m2 (otra fuente hasta 651 m2; promedio ~230 m2); 648 lotes en 3 etapas, 26 ha",
-      "lot_price": "Desde 210 M (Semana, sep-2026); otras fuentes 180,9 M (201 m2), 231 M (235 m2), 236 M",
+      "lot_price": "Desde 210 M (Semana, sep-2026); 213 M 'precio de referencia' (Bahia Investment / Raices Group, consultado 2026-12-07); otras fuentes 180,9 M (201 m2), 231 M, 236 M",
       "lot_price_m2": "~0,9-1,17 M COP/m2 (calculo propio a partir de 180,9 M/201 m2 y 236 M/201 m2); no publicado oficialmente",
       "house_sizes_m2": "Casas de referencia (no se venden aun): Tipo 1 154 m2 (3 alc), Tipo 2 306 m2 (5 alc)",
       "house_price": "no encontrado (desarrollador 'en reuniones' sobre construccion de casas)",
       "price_dates_and_sources": [
         "Desde 210 M, separacion 2 M, 20% cuota inicial, 54 meses sin interes, 15% final: Semana 2026-09-29 (contenido patrocinado)",
         "236 M: cartagenafincaraiz.com (Nicanor Carazo), consultado 2026-12-06",
-        "180,9 M (201 m2) y 231 M (235 m2): snippets de valoricemos.com.co / invierteinmobiliaria"
+        "180,9 M (201 m2) y 231 M (235 m2): snippets de valoricemos.com.co / invierteinmobiliaria",
+        "213 M desde, cuota mensual desde 2,6 M, separacion 2 M, 20% inicial, 54 meses 0% interes, recaudo Bancolombia: altorena.netlify.app (pagina de referencia de Bahia Investment, no oficial) y raicesgroupinmobiliaria.com, consultados 2026-12-07"
       ],
-      "status": "Sobre planos. Etapa 1 (234 lotes) en venta, 30% vendida (sep-2026).",
-      "delivery": "Contradictorio: 2030-01-01 en ficha; memoria tecnica 'entrega total proyectada 2031'. 10% final se paga a la entrega del lote.",
+      "status": "Sobre planos. Etapa 1 (234 lotes) en venta, 30% vendida segun Semana (sep-2026); inventario actual no publicado ('cambia a diario'). Lanzamiento de etapa 2: no encontrado.",
+      "delivery": "Sin fecha oficial publicada. Corredor (Nicanor Carazo) indica 2030-01-01 y 4 etapas; memoria tecnica 'entrega total proyectada 2031'. 10%-15% final se paga a la entrega del lote.",
       "titled": "no encontrado (lotes no entregados aun)",
-      "utilities": "'Lotes urbanizados' (anunciado); detalle de acueducto/alcantarillado/energia/gas no encontrado",
+      "utilities": "'Lotes urbanizados' (anunciado). La licencia de parcelacion de La Reserva cita viabilidad de acueducto de Aguas de Cartagena (13-ago-2024) para 'Colinas de San Simeon'; alcantarillado, energia (Afinia) y vias: no encontrado. Proyectos previos del constructor (p. ej. Alcala) anuncian solo energia y vias en zahorra.",
       "construction_rules": "Hasta 2 pisos + altillo; fachadas en tonos arena/beige, ventanales con marco oscuro, vidrio en terrazas; retiros/materiales segun manual del proyecto. Desarrollador ofrece diseno de casa y tramite de licencia (costos a cargo del comprador). Plazo para construir y area min/max: no encontrado.",
       "admin_fee": "no publicado",
       "amenities": [
@@ -282,11 +283,15 @@
       "distance_to_sea": "Manzanillo del Mar ~7 km (10-15 min); no tiene acceso a playa",
       "commute_cotecmar_min_estimate": "ESTIMACION (no medida): COTECMAR Mamonal (Km ~9) esta al sur de la ciudad y la Zona Norte al lado opuesto; ~30-35 km por vias urbanas (Perimetral/Pedro de Heredia/Anillo Vial). ~50-70 min en hora pico.",
       "red_flags": [
-        "Promotora recien constituida (NIT serie 902) y de tamano MICRO; SIN fiduciaria segun corredor (financiacion directa).",
-        "Entrega del lote hasta 2030-2031: 4-5 anos de espera antes de poder construir y de obtener credito de construccion.",
+        "SIN fiduciaria: los pagos (separacion, cuota inicial, 54 cuotas) van directo a la promotora (portal ecollect / recaudo Bancolombia); no hay patrimonio autonomo ni encargo fiduciario conocido.",
+        "Promotora recien constituida (NIT serie 902, ~2025) y de tamano MICRO; capital y socios no publicados.",
+        "La unica licencia encontrada es de PARCELACION (suelo rural/suburbano) del masterplan completo (43 lotes resultantes, vigencia 36 meses); no se encontro licencia especifica para los 648 lotes de 201-630 m2 de Altorena.",
+        "Constructor San Martin Group: modelo de lotes campestres con financiacion directa sin fiducia; varios proyectos en 'proceso de entrega', ninguno confirmado como entregado y escriturado; patrimonio neto reportado ~366 M COP (2025) frente a ventas 5-10 mil M.",
+        "Entrega del lote 2030-2031: 4-5 anos de cuotas antes de poder construir u obtener credito.",
         "Datos contradictorios entre fuentes (648 vs 300 lotes; 3 vs 4 etapas; precios 180-236 M; 2030 vs 2031).",
-        "Cobertura de prensa es patrocinada (Semana 'Hablan las marcas'); rentabilidad 8% anual es afirmacion comercial.",
-        "No se encontraron quejas publicas (busqueda limitada)."
+        "Cobertura de prensa patrocinada (Semana 'Hablan las marcas'); rentabilidad 8% anual es afirmacion comercial.",
+        "Contacto comercial de la pagina de referencia es un gmail 'comercialveranorte' (equipo de Veranorte/San Martin Group).",
+        "No se encontraron quejas, demandas ni alertas de Supersociedades/Superfinanciera/SIC/El Universal (busqueda limitada)."
       ],
       "listings": [
         {
@@ -303,8 +308,97 @@
         "https://cartagenafincaraiz.com/proyectos/altorena-condominio-cartagena/",
         "https://empresas.larepublica.co/colombia/bolivar/cartagena/promotora-altorena-condominio-s-a-s-902006925",
         "https://valoricemos.com.co/proyectos/altorena/",
-        "https://invierteinmobiliaria.com.co/proyecto/altoarena-elevated-living/"
-      ]
+        "https://invierteinmobiliaria.com.co/proyecto/altoarena-elevated-living/",
+        "https://seguimientopot.cartagena.gov.co/sites/default/files/documentos/normativa/2026-03/licencia_0392_000100010260000940.pdf",
+        "https://directorio-empresas.einforma.co/informacion-empresa/colinas-san-simeon-sa",
+        "https://sanmartingroup.com.co/",
+        "https://empresas.larepublica.co/colombia/bolivar/cartagena/san-martin-group-s-a-s-901248303",
+        "https://altorena.netlify.app/",
+        "https://raicesgroupinmobiliaria.com/"
+      ],
+      "verificacion_2026_12_07": {
+        "1_fiducia": {
+          "resultado": "No encontrada para Altorena ni para el Masterplan La Reserva. El corredor Nicanor Carazo afirma que 'no cuenta con fiduciaria y la financiacion es directa con la promotora/constructora'. La web oficial no menciona fiducia; los pagos se hacen por un portal ecollect y, segun la pagina de referencia de Bahia Investment, con recaudo en Bancolombia (cuenta comercial, no patrimonio autonomo).",
+          "fiduciaria": "ninguna (no encontrado)",
+          "fuentes": [
+            "https://cartagenafincaraiz.com/proyectos/altorena-condominio-cartagena/ (via snippet de busqueda; pagina bloquea bots)",
+            "https://altorenacartagena.com/",
+            "https://altorena.netlify.app/"
+          ]
+        },
+        "2_licencia_y_suelo": {
+          "licencia_encontrada": "Resolucion No. 0392 del 7-nov-2025 (ejecutoria 3-dic-2025), Curaduria Urbana No. 2 de Cartagena, radicado 13001-2-25-0197 del 20-ago-2025: 'licencia de parcelacion al proyecto denominado La Reserva', predios 'Lote 3' y 'Lote B', corregimiento de Bayunca; area 4.302.642,71 m2 (~430 ha, coincide con el masterplan); 43 lotes resultantes; vigencia 36 meses (hasta ~dic-2028, prorrogable). Titular: Colinas San Simeon S.A.S. Texto leido solo por fragmentos de busqueda (PDF tras Cloudflare).",
+          "licencia_especifica_altorena": "no encontrado (ni urbanismo, ni subdivision, ni reglamento de propiedad horizontal para los 648 lotes)",
+          "clasificacion_suelo": "No confirmada en el texto. Inferencia: una licencia de 'parcelacion' solo aplica a suelo rural/rural suburbano (Decreto 1077 de 2015); Bayunca es corregimiento rural y el corredor Bayunca-Pontezuela tiene norma de suelo rural suburbano en el POT. Por tanto NO es suelo urbano; lotes de 201 m2 en suelo suburbano deberian verificarse contra la densidad permitida (Cardique/POT).",
+          "fuentes": [
+            "https://seguimientopot.cartagena.gov.co/sites/default/files/documentos/normativa/2026-03/licencia_0392_000100010260000940.pdf",
+            "https://seguimientopot.cartagena.gov.co/sites/default/files/2025-01/10.%20Analisis%20desarrollo%20suelo%20rural%20y%20suburbano.pdf"
+          ]
+        },
+        "3_masterplan_la_reserva": {
+          "propietario_desarrollador": "Colinas San Simeon S.A.S., NIT 900.076.482-8 (Cartagena; actividad registrada 'apoyo a la agricultura'; patrimonio neto reportado 35.213 M COP a 31-dic-2025 segun einforma); representante legal en la licencia: Luis Alfonso Arias Garcia. Semana no nombra al dueno del masterplan.",
+          "otros_proyectos": "Alicante Condominio (se presenta como parte de La Reserva: 628 lotes de 120-459 m2 en 11,7 ha, segun snippet de su web). Otros no confirmados.",
+          "vias_servicios": "Agua: la licencia cita viabilidad de servicio de acueducto de Aguas de Cartagena del 13-ago-2024 para el proyecto 'Colinas de San Simeon' (viabilidad, no conexion ejecutada). Alcantarillado/tratamiento de aguas residuales: no encontrado. Energia: no encontrado. Vias internas y acceso: no encontrado.",
+          "fuentes": [
+            "https://seguimientopot.cartagena.gov.co/sites/default/files/documentos/normativa/2026-03/licencia_0392_000100010260000940.pdf",
+            "https://directorio-empresas.einforma.co/informacion-empresa/colinas-san-simeon-sa",
+            "https://alicantecondominio.com/"
+          ]
+        },
+        "4_san_martin_group": {
+          "razon_social": "SAN MARTIN GROUP S.A.S., NIT 901.248.303 (DV 0 segun einforma: 9012483030)",
+          "domicilio": "Cra 4 #5-123, Edificio Acuarela, Local 1, Bocagrande, Cartagena; sala de ventas en Santa Rosa de Lima (proyecto Palma Rosa 1, via Chiricoco)",
+          "antiguedad": "Fundada en 2019 en Santa Rosa de Lima (web propia); NIT serie 901.2xx coherente con constitucion ~2018-2019",
+          "tamano": "MEDIANA segun La Republica; ventas 2025 en rango 5.000-10.000 M COP, utilidad < 1.000 M, patrimonio neto 366,5 M COP (balance 31-dic-2025, einforma)",
+          "actividad": "Preparacion del terreno; otras obras de ingenieria civil; construccion de edificios residenciales. Camacol Bolivar la describe como comercializadora de proyectos campestres e insulares. Miembro de Camacol.",
+          "proyectos": "Segun su web: Veranorte (Zona Norte, 347 lotes, desde 60 M, VENDIDO), Alcala Condominio Campestre (Santa Rosa de Lima, 1.346 lotes, desde 24 M, entrega 2027), Grand Bay (Baru, 260 lotes, desde 177 M), Rancho I y II, La Primavera, Sevilla & Galicia, Andalucia, Toledo, Palma Rosa I y II, San Martin I, II y III. Varios en 'proceso de entrega'; ninguno confirmado como entregado/escriturado. Todos con financiacion directa 36-48 meses sin intereses 'sin intermediarios bancarios'; ninguna mencion de fiducia.",
+          "vinculo_veranorte": "SI: Veranorte figura como proyecto de San Martin Group en su web; ademas el contacto de la pagina de referencia de Altorena es comercialveranorte@gmail.com. Reventa en Metrocuadrado indica entrega estimada de Veranorte 2028-2029.",
+          "quejas_demandas": "no encontrado (busqueda web limitada; no se consulto Rama Judicial por NIT ni SIC)",
+          "fuentes": [
+            "https://sanmartingroup.com.co/",
+            "https://sanmartingroup.com.co/nuestra-empresa/",
+            "https://sanmartingroup.com.co/portfolio/alcala-condominio-campestre/",
+            "https://empresas.larepublica.co/colombia/bolivar/cartagena/san-martin-group-s-a-s-901248303",
+            "https://directorio-empresas.einforma.co/informacion-empresa/san-martin-group-sas",
+            "https://www.metrocuadrado.com/inmueble/venta-lote-cartagena-de-indias-via-pontezuela-bayunca/12937-M7096771"
+          ]
+        },
+        "5_promotora_altorena": {
+          "razon_social": "Promotora Altorena Condominio S.A.S., NIT 902006925",
+          "fecha_constitucion": "no encontrado (NIT serie 902 sugiere 2025)",
+          "socios_representante_legal": "no encontrado",
+          "capital": "no encontrado",
+          "tamano_actividad": "MICRO; preparacion del terreno y construccion de otras obras de ingenieria civil; Cartagena, Bolivar",
+          "gerente_proyecto": "Manuela Sedan Monroy (citada como gerente del proyecto en Semana)",
+          "sala_ventas": "Cra 2 #12-00, Edificio Murano Trade Center, of. 1505, Cartagena",
+          "fuentes": [
+            "https://empresas.larepublica.co/colombia/bolivar/cartagena/promotora-altorena-condominio-s-a-s-902006925",
+            "https://www.semana.com/hablan-las-marcas/articulo/altorena-el-proyecto-de-lotes-residenciales-que-transforma-la-zona-norte-de-cartagena-bajo-el-concepto-de-elevated-living/202647/"
+          ]
+        },
+        "6_precios_inventario_entrega": {
+          "precio_actual": "Desde 213 M COP (referencia Bahia Investment/Raices Group, dic-2026); Semana sep-2026: desde 210 M; rango en portales 180,9-236 M",
+          "plan_pago": "Separacion 2 M; cuota inicial 20% (saldo de inicial en 3 meses); cuotas desde 2,5-2,6 M/mes a 54 meses 0%; cuota final 15% (Semana) o 10% a la entrega (fuente anterior)",
+          "inventario": "Etapa 1: 234 lotes, 30% vendida (Semana, sep-2026); inventario actual no publicado",
+          "etapa_2": "no encontrado",
+          "fecha_entrega_oficial": "no encontrado (2030-01-01 segun corredor; 2031 segun memoria tecnica)",
+          "fuentes": [
+            "https://altorena.netlify.app/",
+            "https://raicesgroupinmobiliaria.com/",
+            "https://www.semana.com/hablan-las-marcas/articulo/altorena-el-proyecto-de-lotes-residenciales-que-transforma-la-zona-norte-de-cartagena-bajo-el-concepto-de-elevated-living/202647/"
+          ]
+        },
+        "7_alertas": {
+          "quejas": "no encontrado para Altorena, Promotora Altorena ni San Martin Group",
+          "supersociedades_superfinanciera": "No se encontro alerta especifica sobre estos actores. Contexto: Supersociedades ha intervenido esquemas de captacion via promesas de compraventa sobre planos; El Universal reporta casos de incumplimiento de promotoras en Cartagena (p. ej. La Pradera, Vista Cartagena) y venta irregular de lotes en Turbaco/Tierrabomba.",
+          "el_universal": "no encontrado sobre Altorena/La Reserva/San Martin Group",
+          "fuentes": [
+            "https://www.supersociedades.gov.co/noticias/-/asset_publisher/atwl/content/medidas-de-intervenci%C3%93n-por-captaci%C3%93n-ilegal-de-dineros-del-p%C3%9Ablico",
+            "https://www.eluniversal.com.co/cartagena/la-constructora-nos-ha-incumplido-con-lo-prometido-CB4056040"
+          ]
+        },
+        "veredicto": "Dinero NO protegido: sin fiducia, pagos directos a una promotora MICRO recien creada, licencia solo de parcelacion del macrolote (sin licencia especifica para los lotes), entrega 2030-2031 y constructor con patrimonio pequeno y sin entregas escrituradas verificadas. No se recomienda pagar cuotas sin antes obtener: certificado de tradicion de la matricula, licencia de los lotes, contrato de fiducia o al menos garantia/hipoteca a favor del comprador, y certificados de existencia de la promotora y del propietario del suelo."
+      }
     },
     {
       "name_given": "Reserva 90",
