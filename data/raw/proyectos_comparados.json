@@ -1596,6 +1596,76 @@
         "https://www.acobir.com/proyectos/list/veranera/",
         "https://www.eluniversal.com.co/cartagena/atencion-lanzan-alerta-por-estafas-sobre-proyectos-de-vivienda-en-cartagena-EE7413996"
       ]
+    },
+    {
+      "name_given": "Kanora Bay (variantes revisadas: Canora Bay, Kanora, Kanorá Bay, Kanora Bay Cartagena, Canoa Bay/Kanoa Bay)",
+      "real_name": "AKEN MIND, Kanora Bay Residences (Kanora Bay), Punta Canoa(s), zona norte de Cartagena. Es el unico proyecto con ese nombre encontrado (2026-12-07); 'Canora Bay', 'Kanorá' y 'Canoa/Kanoa Bay' no arrojan proyectos en Colombia. Es un macroproyecto de inversion hotelera ('residencias operadas como hotel'), no un condominio residencial clasico.",
+      "developer": "No identificado con certeza. La Haus lista como constructora 'MORROGRANDE SAS' (sin NIT ni registro encontrado en einforma/directorios; no confundir con las sociedades Morros * de Epic Diseno+Construccion en Serena del Mar, sin vinculo encontrado). Operador/marca hotelera: AKEN Hotels & Resorts (marca de AMEK Group, fundada 2018, oficinas en Miami y Mar del Plata, Argentina; aliada de Sonesta desde 2025; en Colombia solo opera Bio Habitat Hotel en Armenia, Quindio). El sitio de la agencia (MOVING S.A.S.) muestra logos de gerencia, construccion, ventas, operador hotelero, diseno y parque de aventura sin nombrar empresas. Proyectos entregados por el desarrollador, NIT, tamano: no encontrado. Vinculo con San Martin Group / Patrimofy / Promotora Rubik / Coletta & Fazzi: no encontrado.",
+      "location": "Punta Canoa(s), Via al Mar, zona norte rural de Cartagena; '20 min del aeropuerto' (AKEN). Sala de ventas en 'Entrada Manzanillo' (kanorabay.com, segun buscador). El sitio dice 10 ha de parque natural y 180 m de frente de playa. Ubicacion exacta del predio: no publicada.",
+      "lat": 10.56,
+      "lon": -75.51,
+      "coords_note": "Aproximadas: centro de Punta Canoa (mapcarta ~10.56 N, 75.52 W); el predio exacto no se publica.",
+      "sells": "Lote de 180 m2 + suite hotelera amoblada construida por el proyecto: 'Family Residence' (suite 55 m2, 2 habitaciones) o 'Private Residence' (suite 44 m2, 1 habitacion); opcional piscina privada y firepit. Total previsto: 152 residencias AKEN MIND + 120 habitaciones hoteleras AKEN SOUL. No vende lotes libres para casa de 2 pisos ni apartamentos residenciales convencionales.",
+      "lot_sizes_m2": "180 m2 (unico tamano publicado)",
+      "lot_price": "Lote 180 m2 desde 189.000.000 COP (simulacion La Haus, 'no representa el precio final', fecha no indicada). Otro listado citado por buscador: desde 207.000.000 COP (fuente no verificada).",
+      "lot_price_m2": "~1,05 M COP/m2 (189 M / 180 m2, calculo propio)",
+      "house_sizes_m2": "Suite 44 m2 (1 hab.) o 55 m2 (2 hab.) construidos sobre lote de 180 m2",
+      "house_price": "Paquete lote + suite 'desde 508.000.000 COP' (La Haus; fecha no indicada; proyecto marcado 'ya no esta disponible en La Haus'). ~9,2-11,5 M COP/m2 construido incluyendo lote (calculo propio). Reventa/cesiones: no encontradas.",
+      "payment_plan": "Lote pagadero hasta 43 meses; suite se construye en 20 meses (La Haus). Simulacion La Haus del lote: separacion 6.000.000 + 38 mensualidades de 4.815.789 COP (= 189 M). Plan de pago de la suite: no encontrado. Sin credito bancario mencionado.",
+      "price_dates_and_sources": [
+        "lahaus.com/pd/cartagena/aken-mind-kanora-bay-residences: suite desde 508 M; lote hasta 43 meses; constructora MORROGRANDE SAS; consultado 2026-12-07, proyecto ya no disponible en La Haus, fecha de precio no indicada",
+        "Snippet de buscador (La Haus): lote 180 m2 desde 189 M, separacion 6 M y 38 cuotas de 4.815.789; consultado 2026-12-07",
+        "kanorabay.com (solo via snippets de buscador; el sitio bloquea bots): tipologias Family/Private Residence, 152 residencias + 120 habitaciones, 10 ha, 180 m de playa"
+      ],
+      "status": "Preventa sobre planos (lanzamiento con evento y video 2025 segun agencia MOVING). Avance de obra: no encontrado. Retirado de La Haus.",
+      "delivery": "Apertura julio 2028 (pagina AKEN 'opening soon'); otra pagina AKEN mas antigua decia 2027. Inconsistente.",
+      "titled": "no encontrado (no se sabe si se escritura el lote individual o se adquieren derechos fiduciarios/unidades en PH hotelera)",
+      "fiducia": "no encontrado: ninguna fuente nombra fiduciaria. La Haus solo dice genericamente que se 'evaluo' el uso de suelo y 'la constitucion del contrato de fiducia con garantias adecuadas' (texto estandar de su checklist).",
+      "land_use_license": "Licencia de urbanismo/construccion (numero, curaduria): no encontrada. Uso: turistico/hotelero (residencias operadas como hotel + hotel de 120 habitaciones). Suelo: Punta Canoa es suelo rural/suburbano del Distrito sobre la Via al Mar (no confirmado para este predio); verificar certificado de uso del suelo, licencia y si la unidad es vivienda o uso hotelero.",
+      "utilities": "no encontrado (agua, alcantarillado/PTAR, gas: no publicados)",
+      "construction_rules": "No aplica construccion libre: el proyecto construye la suite estandar (44/55 m2) en 20 meses; reglas de diseno, alturas y posibilidad de ampliar a casa de 2 pisos: no encontrado (probablemente no permitido).",
+      "admin_fee": "no encontrado (habria cuota de administracion/operacion hotelera; monto no publicado)",
+      "short_term_rental": "Si: es el modelo del proyecto. Residencias operadas como hotel por AKEN Hotels & Resorts ('administracion y gestion profesional de tu propiedad'); el operador es practicamente obligatorio. Contrato de operacion, % de participacion, uso propio permitido y RNT: no encontrado. Rentabilidad no publicada.",
+      "amenities": [
+        "Beach club con piscina infinita",
+        "Parque de aventura y deportes acuaticos",
+        "Senderos naturales, miradores de estrellas, zonas de bienestar",
+        "Zona infantil",
+        "Seguridad privada 24/7",
+        "10 ha de parque natural (segun sitio)"
+      ],
+      "distance_to_sea": "Frente al mar: 180 m de frente de playa segun kanorabay.com (dato del vendedor).",
+      "commute_cotecmar_min_estimate": "ESTIMACION (no medida): 60-85 min en hora pico a COTECMAR Mamonal Km ~9 (~40-45 km: Via al Mar - Crespo - Av. Santander/Pedro de Heredia o Perimetral - Mamonal); 45-55 min sin trafico. Excede la meta de 40-50 min. Verificar con Waze a las 6:30 am.",
+      "red_flags": [
+        "Desarrollador legal no confirmado: 'MORROGRANDE SAS' solo aparece en La Haus, sin NIT ni registro mercantil encontrado; ninguna pagina oficial nombra a la promotora.",
+        "Fiduciaria y licencia no publicadas en ninguna fuente.",
+        "Fecha de apertura inconsistente (2027 vs julio 2028) y proyecto retirado de La Haus.",
+        "Producto hotelero: suite de 44-55 m2 operada por un operador (AKEN) con poca presencia en Colombia; ingresos dependen del operador; no permite casa de 2 pisos.",
+        "Marketing de 'valorizacion del desarrollo completo' para primeros inversionistas.",
+        "Quejas, demandas o noticias en El Universal sobre Kanora Bay: no encontradas."
+      ],
+      "budget_fit": "Precio si cabe: paquete lote + suite desde ~508 M dentro de 480-620 M. Pero no cumple el objetivo de vivienda (suite hotelera de 44-55 m2, sin casa de 2 pisos), falla en commute (60-85 min estimado) y en seguridad juridica (sin fiducia/licencia visibles). Solo como inversion de renta corta, tras verificar fiducia, licencia y contrato de operacion.",
+      "listings": [
+        {
+          "url": "https://www.lahaus.com/pd/cartagena/aken-mind-kanora-bay-residences",
+          "type": "lote 180 m2 + suite hotelera (desarrollador)",
+          "area_m2": 180,
+          "price_cop": 508000000,
+          "note": "desde; lote simulado 189 M; proyecto ya no disponible en La Haus"
+        }
+      ],
+      "sources": [
+        "https://kanorabay.com/",
+        "https://www.lahaus.com/pd/cartagena/aken-mind-kanora-bay-residences",
+        "https://akenhotels.com/en/properties/kanora-bay-residences/",
+        "https://akenhotels.com/en/aken-mind-kanora-bay-residences-opening-soon/",
+        "https://akenhotels.com/en/aken-mind/",
+        "https://moving.com.co/kanorabay",
+        "https://www.youtube.com/watch?v=GvjMTo8PsVY",
+        "https://newsroom.sonesta.com/openings-renovations/sonestas-strategic-alliance-with-aken-hotels-resorts-expands-to-colombia/",
+        "https://www.forbesargentina.com/negocios/se-propusieron-revolucionar-industria-hospitalidad-hoy-tienen-sedes-mar-plata-miami-n7916",
+        "https://mapcarta.com/19688188"
+      ]
     }
   ]
 }
