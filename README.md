@@ -40,3 +40,9 @@ El estado, mi puntaje, comentarios y contactos se guardan en la base de datos de
 - Desplazamiento de 40 a 50 min a Mamonal es aceptable (los agentes estiman 50 a 65 min desde Serena del Mar, falta medirlo).
 - Idea de financiacion. Mama (y hermana) pagan el lote, el lote queda a nombre propio, el credito de construccion lo toma el, y se suma la venta del apto actual y las cesantias.
 - `finanzas/simulador_lote.py` compara tamanos de casa, credito y cuotas. `data/puntuar_lotes.py` puntua los lotes.
+
+## Informe final de decision (2026-12-07)
+
+https://claude.ai/artifact/Av8djVFeoCLLwMUwpuvghM (fuente en `informe/index.html`)
+
+Conclusion. Las preventas de la Zona Norte casi no tienen fiducia. Lo mas seguro es casa usada en Doral Cartagena (545 a 600 M) o el lote de reventa en Brisas de Cartagena (200 M por 500 m2, unico con trayecto dentro del limite).

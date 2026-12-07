@@ -1,0 +1,133 @@
+<title>Decisión de vivienda Cartagena</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work, a decision memo for one buyer
+   IDEA a navigation brief, routes measured against a time limit like a passage plan
+   PICTURE horizontal bars of rush hour commute per option, against the 50 min limit, coloured by legal safety
+   COLOUR white ground, deep sea teal, pale teal, raspberry for unprotected money
+   TYPE Libre Caslon Text + Inter
+   LAYOUT title and verdict across the top, commute chart full width, then tables in one column */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1416);--ink:light-dark(#14161a,#e8eef0);--mute:light-dark(#5b6770,#93a3ab);--rule:light-dark(#dfe5e8,#24323a);--teal:light-dark(#0b5d63,#62bcc2);--teal2:light-dark(#a9d6d9,#2b6f75);--risk:light-dark(#b3124e,#f06292);--panel:light-dark(#f4f8f9,#121c20)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;margin:0;overflow-x:clip}
+.band{padding-block:clamp(22px,3.5vw,44px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));max-width:1080px;margin:0 auto}
+h1{font:700 clamp(32px,4.4vw,48px)/1.05 "Libre Caslon Text",Georgia,serif;letter-spacing:-.02em;margin:0 0 10px}
+h2{font:700 24px/1.2 "Libre Caslon Text",Georgia,serif;margin:36px 0 10px}
+p{margin:8px 0}
+.lead{font-size:18px;max-width:68ch}
+.date{color:var(--mute);font-size:14px}
+.verdict{border-left:4px solid var(--teal);background:var(--panel);padding:14px 18px;margin:18px 0;max-width:80ch}
+.chart{margin-top:10px}
+.crow{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr) 92px;gap:10px;align-items:center;padding:5px 0;border-bottom:1px solid var(--rule)}
+.crow .n{font-size:14px}
+.crow .n small{display:block;color:var(--mute);font-size:13px}
+.track{position:relative;height:16px;background:linear-gradient(90deg,transparent calc(var(--lim) - 1px),var(--ink) calc(var(--lim) - 1px),var(--ink) calc(var(--lim) + 1px),transparent calc(var(--lim) + 1px))}
+.bar{position:absolute;top:3px;height:10px;border-radius:5px}
+.bar.safe{background:var(--teal)}.bar.mid{background:var(--teal2)}.bar.risk{background:var(--risk)}
+.crow .v{font-size:14px;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.legend{display:flex;flex-wrap:wrap;gap:16px;font-size:13px;color:var(--mute);margin-top:8px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;padding:8px 8px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-weight:600;color:var(--mute);font-size:13px}
+td.num{white-space:nowrap;font-variant-numeric:tabular-nums}
+.rank{font:700 22px/1 "Libre Caslon Text",serif;color:var(--teal)}
+.tag{display:inline-block;font-size:12px;padding:1px 8px;border-radius:10px;border:1px solid var(--rule);white-space:nowrap}
+.tag.ok{border-color:var(--teal);color:var(--teal)}.tag.no{border-color:var(--risk);color:var(--risk)}
+ol.todo{padding-left:22px}
+ol.todo li{margin:8px 0}
+a{color:var(--teal)}
+.note{color:var(--mute);font-size:13px}
+@media(max-width:600px){.crow{grid-template-columns:minmax(0,1fr) 70px}.crow .track{grid-column:1/-1;grid-row:2}table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flex;justify-content:space-between;gap:12px;border:none;padding:3px 0}.stack td::before{content:attr(data-l);color:var(--mute);font-size:12px;flex:none}}
+</style>
+
+<div class="band">
+  <p class="date">Informe del 7 de diciembre de 2026 · 20 proyectos y 140 opciones revisadas</p>
+  <h1>La opción más segura es una casa usada en un condominio ya entregado</h1>
+  <p class="lead">Casi todos los proyectos nuevos de la Zona Norte se venden sobre planos, con pago directo a promotoras recientes y sin fiducia. Tu dinero no estaría protegido. Las casas de reventa en Doral Cartagena y el lote de reventa en Brisas de Cartagena evitan ese riesgo y caben en tu presupuesto.</p>
+  <div class="verdict"><b>Recomendación.</b> Visita en una misma mañana Doral Cartagena (casas usadas de 545 a 600 M) y el lote de Brisas de Cartagena (200 M por 500 m²), saliendo a las 6:00 hacia Mamonal para medir el trayecto real. Con eso decides entre comprar casa terminada o construir.</div>
+
+  <h2>Trayecto en hora pico a COTECMAR Mamonal</h2>
+  <p>Ruta medida con OpenStreetMap, multiplicada por 1,3 a 1,6 para estimar la hora pico. La línea negra marca tu límite de 50 minutos.</p>
+  <div class="chart" id="chart"></div>
+  <div class="legend"><span><i style="background:var(--teal)"></i>Dinero protegido o propiedad ya entregada</span><span><i style="background:var(--teal2)"></i>Reventa, falta revisar escritura</span><span><i style="background:var(--risk)"></i>Preventa sin fiducia</span></div>
+
+  <h2>Top 5 final</h2>
+  <div class="scroll"><table class="stack">
+    <thead><tr><th>#</th><th>Opción</th><th>Precio</th><th>Hora pico</th><th>Por qué</th><th>Riesgo principal</th></tr></thead>
+    <tbody>
+      <tr><td data-l="#"><span class="rank">1</span></td><td data-l="Opción"><b>Casa usada en Doral Cartagena</b><br><a href="https://www.fincaraiz.com.co/casa-en-venta-en-manzanillo-cartagena/192634929">Mz F casa 07</a> · <a href="https://www.fincaraiz.com.co/casa-en-venta-en-arroyo-de-piedra-cartagena/194084298">Doral Este Mz J 15</a> · <a href="https://www.fincaraiz.com.co/casa-en-venta-en-cartagena-de-indias-cartagena/194385771">G14</a></td><td data-l="Precio" class="num">545 a 600 M</td><td data-l="Hora pico" class="num">56 a 72 min</td><td data-l="Por qué">Condominio entregado, casa de 2 pisos y 3 habitaciones de 100 a 128 m². Te mudas de inmediato sin obra ni arriendo</td><td data-l="Riesgo">Trayecto por encima de tu límite. Sin alcantarillado público, usa planta propia</td></tr>
+      <tr><td data-l="#"><span class="rank">2</span></td><td data-l="Opción"><b>Lote en Brisas de Cartagena</b> (Club del Nogal, Pontezuela)<br><a href="https://www.fincaraiz.com.co/lote-en-venta-en-cartagena-de-indias-cartagena/191487382">Mz 3 lote 42E</a></td><td data-l="Precio" class="num">200 M + casa ≈ 596 M</td><td data-l="Hora pico" class="num">44 a 54 min</td><td data-l="Por qué">Único dentro de tu límite de trayecto. Condominio construido, lote de 500 m², administración 350 mil</td><td data-l="Riesgo">Construir toma 14 a 22 meses. Agua de pozo según un anuncio. Confirmar licencia de casa</td></tr>
+      <tr><td data-l="#"><span class="rank">3</span></td><td data-l="Opción"><b>Botanika</b>, apartamento en Serena del Mar</td><td data-l="Precio" class="num">583 a 650 M</td><td data-l="Hora pico" class="num">68 a 83 min</td><td data-l="Por qué">Único proyecto nuevo con fiducia (Alianza), lote en fideicomiso y licencias para todas las etapas</td><td data-l="Riesgo">Apartamento, no casa. Trayecto largo. Etapa 1 sin entrega confirmada</td></tr>
+      <tr><td data-l="#"><span class="rank">4</span></td><td data-l="Opción"><b>Palma de Mallorca</b>, lote y casa EGP</td><td data-l="Precio" class="num">≈ 594 M</td><td data-l="Hora pico" class="num">49 a 60 min</td><td data-l="Por qué">Mejor trayecto entre los proyectos nuevos y cabe en el presupuesto</td><td data-l="Riesgo">Sin fiducia, promotora de ~1 año, sin licencia ni fecha documentadas</td></tr>
+      <tr><td data-l="#"><span class="rank">5</span></td><td data-l="Opción"><b>Plan B cercano</b>, apartamento en Los Alpes o Alto Bosque</td><td data-l="Precio" class="num">247 a 340 M</td><td data-l="Hora pico" class="num">29 a 37 min</td><td data-l="Por qué">Mitad del presupuesto, inmediato y cerca de Mamonal</td><td data-l="Riesgo">No es casa ni Zona Norte. Reportes de inseguridad en Alto Bosque</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2>Cuánto pagarías al mes</h2>
+  <p>Recursos propios de 280 M (mamá 150, hermana 50, cesantías 80) más 3% de gastos de cierre. Crédito a 20 años sin seguros.</p>
+  <div class="scroll"><table>
+    <thead><tr><th>Opción</th><th>Total</th><th>Crédito</th><th>Cuota Caja Honor 9%</th><th>Cuota FNA 12,4%</th></tr></thead>
+    <tbody>
+      <tr><td>Doral usada de 550 M</td><td class="num">566 M</td><td class="num">286 M</td><td class="num">2,51 M</td><td class="num">3,10 M</td></tr>
+      <tr><td>Doral usada de 600 M</td><td class="num">618 M</td><td class="num">338 M</td><td class="num">2,97 M</td><td class="num">3,66 M</td></tr>
+      <tr><td>Brisas, lote + casa de 100 m²</td><td class="num">596 M</td><td class="num">316 M</td><td class="num">2,77 M</td><td class="num">3,42 M</td></tr>
+      <tr><td>Palma de Mallorca, lote 161 m² + casa 101 m²</td><td class="num">600 M</td><td class="num">320 M</td><td class="num">2,80 M</td><td class="num">3,46 M</td></tr>
+      <tr><td>Botanika de 600 M</td><td class="num">618 M</td><td class="num">338 M</td><td class="num">2,97 M</td><td class="num">3,66 M</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">Construir en Brisas o Palma suma además 45 a 60 M de arriendo mientras dura la obra. Lo que quede de la venta de tu apartamento después de devolverle 100 M a tu mamá reduce el crédito.</p>
+
+  <h2>Proyectos descartados y por qué</h2>
+  <div class="scroll"><table class="stack">
+    <thead><tr><th>Proyecto</th><th>Motivo</th></tr></thead>
+    <tbody>
+      <tr><td data-l="Proyecto">Altorena, Vantto, Veranorte</td><td data-l="Motivo">Macroproyecto La Reserva y San Martín Group. Sin fiducia, solo licencia de parcelación del lote matriz, entrega 2030 a 2031</td></tr>
+      <tr><td data-l="Proyecto">Windsor Villas</td><td data-l="Motivo">Los 511,7 M de la villa York son solo la casa, el lote va aparte. Promotora con NIT "por confirmar"</td></tr>
+      <tr><td data-l="Proyecto">Doral West (preventa)</td><td data-l="Motivo">Sin fiducia y entrega corrida varias veces. Mejor comprar una casa ya entregada del mismo conjunto</td></tr>
+      <tr><td data-l="Proyecto">LOOM, Luwana, Kanora Bay</td><td data-l="Motivo">85 a 100 min de trayecto, promotoras nuevas, servicios sin documentar o producto hotelero</td></tr>
+      <tr><td data-l="Proyecto">Szenza, Las Palmas</td><td data-l="Motivo">Preventas sin fiducia con entrega en unos 4 años</td></tr>
+      <tr><td data-l="Proyecto">Morros, Baia Kristal, Heritage, Playa Escondida, BluVille, Le Perle</td><td data-l="Motivo">Por encima del presupuesto</td></tr>
+      <tr><td data-l="Proyecto">Reserva 90, Kabah, Kristal Blu, Lagos de Mozambique</td><td data-l="Motivo">Apartamentos pequeños o VIS, o sin información confiable</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2>Lo único que tienes que hacer tú</h2>
+  <ol class="todo">
+    <li><b>Una mañana de recorrido.</b> Sal a las 6:00 desde Doral Cartagena y otro día desde Brisas de Cartagena hacia COTECMAR con Waze. Si Doral pasa de 70 minutos, gana Brisas.</li>
+    <li><b>Visitar.</b> Las casas Mz F 07 y Doral Este Mz J 15, y el lote 42E de Brisas. Pregunta por agua (acueducto o pozo), inundaciones y la planta de aguas residuales.</li>
+    <li><b>Pedir al vendedor el número de matrícula inmobiliaria</b> y comprar el certificado de tradición en línea en la Superintendencia de Notariado. Debe estar a nombre del vendedor y sin gravámenes.</li>
+    <li><b>Llamar a Caja Honor.</b> Confirmar que puedes usar las cesantías para casa usada o lote y la tasa de 9% para militares activos.</li>
+    <li><b>No pagar separaciones</b> en ningún proyecto sobre planos sin fiducia, licencia con número y NIT verificados.</li>
+  </ol>
+
+  <h2>Hallazgos que conviene saber</h2>
+  <p><b>Agua en la Zona Norte.</b> Un agente citó una nota de El Universal del 8 de noviembre de 2026 sobre Aguas de Cartagena negando nuevas conexiones en la Zona Norte. Otro agente no logró encontrar la nota, así que está sin confirmar. Si es cierto, favorece propiedades que ya tienen conexión, como las casas usadas de Doral.</p>
+  <p><b>Patrón de las preventas.</b> Altorena, Vantto, Veranorte, Palma de Mallorca, Las Palmas, LOOM, Szenza y Windsor reciben pagos directos durante 4 años o más antes de entregar, sin fiducia. Varias comparten constructores o comercializadores.</p>
+  <p class="note">Fuentes y datos completos en el <a href="https://claude.ai/artifact/S7R4m32FbChGFneYSC6u8i">mapa interactivo</a> y en el repositorio <a href="https://github.com/calvache117/Apartamento_Cartagena">Apartamento_Cartagena</a> (data/raw/proyectos_comparados.json, reventa_entregados.json y lotes_verificados.json). Los tiempos de hora pico son estimados, no medidos.</p>
+</div>
+
+<script>
+{
+const MAX=100,LIM=50;
+const D=[
+ ["Alto Bosque / Los Alpes","apartamento usado",29,37,"safe"],
+ ["Brisas de Cartagena","lote de reventa",44,54,"mid"],
+ ["Palma de Mallorca","preventa lote",49,60,"risk"],
+ ["Las Palmas (EGP)","preventa lote",47,58,"risk"],
+ ["Doral Cartagena","casas usadas",56,72,"mid"],
+ ["Doral West","preventa",58,72,"risk"],
+ ["Altorena / Vantto","preventa lote",63,78,"risk"],
+ ["Windsor Villas","preventa casa",64,79,"risk"],
+ ["Botanika","preventa con fiducia",68,83,"safe"],
+ ["LOOM / Luwana","preventa lote",85,100,"risk"]
+];
+const el=document.getElementById("chart");
+el.innerHTML=D.map(([n,s,a,b,c])=>`<div class="crow"><div class="n">${n}<small>${s}</small></div><div class="track" style="--lim:${LIM/MAX*100}%"><div class="bar ${c}" style="left:${a/MAX*100}%;width:${(b-a)/MAX*100}%"></div></div><div class="v">${a} a ${b} min</div></div>`).join("");
+}
+</script>
