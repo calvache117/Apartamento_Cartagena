@@ -918,16 +918,16 @@
     {
       "name_given": "Botanika (tambien Botánika / Botanika Cartagena / Botanika Serena del Mar / Botanika Condominio)",
       "real_name": "Botanika Serena del Mar (escrito tambien 'Botánika'); conjunto cerrado multifamiliar. Homonimos NO en Cartagena: Botanika Ciudadela Alameda (torres en Zipaquira), Botanika Biopark (Usaquen, Bogota, OCEISA) y la empresa Botanika Constructora S.A.S. (Medellin, sin relacion encontrada). El unico en la Zona Norte de Cartagena es Botanika Serena del Mar.",
-      "developer": "Grupo DAER (fundado 2014, Cartagena; socio David Espinosa) via la sociedad Promotora Botanika S.A.S. Trayectoria segun su web: Condominio San Jose (Cartagena, 408 unidades, 100% entregado), Altana (Serena del Mar, 380 unidades; #1 en ventas estrato 4-6 en 2019; reventas 'entrega inmediata'), Palma Grande (Fusagasuga, en construccion), colegio Avante. Sin datos de solvencia encontrados.",
+      "developer": "Grupo DAER (marca; fundado 2014 por los hermanos David, Diego y Daniel Espinosa; sede Cra 3 #9-30 Of. 1901 Torre Prodegi, Bocagrande). Vehiculo del proyecto: PROMOTORA BOTANIKA S.A.S., NIT 901.545.696-3 (leido una vez en informacolombia; digito de verificacion DIAN consistente), constituida 02-12-2021 en Cartagena, CIIU 4111, microempresa segun Datacredito; representante legal Diego Alejandro Espinosa Rondon (Res. 0327/2024). Terreno en patrimonio autonomo 'Fideicomiso Parqueo Lote Botanika' (NIT 830.053.812-2, NIT comun de los patrimonios autonomos de Alianza Fiduciaria). NIT de 'Grupo DAER' como sociedad: no encontrado. Trayectoria declarada: Condominio San Jose (Cartagena, 408 unidades, 'entregado 100%'), Altana (Serena del Mar, 380 unidades; hay reventas y arriendos publicados, ano de construccion 2021 en un anuncio), Palma Grande (Fusagasuga, en construccion), colegio Avante. Sin estados financieros publicos encontrados.",
       "location": "Serena del Mar (parcelacion Serena del Mar, corregimiento La Boquilla), Zona El Coral / zona del Gran Canal, Zona Norte de Cartagena, junto a la via al Mar (Anillo Vial). Direccion exacta: no encontrada. Coordenadas aproximadas inferidas (no oficiales).",
-      "lat": 10.5,
-      "lon": -75.475,
+      "lat": 10.5175969,
+      "lon": -75.4901746,
       "sells": "apartamentos (solo). No vende lotes ni casas.",
       "lot_sizes_m2": "No aplica (no vende lotes)",
       "lot_price": "No aplica",
       "lot_price_m2": "No aplica",
       "house_sizes_m2": "Apartamentos 2 habitaciones + espacio multiple/estudio, 2 banos: area privada ~68-71 m2; area construida total desde 82,98 m2 (tipo B1: 82,98 construida total / 74,41 construida / 68,46 privada). Un anuncio del promotor: 86 m2 construidos / 71 m2 privados, 3 alcobas. Proyecto total ~600 unidades, 4 etapas, 65.000 m2.",
-      "house_price": "Desarrollador (etapa 4, preventa): 583-609 M COP (tipos B2, B, A2, A) y 897-915 M COP (tipos F, E, probablemente pisos altos/vista) en Lahaus; ~8,4-8,7 M COP/m2 privado para los tipos base y ~12,9-13,2 M/m2 para F/E (calculo propio). Web oficial: 'desde 650 M COP', cuotas desde 5,99 M/mes. Precios antiguos: desde 522-545 M. Reventa de Botanika: no encontrada.",
+      "house_price": "Etapa 4 (preventa), Lahaus 2026-12-06/07: B2 68 m2 583.152.378; B 68 m2 592.090.820; A2 71 m2 599.497.288; A 71 m2 608.931.226; F 68 m2 897.005.988; E 71 m2 915.018.746 COP. Web oficial 2026-12-07: 'desde 650 M' (otra landing del mismo sitio: 'desde 640 M'); serenadelmar.com.co: desde US$196.468 'value without parking spot'. Parqueadero: CONTRADICTORIO. Web oficial dice 'Parqueadero incluido' en el encabezado pero su nota al pie (3) dice 'Estos precios no incluyen el valor del parqueadero'; Lahaus: 'un parqueadero por cada apartamento' sin decir si esta dentro del precio; OG Realty (antiguo): 'desde 552 MM con parqueadero incluido'. Exigir por escrito. Precios antiguos: 522-552 M. Reventa en Botanika: no encontrada.",
       "price_dates_and_sources": [
         "Lahaus (consultado 2026-12-06): B2 68 m2 583.152.378; B 68 m2 592.090.820; A2 71 m2 599.497.288; A 71 m2 608.931.226; F 68 m2 897.005.988; E 71 m2 915.018.746 COP; separacion 7 M, 3 cuotas, saldo final ~70% (simulacion)",
         "botanikaserenadelmar.com (consultado 2026-12-06): 'desde $650 Millones COP', etapa 4 lanzamiento oficial; nota: precios no incluyen parqueadero (contradice 'parqueadero incluido')",
@@ -935,10 +935,10 @@
         "inmobiliariagrg.com (fecha no indicada, (c)2026): desde 522 M, 80 m2",
         "camarr.com (ficha ~558 dias de antiguedad segun snippet): desde 522 M, desde 82 m2"
       ],
-      "status": "En construccion por etapas, con etapa 4 en lanzamiento/preventa (2026). Guia Domus (2026-11-25) lo clasifica 'en construccion, en entrega y en venta'. La web de Grupo DAER aun lo muestra como 'pre-lanzamiento' (desactualizada). No se encontro confirmacion explicita de entrega de la etapa 1.",
-      "delivery": "Etapa 1: originalmente prevista 2S-2025 (lista VIP oficial); si se cumplio: no encontrado. Etapa 4: diciembre 2027 estimado (Lahaus, segun constructor) / 2S-2027 en otro anuncio.",
-      "titled": "No aplica (apartamentos; escritura individual a la entrega). Fiducia: Alianza Fiduciaria (Lahaus). Licencia: Curaduria Urbana No. 2, licencia de obra nueva etapas 3 y 4 'proyecto multifamiliar Botanika', fideicomiso con Promotora Botanika S.A.S. (documento publicado 2025-09 en seguimientopot.cartagena.gov.co; PDF bloqueado, numero/fecha exactos no leidos).",
-      "utilities": "no encontrado (servicios generales de Serena del Mar; El Universal 2026-10-30 senala el suministro electrico como preocupacion general de la Zona Norte)",
+      "status": "Etapas 1-2: licencia de obra nueva Res. 0102 de 04-03-2024 (Curaduria 2); planos de propiedad horizontal de 'Botanika Etapa 1' aprobados por Res. 0458 de diciembre 2025 (indicio de obra avanzada, NO prueba de entrega). Etapas 3-4: licencia Res. 0063 de 17-02-2025. Agosto 2026 la promotora anunciaba '30 ultimos apartamentos' y '550+ familias'. Lahaus: etapa 4 aun sin 'punto de equilibrio' declarado. Entrega de la etapa 1 a residentes: no encontrada (sin noticias, fotos fechadas, resenas ni anuncios de arriendo/reventa de Botanika).",
+      "delivery": "Etapa 1: prometida 2S-2025 (lista VIP); entrega no confirmada al 2026-12-07. Etapa 4: diciembre 2027 (Lahaus) / 2S-2027 (OG Realty). Licencia de etapa 1 de marzo 2024 hace poco realista la fecha 2S-2025.",
+      "titled": "No aplica (escritura individual a la entrega). Fiducia: Alianza Fiduciaria (Lahaus, OG Realty); lote en patrimonio autonomo 'Fideicomiso Parqueo Lote Botanika' NIT 830.053.812-2; matricula inmobiliaria 060-352610 (Res. 0327/2024; podria ser la del lote de etapas 1-2). Licencias Curaduria Urbana No. 2: parcelacion Res. 0034 de 09-03-2021 (Serena del Mar, lote de Agrupacion A-10 Coral 7); obra nueva Res. 0102 de 04-03-2024 (cambio de titular Res. 0327 de 06-09-2024); obra nueva etapas 3 y 4 Res. 0063 de 17-02-2025; PH etapa 1 Res. 0458 de dic-2025. PDFs bloqueados por Cloudflare; datos via fragmentos de busqueda.",
+      "utilities": "Serena del Mar: agua potable Aguas de Cartagena (Acuacar); energia, alcantarillado, aseo, telecom y agua de reuso via Celsia (La Republica / El Tiempo comercial); gas: no encontrado. Incidentes: mayo 2025 DADIS ordeno no consumir agua de la llave en Serena del Mar (superado); Serena del Mar incluida en parada tecnica de marzo 2026 y racionamiento 25-30 mayo 2026 (8am-6pm); apagon del 24-04-2026 afecto ~70% de Cartagena.",
       "construction_rules": "No aplica (no vende lotes)",
       "admin_fee": "~539.370 COP/mes estimado para el area minima (Lahaus); estrato 4 estimado",
       "amenities": [
@@ -949,14 +949,17 @@
         "Entorno Serena del Mar: hospital, Universidad de los Andes sede Caribe, Plaza Serena del Mar"
       ],
       "distance_to_sea": "~700 m del Mar Caribe (cerca de Playa Muralla), segun el promotor y El Universal 2023; acceso a playa concesionada",
-      "commute_cotecmar_min_estimate": "ESTIMACION (no medida): ~28-32 km desde Serena del Mar a Mamonal Km ~9 cruzando la ciudad (Anillo Vial / Perimetral / Pedro de Heredia o Av. del Bosque / Mamonal). ~35-45 min sin trafico, 50-70 min en hora pico. El promotor anuncia '26 minutos a la Zona Industrial de Mamonal' (optimista).",
+      "commute_cotecmar_min_estimate": "OSRM 2026-12-07 desde coordenada Lahaus: 45,5 km / 52 min sin trafico por Via al Mar - Pontezuela - Bayunca - Troncal/Variante de Cartagena - Mamonal. Ruta forzada por la ciudad: 34-37 km / 62-67 min sin trafico. Hora pico estimada 68-83 min. Excede el rango aceptable de 40-50 min. El '26 minutos a Mamonal' del promotor no es creible.",
       "red_flags": [
-        "NO encaja con el objetivo del comprador: solo vende apartamentos de 68-71 m2 privados, no lotes ni casas.",
-        "Fechas que se mueven: etapa 1 prometida para 2S-2025; no se encontro confirmacion de entrega; etapa 4 estimada dic-2027.",
-        "Informacion inconsistente: web de DAER dice 'pre-lanzamiento'; precio 'desde 650 M' vs 583 M en Lahaus; 'parqueadero incluido' vs nota de que el precio no lo incluye.",
-        "Penalidad por desistimiento 9% en preventa y 20% al pasar a fase constructiva (Lahaus).",
-        "Prensa encontrada es publirreportaje (El Universal 'informe empresarial' 2023); no se hallaron quejas ni noticias negativas en El Universal, pero tampoco reportes independientes de avance.",
-        "Desarrollador mediano con pocos proyectos entregados (San Jose 100%; Altana con entregas)."
+        "No encaja con el objetivo de casa/lote: solo apartamentos de 68-71 m2 privados.",
+        "Trayecto real a COTECMAR ~52 min sin trafico y ~68-83 min en hora pico (OSRM), fuera del limite de 40-50 min.",
+        "Etapa 1 prometida para 2S-2025; al 2026-12-07 no hay evidencia publica de entrega (solo PH aprobada dic-2025).",
+        "Parqueadero contradictorio en la propia web oficial ('incluido' vs nota 'precios no incluyen parqueadero').",
+        "Precios inconsistentes entre canales: 583 M (Lahaus) vs 640-650 M (web oficial).",
+        "Promotora es una S.A.S. de proposito especial creada en 2021, clasificada como microempresa; la solvencia descansa en la fiducia y en Grupo DAER (sin estados financieros publicos).",
+        "Penalidad por desistimiento 9% en preventa y 20% tras punto de equilibrio.",
+        "Renta corta no confirmada: se vende como '100% residencial' y el reglamento de PH no es publico.",
+        "Serena del Mar tuvo alerta sanitaria de agua (mayo 2025) y racionamientos en 2026."
       ],
       "listings": [
         "https://www.lahaus.com/pd/cartagena/botanika-serena-del-mar",
@@ -965,18 +968,141 @@
         "https://camarr.com/property/aguavida-2/"
       ],
       "sources": [
+        "https://benjaminfercher.at/bautraeger-index/projekt/pr-co-0015-botanika/",
         "https://botanikaserenadelmar.com/",
+        "https://botanikaserenadelmar.com/botanika-serena-del-mar-daer/",
+        "https://botanikaserenadelmar.com/gran-salon-inmobiliario-2026/",
         "https://botanikaserenadelmar.com/grupo-daer-botanika-serena-del-mar/",
         "https://botanikaserenadelmar.com/listavip-etapa2/confirmado/ (snippet)",
-        "https://grupodaer.com/",
-        "https://www.lahaus.com/pd/cartagena/botanika-serena-del-mar",
-        "https://www.eluniversal.com.co/informe-empresarial/2023/05/02/botanika-el-proyecto-100-residencial-mas-innovador-en-serena-del-mar/",
-        "https://seguimientopot.cartagena.gov.co/sites/default/files/documentos/normativa/2025-09/licencia_0063_000100020001882711.pdf (403; contenido via snippet de busqueda)",
+        "https://botanikaserenadelmar.com/politica-de-privacidad/",
         "https://domusinmobiliaria.vip/blog/proyectos-serena-del-mar-cartagena/",
-        "https://benjaminfercher.at/bautraeger-index/projekt/pr-co-0015-botanika/",
-        "https://www.worldconstructionnetwork.com/marketdata/construction-botanika-ciudadela-alameda-residential-towers (homonimo Zipaquira)",
-        "https://www.emis.cn/php/company-profile/CO/Botanika_Constructora_SAS_en_3918451.html (homonimo Medellin)"
-      ]
+        "https://grupodaer.com/",
+        "https://ogrealtypartners.com/botanika/",
+        "https://seguimientopot.cartagena.gov.co/normativa/resolucion-0458-diciembre-2025-15931",
+        "https://seguimientopot.cartagena.gov.co/normativa/resolucion-063-2025-7366",
+        "https://seguimientopot.cartagena.gov.co/sites/default/files/documentos/normativa/2025-09/licencia_0063_000100020001882711.pdf",
+        "https://seguimientopot.cartagena.gov.co/sites/default/files/documentos/normativa/2025-09/licencia_0063_000100020001882711.pdf (403; contenido via snippet de busqueda)",
+        "https://seguimientopot.cartagena.gov.co/sites/default/files/documentos/normativa/2026-02/licencia_0327_000100020001882574.pdf",
+        "https://serenadelmar.com.co/en/properties/botanika-2/",
+        "https://www.datacreditoempresas.com.co/directorio/promotora-botanika-sas.html",
+        "https://www.eluniversal.com.co/cartagena/2025/05/29/dadis-ordena-a-residentes-de-serena-del-mar-no-consumir-agua-de-la-llave/",
+        "https://www.eluniversal.com.co/cartagena/2026/05/22/racionamiento-de-agua-en-cartagena-50000-usuarios-afectados-del-25-al-30-de-mayo-barrios-y-horarios/",
+        "https://www.eluniversal.com.co/informe-empresarial/2023/05/02/botanika-el-proyecto-100-residencial-mas-innovador-en-serena-del-mar/",
+        "https://www.emis.cn/php/company-profile/CO/Botanika_Constructora_SAS_en_3918451.html (homonimo Medellin)",
+        "https://www.informacolombia.com/directorio-empresas/informacion-empresa/promotora-botanika-sas",
+        "https://www.lahaus.com/pd/cartagena/botanika-serena-del-mar",
+        "https://www.larepublica.co/empresas/serena-del-mar-un-nuevo-concepto-de-ciudad-que-responde-a-las-necesidades-actuales-3145558",
+        "https://www.worldconstructionnetwork.com/marketdata/construction-botanika-ciudadela-alameda-residential-towers (homonimo Zipaquira)"
+      ],
+      "coords_note": "Coordenada del marcado schema.org GeoCoordinates de Lahaus (consultado 2026-12-07); reverse geocoding OSM: 'Via Manzanillo del Mar, Serena del Mar'. No confirmada con Google Maps ni plano oficial (la web oficial no publica mapa). Reemplaza la aproximacion anterior 10.5/-75.475.",
+      "ruta_cotecmar": {
+        "origen_lat": 10.5175969,
+        "origen_lon": -75.4901746,
+        "km": 45.5,
+        "min_sin_trafico": 52,
+        "min_hora_pico_estimado": 75,
+        "supuesto": "OSRM (router.project-osrm.org, 2026-12-07) ruta mas rapida: Via Manzanillo del Mar -> Via Barranquilla-Cartagena (90A) -> Pontezuela -> Bayunca -> Via Cartagena-Bayunca (90) -> Variante de Cartagena -> Via Mamonal. Hora pico 6:00-7:30 = 52 min x 1,3-1,6 = 68-83 min; se reporta el punto medio ~75. Factor bajo porque la mayor parte es via rural/variante; el tramo final de Mamonal suele congestionarse. Alternativa por la ciudad (Anillo Vial / Crespo / Av. Pedro de Heredia) 34-37 km y 62-67 min sin trafico segun OSRM, peor en pico. No se uso Google Maps tipico (no accesible). Posibles peajes en la Variante no verificados.",
+        "fuente_coordenadas": "https://www.lahaus.com/pd/cartagena/botanika-serena-del-mar (schema.org GeoCoordinates del listado; no verificada contra Google Maps)"
+      },
+      "verificacion_2026_12_07": {
+        "1_promotora_constructora": {
+          "resultado": "Promotora Botanika S.A.S., NIT 901.545.696-3, constituida 02-12-2021, Cartagena (Bocagrande), CIIU 4111, microempresa; rep. legal Diego Alejandro Espinosa Rondon. Marca/constructor: Grupo DAER (hermanos Espinosa, fundado 2014). NIT de Grupo DAER: no encontrado (posible sociedad relacionada Daer Realty S.A.S., 18-12-2018, misma oficina 1901 Torre Prodegi; vinculo no confirmado). Arquitecto: Rafael Sompolas (OG Realty).",
+          "fuentes": [
+            "https://www.informacolombia.com/directorio-empresas/informacion-empresa/promotora-botanika-sas (NIT leido una vez; luego captcha)",
+            "https://www.datacreditoempresas.com.co/directorio/promotora-botanika-sas.html (via snippet)",
+            "https://seguimientopot.cartagena.gov.co/sites/default/files/documentos/normativa/2026-02/licencia_0327_000100020001882574.pdf (via snippet)",
+            "https://grupodaer.com/",
+            "https://botanikaserenadelmar.com/politica-de-privacidad/",
+            "https://www.emis.cn/php/company-profile/CO/Daer_Realty_SAS_en_12716159.html",
+            "https://ogrealtypartners.com/botanika/"
+          ]
+        },
+        "2_historial": {
+          "resultado": "San Jose Condominio 408 unidades 'entregado 100%' (autodeclarado). Altana (380 unidades, Serena del Mar): existe y esta habitado, con reventas (un anuncio indica construccion 2021) y arriendos; anuncios mencionan zonas comunes entregadas despues de las unidades. Quejas, demandas o noticias negativas sobre Grupo DAER/Botanika/Altana: no encontradas (busquedas web, El Universal). Prensa disponible es publirreportaje. Resenas Google Maps de Botanika: no encontradas (no accesible).",
+          "fuentes": [
+            "https://grupodaer.com/",
+            "https://www.metrocuadrado.com/inmueble/arriendo-apartamento-cartagena-de-indias-crespo-2-habitaciones-3-banos-1-garajes/MC7038342",
+            "https://www.fincaraiz.com.co/apartamento-en-venta-en-serena-del-mar-cartagena/193497083",
+            "https://www.eluniversal.com.co/informe-empresarial/2023/05/02/botanika-el-proyecto-100-residencial-mas-innovador-en-serena-del-mar/"
+          ]
+        },
+        "3_fiducia": {
+          "resultado": "Alianza Fiduciaria. El lote es titulo del patrimonio autonomo 'Fideicomiso Parqueo Lote Botanika' (NIT 830.053.812-2), con Promotora Botanika como fideicomitente. Lahaus: el desistimiento cambia de 9% a 20% 'cuando se declare punto de equilibrio', lo que indica esquema de preventa con encargo fiduciario hasta punto de equilibrio. Nombre exacto del encargo/fideicomiso de preventas y cuenta de recaudo: no encontrado.",
+          "fuentes": [
+            "https://www.lahaus.com/pd/cartagena/botanika-serena-del-mar",
+            "https://seguimientopot.cartagena.gov.co/sites/default/files/documentos/normativa/2026-02/licencia_0327_000100020001882574.pdf (via snippet)",
+            "https://ogrealtypartners.com/botanika/"
+          ]
+        },
+        "4_licencias_y_uso": {
+          "resultado": "Curaduria Urbana No. 2 de Cartagena: parcelacion Res. 0034 de 09-03-2021 (Serena del Mar, Agrupacion de Lote A-10 Coral 7); obra nueva Res. 0102 de 04-03-2024 (etapas iniciales), cambio de titular Res. 0327 de 06-09-2024; obra nueva etapas 3 y 4 Res. 0063 de 17-02-2025 (solicitante Fideicomiso Parqueo Lote Botanika); planos PH 'Botanika Etapa 1' Res. 0458 de dic-2025. Uso: 'proyecto multifamiliar' (vivienda) en parcelacion Serena del Mar, La Boquilla; estrato 4 estimado. Vigencias exactas no leidas (PDF bloqueado por Cloudflare).",
+          "fuentes": [
+            "https://seguimientopot.cartagena.gov.co/sites/default/files/documentos/normativa/2025-09/licencia_0063_000100020001882711.pdf",
+            "https://seguimientopot.cartagena.gov.co/normativa/resolucion-063-2025-7366",
+            "https://seguimientopot.cartagena.gov.co/sites/default/files/documentos/normativa/2026-02/licencia_0327_000100020001882574.pdf",
+            "https://seguimientopot.cartagena.gov.co/normativa/resolucion-0458-diciembre-2025-15931"
+          ]
+        },
+        "5_terreno": {
+          "resultado": "Propietario: Fideicomiso Parqueo Lote Botanika (Alianza Fiduciaria). Matricula 060-352610 (Res. 0327/2024). Lahaus declara estudio de titulos revisado 'libre de embargos o afectaciones graves'. Gravamenes / hipoteca de credito constructor: no encontrado (pedir certificado de tradicion).",
+          "fuentes": [
+            "https://seguimientopot.cartagena.gov.co/sites/default/files/documentos/normativa/2026-02/licencia_0327_000100020001882574.pdf (via snippet)",
+            "https://www.lahaus.com/pd/cartagena/botanika-serena-del-mar"
+          ]
+        },
+        "6_producto_precio": {
+          "resultado": "2 hab + estudio/espacio multiple + 2 banos; privada 68-71 m2, construida total desde 82,98 m2 (tipo A 85,48 con deposito); penthouse piso 5 con terraza 164,72 m2. Precios etapa 4 (Lahaus 2026-12-07): 583,2 / 592,1 / 599,5 / 608,9 M (B2, B, A2, A) y 897,0 / 915,0 M (F, E). Web oficial: desde 650 M (otra landing 640 M). Plan: separacion 7 M, 30% en cuotas durante obra, 70% a la entrega (credito/cesantias). Acabados incluidos. Parqueadero: contradictorio (ver house_price). Depositos se venden aparte.",
+          "fuentes": [
+            "https://www.lahaus.com/pd/cartagena/botanika-serena-del-mar",
+            "https://botanikaserenadelmar.com/",
+            "https://botanikaserenadelmar.com/depositos/",
+            "https://ogrealtypartners.com/botanika/",
+            "https://serenadelmar.com.co/en/properties/botanika-2/"
+          ]
+        },
+        "7_reglas_construccion": "No aplica (apartamentos).",
+        "8_estado_obra": {
+          "resultado": "Etapa 1: PH aprobada dic-2025; entrega a propietarios no confirmada (sin noticias, fotos fechadas ni resenas). Ago-2026: '30 ultimos apartamentos', '550+ familias'. Etapa 4: entrega estimada dic-2027 (Lahaus) / 2S-2027 (OG Realty). Grupo DAER sigue mostrando 'Pre-lanzamiento' (desactualizado).",
+          "fuentes": [
+            "https://seguimientopot.cartagena.gov.co/normativa/resolucion-0458-diciembre-2025-15931",
+            "https://botanikaserenadelmar.com/gran-salon-inmobiliario-2026/",
+            "https://www.lahaus.com/pd/cartagena/botanika-serena-del-mar",
+            "https://grupodaer.com/"
+          ]
+        },
+        "9_servicios_publicos": {
+          "resultado": "Agua: Aguas de Cartagena (red, no carrotanque). Energia, alcantarillado, aseo, telecom y agua de reuso: Celsia como operador en Serena del Mar. Gas: no encontrado. Vias: Via al Mar / Anillo Vial pavimentados. Incidentes: alerta DADIS por agua (mayo 2025), parada tecnica (mar-2026) y racionamiento (25-30 may 2026) en Serena del Mar; apagon general 24-04-2026.",
+          "fuentes": [
+            "https://www.larepublica.co/empresas/serena-del-mar-un-nuevo-concepto-de-ciudad-que-responde-a-las-necesidades-actuales-3145558",
+            "https://www.eluniversal.com.co/cartagena/2025/05/29/dadis-ordena-a-residentes-de-serena-del-mar-no-consumir-agua-de-la-llave/",
+            "https://www.eluniversal.com.co/cartagena/2025/06/05/incidente-en-serena-del-mar-fue-superado-aguas-de-cartagena/",
+            "https://www.eluniversal.com.co/cartagena/2026/03/17/arranco-parada-tecnica-de-aguas-de-cartagena-obras-y-barrios-sin-servicio/",
+            "https://www.eluniversal.com.co/cartagena/2026/05/22/racionamiento-de-agua-en-cartagena-50000-usuarios-afectados-del-25-al-30-de-mayo-barrios-y-horarios/"
+          ]
+        },
+        "10_administracion_mar": {
+          "resultado": "Administracion estimada 539.370 COP/mes para el area minima (Lahaus; sube proporcional al area). 33+ amenidades, +11.000 m2 de zonas sociales. Mar: 700 m a Playa Muralla (playa concesionada de Serena del Mar), segun promotor; no medido.",
+          "fuentes": [
+            "https://www.lahaus.com/pd/cartagena/botanika-serena-del-mar",
+            "https://botanikaserenadelmar.com/"
+          ]
+        },
+        "11_renta_corta": {
+          "resultado": "No confirmada. El proyecto se vende como 'unico proyecto 100% residencial' (lo que sugiere restriccion a uso turistico); el texto meta generico de Lahaus habla de 'renta hotelera y turistica' pero no es especifico. Reglamento de PH: no encontrado. En Colombia la vivienda turistica en PH requiere autorizacion expresa en el reglamento y RNT. Operador obligatorio/comision: no encontrado.",
+          "fuentes": [
+            "https://botanikaserenadelmar.com/",
+            "https://www.lahaus.com/pd/cartagena/botanika-serena-del-mar"
+          ]
+        },
+        "12_ubicacion_ruta": {
+          "resultado": "Coordenada 10.5175969, -75.4901746 (Lahaus, schema.org), Zona El Coral junto al Gran Canal, Serena del Mar. OSRM: 45,5 km, 52 min sin trafico; hora pico ~68-83 min. Ver ruta_cotecmar.",
+          "fuentes": [
+            "https://www.lahaus.com/pd/cartagena/botanika-serena-del-mar",
+            "https://router.project-osrm.org/route/v1/driving/-75.4901746,10.5175969;-75.5076226,10.3264994?overview=false"
+          ]
+        },
+        "veredicto": "Dinero razonablemente protegido (fiducia Alianza, lote en patrimonio autonomo, licencias de Curaduria 2 para todas las etapas), pero NO recomendado para este comprador: trayecto a COTECMAR ~70-80 min en pico, no es casa/lote, renta corta incierta, y la etapa 1 aun sin entrega confirmada. Si igual le interesa: pedir contrato de encargo fiduciario y certificado de Alianza, certificado de tradicion 060-352610, reglamento de PH (clausula de renta corta), confirmacion escrita del precio con parqueadero, y visitar la etapa 1 para ver si ya hay residentes."
+      }
     },
     {
       "name_given": "Le Perle (variantes revisadas: Le Perla, Les Perles, La Perle, Le Perle Cartagena, Le Perle Serena del Mar)",
