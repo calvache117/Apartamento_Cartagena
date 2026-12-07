@@ -1423,6 +1423,85 @@
       ],
       "land_use_license": "no encontrado",
       "short_term_rental": "no encontrado"
+    },
+    {
+      "name_given": "Veranera (variantes revisadas: La Veranera, Veranera Cartagena, Veranera Condominio, Veraneras; y Veranorte Condominio Campestre)",
+      "real_name": "No existe proyecto 'Veranera' en Cartagena ni en Colombia (busquedas 2026-12-07 en web, fincaraiz, metrocuadrado, prensa). Homonimos fuera de Colombia: Urbanizacion Veranera (Guayaquil/Daule, Ecuador, promotoras Dibiens y Cosmobiens, ~700 casas) y Veranera Bijao (Anton, Panama). Lo mas probable es que el comprador se refiera a VERANORTE CONDOMINIO CAMPESTRE (tambien escrito 'Vera-norte'), zona norte de Cartagena, via Pontezuela-Bayunca: es el mismo proyecto que ya tenemos en lotes_condominios.json (lotec-11 y lotec-12, cesiones de derechos de 428 m2 a 150 M y 200 m2 a 100 M). Esta entrada documenta Veranorte.",
+      "developer": "No identificado con certeza. Ninguna pagina comercial nombra a la promotora ('la constructora'; Raices Group: 'La construccion y entrega corresponden al desarrollador identificado en cada contrato'). Un resultado de busqueda atribuye a la pagina de Facebook 'San Martin Group Constructora' una publicacion celebrando el lanzamiento de Veranorte con 'mas de 150 lotes vendidos' (pagina no legible sin sesion; NO verificado). San Martin Group S.A.S.: NIT 901.248.303(-0) segun einforma (via buscador), Cra 4 # 5-123 Local 1, Bocagrande, actividad 'preparacion del terreno'; tamano, ventas y proyectos entregados: no encontrado (einforma dio HTTP 429). Comercializadores: Inmobiliaria Galbu (CC Nao piso 2, Cartagena; comercialveranorte@gmail.com; sin registro publico encontrado) y Raices Group Inmobiliaria (cita como fuente 'Bahia Investment'). Track record, quejas, demandas: no encontrado.",
+      "location": "Zona Norte rural de Cartagena, 'a orilla de carretera' sobre la via Pontezuela-Bayunca (metrocuadrado), sector citado como 'Cartagena Laguna Club' en un anuncio. Sitio del proyecto: 7 min a Las Ramblas y Futuro Kristal Malls, 10 min a Hospital Serena del Mar y playas de Manzanillo del Mar, 15 min al Centro Historico (tiempos del vendedor, optimistas). Coordenadas publicadas en veranorte.netlify.app (no oficiales). Anuncios lo clasifican estrato 1-2.",
+      "lat": 10.5402,
+      "lon": -75.4253,
+      "sells": "Lotes urbanizados en condominio campestre cerrado (347 lotes en 2 etapas). Opcion de casa 'llave en mano' (modelos y precios a consultar) con un solo plan de pagos lote+construccion. No vende apartamentos. Mercado secundario activo de 'cesion de derechos' (promesas aun no escrituradas).",
+      "lot_sizes_m2": "Desde 220 m2 (sitio y Raices Group); cesiones publicadas de 200 m2 y 428,14 m2 (esquinero). Tamano maximo/tabla de lotes: no encontrado.",
+      "lot_price": "Desarrollador (referencia, sin fecha): desde 90.000.000 COP; rango del simulador 90-150 M segun etapa, area y ubicacion. Reventa/cesion: 200 m2 a 100.000.000 (valor de referencia actual de la constructora 130.000.000; cedente ya pago 22 M) y 428,14 m2 esquinero a 150.000.000.",
+      "lot_price_m2": "~0,41 M COP/m2 (90 M / 220 m2, desarrollador, calculo propio); cesiones ~0,35 M/m2 (428 m2) y ~0,50 M/m2 (200 m2); referencia constructora 0,65 M/m2 (130 M / 200 m2).",
+      "house_sizes_m2": "no encontrado (modelos 'a consultar')",
+      "house_price": "no encontrado",
+      "payment_plan": "Separacion 1.000.000 al firmar promesa; cuota inicial 20% (incluye separacion) con saldo de inicial en 3 cuotas mensuales; saldo 80% hasta 48 meses sin intereses, financiacion directa (sin banco). El simulador del sitio no cuadra (muestra saldo 48 M con 48 cuotas de 1,5 M = 72 M).",
+      "price_dates_and_sources": [
+        "veranorte.netlify.app (comercializa Inmobiliaria Galbu): desde 90 M, 220 m2, 347 lotes, plan 20%/48 meses; consultado 2026-12-07, fecha de precios no indicada",
+        "raicesgroupinmobiliaria.com: desde 90 M COP 'precio de referencia', 347 lotes en 2 etapas; consultado 2026-12-07",
+        "Metrocuadrado 12937-M7096771 (EXP Colombia SAS): cesion 200 m2 a 100 M, referencia constructora 130 M, pagado 22 M, entrega estimada 2028-2029, estrato 2; consultado 2026-12-07, fecha de publicacion no indicada",
+        "Metrocuadrado 23069-M7194949 (Grupo Raiz Global SAS): cesion lote esquinero 428,14 m2 a 150 M, estrato 1; consultado 2026-12-07, fecha de publicacion no indicada"
+      ],
+      "status": "Preventa/en desarrollo (sobre planos); lotes de Etapa 1 y Etapa 2 en venta; avance de urbanismo no publicado. Vendido: 'mas de 150 lotes' solo segun snippet de Facebook no verificado.",
+      "delivery": "Estimada 2028-2029 (solo segun anuncio de cesion en Metrocuadrado); el sitio del proyecto no da fecha.",
+      "titled": "No: se vende por promesa de compraventa; las reventas son cesiones de derechos sujetas a aprobacion de la constructora. Escritura individual, folio de matricula y estudio de titulos: no encontrado.",
+      "fiducia": "no encontrado (ningun sitio menciona fiduciaria; pagos aparentemente directos a la promotora)",
+      "land_use_license": "Licencia de urbanismo/parcelacion: no encontrada (sin numero de licencia ni curaduria publicados). Uso del suelo: no confirmado; el sitio dice 'zona residencial', pero la via Pontezuela-Bayunca esta en suelo rural del Distrito (corregimientos Pontezuela/Bayunca) y los anuncios lo clasifican estrato 1-2; si es suelo rural/suburbano requiere licencia de parcelacion y aplica densidad rural. Verificar en curaduria y en certificado de uso del suelo (Planeacion Distrital). No se menciona uso turistico.",
+      "utilities": "Segun sitio (proyectado): energia con red instalada hasta cada lote; agua 'acometida disponible para construir' (prestador no indicado); aguas residuales con planta de tratamiento propia (sin alcantarillado publico); vias internas en adoquin. Gas natural: no encontrado.",
+      "construction_rules": "No publicadas: 'arquitectura campestre contemporanea, en armonia con el condominio'; indice de ocupacion, alturas, retiros y plazo para construir: no encontrado (pedir reglamento de propiedad horizontal).",
+      "admin_fee": "no encontrado (referencia zona campestre Pontezuela: 200.000-350.000/mes, ver lotes_condominios.json)",
+      "short_term_rental": "Permitida solo segun publicidad ('distribuciones pensadas para vivir en familia o para operar en renta corta'; 'generar rentas cortas'), con aviso de que la rentabilidad 'no constituye garantia'. Reglamento de PH sobre renta corta y registro RNT: no encontrado. Sin mar a pie, demanda turistica incierta.",
+      "amenities": [
+        "Piscina con borde infinito",
+        "Piscina infantil con cascada y jacuzzi",
+        "Zona BBQ y club social",
+        "Salones sociales cerrado y abierto tipo mirador",
+        "Huertas frutales, senderos, zonas verdes",
+        "Parque infantil y cancha multiple",
+        "Porteria (etapas 1 y 2), parqueadero de visitantes, local comercial, bateria de banos"
+      ],
+      "distance_to_sea": "Sin acceso a playa; '10 min a las playas de Manzanillo del Mar' segun vendedor (aprox. 6-8 km en linea recta, estimacion propia).",
+      "commute_cotecmar_min_estimate": "ESTIMACION (no medida): 55-75 min en hora pico a COTECMAR Mamonal Km ~9 (~35-40 km via Pontezuela-Anillo Vial/Crespo-Av. Pedro de Heredia o Perimetral-Mamonal, o via Bayunca-La Cordialidad-Variante); 45-55 min sin trafico. Excede la meta de 40-50 min. Verificar con Waze a las 6:30 am.",
+      "red_flags": [
+        "Promotora no identificada en ninguna pagina publica; posible San Martin Group S.A.S. solo por snippet de Facebook no verificado: exigir certificado de Camara de Comercio de la promotora y del propietario del lote matriz.",
+        "Sin fiducia, licencia de urbanismo/parcelacion ni numero de matricula publicados; pagos directos a 48 meses sin intermediario financiero.",
+        "Reventas ya circulan como 'cesion de derechos' antes de la entrega (sin escritura); la cesion depende de la constructora.",
+        "Sitio del comercializador raicesgroup.com redirige a dominio en venta (hugedomains); sitio del proyecto alojado en netlify.app con correo gmail y simulador de pagos con cifras inconsistentes.",
+        "Inmobiliaria Galbu sin rastro publico.",
+        "Suelo probablemente rural (estrato 1-2): verificar uso permitido, densidad y servicios (agua con acometida no confirmada, PTAR propia).",
+        "Quejas o noticias en El Universal sobre Veranorte: no encontradas (El Universal si ha alertado sobre estafas en proyectos de vivienda en Cartagena)."
+      ],
+      "budget_fit": "Holgado en precio: lote 90-150 M deja ~330-530 M para construir una casa de 2 pisos dentro de 480-620 M. Falla en commute (55-75 min estimado) y en seguridad juridica (sin fiducia/licencia visibles).",
+      "relation_to_veranorte": "Es Veranorte: 'Veranera' no existe en Cartagena; mismas cesiones de 200 m2 (100 M) y 428 m2 (150 M) ya registradas.",
+      "listings": [
+        {
+          "url": "https://www.metrocuadrado.com/inmueble/venta-lote-cartagena-de-indias-via-pontezuela-bayunca/12937-M7096771",
+          "type": "cesion de derechos lote",
+          "area_m2": 200,
+          "price_cop": 100000000,
+          "note": "referencia constructora 130 M; entrega 2028-2029"
+        },
+        {
+          "url": "https://www.metrocuadrado.com/inmueble/venta-lote-cartagena-de-indias-marbella/23069-M7194949",
+          "type": "cesion de derechos lote esquinero",
+          "area_m2": 428.14,
+          "price_cop": 150000000,
+          "note": "estrato 1"
+        }
+      ],
+      "sources": [
+        "https://veranorte.netlify.app/",
+        "https://raicesgroupinmobiliaria.com/",
+        "https://www.metrocuadrado.com/inmueble/venta-lote-cartagena-de-indias-via-pontezuela-bayunca/12937-M7096771",
+        "https://www.metrocuadrado.com/inmueble/venta-lote-cartagena-de-indias-marbella/23069-M7194949",
+        "https://www.facebook.com/people/San-Martin-Group-Constructora/61555855587999/",
+        "https://directorio-empresas.einforma.co/informacion-empresa/san-martin-group-sas",
+        "https://www.revistazonalibre.ec/2023/09/11/urbanizacion-veranera-el-nuevo-proyecto-inmobiliario-del-sector-la-aurora/",
+        "https://www.acobir.com/proyectos/list/veranera/",
+        "https://www.eluniversal.com.co/cartagena/atencion-lanzan-alerta-por-estafas-sobre-proyectos-de-vivienda-en-cartagena-EE7413996"
+      ]
     }
   ]
 }
