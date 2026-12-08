@@ -1767,18 +1767,6 @@
           "tipo": "render",
           "url_origen": "https://cdn2.infocasas.com.uy/repo/img/6b0dbc7ed6219_infocdn__alipkinaevqgyi0oohlmb9iqohg6rwzetivwjlvujpg.jpg",
           "descripcion": "Imagen publicada en el anuncio del proyecto en Fincaraiz"
-        },
-        {
-          "archivo": "assets/proyectos/kabah/foto3.jpg",
-          "tipo": "render",
-          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/6b0dbc7e147a9_infocdn__phg2uyn6en4ppyjji3b77dkyy7mkwksevivnhr8kjpg.jpg",
-          "descripcion": "Imagen publicada en el anuncio del proyecto en Fincaraiz"
-        },
-        {
-          "archivo": "assets/proyectos/kabah/foto4.jpg",
-          "tipo": "render",
-          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/6b0dbc7ebea51_infocdn__xj36ajbz9kmvb4r6k9tlmjy3umrf6au0bvsbtwfjjpg.jpg",
-          "descripcion": "Imagen publicada en el anuncio del proyecto en Fincaraiz"
         }
       ],
       "ya_en_base": true
@@ -2376,6 +2364,12 @@
           "tipo": "render",
           "url_origen": "https://cdn2.infocasas.com.uy/repo/img/6ab812fbe367f_infocdn__gr3049120231129120353png.png",
           "descripcion": "Imagen del anuncio de Habitar Caribe en Fincaraiz (191744027)"
+        },
+        {
+          "archivo": "assets/proyectos/heritage-karibana/foto5.jpg",
+          "tipo": "render",
+          "url_origen": "https://www.araujoysegovia.com/cdn-cgi/imagedelivery/ekKpICcM-e9ABgm04lukSw/37ffcf13-5691-448c-576a-c04c284adc00/w=1200,fit=scale-down,q=75,format=auto",
+          "descripcion": "Render publicado en araujoysegovia.com (comercializador)"
         }
       ],
       "ya_en_base": true
@@ -2436,7 +2430,26 @@
         "Cesiones de derechos a 930-1.030 M (~11 M/m2)"
       ],
       "dudas": [],
-      "imagenes": [],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/kristal-blu/foto1.jpg",
+          "tipo": "render",
+          "url_origen": "https://images.ctfassets.net/ih43ajwqz8od/5NtMKlVX7beIxlbGGJK6zk/aa9686e1b332474dbf79d657f91b8edd/banner-principal-kristal-blu.jpg",
+          "descripcion": "Render publicado en arquitecturayconcreto.com"
+        },
+        {
+          "archivo": "assets/proyectos/kristal-blu/foto2.jpg",
+          "tipo": "render",
+          "url_origen": "https://images.ctfassets.net/ih43ajwqz8od/2y7iZ5kZEkWd8oBY1kwcbg/be354845d75f6b50ff170a6317f2e2e5/kristal-blu-render-media-laguna.jpg",
+          "descripcion": "Render publicado en arquitecturayconcreto.com"
+        },
+        {
+          "archivo": "assets/proyectos/kristal-blu/foto3.jpg",
+          "tipo": "render",
+          "url_origen": "https://images.ctfassets.net/ih43ajwqz8od/5ME1b9nfBude4Ad4JXQqGy/efb5c981df96f8135b8d53b930d097e1/kristal-blu-render-media-pisicnas.jpg",
+          "descripcion": "Render publicado en arquitecturayconcreto.com"
+        }
+      ],
       "ya_en_base": true
     },
     {
@@ -2551,12 +2564,16 @@
       "unidades_total": 432,
       "precio_desde_cop": 580000000,
       "precio_hasta_cop": null,
-      "fecha_precio": "Metrocuadrado snippet (56,14 m2), dic-2026",
+      "fecha_precio": "Metrocuadrado (unidad 65,59 m2 construidos / 56,14 m2 privados, estrato 4), consultado via buscador dic-2026",
       "area_desde_m2": 56.14,
       "area_hasta_m2": null,
-      "precio_m2_cop": 10331000,
+      "precio_m2_cop": 8843000,
       "habitaciones": "LIVA 2-3 alc. (residencial); SEIVA 1-2 alc. (uso turistico)",
-      "tipologias": [],
+      "tipologias": [
+        "9 torres",
+        "LIVA residencial 2-3 alc.",
+        "SEIVA turistica 1-2 alc."
+      ],
       "forma_pago": "no encontrado",
       "fiducia": "Alianza Fiduciaria (Metrocuadrado)",
       "licencia": "no encontrado",
@@ -2576,10 +2593,17 @@
       },
       "alertas": [],
       "dudas": [
-        "Ficha de Metrocuadrado da 404 al consultar; datos solo de snippet",
-        "Precio 580 M no atribuido explicitamente a OLIV"
+        "Ficha de Metrocuadrado da 404 al consultar directamente; datos de snippets del buscador",
+        "precio_m2 calculado sobre area construida 65,59 m2"
       ],
-      "imagenes": [],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/oliv-cartagena/foto1.jpg",
+          "tipo": "render",
+          "url_origen": "https://multimedia.metrocuadrado.com/24509-C0001-01/24509-C0001-01_1_V2_p.jpg",
+          "descripcion": "Imagen del anuncio en Metrocuadrado"
+        }
+      ],
       "ya_en_base": false
     },
     {
@@ -2774,6 +2798,12 @@
           "tipo": "logo",
           "url_origen": "https://www.doralcartagena.com/wp-content/uploads/2025/04/logo-sin-fondo.png",
           "descripcion": "Logo Doral Cartagena (marca paraguas)"
+        },
+        {
+          "archivo": "assets/proyectos/doral-suites/foto1.jpg",
+          "tipo": "render",
+          "url_origen": "https://www.doralcartagena.com/wp-content/uploads/2025/10/boton-doral-suites-cartagena-web-octubre.png",
+          "descripcion": "Imagen de doralcartagena.com"
         }
       ],
       "ya_en_base": true
@@ -2838,7 +2868,32 @@
       "dudas": [
         "Desarrollador no identificado (comercializa Araujo y Segovia)"
       ],
-      "imagenes": [],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/sunno-blue-suites/foto1.jpg",
+          "tipo": "render",
+          "url_origen": "https://www.araujoysegovia.com/cdn-cgi/imagedelivery/ekKpICcM-e9ABgm04lukSw/d425a6a4-41b1-496b-c96d-ca58fc6fb000/w=1200,fit=scale-down,q=75,format=auto",
+          "descripcion": "Render publicado en araujoysegovia.com (comercializador)"
+        },
+        {
+          "archivo": "assets/proyectos/sunno-blue-suites/foto2.jpg",
+          "tipo": "render",
+          "url_origen": "https://www.araujoysegovia.com/cdn-cgi/imagedelivery/ekKpICcM-e9ABgm04lukSw/fe097c17-057f-45b8-ac3a-e6a510c6e200/w=1200,fit=scale-down,q=75,format=auto",
+          "descripcion": "Render publicado en araujoysegovia.com (comercializador)"
+        },
+        {
+          "archivo": "assets/proyectos/sunno-blue-suites/foto3.jpg",
+          "tipo": "render",
+          "url_origen": "https://www.araujoysegovia.com/cdn-cgi/imagedelivery/ekKpICcM-e9ABgm04lukSw/c66fd14e-a5b6-461e-9d2c-8b9f8c00eb00/w=1200,fit=scale-down,q=75,format=auto",
+          "descripcion": "Render publicado en araujoysegovia.com (comercializador)"
+        },
+        {
+          "archivo": "assets/proyectos/sunno-blue-suites/foto4.jpg",
+          "tipo": "render",
+          "url_origen": "https://www.araujoysegovia.com/cdn-cgi/imagedelivery/ekKpICcM-e9ABgm04lukSw/639ea55c-5dbd-4522-f926-1a2fa07cb200/w=1200,fit=scale-down,q=75,format=auto",
+          "descripcion": "Render publicado en araujoysegovia.com (comercializador)"
+        }
+      ],
       "ya_en_base": false
     },
     {
@@ -2891,7 +2946,38 @@
       "dudas": [
         "Casas y suites: tipo mixto"
       ],
-      "imagenes": [],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/sunno-blue-homes/foto1.jpg",
+          "tipo": "render",
+          "url_origen": "https://www.araujoysegovia.com/cdn-cgi/imagedelivery/ekKpICcM-e9ABgm04lukSw/5ed89014-5a29-4eb9-ff1a-193595278d00/w=1200,fit=scale-down,q=75,format=auto",
+          "descripcion": "Render publicado en araujoysegovia.com (comercializador)"
+        },
+        {
+          "archivo": "assets/proyectos/sunno-blue-homes/logo.jpg",
+          "tipo": "logo",
+          "url_origen": "https://www.araujoysegovia.com/cdn-cgi/imagedelivery/ekKpICcM-e9ABgm04lukSw/6bd699c5-e3df-4639-0bdf-db8d20e29400/w=1200,fit=scale-down,q=75,format=auto",
+          "descripcion": "Logo del proyecto (araujoysegovia.com)"
+        },
+        {
+          "archivo": "assets/proyectos/sunno-blue-homes/foto3.jpg",
+          "tipo": "render",
+          "url_origen": "https://www.araujoysegovia.com/cdn-cgi/imagedelivery/ekKpICcM-e9ABgm04lukSw/859b134a-6925-426f-f44a-88ed83f0e500/w=1200,fit=scale-down,q=75,format=auto",
+          "descripcion": "Render publicado en araujoysegovia.com (comercializador)"
+        },
+        {
+          "archivo": "assets/proyectos/sunno-blue-homes/foto4.jpg",
+          "tipo": "render",
+          "url_origen": "https://www.araujoysegovia.com/cdn-cgi/imagedelivery/ekKpICcM-e9ABgm04lukSw/1a752fae-e9d5-4fde-2b3e-2a80ac954f00/w=1200,fit=scale-down,q=75,format=auto",
+          "descripcion": "Render publicado en araujoysegovia.com (comercializador)"
+        },
+        {
+          "archivo": "assets/proyectos/sunno-blue-homes/foto5.jpg",
+          "tipo": "render",
+          "url_origen": "https://www.araujoysegovia.com/cdn-cgi/imagedelivery/ekKpICcM-e9ABgm04lukSw/92262859-7a70-485f-58d5-4c155ebfca00/w=1200,fit=scale-down,q=75,format=auto",
+          "descripcion": "Render publicado en araujoysegovia.com (comercializador)"
+        }
+      ],
       "ya_en_base": false
     },
     {
@@ -3164,7 +3250,14 @@
       "dudas": [
         "Precio y entrega no publicados; Torre 1 70% vendida"
       ],
-      "imagenes": [],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/entreaguas/foto1.jpg",
+          "tipo": "render",
+          "url_origen": "https://ingesaenz.com/wp-content/uploads/2023/02/lifestyle1-min.png",
+          "descripcion": "Imagen del sitio de Ingesaenz"
+        }
+      ],
       "ya_en_base": false
     },
     {
@@ -3285,7 +3378,38 @@
       "dudas": [
         "Desarrollador no identificado"
       ],
-      "imagenes": [],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/soterrey/foto1.jpg",
+          "tipo": "render",
+          "url_origen": "https://www.araujoysegovia.com/cdn-cgi/imagedelivery/ekKpICcM-e9ABgm04lukSw/291ca21e-4c87-48cb-901f-7074ee569a00/w=1200,fit=scale-down,q=75,format=auto",
+          "descripcion": "Render publicado en araujoysegovia.com (comercializador)"
+        },
+        {
+          "archivo": "assets/proyectos/soterrey/logo.jpg",
+          "tipo": "logo",
+          "url_origen": "https://www.araujoysegovia.com/cdn-cgi/imagedelivery/ekKpICcM-e9ABgm04lukSw/9dc651f1-e80d-4015-96dc-908371fbdd00/w=1200,fit=scale-down,q=75,format=auto",
+          "descripcion": "Logo del proyecto (araujoysegovia.com)"
+        },
+        {
+          "archivo": "assets/proyectos/soterrey/foto3.jpg",
+          "tipo": "render",
+          "url_origen": "https://www.araujoysegovia.com/cdn-cgi/imagedelivery/ekKpICcM-e9ABgm04lukSw/02c45baa-2a96-4fe1-9a36-570fd914a000/w=1200,fit=scale-down,q=75,format=auto",
+          "descripcion": "Render publicado en araujoysegovia.com (comercializador)"
+        },
+        {
+          "archivo": "assets/proyectos/soterrey/foto4.jpg",
+          "tipo": "render",
+          "url_origen": "https://www.araujoysegovia.com/cdn-cgi/imagedelivery/ekKpICcM-e9ABgm04lukSw/b575d8a0-e139-4c51-ceed-8dcbfb944600/w=1200,fit=scale-down,q=75,format=auto",
+          "descripcion": "Render publicado en araujoysegovia.com (comercializador)"
+        },
+        {
+          "archivo": "assets/proyectos/soterrey/foto5.jpg",
+          "tipo": "render",
+          "url_origen": "https://www.araujoysegovia.com/cdn-cgi/imagedelivery/ekKpICcM-e9ABgm04lukSw/4260d4a5-ea6c-45d2-138c-2087d64c1b00/w=1200,fit=scale-down,q=75,format=auto",
+          "descripcion": "Render publicado en araujoysegovia.com (comercializador)"
+        }
+      ],
       "ya_en_base": false
     },
     {
@@ -3406,7 +3530,7 @@
       },
       "alertas": [],
       "dudas": [
-        "Feria Tu Casa lo lista como 'apartamentos No VIS en Pontezuela'; un resultado de busqueda habla de lotes desde 380 M"
+        "Feria Tu Casa lo lista como 'apartamentos No VIS en Pontezuela'; el sitio muestra condominios 'Marela' y 'Azulina', areas 114-118 m2 y logos de socios (ADOS, Urbania, Gexo, Taus); un resultado de busqueda habla de lotes desde 380 M. Probablemente casas/lotes: verificar"
       ],
       "imagenes": [],
       "ya_en_base": false
