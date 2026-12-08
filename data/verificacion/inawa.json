@@ -1,0 +1,140 @@
+{
+  "slug": "inawa",
+  "nombre": "Inawa Serena del Mar (Constructora Colpatria)",
+  "verificado_el": "2026-12-08",
+  "puntos": {
+    "1_promotora": {
+      "hallazgo": "Constructora Colpatria S.A.S., NIT 860.058.070-6, sede Bogota (S.A. convertida en S.A.S. en 2021). Constructora nacional grande (vivienda, infraestructura; Colombia, Mexico, Peru). Es quien firma el brochure y el aviso legal del micrositio. Comercializa en la sala de ventas Serena del Mar Km 8.",
+      "fuentes": [
+        "https://empresite.eleconomistaamerica.co/CONSTRUCTORA-COLPATRIA-SA.html",
+        "https://constructoracolpatria.com/sites/inawa-serena-mar",
+        "https://serenadelmar.com.co/properties/inawa/"
+      ]
+    },
+    "2_historial": {
+      "hallazgo": "Trayectoria nacional larga con proyectos entregados. Inawa: 720 aptos en 6 etapas, 10 torres de 5 pisos + altillo. Segun corredores, Etapa 1 entregada dic-2025 y Etapa 2 jul-ago 2026; hay reventas 'entrega inmediata, sin cuotas de preventa' (jul-2026) y cesiones con entrega estimada ago-2026. Quejas, demandas o noticias negativas especificas de Inawa: no encontradas (busqueda web, El Universal). Resenas: Google Maps tiene la ficha del conjunto, pero las resenas estan desactivadas ('Nuestras politicas no permiten contribuciones a este tipo de lugar'): no hay resenas de residentes en Google. Hay expedientes judiciales en Rama Judicial con 'Informe tecnico Constructora Colpatria' (otros proyectos, contenido no revisado).",
+      "fuentes": [
+        "https://colombiaraiz.com/propiedad/inawa/",
+        "https://vitrinaraiz.com/nelson-torres/apartamento-en-venta-inawa-serena-del-mar-cartagen-jebi1z",
+        "https://www.fincaraiz.com.co/apartamento-en-venta-en-serena-del-mar-cartagena/193709518",
+        "https://ramajudicial.gov.co/documents/2395009/136883380/107InformeTecnicoConstructoraColpatria2.pdf/e72b1fe8-7c84-b389-e7d4-00abfc641e9a"
+      ]
+    },
+    "3_fiducia": {
+      "hallazgo": "Alianza Fiduciaria (logo en el micrositio oficial; estrenarvivienda y Colombia Raiz coinciden). Tipo: ENCARGO FIDUCIARIO en la etapa de preventas 'para la recepcion y administracion por parte de la Fiduciaria de dineros del adquiriente hasta el cumplimiento de las condiciones de entrega de recursos'; 'las obligaciones de la Fiduciaria son de medio y no de resultado' (brochure oficial jul-2026). Los pagos del comprador van al encargo de Alianza, no a Colpatria. Patrimonio autonomo posterior: no publicado. Promesa/encargo del desarrollador: no publicada. Reglas generales verificadas: la penalidad por desistimiento debe estar pactada en la promesa; sin promesa, expertos citados por La Republica la estiman en no mas de 5% del valor; el encargo fiduciario de preventa no transfiere dominio, la fiduciaria solo gira al constructor si se cumplen las condiciones de giro (punto de equilibrio) y, si no se cumplen, devuelve los aportes con rendimientos menos la penalidad pactada.",
+      "fuentes": [
+        "https://constructoracolpatria.com/sites/inawa-serena-mar/wp-content/uploads/2026/07/Brochure_Digital_Inawa_Julio_2026_V4.pdf",
+        "https://constructoracolpatria.com/sites/inawa-serena-mar",
+        "https://www.estrenarvivienda.com/inawa/45133",
+        "https://www.larepublica.co/finanzas-personales/esto-es-lo-que-debe-saber-si-esta-considerando-desistir-de-un-proyecto-de-vivienda-3794212",
+        "https://colombiamove.com/blog/desistimiento-compra-apartamento-sobre-planos-fiducia-colombia/"
+      ]
+    },
+    "4_licencias_y_uso": {
+      "hallazgo": "Numero de licencia de construccion de Inawa: no encontrado (busqueda en seguimientopot.cartagena.gov.co via buscador; los PDF estan tras Cloudflare 403). Predio segun Google Maps: 'LT CORAL 8 AGP DE LOTES A 10', Parcelacion Serena del Mar (Curaduria Urbana No. 2 expide las licencias de la parcelacion). Uso: vivienda NO VIS; estrato provisional 6 asignado por Planeacion Distrital (brochure).",
+      "fuentes": [
+        "https://constructoracolpatria.com/sites/inawa-serena-mar/wp-content/uploads/2026/07/Brochure_Digital_Inawa_Julio_2026_V4.pdf",
+        "https://seguimientopot.cartagena.gov.co/normativa/resolucion-063-2025-7366"
+      ]
+    },
+    "5_terreno": {
+      "hallazgo": "Lote Coral 8, Agrupacion de lotes A-10 (Zona Coral, tercera linea de playa, via Manzanillo, lote esquinero frente al acceso a la playa segun corredor). Propietario/fideicomiso titular del lote: no encontrado. Gravamenes: no publicos; pedir certificado de tradicion del lote matriz y de la unidad.",
+      "fuentes": [
+        "https://colombiaraiz.com/propiedad/inawa/",
+        "https://serenadelmar.com.co/properties/inawa/"
+      ]
+    },
+    "6_producto_precio": {
+      "hallazgo": "4 tipologias, todas 2 alcobas: A 73,17 m2 (60,27 priv., 2 banos), B 80,04 m2 (3 banos), C 89,40 m2, D 74,42 m2 (3 banos). Precio oficial Colpatria Etapa 4: desde 707.621.509 COP (73,17 m2; dato del API de constructoracolpatria.com actualizado 2026-10-23); brochure jul-2026: desde 684.895.000; portal Serena del Mar: 652.003.236 (sin fecha); Colombia Raiz: 568.568.800 (antiguo). Descuentos de hasta 30 M en campana de agosto. Plan de pago: separacion 1% y cuota inicial 30% en cuotas hasta la entrega, 70% con credito a la entrega; tambien 20/80 (Colombia Raiz, no es lista oficial). Parqueadero: SI incluido, 1 por apto (840 cupos: 720 residentes + 120 visitantes), como bien comun de uso exclusivo asignado, no privado. Entrega con acabados. Reventas: 585 M (77 m2, entregado), 570-750 M (73-93 m2).",
+      "fuentes": [
+        "https://www.constructoracolpatria.com/inicio/getProjectsByShared/1442519700/1",
+        "https://constructoracolpatria.com/sites/inawa-serena-mar",
+        "https://constructoracolpatria.com/sites/inawa-serena-mar/wp-content/uploads/2026/07/Brochure_Digital_Inawa_Julio_2026_V4.pdf",
+        "https://serenadelmar.com.co/properties/inawa/",
+        "https://colombiaraiz.com/propiedad/inawa/",
+        "https://vitrinaraiz.com/nelson-torres/apartamento-en-venta-inawa-serena-del-mar-cartagen-jebi1z"
+      ]
+    },
+    "7_reglas_construccion": {
+      "hallazgo": "No aplica (apartamento).",
+      "fuentes": []
+    },
+    "8_estado_obra": {
+      "hallazgo": "En construccion por etapas. En venta: Etapa 4 (2 torres, 144 aptos). estrenarvivienda: entrega 3T-2027 (Etapa 4). Etapas 1-2 entregadas segun corredores (dic-2025, jul-ago 2026) y reventas 'entrega inmediata'; Etapa 3: 2027. Confirmacion oficial de etapas entregadas: no publicada por Colpatria. Zonas comunes se entregan por etapas (piscina etapa 2, cancha/BBQ etapa 3).",
+      "fuentes": [
+        "https://www.estrenarvivienda.com/inawa/45133",
+        "https://constructoracolpatria.com/sites/inawa-serena-mar/wp-content/uploads/2026/07/Brochure_Digital_Inawa_Julio_2026_V4.pdf",
+        "https://colombiaraiz.com/propiedad/inawa/",
+        "https://www.eluniversal.com.co/cartagena/2026/08/21/feria-tu-casa-2026-en-gran-manzana-vivienda-vis-y-no-vis-desde-153-millones/"
+      ]
+    },
+    "9_servicios_publicos": {
+      "hallazgo": "Agua en bloque: Aguas de Cartagena (Acuacar). Distribucion interna y tratamiento de aguas residuales del macroproyecto: CNC Serena del Mar S.A.S. (Revista Metro, jun-2025); La Republica nombra a Celsia como aliado para energia, alcantarillado, aseo y telecomunicaciones. Es decir, el alcantarillado NO es de Acuacar. Alerta DADIS 29-may-2025: no consumir agua de la llave en Serena del Mar (turbiedad, olor, coliformes; reportes desde el 25-26 de mayo en Zinnia, Burano, Cavana); Acuacar la declaro superada el 5-jun-2025 sin causa publicada. 2026: racionamiento 25-30 may en la ciudad y, el 8-nov-2026, constructoras denunciaron que Acuacar viene negando factibilidades en la Zona Norte por deficit de ~20.000 m3/dia (obras pendientes PTAP El Cerro y conduccion Tenaris-Turbaco). Gas natural: anunciado en fichas de portales. Energia: no se confirmo si es Afinia o Celsia para el conjunto. Brochure Inawa: certificacion de ahorro 30% energia y 23% agua.",
+      "fuentes": [
+        "https://www.eluniversal.com.co/cartagena/2025/05/29/dadis-ordena-a-residentes-de-serena-del-mar-no-consumir-agua-de-la-llave/",
+        "https://www.eluniversal.com.co/cartagena/2025/06/05/incidente-en-serena-del-mar-fue-superado-aguas-de-cartagena/",
+        "https://www.eltiempo.com/colombia/otras-ciudades/grave-emergencia-sanitaria-en-exclusivos-edificios-de-la-zona-norte-de-cartagena-por-agua-altamente-contaminada-3458526",
+        "https://revistametro.co/2025/06/crisis-sanitaria-y-ambiental-en-serena-del-mar-avances-y-desafios/",
+        "https://www.larepublica.co/empresas/serena-del-mar-un-nuevo-concepto-de-ciudad-que-responde-a-las-necesidades-actuales-3145558",
+        "https://www.eluniversal.com.co/cartagena/2026/11/08/piden-agilizar-obras-para-garantizar-el-agua-potable-en-la-zona-norte-de-cartagena/",
+        "https://www.eluniversal.com.co/cartagena/2026/05/22/racionamiento-de-agua-en-cartagena-50000-usuarios-afectados-del-25-al-30-de-mayo-barrios-y-horarios/"
+      ]
+    },
+    "10_administracion_mar": {
+      "hallazgo": "Administracion estimada por Colpatria: 500.000 COP/mes (brochure etapa 4); micrositio: ~3.528 COP/m2. Reventas: 500.000-660.000. Playa concesionada de Serena del Mar a ~5 min (portal SdM); corredor: 'tercera linea de playa'. Zonas comunes: lobby, coworking, gimnasio, 2 piscinas, salon social, parque infantil, cancha, BBQ, edificios de parqueo.",
+      "fuentes": [
+        "https://constructoracolpatria.com/sites/inawa-serena-mar/wp-content/uploads/2026/07/Brochure_Digital_Inawa_Julio_2026_V4.pdf",
+        "https://constructoracolpatria.com/sites/inawa-serena-mar",
+        "https://serenadelmar.com.co/properties/inawa/"
+      ]
+    },
+    "11_renta_corta": {
+      "hallazgo": "Anunciada solo por corredores ('Renta corta permitida', 'permite rentas cortas', 5 de 8 anuncios de reventa). Colpatria no lo dice en su web ni brochure. Reglamento de PH, operador obligatorio, comision y RNT de unidades: no encontrados. Regla legal: la vivienda turistica en PH solo es legal si el reglamento la autoriza expresamente y el prestador tiene RNT (Ley 2068 de 2020); si el reglamento calla, no se puede.",
+      "fuentes": [
+        "https://colombiaraiz.com/propiedad/inawa/",
+        "https://vitrinaraiz.com/nelson-torres/apartamento-en-venta-inawa-serena-del-mar-cartagen-jebi1z",
+        "https://www.gerencie.com/airbnb-vivienda-turistica-en-la-propiedad-horizontal.html"
+      ]
+    },
+    "12_ubicacion_ruta": {
+      "hallazgo": "Coordenada 10.518986, -75.4902658 (ficha Google Maps 'Inawa - Serena del Mar', direccion LT CORAL 8 AGP DE LOTES A 10. OJO: el pin 10.5056,-75.4727 de Colpatria/estrenarvivienda es la sala de ventas, no el proyecto). OSRM 2026-12-08: 45.4 km / 51.6 min sin trafico por Via al Mar 90A -> Via a Pontezuela -> Pontezuela-Bayunca -> Variante de Cartagena -> Variante Mamonal-Gambote -> Via Mamonal. Hora pico 6:00-7:30 estimada x1,3-1,6 = 67-83 min (supuesto, no medido: Pontezuela-Bayunca es via rural de 2 carriles y la Variante/entrada a Mamonal se congestiona en cambio de turno; hubo paro en la Variante Mamonal-Gambote el 5-may-2026). La alternativa por la ciudad (Crespo/Perimetral) da ~63 min sin trafico, peor. Excede el objetivo de 40-50 min y en pico supera ~1 h. Es el mas lejano de los seis (Zona Coral, via Manzanillo).",
+      "fuentes": [
+        "https://router.project-osrm.org/route/v1/driving/-75.4902658,10.518986;-75.5076226,10.3264994?overview=false",
+        "https://www.google.com/search?tbm=map&q=Inawa+Serena+del+Mar",
+        "https://www.eluniversal.com.co/cartagena/2026/05/05/paro-en-la-variante-mamonal-gambote-esta-es-la-razon/"
+      ]
+    }
+  },
+  "rubrica": {
+    "fiducia": "si_nombrada",
+    "licencia": "no_encontrado",
+    "estado": "en_construccion",
+    "escritura": "a_la_entrega",
+    "constructor_trayectoria": "grande_con_entregas",
+    "servicios": "acueducto_y_alcantarillado",
+    "uso": "vivienda",
+    "renta_corta": "anunciada",
+    "precio_confirmado_cop": 707621509,
+    "area_m2": 73.17,
+    "precio_m2_cop": 9671000,
+    "administracion_cop": 500000,
+    "ruta_km": 45.4,
+    "ruta_min_sin_trafico": 52
+  },
+  "alertas": [
+    "Precio del desarrollador (684-708 M por 73 m2) excede el tope de 620 M; solo cabe por reventa/cesion (570-620 M).",
+    "Trayecto mas largo de los seis: 51,6 min sin trafico, ~67-83 min en hora pico.",
+    "Renta corta solo afirmada por corredores; reglamento de PH no publico.",
+    "Parqueadero es bien comun de uso exclusivo, no unidad privada con folio propio.",
+    "Licencia de construccion no localizada publicamente.",
+    "Zona Norte: alerta DADIS por agua (may-2025) y Acuacar negando factibilidades en 2026."
+  ],
+  "dudas_para_el_comprador": [
+    "Pedir a Colpatria el numero de licencia y la certificacion de Alianza de que la Etapa 4 cumplio punto de equilibrio.",
+    "Pedir copia del reglamento de PH y verificar si autoriza vivienda turistica (si no, no se puede sacar RNT).",
+    "En reventa: certificado de tradicion de la unidad, paz y salvo de administracion y fecha de escritura.",
+    "Confirmar que la cuota de administracion real (500-660 mil) cuadra con su flujo."
+  ],
+  "veredicto": "aceptable_con_verificaciones",
+  "resumen": "Colpatria con encargo fiduciario de Alianza: estructura solida y etapas 1-2 ya entregadas. Pero el precio del desarrollador (~708 M) excede el presupuesto y es el mas lejano de COTECMAR (~52 min sin trafico). Solo tiene sentido como reventa entregada de 570-620 M con reglamento de PH verificado."
+}

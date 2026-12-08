@@ -1,0 +1,133 @@
+{
+  "slug": "strada",
+  "nombre": "Strada (Prodesa)",
+  "verificado_el": "2026-12-08",
+  "puntos": {
+    "1_promotora": {
+      "hallazgo": "Prodesa y Cia S.A., NIT 800.200.598-2, constituida 30-jun-1993, sede Bogota (Cra 19 #90-10 piso 7, Edificio Camacol), presidente Juan Antonio Pardo Soto, ~305 empleados (EMIS 2024). Promotora y constructora nacional grande. Macroproyecto gestionado por Novus Civitas / Empresa de Desarrollo Serena del Mar.",
+      "fuentes": [
+        "https://empresite.eleconomistaamerica.co/PRODESA-COMPANIA-SA.html",
+        "https://www.emis.cn/php/company-profile/CO/Prodesa_Y_Cia_SA_en_1189053.html",
+        "https://prodesa.com/proyecto-vivienda/cartagena/strada"
+      ]
+    },
+    "2_historial": {
+      "hallazgo": "Prodesa tiene proyectos entregados en Serena del Mar (Portelo, Portanova, Castelo, Trevi). Strada: obra con interventoria de Preveo; reventa 'menos de 1 ano' (61 m2, 595 M, dic-2026), lo que indica entregas parciales. Fechas de entrega inconsistentes: Ciencuadras 31-dic-2025, Properati dic-2024, datos de la web de Prodesa 'fechaEntregaProyecto' 2028-12-31. Quejas especificas de Strada: no encontradas. Corredor senala quejas de posventa y zonas comunes de Prodesa en general. Resenas: Google Maps tiene la ficha del conjunto, pero las resenas estan desactivadas ('Nuestras politicas no permiten contribuciones a este tipo de lugar'): no hay resenas de residentes en Google.",
+      "fuentes": [
+        "https://prodesa.com/proyecto-vivienda/cartagena/strada",
+        "https://www.ciencuadras.com/proyecto-de-vivienda/prodesa-y-cia-sa-strada-cartagena-1875",
+        "https://www.fincaraiz.com.co/apartamento-en-venta-en-serena-del-mar-cartagena/194718475",
+        "https://jnqinmobiliaria.com.co/inmobiliaria/prodesa/"
+      ]
+    },
+    "3_fiducia": {
+      "hallazgo": "Credicorp Capital Fiduciaria (estrenarvivienda). Los enlaces oficiales de separacion y pagos de Strada en prodesa.com llevan a 'micrositios.avalpaycenter.com/fiducredicorp-vista-mp': la separacion y las cuotas se pagan a la fiduciaria. Tipo (encargo/patrimonio autonomo) y condiciones de giro: no publicados. Promesa/encargo del desarrollador: no publicada. Reglas generales verificadas: la penalidad por desistimiento debe estar pactada en la promesa; sin promesa, expertos citados por La Republica la estiman en no mas de 5% del valor; el encargo fiduciario de preventa no transfiere dominio, la fiduciaria solo gira al constructor si se cumplen las condiciones de giro (punto de equilibrio) y, si no se cumplen, devuelve los aportes con rendimientos menos la penalidad pactada.",
+      "fuentes": [
+        "https://www.estrenarvivienda.com/strada/44703",
+        "https://prodesa.com/proyecto-vivienda/cartagena/strada",
+        "https://www.larepublica.co/finanzas-personales/esto-es-lo-que-debe-saber-si-esta-considerando-desistir-de-un-proyecto-de-vivienda-3794212",
+        "https://colombiamove.com/blog/desistimiento-compra-apartamento-sobre-planos-fiducia-colombia/"
+      ]
+    },
+    "4_licencias_y_uso": {
+      "hallazgo": "Licencia de construccion de Strada: no encontrada. Solo aparece la Res. 0271 de 24-jul-2025 (Curaduria Urbana No. 2) que modifica la licencia del Centro de Ventas Serena del Mar de Prodesa (Parcela 4, A-22), con ampliacion asociada a 'Strada' segun el fragmento del buscador; PDF bloqueado (403). Uso: vivienda NO VIS; estrato 5-6 segun portal.",
+      "fuentes": [
+        "https://seguimientopot.cartagena.gov.co/sites/default/files/documentos/normativa/2026-02/licencia_0271_00010022307000845.pdf",
+        "https://www.estrenarvivienda.com/strada/44703"
+      ]
+    },
+    "5_terreno": {
+      "hallazgo": "Lote 'Serenisima 5' (brochure de sostenibilidad), franja aledana a Trevi y Castelo, Zona Gran Canal. Propietario/fideicomiso titular: no encontrado. Gravamenes: no publicos.",
+      "fuentes": [
+        "https://api.prodesa.com/uploads/files/brochure-strada-660f170906c0b281567055.pdf",
+        "https://serenadelmar.com.co/properties/strada/"
+      ]
+    },
+    "6_producto_precio": {
+      "hallazgo": "278 aptos, 9 bloques (5 ovalo + 4 tira) de 5 pisos, 1 ascensor por torre. Lista estrenarvivienda (dic-2026): 1 hab 42,61 m2 412 M; 1 hab 56,42 m2 549 M; 2 hab 60,34 m2 585 M; 2 hab 77,33 m2 683 M. Portal SdM: desde 426 M; Prodesa schema 'desde 384 M'; Colombia Raiz: 421 M. Plan de pago: brochure 2024 ofrecia '50% de descuento en la separacion' y cuota inicial diferida 'hasta la entrega'; porcentajes oficiales no publicados (Colombia Raiz usa plantilla 1%/30%/70%). Parqueadero: 1 incluido segun fichas (descubierto). Acabados 100%. Reventa: 2 alc 61 m2 595 M (dic-2026).",
+      "fuentes": [
+        "https://www.estrenarvivienda.com/strada/44703",
+        "https://serenadelmar.com.co/properties/strada/",
+        "https://api.prodesa.com/uploads/files/brochure-strada-660f170906c0b281567055.pdf",
+        "https://colombiaraiz.com/propiedad/strada/",
+        "https://www.fincaraiz.com.co/apartamento-en-venta-en-serena-del-mar-cartagena/194718475"
+      ]
+    },
+    "7_reglas_construccion": {
+      "hallazgo": "No aplica (apartamento).",
+      "fuentes": []
+    },
+    "8_estado_obra": {
+      "hallazgo": "En construccion y entrega por etapas: Prodesa advierte que 'las areas comunes y equipamientos se construiran y entregaran de manera progresiva' y no coinciden necesariamente con la entrega de las unidades. Fecha de entrega del proyecto en la web de Prodesa: 2028-12-31. Hay unidades ya entregadas (reventa <1 ano).",
+      "fuentes": [
+        "https://prodesa.com/proyecto-vivienda/cartagena/strada",
+        "https://colombiaraiz.com/propiedad/strada/"
+      ]
+    },
+    "9_servicios_publicos": {
+      "hallazgo": "Agua en bloque: Aguas de Cartagena (Acuacar). Distribucion interna y tratamiento de aguas residuales del macroproyecto: CNC Serena del Mar S.A.S. (Revista Metro, jun-2025); La Republica nombra a Celsia como aliado para energia, alcantarillado, aseo y telecomunicaciones. Es decir, el alcantarillado NO es de Acuacar. Alerta DADIS 29-may-2025: no consumir agua de la llave en Serena del Mar (turbiedad, olor, coliformes; reportes desde el 25-26 de mayo en Zinnia, Burano, Cavana); Acuacar la declaro superada el 5-jun-2025 sin causa publicada. 2026: racionamiento 25-30 may en la ciudad y, el 8-nov-2026, constructoras denunciaron que Acuacar viene negando factibilidades en la Zona Norte por deficit de ~20.000 m3/dia (obras pendientes PTAP El Cerro y conduccion Tenaris-Turbaco). Gas natural: anunciado en fichas de portales. Energia: no se confirmo si es Afinia o Celsia para el conjunto. Certificacion Casa Colombia (CCCS).",
+      "fuentes": [
+        "https://www.eluniversal.com.co/cartagena/2025/05/29/dadis-ordena-a-residentes-de-serena-del-mar-no-consumir-agua-de-la-llave/",
+        "https://www.eluniversal.com.co/cartagena/2025/06/05/incidente-en-serena-del-mar-fue-superado-aguas-de-cartagena/",
+        "https://www.eltiempo.com/colombia/otras-ciudades/grave-emergencia-sanitaria-en-exclusivos-edificios-de-la-zona-norte-de-cartagena-por-agua-altamente-contaminada-3458526",
+        "https://revistametro.co/2025/06/crisis-sanitaria-y-ambiental-en-serena-del-mar-avances-y-desafios/",
+        "https://www.larepublica.co/empresas/serena-del-mar-un-nuevo-concepto-de-ciudad-que-responde-a-las-necesidades-actuales-3145558",
+        "https://www.eluniversal.com.co/cartagena/2026/11/08/piden-agilizar-obras-para-garantizar-el-agua-potable-en-la-zona-norte-de-cartagena/",
+        "https://www.eluniversal.com.co/cartagena/2026/05/22/racionamiento-de-agua-en-cartagena-50000-usuarios-afectados-del-25-al-30-de-mayo-barrios-y-horarios/"
+      ]
+    },
+    "10_administracion_mar": {
+      "hallazgo": "Administracion en reventa: 663.792 COP/mes (61 m2). Gimnasio, piscina, jacuzzi, BBQ, coworking, lavanderia, parque infantil. Cerca del Hospital y de la Calle Comercial; playa a pocos minutos en auto.",
+      "fuentes": [
+        "https://www.fincaraiz.com.co/apartamento-en-venta-en-serena-del-mar-cartagena/194718475",
+        "https://serenadelmar.com.co/properties/strada/"
+      ]
+    },
+    "11_renta_corta": {
+      "hallazgo": "Anunciada POR EL DESARROLLADOR: brochure oficial de Prodesa ('para vacacionar y obtener una ganancia adicional en plataformas de alojamiento como Airbnb') y ficha Ciencuadras ('permiso para renta en plataformas como Airbnb'). Reglamento de PH, operador obligatorio, comision y RNT: no encontrados. Regla legal: la vivienda turistica en PH solo es legal si el reglamento la autoriza expresamente y el prestador tiene RNT (Ley 2068 de 2020); si el reglamento calla, no se puede.",
+      "fuentes": [
+        "https://api.prodesa.com/uploads/files/brochure-strada-660f170906c0b281567055.pdf",
+        "https://www.ciencuadras.com/proyecto-de-vivienda/prodesa-y-cia-sa-strada-cartagena-1875",
+        "https://www.gerencie.com/airbnb-vivienda-turistica-en-la-propiedad-horizontal.html"
+      ]
+    },
+    "12_ubicacion_ruta": {
+      "hallazgo": "Coordenada 10.4984092, -75.470523 (ficha Google Maps 'Strada - Serena del Mar', plus code FGXH+JX. El pin 10.5156,-75.4700 de estrenarvivienda es Las Ramblas, no el proyecto). OSRM 2026-12-08: 44.2 km / 48.2 min sin trafico por Via al Mar 90A -> Via a Pontezuela -> Pontezuela-Bayunca -> Variante de Cartagena -> Variante Mamonal-Gambote -> Via Mamonal. Hora pico 6:00-7:30 estimada x1,3-1,6 = 63-77 min (supuesto, no medido: Pontezuela-Bayunca es via rural de 2 carriles y la Variante/entrada a Mamonal se congestiona en cambio de turno; hubo paro en la Variante Mamonal-Gambote el 5-may-2026). La alternativa por la ciudad (Crespo/Perimetral) da ~63 min sin trafico, peor. Excede el objetivo de 40-50 min y en pico supera ~1 h.",
+      "fuentes": [
+        "https://router.project-osrm.org/route/v1/driving/-75.470523,10.4984092;-75.5076226,10.3264994?overview=false",
+        "https://www.google.com/search?tbm=map&q=Strada+Serena+del+Mar",
+        "https://www.eluniversal.com.co/cartagena/2026/05/05/paro-en-la-variante-mamonal-gambote-esta-es-la-razon/"
+      ]
+    }
+  },
+  "rubrica": {
+    "fiducia": "si_nombrada",
+    "licencia": "no_encontrado",
+    "estado": "en_construccion",
+    "escritura": "a_la_entrega",
+    "constructor_trayectoria": "grande_con_entregas",
+    "servicios": "acueducto_y_alcantarillado",
+    "uso": "vivienda",
+    "renta_corta": "anunciada",
+    "precio_confirmado_cop": 585000000,
+    "area_m2": 60.34,
+    "precio_m2_cop": 9695000,
+    "administracion_cop": 663792,
+    "ruta_km": 44.2,
+    "ruta_min_sin_trafico": 48
+  },
+  "alertas": [
+    "Precio/m2 alto (~9,7 M) para unidades pequenas; 2 hab de 60 m2 a 585 M.",
+    "Entrega por etapas hasta 2028-12-31 segun Prodesa; zonas comunes se entregan progresivamente.",
+    "Administracion alta (~664 mil) para el area.",
+    "Licencia de construccion no localizada.",
+    "Trayecto ~63-77 min en hora pico."
+  ],
+  "dudas_para_el_comprador": [
+    "Pedir a Prodesa la licencia, la etapa exacta de la unidad, la fecha de entrega en la promesa y la clausula de penalidad/retraso.",
+    "Pedir el reglamento de PH con la autorizacion de vivienda turistica por escrito (el brochure promete Airbnb).",
+    "Si se compra sobre planos: cesantias Caja Honor solo se giran con promesa y para vivienda; confirmar con Caja Honor el giro a la fiduciaria."
+  ],
+  "veredicto": "aceptable_con_verificaciones",
+  "resumen": "Prodesa, con pagos a Credicorp Capital Fiduciaria; es el unico de los seis donde el propio desarrollador promete Airbnb. Pero las unidades son chicas y caras (2 hab 60 m2 a 585 M, ~664 mil de administracion) y la entrega por etapas va hasta 2028. Solo conviene si la prioridad es la renta corta y el reglamento la confirma."
+}
