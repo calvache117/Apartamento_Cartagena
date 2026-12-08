@@ -1,0 +1,2308 @@
+{
+  "generated_at": "2026-12-08",
+  "segmento": "Lotes y condominios campestres Zona Norte de Cartagena hasta el primer peaje de la Via al Mar",
+  "notas": [
+    "Limite: Peaje Marahuaco (Ruta 90A, PR16+000) en OSM nodo 60098193: 10.5745457, -75.4507194, justo al norte del cruce a Punta de Canoa. Lo que queda al norte (Arroyo de Piedra, Arroyo Grande) se marca antes_del_peaje=false y fuera_de_limite=true.",
+    "Ademas en la Cordialidad existe el Peaje Bayunca (OSM nodo 2965267638: 10.547034,-75.3651611); ningun proyecto listado queda al oriente de el.",
+    "Rutas OSRM (router.project-osrm.org) a COTECMAR 10.3264994,-75.5076226 calculadas el 2026-12-08; varias usan coordenadas aproximadas (ver fuente_coordenadas).",
+    "Inventarios EGP de la API publica proyectos.egpiconstrucciones.com/api/lotes/public consultados el 2026-12-08; nombres no reconocidos por la API devuelven el inventario de Mallorca.",
+    "No encontrados en la Zona Norte: proyectos de San Martin Group llamados Alcala, Grand Bay, Rancho o Toledo (el brochure de EGP ubica los condominios San Martin en Santa Rosa de Lima); Novo Horizonte y Alameda (Amsarex) estan hacia Santa Rosa, fuera de la zona."
+  ],
+  "proyectos": [
+    {
+      "slug": "altorena",
+      "nombre": "Altorena Condominio",
+      "variantes_nombre": [
+        "Altorena Elevated Living",
+        "Altoarena"
+      ],
+      "tipo": "lote",
+      "desarrollador": "Promotora Altorena Condominio S.A.S.",
+      "promotora": "Promotora Altorena Condominio S.A.S. (micro, constituida ~2025)",
+      "constructora": "San Martin Group S.A.S. (NIT 901.248.303)",
+      "nit": "902006925 (promotora)",
+      "macroproyecto": "La Reserva",
+      "dentro_macroproyecto_la_reserva": "si (licencia de parcelacion La Reserva, Curaduria 2 Res. 0392 de 7-nov-2025, titular Colinas San Simeon S.A.S. NIT 900.076.482-8)",
+      "titulo_individual_hoy": "no (lotes sobre planos; escritura a la entrega, proyectada 2030-2031)",
+      "ubicacion": "Corregimiento de Bayunca, Masterplan La Reserva, al oriente de Serena del Mar / U. de los Andes; km exacto no publicado",
+      "lat": 10.49,
+      "lon": -75.45,
+      "fuente_coordenadas": "aproximada inferida (proyectos_comparados.json); pin RE/MAX 10.50544,-75.47351 en lotes_verificados.json",
+      "antes_del_peaje": true,
+      "fuera_de_limite": false,
+      "estado": "preventa / sobre planos (etapa 1 de 234 lotes, ~30% vendida a sep-2026)",
+      "entrega": "sin fecha oficial; corredor indica 2030 y memoria tecnica 2031",
+      "lanzamiento": "2025-2026",
+      "unidades_total": 648,
+      "precio_desde_cop": 206757000,
+      "precio_hasta_cop": null,
+      "fecha_precio": "2026-12-07 (anuncio Metrocuadrado 229,73 m2); 'desde 210-213 M' en Semana/Bahia Investment",
+      "supera_800M": false,
+      "area_desde_m2": 201,
+      "area_hasta_m2": 630,
+      "precio_m2_cop": 900000,
+      "habitaciones": "no aplica (lote)",
+      "tipologias": [
+        "lotes 201-630 m2 (promedio ~230 m2)",
+        "casas de referencia de 2 pisos + altillo"
+      ],
+      "forma_pago": "20% separacion+inicial, 70% en 54 cuotas sin interes, 10-15% a la entrega; pagos a la promotora (ecollect/Bancolombia)",
+      "fiducia": "no",
+      "licencia": "solo licencia de parcelacion del macrolote La Reserva (Curaduria 2, Res. 0392 de 2025); sin licencia propia de urbanismo de Altorena encontrada",
+      "amenidades": [
+        "capilla",
+        "padel",
+        "tenis",
+        "rooftop",
+        "club house"
+      ],
+      "distancia_mar": "~7 km a Manzanillo del Mar (10-15 min); sin playa",
+      "renta_corta": "no encontrado",
+      "administracion_cop": null,
+      "sitio_web": "https://altorenacartagena.com/",
+      "instagram": "",
+      "fuentes": [
+        "https://altorenacartagena.com/",
+        "https://www.semana.com/hablan-las-marcas/articulo/altorena-el-proyecto-de-lotes-residenciales-que-transforma-la-zona-norte-de-cartagena-bajo-el-concepto-de-elevated-living/202647/",
+        "https://empresas.larepublica.co/colombia/bolivar/cartagena/promotora-altorena-condominio-s-a-s-902006925",
+        "https://seguimientopot.cartagena.gov.co/sites/default/files/documentos/normativa/2026-03/licencia_0392_000100010260000940.pdf",
+        "https://www.metrocuadrado.com/inmueble/venta-casa-lote-cartagena-de-indias-serena-del-mar/20610-M6740054"
+      ],
+      "ruta_cotecmar": {
+        "km": 50.3,
+        "min_sin_trafico": 67.8,
+        "min_hora_pico_estimado": "88-108 min (OSRM x1,3-1,6; supuesto de congestion 6:00-7:30 en Variante/Mamonal o en la ciudad; no medido); coordenada aproximada; con el pin RE/MAX da 45,7 km / 48,6 min"
+      },
+      "alertas": [
+        "Sin fiducia: pagos directos a promotora micro de 2025",
+        "Solo licencia de parcelacion del macrolote; suelo rural/suburbano",
+        "Entrega 2030-2031; ~5 anos pagando sin escritura",
+        "Solo viabilidad de acueducto (Aguas de Cartagena 2024); alcantarillado/energia no confirmados"
+      ],
+      "dudas": [
+        "Ubicacion exacta del predio dentro de La Reserva",
+        "Licencia de urbanismo propia y folio matriz"
+      ],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/altorena/logo.png",
+          "tipo": "logo",
+          "url_origen": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=192,h=192,fit=crop,f=png/Y2ho33mkforkZTqu/recursos-13-F926fge6sl3VxbfJ.png",
+          "descripcion": "Isotipo Altorena (favicon del sitio oficial)"
+        },
+        {
+          "archivo": "assets/proyectos/altorena/foto1.jpg",
+          "tipo": "plano",
+          "url_origen": "https://assets.zyrosite.com/Y2ho33mkforkZTqu/mapa-altorena-1ML1KmkKOmRdBnet.png",
+          "descripcion": "Mapa/masterplan Altorena (sitio oficial)"
+        },
+        {
+          "archivo": "assets/proyectos/altorena/foto2.jpg",
+          "tipo": "entrada",
+          "url_origen": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1440,h=756,fit=crop,f=jpeg/Y2ho33mkforkZTqu/por1-copia-Q1Zy6j5QU4i4dfqx.jpg",
+          "descripcion": "Render de porteria/portada del sitio oficial"
+        },
+        {
+          "archivo": "assets/proyectos/altorena/foto3.jpg",
+          "tipo": "zona_comun",
+          "url_origen": "https://assets.zyrosite.com/Y2ho33mkforkZTqu/p1-copia-KztfF025EvAGIn6x.jpg",
+          "descripcion": "Render zona comun (piscina) del sitio oficial"
+        }
+      ],
+      "ya_en_base": true
+    },
+    {
+      "slug": "vantto-residences",
+      "nombre": "VANTTO Residences",
+      "variantes_nombre": [
+        "Vantto",
+        "Vanto Residencias",
+        "Origen Collection"
+      ],
+      "tipo": "lote",
+      "desarrollador": "no identificado (ninguna fuente publica nombra promotora ni NIT)",
+      "promotora": "no encontrado",
+      "constructora": "no encontrado",
+      "nit": null,
+      "macroproyecto": "La Reserva",
+      "dentro_macroproyecto_la_reserva": "si (segun Terra Area, 'Macroproyecto La Reserva'; no verificado en la licencia 0392/2025)",
+      "titulo_individual_hoy": "no (escrituracion estimada a ~55 meses)",
+      "ubicacion": "Zona Norte, Macroproyecto La Reserva, al sureste de Serena del Mar / U. de los Andes, via nueva desde la Via al Mar",
+      "lat": 10.49,
+      "lon": -75.46,
+      "fuente_coordenadas": "aproximada inferida del mapa promocional (proyectos_comparados.json)",
+      "antes_del_peaje": true,
+      "fuera_de_limite": false,
+      "estado": "preventa sobre planos, etapa 1 (75 de 177 lotes vendidos); preingenieria",
+      "entrega": "sin fecha de urbanismo; escrituracion ~55 meses (mediados de 2031)",
+      "lanzamiento": "no encontrado",
+      "unidades_total": 177,
+      "precio_desde_cop": 222500000,
+      "precio_hasta_cop": 395800000,
+      "fecha_precio": "2026-10-27 (lista de precios del sitio)",
+      "supera_800M": false,
+      "area_desde_m2": 250,
+      "area_hasta_m2": 421,
+      "precio_m2_cop": 890000,
+      "habitaciones": "no aplica (lote)",
+      "tipologias": [
+        "lotes medianeros 250 m2",
+        "esquineros 255-421 m2"
+      ],
+      "forma_pago": "separacion + 20% + 80% en 48 meses, directo al desarrollador",
+      "fiducia": "no encontrado (ninguna mencion)",
+      "licencia": "no encontrado",
+      "amenidades": [
+        "clubhouse",
+        "driving range",
+        "pabellon wellness",
+        "porteria"
+      ],
+      "distancia_mar": "sin playa; ~10 min a Manzanillo en carro",
+      "renta_corta": "no encontrado",
+      "administracion_cop": null,
+      "sitio_web": "https://www.vanttoresidences.com/",
+      "instagram": "@lotescampestres21 (comercializador)",
+      "fuentes": [
+        "https://www.vanttoresidences.com/",
+        "https://www.vanttoresidences.com/assets/docs/vantto-brochure.pdf",
+        "https://www.vanttoresidences.com/assets/js/lots.js",
+        "https://terraarea.com.co/"
+      ],
+      "ruta_cotecmar": {
+        "km": 49.8,
+        "min_sin_trafico": 65.0,
+        "min_hora_pico_estimado": "84-104 min (OSRM x1,3-1,6; supuesto de congestion 6:00-7:30 en Variante/Mamonal o en la ciudad; no medido); coordenada aproximada"
+      },
+      "alertas": [
+        "Desarrollador, NIT, fiducia y licencia no identificados",
+        "Pagos 100% directos sin fiducia",
+        "Brochure con imagenes generadas con IA segun metadatos",
+        "Sin obras de urbanismo conocidas"
+      ],
+      "dudas": [
+        "Quien es el propietario del predio y la promotora"
+      ],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/vantto-residences/logo.png",
+          "tipo": "logo",
+          "url_origen": "https://www.vanttoresidences.com/assets/img/vantto-logo-navy.png",
+          "descripcion": "Logo VANTTO"
+        },
+        {
+          "archivo": "assets/proyectos/vantto-residences/foto1.jpg",
+          "tipo": "entrada",
+          "url_origen": "https://www.vanttoresidences.com/assets/media/porteria-aerea.jpg",
+          "descripcion": "Render aereo de la porteria"
+        },
+        {
+          "archivo": "assets/proyectos/vantto-residences/foto2.jpg",
+          "tipo": "zona_comun",
+          "url_origen": "https://www.vanttoresidences.com/assets/media/clubhouse-aereo.jpg",
+          "descripcion": "Render clubhouse"
+        },
+        {
+          "archivo": "assets/proyectos/vantto-residences/foto3.jpg",
+          "tipo": "plano",
+          "url_origen": "https://www.vanttoresidences.com/assets/media/masterplan-vista-general.jpg",
+          "descripcion": "Masterplan vista general"
+        }
+      ],
+      "ya_en_base": true
+    },
+    {
+      "slug": "alicante-condominio",
+      "nombre": "Alicante Condominio",
+      "variantes_nombre": [
+        "Alicante (EGP)",
+        "Alicante La Reserva"
+      ],
+      "tipo": "lote",
+      "desarrollador": "EGP Ingenieria y Construcciones S.A.S.",
+      "promotora": "EGP Ingenieria y Construcciones S.A.S. (vende y financia)",
+      "constructora": "EGP Ingenieria y Construcciones S.A.S.",
+      "nit": "901.935.452-7 (EGP, brochure EGP)",
+      "macroproyecto": "La Reserva",
+      "dentro_macroproyecto_la_reserva": "si (EGP: 'en La Reserva, junto a Serena del Mar'; brochure: 'Via principal de La Reserva'); no verificado contra la Res. 0392/2025",
+      "titulo_individual_hoy": "no (preventa; 3 vendidos de 636 en el inventario publico)",
+      "ubicacion": "La Reserva, junto a Serena del Mar; 17 min a playas de Manzanillo, 6 min a Kristal Malls, 10 min a Uniandes (segun EGP)",
+      "lat": 10.49,
+      "lon": -75.455,
+      "fuente_coordenadas": "aproximada: misma zona que Altorena/Vantto (La Reserva); EGP no publica coordenadas",
+      "antes_del_peaje": true,
+      "fuera_de_limite": false,
+      "estado": "preventa / lanzamiento (inventario API 2026-12-08: 620 disponibles, 8 reservados, 3 vendidos, 5 bloqueados de 636)",
+      "entrega": "no encontrado",
+      "lanzamiento": "nov-2026 (imagenes del sitio subidas en 2026/11)",
+      "unidades_total": 636,
+      "precio_desde_cop": 141588200,
+      "precio_hasta_cop": 574862500,
+      "fecha_precio": "2026-12-08 (API publica EGP project_name=alicante)",
+      "supera_800M": false,
+      "area_desde_m2": 119.99,
+      "area_hasta_m2": 459.89,
+      "precio_m2_cop": 1180000,
+      "habitaciones": "casa opcional: 3 alcobas, 2 banos",
+      "tipologias": [
+        "lotes 120-459 m2 (628 lotes en 11,7 ha segun la web; 636 en la API)",
+        "Casa Alicante 87,9 m2 de 2 pisos en lote de 120 m2: desde 355,5 M obra gris / 493,2 M obra blanca con lote"
+      ],
+      "forma_pago": "separacion 2 M, 20% inicial, 70% en 52 cuotas sin interes, 10% final; financiacion directa EGP",
+      "fiducia": "no (financiacion directa con la constructora)",
+      "licencia": "no encontrado",
+      "amenidades": [
+        "porteria con acceso controlado",
+        "casa club 707 m2",
+        "salon de eventos",
+        "gimnasio",
+        "piscina 170 m2",
+        "BBQ",
+        "padel",
+        "cancha multiple",
+        "parque infantil",
+        "zona de mascotas"
+      ],
+      "distancia_mar": "sin playa; 17 min en carro a Manzanillo",
+      "renta_corta": "no encontrado",
+      "administracion_cop": null,
+      "sitio_web": "https://egpiconstrucciones.com/alicante/",
+      "instagram": "@egpconstrucciones",
+      "fuentes": [
+        "https://egpiconstrucciones.com/alicante/",
+        "https://egpiconstrucciones.com/assets/uploads/2026/11/alicante-brochure.pdf",
+        "https://proyectos.egpiconstrucciones.com/api/lotes/public?project_name=alicante",
+        "https://proyectos.egpiconstrucciones.com/alicante/cliente"
+      ],
+      "ruta_cotecmar": {
+        "km": 50.2,
+        "min_sin_trafico": 67.1,
+        "min_hora_pico_estimado": "87-107 min (OSRM x1,3-1,6; supuesto de congestion 6:00-7:30 en Variante/Mamonal o en la ciudad; no medido); coordenada aproximada de La Reserva"
+      },
+      "alertas": [
+        "Sin fiducia; pagos directos a EGP (sociedad de ~2025)",
+        "Licencia propia no publicada; la unica licencia conocida de La Reserva es de parcelacion (rural/suburbano)",
+        "Proyecto recien lanzado: 52 cuotas antes de la entrega",
+        "EGP vende 5 proyectos simultaneos en la Zona Norte"
+      ],
+      "dudas": [
+        "Relacion contractual entre EGP y Colinas San Simeon S.A.S. (titular de La Reserva)",
+        "Fecha de entrega y servicios publicos"
+      ],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/alicante-condominio/logo.png",
+          "tipo": "logo",
+          "url_origen": "https://egpiconstrucciones.com/assets/uploads/2026/11/alicante-logo.webp",
+          "descripcion": "Logo Alicante"
+        },
+        {
+          "archivo": "assets/proyectos/alicante-condominio/foto1.jpg",
+          "tipo": "zona_comun",
+          "url_origen": "https://egpiconstrucciones.com/assets/uploads/2026/11/alicante-17-zs-aerea-1920.jpg",
+          "descripcion": "Render aereo de la zona social"
+        }
+      ],
+      "ya_en_base": false
+    },
+    {
+      "slug": "szenza",
+      "nombre": "Szenza",
+      "variantes_nombre": [
+        "Szenza Cartagena",
+        "Szenza Inversion Inmobiliaria",
+        "etapas Zendo, Dojo, Kairyo"
+      ],
+      "tipo": "lote",
+      "desarrollador": "Promotora Inverterra (logo en el sitio)",
+      "promotora": "Promotora Inverterra (NIT no encontrado)",
+      "constructora": "no encontrado",
+      "nit": null,
+      "macroproyecto": "ninguno confirmado",
+      "dentro_macroproyecto_la_reserva": "no confirmado (al oriente de la Via al Mar, frente a Serena del Mar, al sur de la Ruta 90)",
+      "titulo_individual_hoy": "no (preventa, entrega ~4 anos)",
+      "ubicacion": "Zona Norte, al oriente de la Via al Mar frente a Serena del Mar",
+      "lat": 10.502604,
+      "lon": -75.46573,
+      "fuente_coordenadas": "pin del anuncio PropertiesCol en Metrocuadrado 16525-M6632466 (aproximado)",
+      "antes_del_peaje": true,
+      "fuera_de_limite": false,
+      "estado": "preventa sobre planos (lanzado 2026)",
+      "entrega": "~50 meses (snippet LaHaus); sin fecha oficial",
+      "lanzamiento": "abr-may 2026",
+      "unidades_total": null,
+      "precio_desde_cop": 189000000,
+      "precio_hasta_cop": null,
+      "fecha_precio": "mayo 2026 (brochure)",
+      "supera_800M": false,
+      "area_desde_m2": 200,
+      "area_hasta_m2": 300,
+      "precio_m2_cop": 900000,
+      "habitaciones": "no aplica (lote)",
+      "tipologias": [
+        "Tipo 1 200-220 m2 desde 189 M",
+        "Tipo 2 230 m2 desde 207 M",
+        "Tipo 3 240 m2 desde 216 M",
+        "villas de referencia 135 y 214 m2"
+      ],
+      "forma_pago": "separacion 2 M, 17% inicial, 68% en 46 meses, 15% final; recaudo Bancolombia",
+      "fiducia": "no (solo 'banco de recaudo' Bancolombia)",
+      "licencia": "no encontrado",
+      "amenidades": [
+        "porteria 24/7",
+        "Szen Park",
+        "Szen Social Club (piscinas, jacuzzi, BBQ)"
+      ],
+      "distancia_mar": "no encontrado",
+      "renta_corta": "no encontrado",
+      "administracion_cop": null,
+      "sitio_web": "https://szenzacartagena.com/",
+      "instagram": "",
+      "fuentes": [
+        "https://szenzacartagena.com/",
+        "https://szenzacartagena.com/wp-content/uploads/2026/06/BOOK_SZENZA_2026_MAY_22.pdf",
+        "https://www.metrocuadrado.com/inmueble/venta-lote-cartagena-de-indias-zona-norte-serena-del-mar/16525-M6632466"
+      ],
+      "ruta_cotecmar": {
+        "km": 46.6,
+        "min_sin_trafico": 52.7,
+        "min_hora_pico_estimado": "69-84 min (OSRM x1,3-1,6; supuesto de congestion 6:00-7:30 en Variante/Mamonal o en la ciudad; no medido)"
+      },
+      "alertas": [
+        "Sin fiducia",
+        "Promotora sin NIT encontrado",
+        "Sin licencia encontrada",
+        "Sitio creado en abril 2026"
+      ],
+      "dudas": [],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/szenza/logo.svg",
+          "tipo": "logo",
+          "url_origen": "https://szenzacartagena.com/wp-content/uploads/2026/04/Logo-Szenza-Azul-.svg",
+          "descripcion": "Logo Szenza"
+        },
+        {
+          "archivo": "assets/proyectos/szenza/foto1.jpg",
+          "tipo": "render",
+          "url_origen": "https://szenzacartagena.com/wp-content/uploads/2026/04/Szenza-05.webp",
+          "descripcion": "Render del proyecto"
+        },
+        {
+          "archivo": "assets/proyectos/szenza/foto2.jpg",
+          "tipo": "zona_comun",
+          "url_origen": "https://szenzacartagena.com/wp-content/uploads/2026/04/12.webp",
+          "descripcion": "Render zona comun"
+        },
+        {
+          "archivo": "assets/proyectos/szenza/foto3.jpg",
+          "tipo": "plano",
+          "url_origen": "https://szenzacartagena.com/wp-content/uploads/2026/04/mapa_ubicacion02.webp",
+          "descripcion": "Mapa de ubicacion"
+        }
+      ],
+      "ya_en_base": true
+    },
+    {
+      "slug": "veranorte",
+      "nombre": "Veranorte Condominio Campestre",
+      "variantes_nombre": [
+        "Vera-norte",
+        "Veranera (confusion de nombre)"
+      ],
+      "tipo": "lote",
+      "desarrollador": "no publicado; comercializa Valoricemos (logo en el plano del proyecto)",
+      "promotora": "no encontrado",
+      "constructora": "San Martin Group S.A.S. segun el brief de verificacion (no confirmado por fuente publica en esta busqueda)",
+      "nit": null,
+      "macroproyecto": "ninguno",
+      "dentro_macroproyecto_la_reserva": "no",
+      "titulo_individual_hoy": "no (solo cesiones de derechos sobre promesas)",
+      "ubicacion": "Via Pontezuela-Bayunca / sector Cartagena Laguna Club, cerca de Las Ramblas",
+      "lat": 10.53,
+      "lon": -75.43,
+      "fuente_coordenadas": "aproximada (lotes.json, barrio); ubicacion exacta no publicada",
+      "antes_del_peaje": true,
+      "fuera_de_limite": false,
+      "estado": "sobre planos; se ofrecen cesiones de derechos",
+      "entrega": "2028-2029 (anuncio de cesion)",
+      "lanzamiento": "no encontrado",
+      "unidades_total": null,
+      "precio_desde_cop": 100000000,
+      "precio_hasta_cop": 150000000,
+      "fecha_precio": "anuncios de cesion vigentes a dic-2026 (Metrocuadrado 12937-M7096771 y 23069-M7194949)",
+      "supera_800M": false,
+      "area_desde_m2": 200,
+      "area_hasta_m2": 428.14,
+      "precio_m2_cop": 650000,
+      "habitaciones": "no aplica (lote)",
+      "tipologias": [
+        "lote 200 m2 (valor constructora 130 M)",
+        "lote esquinero 428 m2 (cesion 150 M)"
+      ],
+      "forma_pago": "cesion de la promesa sujeta al proceso de cambio de titular de la constructora",
+      "fiducia": "no encontrado",
+      "licencia": "no encontrado",
+      "amenidades": [],
+      "distancia_mar": "no encontrado",
+      "renta_corta": "no encontrado",
+      "administracion_cop": null,
+      "sitio_web": "",
+      "instagram": "",
+      "fuentes": [
+        "https://www.metrocuadrado.com/inmueble/venta-lote-cartagena-de-indias-via-pontezuela-bayunca/12937-M7096771",
+        "https://www.metrocuadrado.com/inmueble/venta-lote-cartagena-de-indias-marbella/23069-M7194949",
+        "https://valoricemos.com.co/"
+      ],
+      "ruta_cotecmar": {
+        "km": 36.9,
+        "min_sin_trafico": 49.2,
+        "min_hora_pico_estimado": "64-79 min (OSRM x1,3-1,6; supuesto de congestion 6:00-7:30 en Variante/Mamonal o en la ciudad; no medido); coordenada aproximada"
+      },
+      "alertas": [
+        "Solo cesiones de derechos, no escritura",
+        "Promotora y licencia no publicadas",
+        "Estrato 1-2 en los anuncios: suelo rural"
+      ],
+      "dudas": [
+        "Sitio oficial y promotora"
+      ],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/veranorte/foto1.jpg",
+          "tipo": "plano",
+          "url_origen": "https://multimedia.metrocuadrado.com/23069-M7194949/23069-M7194949_1_h.jpg",
+          "descripcion": "Imagen de ubicacion de Veranorte (anuncio Metrocuadrado 23069-M7194949)"
+        },
+        {
+          "archivo": "assets/proyectos/veranorte/foto2.jpg",
+          "tipo": "plano",
+          "url_origen": "https://multimedia.metrocuadrado.com/12937-M7096771/12937-M7096771_9_h.jpg",
+          "descripcion": "Plano del proyecto Veranorte con logo de Valoricemos (anuncio Metrocuadrado 12937-M7096771)"
+        }
+      ],
+      "ya_en_base": true
+    },
+    {
+      "slug": "palma-de-mallorca",
+      "nombre": "Palma de Mallorca Condominio",
+      "variantes_nombre": [
+        "Palmas de Mallorca",
+        "Mallorca"
+      ],
+      "tipo": "lote",
+      "desarrollador": "EGP Ingenieria y Construcciones S.A.S.",
+      "promotora": "EGP Ingenieria y Construcciones S.A.S.",
+      "constructora": "EGP",
+      "nit": "901.935.452-7",
+      "macroproyecto": "ninguno",
+      "dentro_macroproyecto_la_reserva": "no",
+      "titulo_individual_hoy": "no (escritura al terminar el pago a 49 meses; matricula no publicada)",
+      "ubicacion": "Al oriente de la Transversal Via al Mar-Cordialidad, al sureste del Hospital Serena del Mar, junto a Las Palmas",
+      "lat": 10.5077916,
+      "lon": -75.4625555,
+      "fuente_coordenadas": "Google Maps 'Palma de Mallorca Condominio' (proyectos_comparados.json)",
+      "antes_del_peaje": true,
+      "fuera_de_limite": false,
+      "estado": "sobre planos (API EGP 2026-12-08: 310 vendidos, 61 disponibles, 4 reservados, 9 bloqueados de 384)",
+      "entrega": "no encontrado",
+      "lanzamiento": "ene-2026",
+      "unidades_total": 384,
+      "precio_desde_cop": 189980000,
+      "precio_hasta_cop": 323603200,
+      "fecha_precio": "2026-12-08 (API EGP, disponibles)",
+      "supera_800M": false,
+      "area_desde_m2": 161,
+      "area_hasta_m2": 407.28,
+      "precio_m2_cop": 1180000,
+      "habitaciones": "casas opcionales de 3 y 4 alcobas",
+      "tipologias": [
+        "lotes 161-407 m2",
+        "Casa Tipo 1 101 m2",
+        "Casa Tipo 2 137 m2"
+      ],
+      "forma_pago": "separacion 2 M, 20% inicial, 70% en 48 cuotas sin interes, 10% mes 49",
+      "fiducia": "no",
+      "licencia": "afirmada sin numero",
+      "amenidades": [
+        "club house",
+        "piscinas",
+        "gimnasio",
+        "cancha de futbol",
+        "parques",
+        "club de playa ilustrativo junto al Estelar Manzanillo"
+      ],
+      "distancia_mar": "~4 km en linea recta; 18 min en carro",
+      "renta_corta": "no encontrado",
+      "administracion_cop": null,
+      "sitio_web": "https://mallorca.laspalmasctg.com/",
+      "instagram": "@egpconstrucciones",
+      "fuentes": [
+        "https://egpiconstrucciones.com/mallorca/",
+        "https://mallorca.laspalmasctg.com/",
+        "https://proyectos.egpiconstrucciones.com/api/lotes/public?project_name=mallorca",
+        "https://www.eluniversal.com.co/informe-empresarial/2026/01/14/palma-de-mallorca-asi-es-el-nuevo-proyecto-de-lotes-en-la-zona-norte-de-cartagena/",
+        "https://patrimofy.com/"
+      ],
+      "ruta_cotecmar": {
+        "km": 35.0,
+        "min_sin_trafico": 37.7,
+        "min_hora_pico_estimado": "49-60 min (OSRM x1,3-1,6; supuesto de congestion 6:00-7:30 en Variante/Mamonal o en la ciudad; no medido)"
+      },
+      "alertas": [
+        "Sin fiducia",
+        "Licencia y matricula sin numeros",
+        "EGP sociedad de ~2025 sin entregas escrituradas comprobadas"
+      ],
+      "dudas": [],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/palma-de-mallorca/logo.png",
+          "tipo": "logo",
+          "url_origen": "https://mallorca.laspalmasctg.com/gallery/Logo_negro.png",
+          "descripcion": "Logo Palma de Mallorca"
+        },
+        {
+          "archivo": "assets/proyectos/palma-de-mallorca/foto1.jpg",
+          "tipo": "zona_comun",
+          "url_origen": "https://mallorca.laspalmasctg.com/gallery/zona_social_1.jpg",
+          "descripcion": "Render zona social"
+        },
+        {
+          "archivo": "assets/proyectos/palma-de-mallorca/foto2.jpg",
+          "tipo": "render",
+          "url_origen": "https://mallorca.laspalmasctg.com/gallery/corredor.jpg",
+          "descripcion": "Render corredor/vias"
+        },
+        {
+          "archivo": "assets/proyectos/palma-de-mallorca/foto3.jpg",
+          "tipo": "villa",
+          "url_origen": "https://mallorca.laspalmasctg.com/gallery/casa_tipo_1.jpg",
+          "descripcion": "Render casa tipo 1"
+        }
+      ],
+      "ya_en_base": true
+    },
+    {
+      "slug": "las-palmas-condominio",
+      "nombre": "Las Palmas Condominio",
+      "variantes_nombre": [
+        "Las Palmas Etapa 1",
+        "Las Palmas CTG"
+      ],
+      "tipo": "lote",
+      "desarrollador": "EGP Ingenieria y Construcciones S.A.S.",
+      "promotora": "Promotora Las Palmas S.A.S. (segun brochure EGP; no confirmada)",
+      "constructora": "P&F Construcciones S.A.S. (segun Atria Group)",
+      "nit": "EGP 901.935.452-7",
+      "macroproyecto": "ninguno",
+      "dentro_macroproyecto_la_reserva": "no",
+      "titulo_individual_hoy": "no hay evidencia (financiacion directa a 48 meses)",
+      "ubicacion": "Tierra Baja, sobre la Transversal Via al Mar-Cordialidad, detras de Serena del Mar (no en Manzanillo del Mar como dice el anuncio)",
+      "lat": 10.513529,
+      "lon": -75.464311,
+      "fuente_coordenadas": "mapa de Google embebido en laspalmasctg.com",
+      "antes_del_peaje": true,
+      "fuera_de_limite": false,
+      "estado": "venta avanzada (API EGP 2026-12-08: 228 vendidos, 82 disponibles, 2 bloqueados de 312)",
+      "entrega": "no encontrado",
+      "lanzamiento": "no encontrado",
+      "unidades_total": 312,
+      "precio_desde_cop": 220800000,
+      "precio_hasta_cop": 467570880,
+      "fecha_precio": "2026-12-08 (API EGP, disponibles)",
+      "supera_800M": false,
+      "area_desde_m2": 152.06,
+      "area_hasta_m2": 463.86,
+      "precio_m2_cop": 1008000,
+      "habitaciones": "no aplica (lote)",
+      "tipologias": [
+        "lotes 152-464 m2 (mayoria 225-260 m2)",
+        "casas opcionales EGP"
+      ],
+      "forma_pago": "separacion 1 M, 20% inicial, saldo 12-48 cuotas sin interes",
+      "fiducia": "no",
+      "licencia": "no encontrado",
+      "amenidades": [
+        "porteria",
+        "club house",
+        "piscina",
+        "salon social",
+        "cancha"
+      ],
+      "distancia_mar": "sin playa; ~10 min a Manzanillo",
+      "renta_corta": "no encontrado",
+      "administracion_cop": 350000,
+      "sitio_web": "https://laspalmasctg.com/",
+      "instagram": "",
+      "fuentes": [
+        "https://laspalmasctg.com/",
+        "https://egpiconstrucciones.com/las-palmas/",
+        "https://proyectos.egpiconstrucciones.com/api/lotes/public?project_name=palmas",
+        "https://www.metrocuadrado.com/inmueble/venta-lote-cartagena-de-indias-zona-norte-manzanillo-del-mar/14924-M5838103"
+      ],
+      "ruta_cotecmar": {
+        "km": 35.0,
+        "min_sin_trafico": 36.1,
+        "min_hora_pico_estimado": "47-58 min (OSRM x1,3-1,6; supuesto de congestion 6:00-7:30 en Variante/Mamonal o en la ciudad; no medido)"
+      },
+      "alertas": [
+        "Sin fiducia ni licencia encontrada",
+        "Promesas de 'muelle privado/salida al mar' no cuadran con la ubicacion interior",
+        "Precio subio 30-40% en un ano"
+      ],
+      "dudas": [],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/las-palmas-condominio/logo.svg",
+          "tipo": "logo",
+          "url_origen": "https://laspalmasctg.com/assets/img/logo-las-palmas.svg",
+          "descripcion": "Logo Las Palmas"
+        },
+        {
+          "archivo": "assets/proyectos/las-palmas-condominio/foto1.jpg",
+          "tipo": "entrada",
+          "url_origen": "https://laspalmasctg.com/assets/img/porteria-control-acceso-900.webp",
+          "descripcion": "Porteria con control de acceso"
+        },
+        {
+          "archivo": "assets/proyectos/las-palmas-condominio/foto2.jpg",
+          "tipo": "zona_comun",
+          "url_origen": "https://laspalmasctg.com/assets/img/zona-social-vista-aerea-900.webp",
+          "descripcion": "Zona social vista aerea"
+        },
+        {
+          "archivo": "assets/proyectos/las-palmas-condominio/foto3.jpg",
+          "tipo": "zona_comun",
+          "url_origen": "https://laspalmasctg.com/assets/img/club-house-fachada-900.webp",
+          "descripcion": "Fachada club house"
+        }
+      ],
+      "ya_en_base": true
+    },
+    {
+      "slug": "prado-norte-condominio",
+      "nombre": "Prado Norte Condominio",
+      "variantes_nombre": [
+        "Prado Norte (Ciudad Norte)"
+      ],
+      "tipo": "lote",
+      "desarrollador": "EGP Ingenieria y Construcciones S.A.S. ('Construye: Prado Norte'; listado en EGP)",
+      "promotora": "no encontrado",
+      "constructora": "EGP",
+      "nit": "901.935.452-7 (EGP)",
+      "macroproyecto": "ninguno",
+      "dentro_macroproyecto_la_reserva": "no",
+      "titulo_individual_hoy": "no",
+      "ubicacion": "'Dentro del desarrollo urbanistico Ciudad Norte', Zona Norte; 3 min del Hospital Serena del Mar y 6 min de Las Ramblas segun brochure. Ubicacion exacta no publicada",
+      "lat": null,
+      "lon": null,
+      "fuente_coordenadas": "no encontrado",
+      "antes_del_peaje": true,
+      "fuera_de_limite": false,
+      "estado": "lanzamiento / venta (API EGP 2026-12-08: 443 disponibles, 60 vendidos, 5 reservados, 2 bloqueados de 510)",
+      "entrega": "no encontrado",
+      "lanzamiento": "no encontrado",
+      "unidades_total": 510,
+      "precio_desde_cop": 75000000,
+      "precio_hasta_cop": 180792300,
+      "fecha_precio": "2026-12-08 (API EGP project_name=pradonorte)",
+      "supera_800M": false,
+      "area_desde_m2": 200,
+      "area_hasta_m2": 463.57,
+      "precio_m2_cop": 375000,
+      "habitaciones": "no aplica (lote)",
+      "tipologias": [
+        "lotes desde 200 m2"
+      ],
+      "forma_pago": "separacion 1 M, 25% inicial, 4 anos (48 cuotas) sin intereses",
+      "fiducia": "no (financiacion directa)",
+      "licencia": "no encontrado",
+      "amenidades": [
+        "porteria",
+        "kiosco social",
+        "piscina adultos y ninos",
+        "parque infantil",
+        "cancha multiple",
+        "vias asfaltadas",
+        "alcantarillado (anunciado)"
+      ],
+      "distancia_mar": "no encontrado",
+      "renta_corta": "no encontrado",
+      "administracion_cop": null,
+      "sitio_web": "https://egpiconstrucciones.com/prado-norte/ ; www.pradonortecondominioctg.com",
+      "instagram": "",
+      "fuentes": [
+        "https://egpiconstrucciones.com/prado-norte/",
+        "https://egpiconstrucciones.com/assets/uploads/2026/04/brochure-prado-norte.pdf",
+        "https://proyectos.egpiconstrucciones.com/api/lotes/public?project_name=pradonorte"
+      ],
+      "ruta_cotecmar": {
+        "km": null,
+        "min_sin_trafico": null,
+        "min_hora_pico_estimado": "no calculado: coordenadas del proyecto no encontradas"
+      },
+      "alertas": [
+        "Precio muy bajo (375.000-390.000 COP/m2) sugiere suelo rural o zona VIS; verificar uso de suelo",
+        "Ubicacion 'Ciudad Norte' no identificada en ninguna fuente publica",
+        "Sin fiducia ni licencia"
+      ],
+      "dudas": [
+        "Donde queda 'Ciudad Norte' (posible zona Tierra Baja/Bayunca)",
+        "Coordenadas para la ruta"
+      ],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/prado-norte-condominio/foto1.jpg",
+          "tipo": "render",
+          "url_origen": "https://egpiconstrucciones.com/assets/uploads/2026/03/PRADO-NORTE-T2.jpg-scaled.jpeg",
+          "descripcion": "Imagen principal del proyecto (EGP)"
+        }
+      ],
+      "ya_en_base": false
+    },
+    {
+      "slug": "brisas-de-cartagena",
+      "nombre": "Condominio Brisas de Cartagena",
+      "variantes_nombre": [
+        "Club del Nogal",
+        "Condominio Club del Nogal"
+      ],
+      "tipo": "lote",
+      "desarrollador": "Xyon Constructora (Feria de Vivienda El Universal)",
+      "promotora": "no encontrado",
+      "constructora": "no encontrado",
+      "nit": null,
+      "macroproyecto": "ninguno",
+      "dentro_macroproyecto_la_reserva": "no",
+      "titulo_individual_hoy": "probable (reventa de lote de 2019 en condominio construido), NO verificado: pedir certificado de tradicion",
+      "ubicacion": "Km 14 via Pontezuela-Bayunca, Pontezuela",
+      "lat": 10.539732632921,
+      "lon": -75.42736530304,
+      "fuente_coordenadas": "pin del anuncio Fincaraiz 191487382",
+      "antes_del_peaje": true,
+      "fuera_de_limite": false,
+      "estado": "entregado / construido (reventa)",
+      "entrega": "no encontrado",
+      "lanzamiento": "no encontrado",
+      "unidades_total": 138,
+      "precio_desde_cop": 200000000,
+      "precio_hasta_cop": 240000000,
+      "fecha_precio": "Fincaraiz actualizado 2026-11-30",
+      "supera_800M": false,
+      "area_desde_m2": 450,
+      "area_hasta_m2": 700,
+      "precio_m2_cop": 400000,
+      "habitaciones": "no aplica (lote)",
+      "tipologias": [
+        "lotes 450-700 m2 (138 lotes en ~19,4 ha)",
+        "casas Xyon de 130-205 m2 desde 705 M con lote"
+      ],
+      "forma_pago": "contado contra escritura (reventa)",
+      "fiducia": "no aplica (reventa); fiducia original no encontrada",
+      "licencia": "no encontrado (anuncio describe cesiones al Distrito del 25,85% del area bruta)",
+      "amenidades": [
+        "club house",
+        "sauna",
+        "turco",
+        "piscinas",
+        "gimnasio",
+        "spa",
+        "lago y playa artificial"
+      ],
+      "distancia_mar": "sin mar; ~10 min a la Via al Mar",
+      "renta_corta": "no encontrado",
+      "administracion_cop": 350000,
+      "sitio_web": "",
+      "instagram": "",
+      "fuentes": [
+        "https://www.fincaraiz.com.co/lote-en-venta-en-cartagena-de-indias-cartagena/191487382",
+        "https://portales.eluniversal.com.co/feriadevivienda/proyectos/no-vis/brisas-de-cartagena",
+        "https://nicanorcarazorealtor.com/lote-terreno-venta-zona-norte-via-anillo-vial-cartagena-barranquilla-cartagena-de-indias/6068266"
+      ],
+      "ruta_cotecmar": {
+        "km": 32.8,
+        "min_sin_trafico": 33.5,
+        "min_hora_pico_estimado": "44-54 min (OSRM x1,3-1,6; supuesto de congestion 6:00-7:30 en Variante/Mamonal o en la ciudad; no medido)"
+      },
+      "alertas": [
+        "Xyon sin NIT encontrado",
+        "Suelo rural/suburbano probable",
+        "Servicios anunciados sin recibos"
+      ],
+      "dudas": [
+        "El lote 'condominio cerrado con playa artificial' de Metrocuadrado 10159-M5809638 (500 m2, 260 M, max 205 m2 construidos) podria ser de este mismo condominio"
+      ],
+      "imagenes": [],
+      "ya_en_base": true
+    },
+    {
+      "slug": "doral-west",
+      "nombre": "Doral West (lotes)",
+      "variantes_nombre": [
+        "Doral Lotes",
+        "Doral Cartagena",
+        "Doral Country (nueva etapa)"
+      ],
+      "tipo": "lote",
+      "desarrollador": "Doral Cartagena (Grupo Brieva / Grupo Rincon)",
+      "promotora": "Doral West S.A.S. (NIT 901.641.288, micro, 2022)",
+      "constructora": "no encontrado",
+      "nit": "901.641.288",
+      "macroproyecto": "ninguno",
+      "dentro_macroproyecto_la_reserva": "no",
+      "titulo_individual_hoy": "no (lotes vendidos por cesion de promesa; escritura a la entrega)",
+      "ubicacion": "Km 13 Via al Mar (Ruta 90A), sector Los Cerezos, Pontezuela/Bayunca, 0,5 km al sur del cruce a Punta Canoa",
+      "lat": 10.554836743894,
+      "lon": -75.460345745087,
+      "fuente_coordenadas": "pin del anuncio Fincaraiz 193984247 (lote Doral West)",
+      "antes_del_peaje": true,
+      "fuera_de_limite": false,
+      "estado": "en construccion (casas al norte construidas; resto en afirmado)",
+      "entrega": "dic-2026 segun anuncio; ago-2027 segun corredor",
+      "lanzamiento": "no encontrado",
+      "unidades_total": null,
+      "precio_desde_cop": 320000000,
+      "precio_hasta_cop": 332800000,
+      "fecha_precio": "2026 (cesion 320 M vs constructora 332 M; banner oficial 332,8 M)",
+      "supera_800M": false,
+      "area_desde_m2": 256,
+      "area_hasta_m2": 288,
+      "precio_m2_cop": 1300000,
+      "habitaciones": "no aplica (lote)",
+      "tipologias": [
+        "lotes 256-288 m2: hasta ~269 m2 construidos en 3 pisos con terraza"
+      ],
+      "forma_pago": "no publicado (solo WhatsApp)",
+      "fiducia": "no",
+      "licencia": "no encontrado",
+      "amenidades": [],
+      "distancia_mar": "no encontrado",
+      "renta_corta": "no encontrado",
+      "administracion_cop": 600000,
+      "sitio_web": "https://www.doralcartagena.com/",
+      "instagram": "",
+      "fuentes": [
+        "https://www.doralcartagena.com/",
+        "https://www.fincaraiz.com.co/lote-en-venta-en-cartagena-de-indias-cartagena/193984247",
+        "https://www.datacreditoempresas.com.co/directorio/doral-west-sas.html"
+      ],
+      "ruta_cotecmar": {
+        "km": 39.9,
+        "min_sin_trafico": 44.5,
+        "min_hora_pico_estimado": "58-71 min (OSRM x1,3-1,6; supuesto de congestion 6:00-7:30 en Variante/Mamonal o en la ciudad; no medido)"
+      },
+      "alertas": [
+        "Sin fiducia; promotora micro",
+        "Fechas de entrega corridas",
+        "Parcelacion rural en Bayunca"
+      ],
+      "dudas": [],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/doral-west/logo.png",
+          "tipo": "logo",
+          "url_origen": "https://www.doralcartagena.com/wp-content/uploads/2025/04/logo-sin-fondo.png",
+          "descripcion": "Logo Doral Cartagena"
+        },
+        {
+          "archivo": "assets/proyectos/doral-west/foto1.jpg",
+          "tipo": "render",
+          "url_origen": "https://www.doralcartagena.com/wp-content/uploads/2026/04/01-banner-doral-west-inciio.jpg",
+          "descripcion": "Banner Doral West casas de 2 pisos"
+        },
+        {
+          "archivo": "assets/proyectos/doral-west/foto2.jpg",
+          "tipo": "render",
+          "url_origen": "https://www.doralcartagena.com/wp-content/uploads/2026/04/03-banner-doral-lotes-inciio.jpg",
+          "descripcion": "Banner Doral lotes 256-288 m2 (precio 332,8 M)"
+        }
+      ],
+      "ya_en_base": true
+    },
+    {
+      "slug": "puerta-de-las-americas",
+      "nombre": "Puerta de las Americas (lotes 1.000 m2)",
+      "variantes_nombre": [
+        "Puerta de las Americas Residencial"
+      ],
+      "tipo": "lote",
+      "desarrollador": "no encontrado",
+      "promotora": "no encontrado",
+      "constructora": "no encontrado",
+      "nit": null,
+      "macroproyecto": "ninguno",
+      "dentro_macroproyecto_la_reserva": "no",
+      "titulo_individual_hoy": "probable (lotes 'libres para construir' en urbanizacion existente; estado 'usado', ano 1997), no verificado",
+      "ubicacion": "A orillas de la doble calzada (Via al Mar / Anillo Vial), junto a Puerta de las Americas",
+      "lat": 10.5324277,
+      "lon": -75.4573456,
+      "fuente_coordenadas": "OSM/Photon 'Puerta de las Americas - Residencial' (landuse residential)",
+      "antes_del_peaje": true,
+      "fuera_de_limite": false,
+      "estado": "entregado (reventa de lotes en urbanizacion existente)",
+      "entrega": "no encontrado",
+      "lanzamiento": "no encontrado",
+      "unidades_total": null,
+      "precio_desde_cop": 310000000,
+      "precio_hasta_cop": 600000000,
+      "fecha_precio": "anuncios Fincaraiz 2026 (193739754, 193984188, 192156049; Habitar Caribe)",
+      "supera_800M": false,
+      "area_desde_m2": 1000,
+      "area_hasta_m2": 1000,
+      "precio_m2_cop": 310000,
+      "habitaciones": "no aplica (lote)",
+      "tipologias": [
+        "lotes de 1.000 m2, estrato 5"
+      ],
+      "forma_pago": "contado (reventa)",
+      "fiducia": "no aplica (reventa)",
+      "licencia": "no encontrado",
+      "amenidades": [
+        "porteria y vigilancia 24/7",
+        "arboles frutales"
+      ],
+      "distancia_mar": "no encontrado",
+      "renta_corta": "no encontrado",
+      "administracion_cop": 600000,
+      "sitio_web": "",
+      "instagram": "",
+      "fuentes": [
+        "https://www.fincaraiz.com.co/lote-en-venta-en-cartagena-de-indias-cartagena/193739754",
+        "https://www.fincaraiz.com.co/lote-en-venta-en-cartagena-de-indias-cartagena/193984188",
+        "https://www.fincaraiz.com.co/lote-en-venta-en-cartagena-de-indias-cartagena/192156049"
+      ],
+      "ruta_cotecmar": {
+        "km": 40.0,
+        "min_sin_trafico": 43.5,
+        "min_hora_pico_estimado": "57-70 min (OSRM x1,3-1,6; supuesto de congestion 6:00-7:30 en Variante/Mamonal o en la ciudad; no medido)"
+      },
+      "alertas": [
+        "Portal ubica el anuncio en Arroyo de Piedra pero el texto y el pin dicen Puerta de las Americas",
+        "Nombre exacto del conjunto y reglamento no publicados"
+      ],
+      "dudas": [],
+      "imagenes": [],
+      "ya_en_base": true
+    },
+    {
+      "slug": "aleros-del-country",
+      "nombre": "Aleros del Country",
+      "variantes_nombre": [
+        "Condominio Aleros del Country"
+      ],
+      "tipo": "lote",
+      "desarrollador": "no encontrado",
+      "promotora": "no encontrado",
+      "constructora": "no encontrado",
+      "nit": null,
+      "macroproyecto": "ninguno",
+      "dentro_macroproyecto_la_reserva": "no",
+      "titulo_individual_hoy": "probable (condominio existente con casas construidas), no verificado",
+      "ubicacion": "Km 12 Zona Norte, 32,5 ha",
+      "lat": 10.539795919848,
+      "lon": -75.455753803253,
+      "fuente_coordenadas": "pin Fincaraiz anuncio 193750157 (censo casas)",
+      "antes_del_peaje": true,
+      "fuera_de_limite": false,
+      "estado": "entregado / reventa de lotes",
+      "entrega": "no encontrado",
+      "lanzamiento": "no encontrado",
+      "unidades_total": null,
+      "precio_desde_cop": 400000000,
+      "precio_hasta_cop": 450000000,
+      "fecha_precio": "anuncio Metrocuadrado 24043-M7068316 (Domus, 2026)",
+      "supera_800M": false,
+      "area_desde_m2": 1000,
+      "area_hasta_m2": 1250,
+      "precio_m2_cop": 450000,
+      "habitaciones": "no aplica (lote)",
+      "tipologias": [
+        "lotes de 1.000 y 1.250 m2"
+      ],
+      "forma_pago": "contado (reventa)",
+      "fiducia": "no aplica (reventa)",
+      "licencia": "no encontrado",
+      "amenidades": [],
+      "distancia_mar": "no encontrado",
+      "renta_corta": "no encontrado",
+      "administracion_cop": 457000,
+      "sitio_web": "",
+      "instagram": "",
+      "fuentes": [
+        "https://www.metrocuadrado.com/inmueble/venta-lote-cartagena-de-indias-aleros-del-country/24043-M7068316"
+      ],
+      "ruta_cotecmar": {
+        "km": 39.3,
+        "min_sin_trafico": 42.6,
+        "min_hora_pico_estimado": "55-68 min (OSRM x1,3-1,6; supuesto de congestion 6:00-7:30 en Variante/Mamonal o en la ciudad; no medido)"
+      },
+      "alertas": [
+        "Desarrollador y reglamento no encontrados",
+        "Lote grande: casa de 2 pisos implica mas presupuesto de construccion"
+      ],
+      "dudas": [],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/aleros-del-country/foto1.jpg",
+          "tipo": "plano",
+          "url_origen": "https://multimedia.metrocuadrado.com/24043-M7068316/24043-M7068316_28_h.jpg",
+          "descripcion": "Plano de loteo de Aleros del Country, 32,5 ha (anuncio Metrocuadrado)"
+        }
+      ],
+      "ya_en_base": false
+    },
+    {
+      "slug": "merlot",
+      "nombre": "Urbanizacion / Condominio Merlot",
+      "variantes_nombre": [
+        "Conjunto Merlot"
+      ],
+      "tipo": "lote",
+      "desarrollador": "no encontrado",
+      "promotora": "no encontrado",
+      "constructora": "no encontrado",
+      "nit": null,
+      "macroproyecto": "ninguno",
+      "dentro_macroproyecto_la_reserva": "no",
+      "titulo_individual_hoy": "probable (urbanizacion cerrada existente con casas nuevas), no verificado",
+      "ubicacion": "Zona Norte, sector Serena del Mar (segun portal)",
+      "lat": 10.538298125744,
+      "lon": -75.466825962067,
+      "fuente_coordenadas": "pin Fincaraiz anuncio 193388075 (censo casas)",
+      "antes_del_peaje": true,
+      "fuera_de_limite": false,
+      "estado": "entregado / reventa",
+      "entrega": "no encontrado",
+      "lanzamiento": "no encontrado",
+      "unidades_total": null,
+      "precio_desde_cop": 300000000,
+      "precio_hasta_cop": null,
+      "fecha_precio": "Metrocuadrado 24043-M7068314 (620 m2, 300 M)",
+      "supera_800M": false,
+      "area_desde_m2": 350,
+      "area_hasta_m2": 850,
+      "precio_m2_cop": 484000,
+      "habitaciones": "no aplica (lote)",
+      "tipologias": [
+        "lotes 350, 620 y 850 m2 (anuncios)"
+      ],
+      "forma_pago": "contado (reventa); un anuncio acepta permuta",
+      "fiducia": "no aplica (reventa)",
+      "licencia": "no encontrado",
+      "amenidades": [],
+      "distancia_mar": "no encontrado",
+      "renta_corta": "no encontrado",
+      "administracion_cop": 900000,
+      "sitio_web": "",
+      "instagram": "",
+      "fuentes": [
+        "https://www.metrocuadrado.com/inmueble/venta-lote-cartagena-de-indias-merlot/24043-M7068314",
+        "https://www.fincaraiz.com.co/lote-en-venta-en-serena-del-mar-cartagena/192827954"
+      ],
+      "ruta_cotecmar": {
+        "km": 43.1,
+        "min_sin_trafico": 46.6,
+        "min_hora_pico_estimado": "61-75 min (OSRM x1,3-1,6; supuesto de congestion 6:00-7:30 en Variante/Mamonal o en la ciudad; no medido)"
+      },
+      "alertas": [
+        "Un anuncio lo ofrece para proyecto multifamiliar: revisar norma y reglamento",
+        "Administracion alta (900.000)"
+      ],
+      "dudas": [],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/merlot/foto1.jpg",
+          "tipo": "villa",
+          "url_origen": "https://multimedia.metrocuadrado.com/24043-M7068314/24043-M7068314_49_h.jpg",
+          "descripcion": "Render de casa en Merlot (anuncio Metrocuadrado; ilustrativo)"
+        }
+      ],
+      "ya_en_base": false
+    },
+    {
+      "slug": "serena-del-mar-estuario",
+      "nombre": "Serena del Mar - Estuario (lotes con muelle)",
+      "variantes_nombre": [
+        "Estuario Serena del Mar",
+        "lotes con muelle Serena del Mar"
+      ],
+      "tipo": "lote",
+      "desarrollador": "Serena del Mar (Novus Civitas)",
+      "promotora": "no encontrado",
+      "constructora": "no encontrado",
+      "nit": null,
+      "macroproyecto": "Serena del Mar",
+      "dentro_macroproyecto_la_reserva": "no",
+      "titulo_individual_hoy": "probable en reventa (99 lotes comercializados), no verificado",
+      "ubicacion": "Serena del Mar, canales navegables",
+      "lat": null,
+      "lon": null,
+      "fuente_coordenadas": "no encontrado",
+      "antes_del_peaje": true,
+      "fuera_de_limite": false,
+      "estado": "vendido 100% (El Universal dic-2025); solo reventa",
+      "entrega": "no encontrado",
+      "lanzamiento": "no encontrado",
+      "unidades_total": 99,
+      "precio_desde_cop": null,
+      "precio_hasta_cop": null,
+      "fecha_precio": "",
+      "supera_800M": false,
+      "area_desde_m2": 1500,
+      "area_hasta_m2": null,
+      "precio_m2_cop": null,
+      "habitaciones": "no aplica (lote)",
+      "tipologias": [
+        "lotes ~1.500 m2 con muelle privado"
+      ],
+      "forma_pago": "no encontrado",
+      "fiducia": "no encontrado",
+      "licencia": "no encontrado",
+      "amenidades": [],
+      "distancia_mar": "no encontrado",
+      "renta_corta": "no encontrado",
+      "administracion_cop": null,
+      "sitio_web": "",
+      "instagram": "",
+      "fuentes": [
+        "https://www.eluniversal.com.co/economica/2025/12/15/los-nuevos-desarrollos-que-tendra-serena-del-mar-en-cartagena-en-el-2026/",
+        "https://www.fincaraiz.com.co/venta/lotes/cartagena/serena-del-mar"
+      ],
+      "ruta_cotecmar": {
+        "km": null,
+        "min_sin_trafico": null,
+        "min_hora_pico_estimado": "no calculado: coordenadas del proyecto no encontradas"
+      },
+      "alertas": [
+        "Producto premium muy por encima del presupuesto (portal muestra lotes hasta 2.400 M en Serena del Mar)"
+      ],
+      "dudas": [
+        "Precio de reventa vigente"
+      ],
+      "imagenes": [],
+      "ya_en_base": false
+    },
+    {
+      "slug": "barcelona-de-indias-lotes",
+      "nombre": "Barcelona de Indias (lotes)",
+      "variantes_nombre": [
+        "Barcelona de Indias etapa Sarria"
+      ],
+      "tipo": "lote",
+      "desarrollador": "no encontrado",
+      "promotora": "no encontrado",
+      "constructora": "no encontrado",
+      "nit": null,
+      "macroproyecto": "Barcelona de Indias",
+      "dentro_macroproyecto_la_reserva": "no",
+      "titulo_individual_hoy": "probable (condominio entregado; reventa), no verificado",
+      "ubicacion": "Via al Mar, Zona Norte",
+      "lat": 10.5207,
+      "lon": -75.4687,
+      "fuente_coordenadas": "pin Fincaraiz anuncio 191984311 (censo casas)",
+      "antes_del_peaje": true,
+      "fuera_de_limite": false,
+      "estado": "entregado / reventa",
+      "entrega": "no encontrado",
+      "lanzamiento": "no encontrado",
+      "unidades_total": null,
+      "precio_desde_cop": 650000000,
+      "precio_hasta_cop": 1300000000,
+      "fecha_precio": "Fincaraiz 194269738 (sep-2026, 790 M) y Metrocuadrado MC7044705 (1.300 M con proyecto); 650 M es de 2023",
+      "supera_800M": false,
+      "area_desde_m2": 600,
+      "area_hasta_m2": 600,
+      "precio_m2_cop": 1320000,
+      "habitaciones": "no aplica (lote)",
+      "tipologias": [
+        "lotes 600 m2 (20 x 30 m)"
+      ],
+      "forma_pago": "contado (reventa)",
+      "fiducia": "no aplica (reventa)",
+      "licencia": "no encontrado",
+      "amenidades": [],
+      "distancia_mar": "no encontrado",
+      "renta_corta": "no encontrado",
+      "administracion_cop": 1000000,
+      "sitio_web": "",
+      "instagram": "",
+      "fuentes": [
+        "https://www.fincaraiz.com.co/lote-en-venta-en-barcelona-de-indias-cartagena/194269738",
+        "https://www.metrocuadrado.com/inmueble/venta-lote-cartagena-de-indias-conjunto-barcelona-de-indias/MC7044705"
+      ],
+      "ruta_cotecmar": {
+        "km": 43.5,
+        "min_sin_trafico": 46.4,
+        "min_hora_pico_estimado": "60-74 min (OSRM x1,3-1,6; supuesto de congestion 6:00-7:30 en Variante/Mamonal o en la ciudad; no medido)"
+      },
+      "alertas": [
+        "Lote 790-1.300 M: sobre presupuesto (marcado >800 M en la mayoria)",
+        "Administracion 1,0-1,4 M/mes"
+      ],
+      "dudas": [],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/barcelona-de-indias-lotes/foto1.jpg",
+          "tipo": "entrada",
+          "url_origen": "https://multimedia.metrocuadrado.com/MC7044705/MC7044705_2_h.jpg",
+          "descripcion": "Foto de la porteria de Barcelona de Indias (anuncio Metrocuadrado MC7044705)"
+        }
+      ],
+      "ya_en_base": true
+    },
+    {
+      "slug": "karibana-golf-beach-lotes",
+      "nombre": "Karibana Golf Beach Condominio (lotes)",
+      "variantes_nombre": [
+        "Karibana",
+        "sector Albatros"
+      ],
+      "tipo": "lote",
+      "desarrollador": "no encontrado",
+      "promotora": "no encontrado",
+      "constructora": "no encontrado",
+      "nit": null,
+      "macroproyecto": "Karibana",
+      "dentro_macroproyecto_la_reserva": "no",
+      "titulo_individual_hoy": "probable (reventa), no verificado",
+      "ubicacion": "Karibana, Punta Canoa / Manzanillo del Mar",
+      "lat": 10.541673426113,
+      "lon": -75.49151301384,
+      "fuente_coordenadas": "pin Fincaraiz anuncio 193752648 (censo casas); OSM Karibana Golf Resort 10.5417,-75.4917",
+      "antes_del_peaje": true,
+      "fuera_de_limite": false,
+      "estado": "entregado / reventa",
+      "entrega": "no encontrado",
+      "lanzamiento": "no encontrado",
+      "unidades_total": null,
+      "precio_desde_cop": 1200000000,
+      "precio_hasta_cop": 1400000000,
+      "fecha_precio": "Fincaraiz 192294850 (abr-2025) y Metrocuadrado 12555-M4252576",
+      "supera_800M": true,
+      "area_desde_m2": 797,
+      "area_hasta_m2": 995.79,
+      "precio_m2_cop": null,
+      "habitaciones": "no aplica (lote)",
+      "tipologias": [
+        "lotes 797-995 m2; indice de ocupacion 25%"
+      ],
+      "forma_pago": "contado (reventa)",
+      "fiducia": "no aplica (reventa)",
+      "licencia": "no encontrado",
+      "amenidades": [
+        "campo de golf",
+        "club de playa",
+        "club house"
+      ],
+      "distancia_mar": "condominio de playa",
+      "renta_corta": "no encontrado",
+      "administracion_cop": 485000,
+      "sitio_web": "",
+      "instagram": "",
+      "fuentes": [
+        "https://www.fincaraiz.com.co/lote-en-venta-en-cartagena-de-indias-cartagena/192294850",
+        "https://www.metrocuadrado.com/inmueble/venta-lote-cartagena-de-indias-karibana-cartagena/12555-M4252576"
+      ],
+      "ruta_cotecmar": {
+        "km": 47.9,
+        "min_sin_trafico": 57.9,
+        "min_hora_pico_estimado": "75-93 min (OSRM x1,3-1,6; supuesto de congestion 6:00-7:30 en Variante/Mamonal o en la ciudad; no medido)"
+      },
+      "alertas": [
+        "Muy sobre presupuesto (>800 M)"
+      ],
+      "dudas": [],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/karibana-golf-beach-lotes/foto1.jpg",
+          "tipo": "zona_comun",
+          "url_origen": "https://multimedia.metrocuadrado.com/12555-M4252576/12555-M4252576_57_h.jpg",
+          "descripcion": "Foto aerea del campo de golf y lago de Karibana (anuncio Metrocuadrado)"
+        }
+      ],
+      "ya_en_base": true
+    },
+    {
+      "slug": "palma-real",
+      "nombre": "Condominio Palma Real",
+      "variantes_nombre": [
+        "Palma Real Manzanillo"
+      ],
+      "tipo": "lote",
+      "desarrollador": "no encontrado",
+      "promotora": "no encontrado",
+      "constructora": "no encontrado",
+      "nit": null,
+      "macroproyecto": "ninguno",
+      "dentro_macroproyecto_la_reserva": "no",
+      "titulo_individual_hoy": "probable (condominio urbanizado; reventa), no verificado",
+      "ubicacion": "Manzanillo del Mar, con salida directa a la playa",
+      "lat": 10.5157,
+      "lon": -75.4994,
+      "fuente_coordenadas": "pin Fincaraiz anuncio 191916130 (censo casas)",
+      "antes_del_peaje": true,
+      "fuera_de_limite": false,
+      "estado": "entregado / reventa",
+      "entrega": "no encontrado",
+      "lanzamiento": "no encontrado",
+      "unidades_total": null,
+      "precio_desde_cop": 850000000,
+      "precio_hasta_cop": 950000000,
+      "fecha_precio": "Metrocuadrado 14924-M6686608 (850 M) y Fincaraiz 193289968 (ene-2026, 950 M)",
+      "supera_800M": true,
+      "area_desde_m2": 782,
+      "area_hasta_m2": 782,
+      "precio_m2_cop": 1090000,
+      "habitaciones": "no aplica (lote)",
+      "tipologias": [
+        "lote tipo A 782 m2 (20 x 40 m)"
+      ],
+      "forma_pago": "contado (reventa)",
+      "fiducia": "no aplica (reventa)",
+      "licencia": "no encontrado",
+      "amenidades": [
+        "salida directa a la playa",
+        "cancha de tenis",
+        "lago interno"
+      ],
+      "distancia_mar": "salida directa a playas de Manzanillo",
+      "renta_corta": "no encontrado",
+      "administracion_cop": 1200000,
+      "sitio_web": "",
+      "instagram": "",
+      "fuentes": [
+        "https://www.metrocuadrado.com/inmueble/venta-lote-cartagena-de-indias-zona-norte-manzanillo-del-mar/14924-M6686608"
+      ],
+      "ruta_cotecmar": {
+        "km": 46.6,
+        "min_sin_trafico": 54.6,
+        "min_hora_pico_estimado": "71-87 min (OSRM x1,3-1,6; supuesto de congestion 6:00-7:30 en Variante/Mamonal o en la ciudad; no medido)"
+      },
+      "alertas": [
+        "Sobre 800 M",
+        "Precio inconsistente entre portales"
+      ],
+      "dudas": [],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/palma-real/foto1.jpg",
+          "tipo": "render",
+          "url_origen": "https://multimedia.metrocuadrado.com/14924-M6686608/14924-M6686608_49_h.jpg",
+          "descripcion": "Foto aerea del condominio Palma Real con el lote marcado (anuncio Metrocuadrado)"
+        }
+      ],
+      "ya_en_base": true
+    },
+    {
+      "slug": "altos-de-guayacanes",
+      "nombre": "Condominio Altos de Guayacanes",
+      "variantes_nombre": [
+        "Canoes / Altos de Guayacanes"
+      ],
+      "tipo": "lote",
+      "desarrollador": "no encontrado",
+      "promotora": "no encontrado",
+      "constructora": "no encontrado",
+      "nit": null,
+      "macroproyecto": "ninguno",
+      "dentro_macroproyecto_la_reserva": "no",
+      "titulo_individual_hoy": "probable (reventa), no verificado",
+      "ubicacion": "Km 14 Via al Mar, salida a playas de Punta Canoa por el urbanismo",
+      "lat": 10.572365864241,
+      "lon": -75.466890335083,
+      "fuente_coordenadas": "pin Fincaraiz anuncio 192292387 (Canoes, mismo condominio; censo casas)",
+      "antes_del_peaje": true,
+      "fuera_de_limite": false,
+      "estado": "entregado / reventa",
+      "entrega": "no encontrado",
+      "lanzamiento": "no encontrado",
+      "unidades_total": null,
+      "precio_desde_cop": 1299000000,
+      "precio_hasta_cop": null,
+      "fecha_precio": "Fincaraiz 193037381 (oct-2025) / Metrocuadrado 14924-M6123637",
+      "supera_800M": true,
+      "area_desde_m2": 928,
+      "area_hasta_m2": 928.8,
+      "precio_m2_cop": 1400000,
+      "habitaciones": "no aplica (lote)",
+      "tipologias": [
+        "lote 928 m2"
+      ],
+      "forma_pago": "contado (reventa)",
+      "fiducia": "no aplica (reventa)",
+      "licencia": "no encontrado",
+      "amenidades": [
+        "salida a playa",
+        "lago"
+      ],
+      "distancia_mar": "salida a playas de Punta Canoa",
+      "renta_corta": "no encontrado",
+      "administracion_cop": 950000,
+      "sitio_web": "",
+      "instagram": "",
+      "fuentes": [
+        "https://www.fincaraiz.com.co/lote-en-venta-en-cartagena-de-indias-cartagena/193037381",
+        "https://www.metrocuadrado.com/inmueble/venta-lote-cartagena-de-indias-zona-norte-manzanillo-del-mar/14924-M6123637"
+      ],
+      "ruta_cotecmar": {
+        "km": 42.7,
+        "min_sin_trafico": 52.5,
+        "min_hora_pico_estimado": "68-84 min (OSRM x1,3-1,6; supuesto de congestion 6:00-7:30 en Variante/Mamonal o en la ciudad; no medido)"
+      },
+      "alertas": [
+        "Muy sobre presupuesto",
+        "Pin a ~250 m al sur del peaje Marahuaco: confirmar que el acceso no cruza el peaje"
+      ],
+      "dudas": [],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/altos-de-guayacanes/foto1.jpg",
+          "tipo": "render",
+          "url_origen": "https://multimedia.metrocuadrado.com/14924-M6123637/14924-M6123637_28_h.jpg",
+          "descripcion": "Foto aerea de Altos de Guayacanes con el lote marcado (anuncio Metrocuadrado)"
+        }
+      ],
+      "ya_en_base": true
+    },
+    {
+      "slug": "male-condominio",
+      "nombre": "Male Condominio (incluye etapa Male Beach)",
+      "variantes_nombre": [
+        "Malé",
+        "Male Beach"
+      ],
+      "tipo": "lote",
+      "desarrollador": "no encontrado",
+      "promotora": "no encontrado",
+      "constructora": "no encontrado",
+      "nit": null,
+      "macroproyecto": "ninguno",
+      "dentro_macroproyecto_la_reserva": "no",
+      "titulo_individual_hoy": "parcial: 'escrituracion inmediata en compras de contado' (anuncio); financiados escrituran al pagar",
+      "ubicacion": "Via al Mar, sector Punta Canoa; sala de ventas Km 4,5 Via Punta Canoa",
+      "lat": 10.565,
+      "lon": -75.49,
+      "fuente_coordenadas": "aproximada (lotes_condominios.json)",
+      "antes_del_peaje": true,
+      "fuera_de_limite": false,
+      "estado": "en construccion; servicios instalados en etapa 1 (agua, gas, energia, alcantarillado segun anuncio)",
+      "entrega": "Etapa 1: 30-06-2027; Male Beach: 31-01-2028",
+      "lanzamiento": "no encontrado",
+      "unidades_total": null,
+      "precio_desde_cop": 329898844,
+      "precio_hasta_cop": 825300000,
+      "fecha_precio": "Metrocuadrado consultado 2026-12-08 (Male desde 329,9 M; Male Beach desde 825,3 M)",
+      "supera_800M": false,
+      "area_desde_m2": 253,
+      "area_hasta_m2": 797,
+      "precio_m2_cop": null,
+      "habitaciones": "no aplica (lote)",
+      "tipologias": [
+        "Etapa 1: lotes 253-320,7 m2 (10 ha)",
+        "Male Beach: 39 macrolotes 393-797 m2 frente al mar"
+      ],
+      "forma_pago": "Etapa 1: separacion 3 M, hasta 42 meses sin interes. Male Beach: separacion 10 M, 20% en 6 meses, saldo 42 meses",
+      "fiducia": "no encontrado",
+      "licencia": "'licencia de uso mixto que permite renta corta' (sin numero)",
+      "amenidades": [
+        "piscinas",
+        "tenis",
+        "padel",
+        "futbol",
+        "gimnasio",
+        "coworking",
+        "sauna",
+        "turco",
+        "jacuzzi",
+        "club de playa privado",
+        "zona comercial 5.000 m2"
+      ],
+      "distancia_mar": "cerca del mar; Male Beach en primera linea",
+      "renta_corta": "si (licencia de uso mixto; operador opcional)",
+      "administracion_cop": null,
+      "sitio_web": "",
+      "instagram": "",
+      "fuentes": [
+        "https://www.metrocuadrado.com/proyecto/male-condominio/24366-C0001",
+        "https://www.metrocuadrado.com/proyecto/male-beach/24366-C0002"
+      ],
+      "ruta_cotecmar": {
+        "km": 44.4,
+        "min_sin_trafico": 51.4,
+        "min_hora_pico_estimado": "67-82 min (OSRM x1,3-1,6; supuesto de congestion 6:00-7:30 en Variante/Mamonal o en la ciudad; no medido); coordenada aproximada"
+      },
+      "alertas": [
+        "Desarrollador no identificado en fuentes publicas",
+        "Uso mixto/turistico: verificar si sirve para credito de vivienda y cesantias"
+      ],
+      "dudas": [
+        "Promotora, NIT y fiducia"
+      ],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/male-condominio/foto1.jpg",
+          "tipo": "villa",
+          "url_origen": "https://multimedia.metrocuadrado.com/24366-C0001-02/24366-C0001-02_1_V1_h.jpg",
+          "descripcion": "Render de villa con piscina (Metrocuadrado, Male Condominio)"
+        },
+        {
+          "archivo": "assets/proyectos/male-condominio/foto2.jpg",
+          "tipo": "villa",
+          "url_origen": "https://multimedia.metrocuadrado.com/24366-C0002-02/24366-C0002-02_1_V1_h.jpg",
+          "descripcion": "Render de villa frente al mar (Metrocuadrado, Male Beach)"
+        }
+      ],
+      "ya_en_base": true
+    },
+    {
+      "slug": "kanora-bay",
+      "nombre": "AKEN MIND Kanora Bay Residences",
+      "variantes_nombre": [
+        "Kanora Bay",
+        "Kanorabay"
+      ],
+      "tipo": "mixto",
+      "desarrollador": "no identificado; LaHaus menciona 'MORROGRANDE SAS'; operador AKEN Hotels",
+      "promotora": "no encontrado",
+      "constructora": "no encontrado",
+      "nit": null,
+      "macroproyecto": "ninguno",
+      "dentro_macroproyecto_la_reserva": "no",
+      "titulo_individual_hoy": "no (preventa; esquema de titulacion no publicado)",
+      "ubicacion": "Punta Canoa, Via al Mar",
+      "lat": 10.56,
+      "lon": -75.51,
+      "fuente_coordenadas": "aproximada (proyectos_comparados.json)",
+      "antes_del_peaje": true,
+      "fuera_de_limite": false,
+      "estado": "preventa sobre planos",
+      "entrega": "julio 2028 (AKEN); antes 2027",
+      "lanzamiento": "no encontrado",
+      "unidades_total": null,
+      "precio_desde_cop": 189000000,
+      "precio_hasta_cop": null,
+      "fecha_precio": "simulacion LaHaus sin fecha",
+      "supera_800M": false,
+      "area_desde_m2": 180,
+      "area_hasta_m2": 180,
+      "precio_m2_cop": null,
+      "habitaciones": "suites 1-2 hab",
+      "tipologias": [
+        "lote 180 m2 + suite hotelera 44-55 m2"
+      ],
+      "forma_pago": "no encontrado",
+      "fiducia": "no encontrado",
+      "licencia": "no encontrado",
+      "amenidades": [
+        "beach club",
+        "piscina",
+        "car lobby",
+        "parque de aventuras"
+      ],
+      "distancia_mar": "frente al mar (180 m de playa segun vendedor)",
+      "renta_corta": "si (producto hotelero operado)",
+      "administracion_cop": null,
+      "sitio_web": "https://kanorabay.com/",
+      "instagram": "",
+      "fuentes": [
+        "https://kanorabay.com/",
+        "https://www.lahaus.com/pd/cartagena/aken-mind-kanora-bay-residences",
+        "https://akenhotels.com/en/properties/kanora-bay-residences/"
+      ],
+      "ruta_cotecmar": {
+        "km": 45.9,
+        "min_sin_trafico": 53.7,
+        "min_hora_pico_estimado": "70-86 min (OSRM x1,3-1,6; supuesto de congestion 6:00-7:30 en Variante/Mamonal o en la ciudad; no medido); coordenada aproximada"
+      },
+      "alertas": [
+        "Producto hotelero, no lote libre para casa de 2 pisos",
+        "Desarrollador legal no confirmado",
+        "Retirado de LaHaus"
+      ],
+      "dudas": [],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/kanora-bay/logo.svg",
+          "tipo": "logo",
+          "url_origen": "https://kanorabay.com/wp-content/uploads/2024/11/KB-LOGO.svg",
+          "descripcion": "Logo Kanora Bay"
+        },
+        {
+          "archivo": "assets/proyectos/kanora-bay/foto1.jpg",
+          "tipo": "zona_comun",
+          "url_origen": "https://kanorabay.com/wp-content/uploads/2025/04/BEACHCLUB.webp",
+          "descripcion": "Render beach club"
+        },
+        {
+          "archivo": "assets/proyectos/kanora-bay/foto2.jpg",
+          "tipo": "entrada",
+          "url_origen": "https://kanorabay.com/wp-content/uploads/2025/04/CAR-LOBBY.webp",
+          "descripcion": "Render car lobby"
+        },
+        {
+          "archivo": "assets/proyectos/kanora-bay/foto3.jpg",
+          "tipo": "plano",
+          "url_origen": "https://kanorabay.com/wp-content/uploads/2025/05/mapa-etapa1.webp",
+          "descripcion": "Mapa etapa 1"
+        }
+      ],
+      "ya_en_base": true
+    },
+    {
+      "slug": "vista-kanoa",
+      "nombre": "Vista Kanoa Condominio",
+      "variantes_nombre": [
+        "Vista Canoa"
+      ],
+      "tipo": "lote",
+      "desarrollador": "no publicado en texto (logos de promotora, diseno, gerencia comercial y banco de recaudo en la pagina); comercializa Patrimofy",
+      "promotora": "no encontrado (solo logo)",
+      "constructora": "no encontrado",
+      "nit": null,
+      "macroproyecto": "ninguno",
+      "dentro_macroproyecto_la_reserva": "no",
+      "titulo_individual_hoy": "afirmado por el comercializador: lote matriz con matricula propia y 'escrituracion inmediata' contra el 10% final; NO verificado",
+      "ubicacion": "Km 17 Via al Mar, sector Punta Canoa, a 900 m de la playa",
+      "lat": 10.535,
+      "lon": -75.495,
+      "fuente_coordenadas": "schema.org de patrimofy.com/es/vista-kanoa (redondeada, probablemente generica)",
+      "antes_del_peaje": true,
+      "fuera_de_limite": false,
+      "estado": "lanzamiento etapas 1 y 2 (61 lotes: 53 disponibles, 8 vendidos); etapa 3 de 30 lotes proxima",
+      "entrega": "no encontrado",
+      "lanzamiento": "no encontrado",
+      "unidades_total": 91,
+      "precio_desde_cop": 134640000,
+      "precio_hasta_cop": null,
+      "fecha_precio": "2026-12-08 (patrimofy.com/es/vista-kanoa)",
+      "supera_800M": false,
+      "area_desde_m2": 136,
+      "area_hasta_m2": 150,
+      "precio_m2_cop": 990000,
+      "habitaciones": "casas opcionales de 1 y 2 habitaciones",
+      "tipologias": [
+        "lotes 136-150 m2",
+        "Kanoa Essential 64 m2 + lote: 162,2 M (dato del sitio)",
+        "Kanoa Home 90 m2 + lote 150 m2: 360 M (406 M con jacuzzi)"
+      ],
+      "forma_pago": "separacion 2 M, 20% a la promesa, 70% en 36 cuotas sin interes, 10% contra entrega y escritura",
+      "fiducia": "no (banco de recaudo)",
+      "licencia": "'licencia de parcelacion y de construccion aprobada por la Curaduria Urbana No. 2' (sin numero)",
+      "amenidades": [
+        "piscina",
+        "solarium",
+        "zona zen"
+      ],
+      "distancia_mar": "900 m a la playa de Punta Canoa",
+      "renta_corta": "si (reglamento PH con uso residencial y turistico, segun sitio)",
+      "administracion_cop": null,
+      "sitio_web": "https://patrimofy.com/es/vista-kanoa",
+      "instagram": "",
+      "fuentes": [
+        "https://patrimofy.com/es/vista-kanoa",
+        "https://patrimofy.com/"
+      ],
+      "ruta_cotecmar": {
+        "km": 46.9,
+        "min_sin_trafico": 55.6,
+        "min_hora_pico_estimado": "72-89 min (OSRM x1,3-1,6; supuesto de congestion 6:00-7:30 en Variante/Mamonal o en la ciudad; no medido); coordenada aproximada"
+      },
+      "alertas": [
+        "Lotes muy pequenos (136-150 m2) para casa de 2 pisos familiar",
+        "Afirmaciones legales sin numeros de licencia ni matricula",
+        "Km 17: confirmar que queda antes del peaje Marahuaco (PR16)"
+      ],
+      "dudas": [
+        "Promotora y NIT",
+        "Ubicacion exacta"
+      ],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/vista-kanoa/logo.png",
+          "tipo": "logo",
+          "url_origen": "https://patrimofy.com/Vista%20Kanoa/logo_white.png",
+          "descripcion": "Logo Vista Kanoa (blanco)"
+        },
+        {
+          "archivo": "assets/proyectos/vista-kanoa/foto1.jpg",
+          "tipo": "render",
+          "url_origen": "https://patrimofy.com/Vista%20Kanoa/portada_hero.webp",
+          "descripcion": "Portada del proyecto"
+        },
+        {
+          "archivo": "assets/proyectos/vista-kanoa/foto2.jpg",
+          "tipo": "zona_comun",
+          "url_origen": "https://patrimofy.com/Vista%20Kanoa/Renders/zona%20social.png",
+          "descripcion": "Render zona social"
+        },
+        {
+          "archivo": "assets/proyectos/vista-kanoa/foto3.jpg",
+          "tipo": "plano",
+          "url_origen": "https://patrimofy.com/Vista%20Kanoa/MAPA%20VISTA%20KANOA.webp",
+          "descripcion": "Mapa del condominio"
+        }
+      ],
+      "ya_en_base": false
+    },
+    {
+      "slug": "monaco-condominio-de-playa",
+      "nombre": "Monaco Condominio de Playa",
+      "variantes_nombre": [
+        "Monaco Cartagena",
+        "etapas Larvotto, Porto Hercules, Montecarlo",
+        "Ferrat by Monaco (etapa 2, segun snippet)"
+      ],
+      "tipo": "lote",
+      "desarrollador": "no publicado en texto (logos de promotor, banco de recaudo y corredor; corredor con sedes de Araujo y Segovia)",
+      "promotora": "no encontrado",
+      "constructora": "no encontrado",
+      "nit": null,
+      "macroproyecto": "ninguno",
+      "dentro_macroproyecto_la_reserva": "no",
+      "titulo_individual_hoy": "no encontrado",
+      "ubicacion": "Sector Punta Canoa, a 600 m de la playa de la ensenada de Playa Bonita",
+      "lat": 10.5564595,
+      "lon": -75.500267,
+      "fuente_coordenadas": "aproximada: pueblo Punta de Canoa (OSM/Photon); ubicacion exacta no publicada",
+      "antes_del_peaje": true,
+      "fuera_de_limite": false,
+      "estado": "en obras (etapa 1 vendida); lanzamiento etapa Montecarlo",
+      "entrega": "no encontrado",
+      "lanzamiento": "no encontrado",
+      "unidades_total": 243,
+      "precio_desde_cop": 188000000,
+      "precio_hasta_cop": 266000000,
+      "fecha_precio": "El Colombiano 2023 (188 M, 200 m2); El Universal (266 M, 240 m2, fecha no visible)",
+      "supera_800M": false,
+      "area_desde_m2": 200,
+      "area_hasta_m2": 600,
+      "precio_m2_cop": null,
+      "habitaciones": "no aplica (lote)",
+      "tipologias": [
+        "lotes 200, 300, 400 y 600 m2",
+        "compra por modulos: lote, modulo zona social, full house"
+      ],
+      "forma_pago": "credito directo del constructor a 60 meses",
+      "fiducia": "no encontrado (solo 'banco de recaudo')",
+      "licencia": "no encontrado",
+      "amenidades": [
+        "piscinas adultos y ninos",
+        "club house"
+      ],
+      "distancia_mar": "600 m a la playa",
+      "renta_corta": "no encontrado",
+      "administracion_cop": null,
+      "sitio_web": "https://www.monacocartagena.com/",
+      "instagram": "@monacocartagena",
+      "fuentes": [
+        "https://www.monacocartagena.com/",
+        "https://www.eluniversal.com.co/informe-empresarial/tu-lote-en-un-condominio-de-playa-JF7601812",
+        "https://www.elcolombiano.com/informes-comerciales/las-marcas-hablan/invierta-en-monaco-lotes-cerca-a-la-playa-en-cartagena-FO21492513"
+      ],
+      "ruta_cotecmar": {
+        "km": 45.4,
+        "min_sin_trafico": 52.7,
+        "min_hora_pico_estimado": "69-84 min (OSRM x1,3-1,6; supuesto de congestion 6:00-7:30 en Variante/Mamonal o en la ciudad; no medido); origen aproximado en el pueblo de Punta de Canoa"
+      },
+      "alertas": [
+        "Promotor y fiducia no identificados",
+        "Precios desactualizados (2023)"
+      ],
+      "dudas": [
+        "Precio vigente etapa Montecarlo",
+        "Promotor legal"
+      ],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/monaco-condominio-de-playa/logo.svg",
+          "tipo": "logo",
+          "url_origen": "https://www.monacocartagena.com/imagenes/Logo-moonaco-azul.svg",
+          "descripcion": "Logo Monaco"
+        },
+        {
+          "archivo": "assets/proyectos/monaco-condominio-de-playa/foto1.jpg",
+          "tipo": "zona_comun",
+          "url_origen": "https://www.monacocartagena.com/multimedia/galerias/file-2022120386monacog1.jpg",
+          "descripcion": "Render zona social/piscina (galeria oficial)"
+        },
+        {
+          "archivo": "assets/proyectos/monaco-condominio-de-playa/foto2.jpg",
+          "tipo": "zona_comun",
+          "url_origen": "https://www.monacocartagena.com/multimedia/galerias/file-2022120333monacog2.jpg",
+          "descripcion": "Render piscina y deck (galeria oficial)"
+        },
+        {
+          "archivo": "assets/proyectos/monaco-condominio-de-playa/foto3.jpg",
+          "tipo": "villa",
+          "url_origen": "https://www.monacocartagena.com/multimedia/galerias/file-2022120394monacog21.jpg",
+          "descripcion": "Render aereo de casa con piscina (galeria oficial)"
+        }
+      ],
+      "ya_en_base": false
+    },
+    {
+      "slug": "cielo-mar-lotes",
+      "nombre": "Cielo Mar (lotes sueltos)",
+      "variantes_nombre": [
+        "Cielo Mar / Morros"
+      ],
+      "tipo": "lote",
+      "desarrollador": "no encontrado",
+      "promotora": "no encontrado",
+      "constructora": "no encontrado",
+      "nit": null,
+      "macroproyecto": "ninguno",
+      "dentro_macroproyecto_la_reserva": "no",
+      "titulo_individual_hoy": "probable (barrio consolidado; lote particular), no verificado",
+      "ubicacion": "Cielo Mar, a pasos de la playa de Morros (no es condominio de lotes)",
+      "lat": 10.47,
+      "lon": -75.49,
+      "fuente_coordenadas": "aproximada (lotes.json)",
+      "antes_del_peaje": true,
+      "fuera_de_limite": false,
+      "estado": "reventa",
+      "entrega": "no encontrado",
+      "lanzamiento": "no encontrado",
+      "unidades_total": null,
+      "precio_desde_cop": 1800000000,
+      "precio_hasta_cop": null,
+      "fecha_precio": "Metrocuadrado 439-M6336647",
+      "supera_800M": true,
+      "area_desde_m2": 450,
+      "area_hasta_m2": 450,
+      "precio_m2_cop": 4000000,
+      "habitaciones": "no aplica (lote)",
+      "tipologias": [],
+      "forma_pago": "contado",
+      "fiducia": "no aplica",
+      "licencia": "no encontrado",
+      "amenidades": [],
+      "distancia_mar": "no encontrado",
+      "renta_corta": "no encontrado",
+      "administracion_cop": null,
+      "sitio_web": "",
+      "instagram": "",
+      "fuentes": [
+        "https://www.metrocuadrado.com/inmueble/venta-lote-cartagena-de-indias/439-M6336647"
+      ],
+      "ruta_cotecmar": {
+        "km": 47.2,
+        "min_sin_trafico": 50.5,
+        "min_hora_pico_estimado": "66-81 min (OSRM x1,3-1,6; supuesto de congestion 6:00-7:30 en Variante/Mamonal o en la ciudad; no medido); coordenada aproximada"
+      },
+      "alertas": [
+        "No es un proyecto: lote suelto entre edificios",
+        "~4 M COP/m2, fuera de rango"
+      ],
+      "dudas": [],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/cielo-mar-lotes/foto1.jpg",
+          "tipo": "render",
+          "url_origen": "https://multimedia.metrocuadrado.com/439-M6336647/439-M6336647_1_h.jpg",
+          "descripcion": "Foto aerea del lote en Cielo Mar entre edificios (anuncio Metrocuadrado)"
+        }
+      ],
+      "ya_en_base": true
+    },
+    {
+      "slug": "loom-luxury-residence",
+      "nombre": "LOOM Luxury Residence by Alma Beach",
+      "variantes_nombre": [
+        "LOOM"
+      ],
+      "tipo": "lote",
+      "desarrollador": "Promotora Rubik 5 S.A.S. (Patrimofy)",
+      "promotora": "Promotora Rubik 5 S.A.S. (no hallada en directorios); Promotora Rubik S.A.S. NIT 901.820.324 (2024, micro)",
+      "constructora": "no encontrado",
+      "nit": "901.820.324 (Promotora Rubik S.A.S.)",
+      "macroproyecto": "ninguno",
+      "dentro_macroproyecto_la_reserva": "no",
+      "titulo_individual_hoy": "no",
+      "ubicacion": "Km 23 Via al Mar, Arroyo de Piedra / Arroyo Grande",
+      "lat": 10.639411,
+      "lon": -75.42065,
+      "fuente_coordenadas": "proyectos_comparados.json",
+      "antes_del_peaje": false,
+      "fuera_de_limite": true,
+      "estado": "prelanzamiento 'Lista Cero'",
+      "entrega": "2029-2030 (inconsistente)",
+      "lanzamiento": "no encontrado",
+      "unidades_total": 327,
+      "precio_desde_cop": 250470000,
+      "precio_hasta_cop": 778020000,
+      "fecha_precio": "Metrocuadrado 2026-12-07",
+      "supera_800M": false,
+      "area_desde_m2": 253,
+      "area_hasta_m2": 861.97,
+      "precio_m2_cop": null,
+      "habitaciones": "no aplica (lote)",
+      "tipologias": [],
+      "forma_pago": "separacion, 20% a 3 meses, 70% en 48 cuotas",
+      "fiducia": "no mencionada en el sitio de LOOM",
+      "licencia": "no encontrado",
+      "amenidades": [
+        "club de playa Alma Beach"
+      ],
+      "distancia_mar": "frente al mar via club",
+      "renta_corta": "si (enfocado a renta corta)",
+      "administracion_cop": null,
+      "sitio_web": "https://loomluxuryresidence.com/",
+      "instagram": "",
+      "fuentes": [
+        "https://www.metrocuadrado.com/proyecto/loom-luxury-residence/24325-C0001",
+        "https://patrimofy.com/es/loom"
+      ],
+      "ruta_cotecmar": {
+        "km": 51.1,
+        "min_sin_trafico": 55.0,
+        "min_hora_pico_estimado": "72-88 min (OSRM x1,3-1,6; supuesto de congestion 6:00-7:30 en Variante/Mamonal o en la ciudad; no medido)"
+      },
+      "alertas": [
+        "Despues del peaje Marahuaco (fuera de limite)",
+        "Promotora vehiculo micro",
+        "Erosion costera en Arroyo de Piedra"
+      ],
+      "dudas": [],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/loom-luxury-residence/foto1.jpg",
+          "tipo": "render",
+          "url_origen": "https://patrimofy.com/loom.jpg",
+          "descripcion": "Imagen principal LOOM"
+        },
+        {
+          "archivo": "assets/proyectos/loom-luxury-residence/foto2.jpg",
+          "tipo": "zona_comun",
+          "url_origen": "https://patrimofy.com/LOOM/renders/amenities/club-de-playa/galeria_05_club_de_playa_vista_4.webp",
+          "descripcion": "Render club de playa"
+        },
+        {
+          "archivo": "assets/proyectos/loom-luxury-residence/foto3.jpg",
+          "tipo": "plano",
+          "url_origen": "https://patrimofy.com/LOOM/mapa_locacion_loom_v4.webp",
+          "descripcion": "Mapa de localizacion"
+        }
+      ],
+      "ya_en_base": true
+    },
+    {
+      "slug": "luwana-alma-beach",
+      "nombre": "LUWANA Alma Beach",
+      "variantes_nombre": [
+        "Luwana"
+      ],
+      "tipo": "lote",
+      "desarrollador": "Promotora Rubik 2 (Patrimofy)",
+      "promotora": "no encontrado",
+      "constructora": "no encontrado",
+      "nit": null,
+      "macroproyecto": "ninguno",
+      "dentro_macroproyecto_la_reserva": "no",
+      "titulo_individual_hoy": "afirmado 'escrituracion inmediata' por el comercializador; no verificado",
+      "ubicacion": "Arroyo Grande / Arroyo de Piedra, Via al Mar",
+      "lat": 10.639411,
+      "lon": -75.42065,
+      "fuente_coordenadas": "misma zona que LOOM (proyectos_comparados.json)",
+      "antes_del_peaje": false,
+      "fuera_de_limite": true,
+      "estado": "sobre planos / 'recta final de ventas'",
+      "entrega": "28-02-2028",
+      "lanzamiento": "no encontrado",
+      "unidades_total": null,
+      "precio_desde_cop": 273885300,
+      "precio_hasta_cop": 341392800,
+      "fecha_precio": "Metrocuadrado y patrimofy.com 2026-12",
+      "supera_800M": false,
+      "area_desde_m2": 232.24,
+      "area_hasta_m2": 260,
+      "precio_m2_cop": null,
+      "habitaciones": "no aplica (lote)",
+      "tipologias": [],
+      "forma_pago": "separacion 5 M, 20% en 3 meses, saldo directo",
+      "fiducia": "Alianza Fiduciaria: fiducia de parqueo/administracion del lote matriz (afirmado por el comercializador, sin contrato publicado; no es encargo de preventas)",
+      "licencia": "no encontrado",
+      "amenidades": [
+        "club de playa privado Alma Beach"
+      ],
+      "distancia_mar": "salida directa al mar via club",
+      "renta_corta": "si",
+      "administracion_cop": null,
+      "sitio_web": "https://patrimofy.com/es/luwana",
+      "instagram": "",
+      "fuentes": [
+        "https://www.metrocuadrado.com/proyecto/luwana-alma-beach/24325-C0002",
+        "https://patrimofy.com/es/luwana"
+      ],
+      "ruta_cotecmar": {
+        "km": 51.1,
+        "min_sin_trafico": 55.0,
+        "min_hora_pico_estimado": "72-88 min (OSRM x1,3-1,6; supuesto de congestion 6:00-7:30 en Variante/Mamonal o en la ciudad; no medido)"
+      },
+      "alertas": [
+        "Despues del peaje (fuera de limite)",
+        "Fiducia solo de parqueo segun el vendedor"
+      ],
+      "dudas": [],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/luwana-alma-beach/foto1.jpg",
+          "tipo": "render",
+          "url_origen": "https://patrimofy.com/luwana.jpg",
+          "descripcion": "Imagen principal Luwana"
+        },
+        {
+          "archivo": "assets/proyectos/luwana-alma-beach/foto2.jpg",
+          "tipo": "render",
+          "url_origen": "https://patrimofy.com/LUWANA/optimized_renders/luwana-urbanismo-y-toma-aerea-render-vista-aerea-2.jpg",
+          "descripcion": "Render urbanismo vista aerea"
+        },
+        {
+          "archivo": "assets/proyectos/luwana-alma-beach/foto3.jpg",
+          "tipo": "plano",
+          "url_origen": "https://patrimofy.com/LUWANA/mapa_locacion.jpg",
+          "descripcion": "Mapa de localizacion"
+        }
+      ],
+      "ya_en_base": true
+    },
+    {
+      "slug": "anaiwa-eco-reserva",
+      "nombre": "Anaiwa Eco Reserva",
+      "variantes_nombre": [
+        "Anaiwa",
+        "Lotes Comerciales Anaiwa"
+      ],
+      "tipo": "lote",
+      "desarrollador": "no encontrado (comercializa Patrimofy)",
+      "promotora": "no encontrado",
+      "constructora": "no encontrado",
+      "nit": null,
+      "macroproyecto": "ninguno",
+      "dentro_macroproyecto_la_reserva": "no",
+      "titulo_individual_hoy": "no",
+      "ubicacion": "Arroyo de Piedra, a 700 m de una playa virgen",
+      "lat": 10.6088986,
+      "lon": -75.4472189,
+      "fuente_coordenadas": "aproximada: pueblo Arroyo de Piedra (OSM/Photon); patrimofy da 10.525,-75.48 (generica)",
+      "antes_del_peaje": false,
+      "fuera_de_limite": true,
+      "estado": "en construccion",
+      "entrega": "28-02-2028 (Fincaraiz)",
+      "lanzamiento": "no encontrado",
+      "unidades_total": null,
+      "precio_desde_cop": 101800000,
+      "precio_hasta_cop": null,
+      "fecha_precio": "Fincaraiz feb-2026 (251 m2); patrimofy: lote luxury 182,2 M",
+      "supera_800M": false,
+      "area_desde_m2": 251,
+      "area_hasta_m2": null,
+      "precio_m2_cop": null,
+      "habitaciones": "no aplica (lote)",
+      "tipologias": [],
+      "forma_pago": "separacion 2 M, 20% inicial, 60% credito directo 0%, 20% contra entrega",
+      "fiducia": "no encontrado",
+      "licencia": "'licencia mixta (rentas cortas)' sin numero",
+      "amenidades": [],
+      "distancia_mar": "700 m",
+      "renta_corta": "si (segun vendedor)",
+      "administracion_cop": null,
+      "sitio_web": "https://patrimofy.com/es/anaiwa",
+      "instagram": "",
+      "fuentes": [
+        "https://www.fincaraiz.com.co/proyectos-vivienda/anaiwa-eco-reserva-lotes-en-venta-en-arroyo-de-piedra-cartagena/15018241",
+        "https://patrimofy.com/es/anaiwa"
+      ],
+      "ruta_cotecmar": {
+        "km": 45.6,
+        "min_sin_trafico": 50.1,
+        "min_hora_pico_estimado": "65-80 min (OSRM x1,3-1,6; supuesto de congestion 6:00-7:30 en Variante/Mamonal o en la ciudad; no medido); origen aproximado en Arroyo de Piedra"
+      },
+      "alertas": [
+        "Despues del peaje (fuera de limite)",
+        "Proyecciones de ROI de 29-47% anual del vendedor: marketing"
+      ],
+      "dudas": [],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/anaiwa-eco-reserva/logo.png",
+          "tipo": "logo",
+          "url_origen": "https://patrimofy.com/villas-assets/logo-anaiwa-blanco.png",
+          "descripcion": "Logo Anaiwa (blanco)"
+        },
+        {
+          "archivo": "assets/proyectos/anaiwa-eco-reserva/foto1.jpg",
+          "tipo": "entrada",
+          "url_origen": "https://patrimofy.com/ANAIWA/PORTERIA/porteria_01.webp",
+          "descripcion": "Render porteria"
+        },
+        {
+          "archivo": "assets/proyectos/anaiwa-eco-reserva/foto2.jpg",
+          "tipo": "render",
+          "url_origen": "https://patrimofy.com/ANAIWA/anaiwa_aereo.webp",
+          "descripcion": "Render aereo"
+        },
+        {
+          "archivo": "assets/proyectos/anaiwa-eco-reserva/foto3.jpg",
+          "tipo": "plano",
+          "url_origen": "https://patrimofy.com/ANAIWA/plano_anaiwa.jpg",
+          "descripcion": "Plano general"
+        }
+      ],
+      "ya_en_base": true
+    },
+    {
+      "slug": "marvento",
+      "nombre": "Marvento Condominio de Mar",
+      "variantes_nombre": [],
+      "tipo": "lote",
+      "desarrollador": "EGP Ingenieria y Construcciones S.A.S.",
+      "promotora": "EGP",
+      "constructora": "EGP",
+      "nit": "901.935.452-7",
+      "macroproyecto": "ninguno",
+      "dentro_macroproyecto_la_reserva": "no",
+      "titulo_individual_hoy": "no",
+      "ubicacion": "Km 18 Via al Mar, frente a la playa de Arroyo de Piedra (ladera entre la via y el cerro)",
+      "lat": 10.6088986,
+      "lon": -75.4472189,
+      "fuente_coordenadas": "aproximada: pueblo Arroyo de Piedra (OSM/Photon)",
+      "antes_del_peaje": false,
+      "fuera_de_limite": true,
+      "estado": "lanzamiento (API EGP 2026-12-08: 314 disponibles, 7 vendidos, 2 reservados, 1 bloqueado de 324)",
+      "entrega": "no encontrado",
+      "lanzamiento": "no encontrado",
+      "unidades_total": 324,
+      "precio_desde_cop": 109626300,
+      "precio_hasta_cop": 340617200,
+      "fecha_precio": "2026-12-08 (API EGP project_name=marvento)",
+      "supera_800M": false,
+      "area_desde_m2": 156.6,
+      "area_hasta_m2": 466.74,
+      "precio_m2_cop": 800000,
+      "habitaciones": "no aplica (lote)",
+      "tipologias": [
+        "lotes 156,6-466,7 m2 a 8-52 m.s.n.m."
+      ],
+      "forma_pago": "20% inicial, hasta 48 cuotas",
+      "fiducia": "no (financiacion directa)",
+      "licencia": "no encontrado",
+      "amenidades": [
+        "piscina de borde infinito",
+        "padel",
+        "cancha multiple",
+        "club de playa 4.800 m2",
+        "laguna con bar",
+        "sendero ecologico"
+      ],
+      "distancia_mar": "vista al mar; playa a 2 min en carro",
+      "renta_corta": "no encontrado",
+      "administracion_cop": null,
+      "sitio_web": "https://egpiconstrucciones.com/marvento/",
+      "instagram": "",
+      "fuentes": [
+        "https://egpiconstrucciones.com/marvento/",
+        "https://egpiconstrucciones.com/assets/uploads/2026/11/marvento-brochure.pdf",
+        "https://proyectos.egpiconstrucciones.com/api/lotes/public?project_name=marvento"
+      ],
+      "ruta_cotecmar": {
+        "km": 45.6,
+        "min_sin_trafico": 50.1,
+        "min_hora_pico_estimado": "65-80 min (OSRM x1,3-1,6; supuesto de congestion 6:00-7:30 en Variante/Mamonal o en la ciudad; no medido); origen aproximado en Arroyo de Piedra"
+      },
+      "alertas": [
+        "Despues del peaje Marahuaco (Km 16): fuera de limite",
+        "Sin fiducia ni licencia publicada"
+      ],
+      "dudas": [],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/marvento/foto1.jpg",
+          "tipo": "render",
+          "url_origen": "https://egpiconstrucciones.com/assets/uploads/2026/11/marvento-48-aerea-cerro-mar-1920.jpg",
+          "descripcion": "Render aereo del condominio entre el cerro y el mar"
+        }
+      ],
+      "ya_en_base": false
+    },
+    {
+      "slug": "kapari",
+      "nombre": "Kapari",
+      "variantes_nombre": [
+        "Kapari Horizonte"
+      ],
+      "tipo": "lote",
+      "desarrollador": "no encontrado",
+      "promotora": "no encontrado",
+      "constructora": "no encontrado",
+      "nit": null,
+      "macroproyecto": "ninguno",
+      "dentro_macroproyecto_la_reserva": "no",
+      "titulo_individual_hoy": "no",
+      "ubicacion": "Km 19 Via al Mar, Arroyo de Piedra, frente al mar",
+      "lat": 10.6088986,
+      "lon": -75.4472189,
+      "fuente_coordenadas": "aproximada: pueblo Arroyo de Piedra",
+      "antes_del_peaje": false,
+      "fuera_de_limite": true,
+      "estado": "venta etapa Horizonte ('ultimas unidades'; 70% vendido segun El Universal sep-2025)",
+      "entrega": "no encontrado",
+      "lanzamiento": "no encontrado",
+      "unidades_total": null,
+      "precio_desde_cop": null,
+      "precio_hasta_cop": null,
+      "fecha_precio": "",
+      "supera_800M": false,
+      "area_desde_m2": null,
+      "area_hasta_m2": null,
+      "precio_m2_cop": null,
+      "habitaciones": "no aplica (lote)",
+      "tipologias": [],
+      "forma_pago": "separacion 3 M, 15% inicial, financiacion directa hasta 46 meses",
+      "fiducia": "no encontrado",
+      "licencia": "no encontrado",
+      "amenidades": [],
+      "distancia_mar": "lotes con acceso directo al mar (etapa Horizonte)",
+      "renta_corta": "si (enfocado a renta corta con operador Huespedia)",
+      "administracion_cop": null,
+      "sitio_web": "https://kapari.com.co/",
+      "instagram": "",
+      "fuentes": [
+        "https://kapari.com.co/",
+        "https://www.eluniversal.com.co/informe-empresarial/2025/09/17/kapari-macroproyecto-que-transforma-la-zona-norte-de-cartagena/"
+      ],
+      "ruta_cotecmar": {
+        "km": 45.6,
+        "min_sin_trafico": 50.1,
+        "min_hora_pico_estimado": "65-80 min (OSRM x1,3-1,6; supuesto de congestion 6:00-7:30 en Variante/Mamonal o en la ciudad; no medido); origen aproximado en Arroyo de Piedra"
+      },
+      "alertas": [
+        "Despues del peaje (fuera de limite)",
+        "Desarrollador, precios y licencia no publicados"
+      ],
+      "dudas": [],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/kapari/logo.png",
+          "tipo": "logo",
+          "url_origen": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=210,fit=crop/mxB4r389PMcVyPLR/isotipo-azul-marino_mesa-de-trabajo-1-A1aPRaZlKMfWwq82.png",
+          "descripcion": "Isotipo Kapari"
+        },
+        {
+          "archivo": "assets/proyectos/kapari/foto1.jpg",
+          "tipo": "render",
+          "url_origen": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1920,fit=crop/mxB4r389PMcVyPLR/kapari-render-5.0_80---imagen-YrDWKbBGw4fkDvRr.jpg",
+          "descripcion": "Render del proyecto"
+        },
+        {
+          "archivo": "assets/proyectos/kapari/foto2.jpg",
+          "tipo": "plano",
+          "url_origen": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1920,fit=crop/mxB4r389PMcVyPLR/mapa-de-localizacian-kapari_-mp8WaxEEVxIZRjQ1.png",
+          "descripcion": "Mapa de localizacion"
+        }
+      ],
+      "ya_en_base": false
+    }
+  ]
+}
