@@ -1,0 +1,2326 @@
+{
+  "generated_at": "2026-12-08",
+  "proyectos": [
+    {
+      "slug": "doral-cartagena-dc",
+      "nombre": "Doral Cartagena - Conjunto Residencial Doral D.C. (incluye etapas Doral Este I y II R.P.H.)",
+      "variantes_nombre": [
+        "Doral DC",
+        "Doral D.C.",
+        "Condominio El Doral",
+        "Doral Este",
+        "Doral Este 2a etapa R.P.H.",
+        "Urbanizacion Doral"
+      ],
+      "tipo": "casa",
+      "desarrollador": "Doral Cartagena (marca de Grupo Brieva en alianza con Grupo Rincon segun su web)",
+      "promotora": "DC Doral Cartagena S.A.S.",
+      "constructora": "no encontrado",
+      "nit": "901.373.487 (DC Doral Cartagena S.A.S., Datacredito Empresas)",
+      "macroproyecto": "Doral Cartagena (Parcelacion Doral DC, Los Cerezos, Bayunca)",
+      "ubicacion": "Anillo Vial / Via al Mar km 13, cruce a Pontezuela-Punta Canoa, sector Los Cerezos (Bayunca), Zona Norte",
+      "lat": 10.555561607242,
+      "lon": -75.455400978719,
+      "fuente_coordenadas": "pin fincaraiz anuncio 194040809 (Mz I casa 16); los pines de Doral varian entre 10.550 y 10.558",
+      "antes_del_peaje": true,
+      "estado": "entregado",
+      "entrega": "Doral D.C. entregado 100% (clausura oficial oct-2025); casas de 1-8 anos",
+      "lanzamiento": "~2020",
+      "unidades_total": null,
+      "precio_desde_cop": 500000000,
+      "precio_hasta_cop": 700000000,
+      "fecha_precio": "2026-12-08 (anuncios activos en fincaraiz)",
+      "area_desde_m2": 85,
+      "area_hasta_m2": 170,
+      "precio_m2_cop": 5900000,
+      "habitaciones": "3 alcobas, 2-3 banos; casas de 2 niveles ampliables a 3 pisos; lotes 112-145 m2",
+      "tipologias": [
+        "Casa 2 niveles 90 m2 construidos / lote 128-145 m2 (550-650 M)",
+        "Casa 110-112 m2 (550-560 M)",
+        "Casa 128 m2 con placa para 3er piso (500 M, anuncio 193143049)",
+        "Casa 170 m2 (700 M, anuncio 194410984)"
+      ],
+      "forma_pago": "Reventa: contado o credito hipotecario/leasing (casa usada con escritura individual por verificar en certificado de tradicion)",
+      "fiducia": "no aplica (reventa de casa entregada); en la venta original: no encontrado",
+      "licencia": "Curaduria Urbana 2: Res. 0078 de 29-abr-2021 (parcelacion Doral DC, corregida por Res. 0289 de 19-nov-2021); licencia 0099 (2026) sobre Condominio Doral Este Etapa I PH (ver reventa_entregados.json)",
+      "amenidades": [
+        "Club house",
+        "Piscinas adultos y ninos",
+        "Sauna y turco",
+        "Gimnasio",
+        "Coworking",
+        "Cicloruta",
+        "Cancha multiple",
+        "Baby center",
+        "Planta electrica total",
+        "Porteria 24 h"
+      ],
+      "distancia_mar": "~4,3 km en linea recta a Punta de Canoa (calculo previo OSM)",
+      "renta_corta": "no encontrado (conjunto residencial; ningun anuncio menciona Airbnb)",
+      "administracion_cop": 420000,
+      "sitio_web": "https://www.doralcartagena.com/doral-dc/",
+      "instagram": "no encontrado",
+      "fuentes": [
+        "https://www.fincaraiz.com.co/casa-en-venta-en-punta-canoa-cartagena/194040809",
+        "https://www.fincaraiz.com.co/casa-en-venta-en-manzanillo-cartagena/192634929",
+        "https://www.fincaraiz.com.co/casa-en-venta-en-cartagena-de-indias-cartagena/194385771",
+        "https://www.doralcartagena.com/doral-dc/",
+        "/home/user/apartamento_cartagena/data/raw/reventa_entregados.json"
+      ],
+      "ruta_cotecmar": {
+        "km": 39.3,
+        "min_sin_trafico": 42.9,
+        "min_hora_pico_estimado": "56-69 min (OSRM x1,3-1,6; supuesto de congestion 6:00-7:30 en Variante/Mamonal y cruce de Turbaco o en la ciudad; no medido); ruta OSRM por Pontezuela-Bayunca-Cordialidad-Variante-Mamonal"
+      },
+      "alertas": [
+        "Administracion reportada 210.000-550.000/mes segun anuncio",
+        "Pico estimado ~56-69 min, por encima de 40-50 min deseados",
+        "Agua/alcantarillado no declarados en anuncios: pedir recibos Acuacar"
+      ],
+      "dudas": [
+        "Doral Este I y II se registran como etapas R.P.H. del mismo predio; se dejaron en esta entrada",
+        "Precio/m2 = mediana aproximada de anuncios 2026 (calculo propio)"
+      ],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/doral-cartagena-dc/logo.png",
+          "tipo": "logo",
+          "url_origen": "https://www.doralcartagena.com/wp-content/uploads/2025/04/logo-sin-fondo.png",
+          "descripcion": "Logo"
+        },
+        {
+          "archivo": "assets/proyectos/doral-cartagena-dc/foto1.jpg",
+          "tipo": "villa",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/6b0e3cfd9edc2_infocdn__gr-venta-casa-esquinera-condomini-1753480661-2757-4837jpeg.jpeg",
+          "descripcion": "Sala de casa en reventa, Conjunto Doral D.C. (Mz I), foto del anuncio (https://www.fincaraiz.com.co/casa-en-venta-en-punta-canoa-cartagena/194040809)"
+        },
+        {
+          "archivo": "assets/proyectos/doral-cartagena-dc/foto2.jpg",
+          "tipo": "villa",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/6b0e3cfe7d319_infocdn__gr-venta-casa-esquinera-condomini-1753480669-5481-1250jpeg.jpeg",
+          "descripcion": "Sala de la misma casa (https://www.fincaraiz.com.co/casa-en-venta-en-punta-canoa-cartagena/194040809)"
+        },
+        {
+          "archivo": "assets/proyectos/doral-cartagena-dc/foto3.jpg",
+          "tipo": "villa",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/6b0e3cff4291f_infocdn__gr-venta-casa-esquinera-condomini-1753480688-1211-6486jpeg.jpeg",
+          "descripcion": "Cocina y comedor de la casa en reventa (https://www.fincaraiz.com.co/casa-en-venta-en-punta-canoa-cartagena/194040809)"
+        },
+        {
+          "archivo": "assets/proyectos/doral-cartagena-dc/foto4.jpg",
+          "tipo": "villa",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/6b0e3a8e8b74c_infocdn__gr-venta-casa-con-jacuzzi-condomi-1753479091-1183-3441jpeg.jpeg",
+          "descripcion": "Patio con pergola y jacuzzi, casa Mz F Doral D.C. (https://www.fincaraiz.com.co/casa-en-venta-en-manzanillo-cartagena/192634929)"
+        }
+      ],
+      "ya_en_base": true
+    },
+    {
+      "slug": "doral-west-casas",
+      "nombre": "Doral West (casas)",
+      "variantes_nombre": [
+        "Doral West",
+        "Condominio Doral West",
+        "Conjunto Doral West"
+      ],
+      "tipo": "mixto",
+      "desarrollador": "Doral Cartagena (Grupo Brieva / Grupo Rincon)",
+      "promotora": "Doral West S.A.S.",
+      "constructora": "no encontrado",
+      "nit": "901.641.288 (Doral West S.A.S., microempresa constituida 5-oct-2022)",
+      "macroproyecto": "Doral Cartagena",
+      "ubicacion": "Sector occidental de la parcelacion Doral, Anillo Vial km 13, Zona Norte",
+      "lat": 10.557510741722,
+      "lon": -75.459557361605,
+      "fuente_coordenadas": "pin fincaraiz anuncio 194478292",
+      "antes_del_peaje": true,
+      "estado": "en construccion",
+      "entrega": "Casas de la primera hilera terminadas y en venta para estrenar (2026); etapa de lotes con entrega dic-2026 a ago-2027 segun fuente",
+      "lanzamiento": "2022",
+      "unidades_total": null,
+      "precio_desde_cop": 575000000,
+      "precio_hasta_cop": 630000000,
+      "fecha_precio": "2026-12-08 (anuncios); 590 M precio constructora (Ciencuadras, fecha no indicada)",
+      "area_desde_m2": 53,
+      "area_hasta_m2": 100,
+      "precio_m2_cop": 6200000,
+      "habitaciones": "Casa 1 piso 2 hab/2 banos (53-64 m2); casa 2 pisos 3 hab/3 banos (100 m2, lote 128 m2)",
+      "tipologias": [
+        "Casa 1 piso 53-64 m2, lote 150 m2 (precio no encontrado)",
+        "Casa 2 pisos 100 m2, lote 128 m2: 575-630 M",
+        "Lotes 256-288 m2: 320-332 M"
+      ],
+      "forma_pago": "Directo con la constructora; no se publico plan oficial",
+      "fiducia": "no (comercializador: \"No cuenta con fiduciaria\")",
+      "licencia": "no encontrado para Doral West",
+      "amenidades": [
+        "Zonas sociales",
+        "Areas verdes",
+        "Conjunto cerrado con seguridad"
+      ],
+      "distancia_mar": "~4-6 km a playas de Punta Canoa/Manzanillo",
+      "renta_corta": "no encontrado",
+      "administracion_cop": 320000,
+      "sitio_web": "https://www.doralcartagena.com/doral-west/",
+      "instagram": "",
+      "fuentes": [
+        "https://www.fincaraiz.com.co/casa-en-venta-en-serena-del-mar-cartagena/194478292",
+        "https://www.fincaraiz.com.co/casa-en-venta-en-serena-del-mar-cartagena/193014812",
+        "https://www.ciencuadras.com/inmueble/casa-en-venta-en-cartagena-cartagena-2978998",
+        "https://www.doralcartagena.com/doral-west/"
+      ],
+      "ruta_cotecmar": {
+        "km": 39.9,
+        "min_sin_trafico": 44.5,
+        "min_hora_pico_estimado": "58-71 min (OSRM x1,3-1,6; supuesto de congestion 6:00-7:30 en Variante/Mamonal y cruce de Turbaco o en la ciudad; no medido)"
+      },
+      "alertas": [
+        "Sin fiducia: pagos directos a Doral West S.A.S. (microempresa 2022) si se compra sobre planos",
+        "Fechas de entrega corridas (2S-2025 -> dic-2026 -> ago-2027)",
+        "Administracion 320.000-600.000 segun fuente"
+      ],
+      "dudas": [
+        "Las casas \"para estrenar\" ya construidas son la opcion sin riesgo de obra; verificar escritura individual"
+      ],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/doral-west-casas/logo.png",
+          "tipo": "logo",
+          "url_origen": "https://www.doralcartagena.com/wp-content/uploads/2025/04/logo-sin-fondo.png",
+          "descripcion": "Logo"
+        },
+        {
+          "archivo": "assets/proyectos/doral-west/logo.png",
+          "tipo": "logo",
+          "url_origen": "https://www.doralcartagena.com/wp-content/uploads/2025/04/logo-sin-fondo.png",
+          "descripcion": "Logo Doral Cartagena (imagen descargada por el censo de lotes)"
+        },
+        {
+          "archivo": "assets/proyectos/doral-west-casas/foto1.jpg",
+          "tipo": "fachada",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/6aebba2d22b51_infocdn__gr-venta-casa-en-conjunto-doral-w-1793298538-9892-2184jpeg.jpeg",
+          "descripcion": "Hilera de casas de 2 pisos para estrenar en Doral West (foto de anuncio) (https://www.fincaraiz.com.co/casa-en-venta-en-serena-del-mar-cartagena/194478292)"
+        },
+        {
+          "archivo": "assets/proyectos/doral-west-casas/foto2.jpg",
+          "tipo": "villa",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/6aebba2de786c_infocdn__gr-venta-casa-en-conjunto-doral-w-1793298542-6962-8594jpeg.jpeg",
+          "descripcion": "Interior primer nivel, casa para estrenar (https://www.fincaraiz.com.co/casa-en-venta-en-serena-del-mar-cartagena/194478292)"
+        },
+        {
+          "archivo": "assets/proyectos/doral-west-casas/foto3.jpg",
+          "tipo": "villa",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/6aebba2ec160e_infocdn__gr-venta-casa-en-conjunto-doral-w-1793298546-2297-4886jpeg.jpeg",
+          "descripcion": "Interior primer nivel con vista al patio (https://www.fincaraiz.com.co/casa-en-venta-en-serena-del-mar-cartagena/194478292)"
+        },
+        {
+          "archivo": "assets/proyectos/doral-west-casas/foto4.jpg",
+          "tipo": "villa",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/6ab6b6b0bfc49_infocdn__gr-moderna-casa-nueva-en-doral-zo-1761189013-566-7048jpeg.jpeg",
+          "descripcion": "Patio trasero; al fondo lote aun sin construir (https://www.fincaraiz.com.co/casa-en-venta-en-serena-del-mar-cartagena/193014812)"
+        },
+        {
+          "archivo": "assets/proyectos/doral-west/foto1.jpg",
+          "tipo": "render",
+          "url_origen": "https://www.doralcartagena.com/wp-content/uploads/2026/04/01-banner-doral-west-inciio.jpg",
+          "descripcion": "Banner Doral West (imagen descargada por el censo de lotes)"
+        },
+        {
+          "archivo": "assets/proyectos/doral-west/foto2.jpg",
+          "tipo": "render",
+          "url_origen": "https://www.doralcartagena.com/wp-content/uploads/2026/04/03-banner-doral-lotes-inciio.jpg",
+          "descripcion": "Banner Doral lotes (imagen descargada por el censo de lotes)"
+        }
+      ],
+      "ya_en_base": true
+    },
+    {
+      "slug": "windsor-villas",
+      "nombre": "Windsor Villas",
+      "variantes_nombre": [
+        "Windsor",
+        "Windsor Villas Cartagena"
+      ],
+      "tipo": "casa",
+      "desarrollador": "Grupo ADOS (logo \"ADOS Grupo Inmobiliario\")",
+      "promotora": "Windsor Villas (politica de privacidad: \"NIT: Por confirmar\")",
+      "constructora": "no encontrado",
+      "nit": null,
+      "macroproyecto": "ninguno",
+      "ubicacion": "Via al Mar, ~0,6 km al sur del Colegio Britanico, Zona Norte",
+      "lat": 10.5338933,
+      "lon": -75.4753179,
+      "fuente_coordenadas": "Google Maps \"Windsor Villas\"",
+      "antes_del_peaje": true,
+      "estado": "preventa",
+      "entrega": "no encontrado",
+      "lanzamiento": "2026",
+      "unidades_total": 68,
+      "precio_desde_cop": 511740000,
+      "precio_hasta_cop": 932040000,
+      "fecha_precio": "2026-12-07 (windsorvillas.com.co, solo casa; lote aparte sin precio publicado)",
+      "area_desde_m2": 75.29,
+      "area_hasta_m2": 154.34,
+      "precio_m2_cop": 6797000,
+      "habitaciones": "2-3 hab; villas de 2 pisos con piscina privada",
+      "tipologias": [
+        "York 75,29 m2 + 51,80 terrazas, 2 hab/1 bano: 511,74 M (solo casa)",
+        "Oxford 131,24 m2 + 67,66 terrazas, 3 hab: 847,44 M",
+        "Cambridge 154,34 m2 + 50,04 terrazas, 3 hab: 932,04 M"
+      ],
+      "forma_pago": "Paso 1 lote (financiacion directa 100% sin intereses), paso 2 casa a precio fijo; 42-54 meses",
+      "fiducia": "no encontrado",
+      "licencia": "no encontrado",
+      "amenidades": [
+        "Club house",
+        "Piscinas adultos y ninos",
+        "Padel",
+        "Cancha multiple",
+        "Senderos y jogging",
+        "Lago natural con mirador"
+      ],
+      "distancia_mar": "~1,5-3 km estimado (no frente al mar)",
+      "renta_corta": "no encontrado",
+      "administracion_cop": null,
+      "sitio_web": "https://windsorvillas.com.co/",
+      "instagram": "@windsor.villas",
+      "fuentes": [
+        "https://windsorvillas.com.co/",
+        "https://colettayfazzi.com/windsor-villas/",
+        "https://colettayfazzi.com/wp-content/uploads/2026/05/BROCHURE-WINDSOR.pdf"
+      ],
+      "ruta_cotecmar": {
+        "km": 44.2,
+        "min_sin_trafico": 49.5,
+        "min_hora_pico_estimado": "64-79 min (OSRM x1,3-1,6; supuesto de congestion 6:00-7:30 en Variante/Mamonal y cruce de Turbaco o en la ciudad; no medido)"
+      },
+      "alertas": [
+        "Promotora sin NIT publicado",
+        "Sin fiducia ni licencia publicadas; dinero directo a la promotora",
+        "Precio de casa no incluye lote",
+        "Sin reventas: proyecto sobre planos"
+      ],
+      "dudas": [
+        "Precio por m2 calculado solo con York (casa sin lote)"
+      ],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/windsor-villas/logo.png",
+          "tipo": "logo",
+          "url_origen": "https://windsorvillas.com.co/icons/logo-white.png",
+          "descripcion": "Logo"
+        },
+        {
+          "archivo": "assets/proyectos/windsor-villas/foto1.jpg",
+          "tipo": "render",
+          "url_origen": "https://pub-e9e65da8e2c244ecbfa9d2e21d7eb6cd.r2.dev/Renders/EXT-MOD1-02.png",
+          "descripcion": "Render exterior de villa"
+        },
+        {
+          "archivo": "assets/proyectos/windsor-villas/foto2.jpg",
+          "tipo": "zona_comun",
+          "url_origen": "https://pub-e9e65da8e2c244ecbfa9d2e21d7eb6cd.r2.dev/Renders/U_02_ExportFinal.jpg",
+          "descripcion": "Render club house"
+        },
+        {
+          "archivo": "assets/proyectos/windsor-villas/foto3.jpg",
+          "tipo": "render",
+          "url_origen": "https://pub-e9e65da8e2c244ecbfa9d2e21d7eb6cd.r2.dev/Renders/U_03.1_ExportFinal.jpg",
+          "descripcion": "Render aereo del urbanismo"
+        }
+      ],
+      "ya_en_base": true
+    },
+    {
+      "slug": "bluville",
+      "nombre": "BluVille",
+      "variantes_nombre": [
+        "Blue Ville",
+        "Blueville",
+        "Bluville Cartagena"
+      ],
+      "tipo": "casa",
+      "desarrollador": "Arquitectura & Concreto",
+      "promotora": "Arquitectura & Concreto (Azul de Arenas)",
+      "constructora": "Arquitectura & Concreto",
+      "nit": null,
+      "macroproyecto": "Azul de Arenas",
+      "ubicacion": "Azul de Arenas, junto a Kristal Malls, Anillo Vial km ~12, Zona Norte",
+      "lat": 10.516261074158,
+      "lon": -75.467452784878,
+      "fuente_coordenadas": "pin fincaraiz anuncio 194166769",
+      "antes_del_peaje": true,
+      "estado": "sobre planos",
+      "entrega": "Etapa 1 ~feb-2028; etapa 2 ~2029 (segun corredor)",
+      "lanzamiento": "2025",
+      "unidades_total": null,
+      "precio_desde_cop": 1457000000,
+      "precio_hasta_cop": 2686000000,
+      "fecha_precio": "2026-11-23 (fincaraiz Habitar Caribe 1.457 M; corredores 1.651-2.686 M)",
+      "area_desde_m2": 123.4,
+      "area_hasta_m2": 241.38,
+      "precio_m2_cop": 11807000,
+      "habitaciones": "3 hab, 4 banos; tipos A/E con estudio y servicio",
+      "tipologias": [
+        "Tipo D 123 m2, lote 190-198 m2",
+        "Tipo F 156 m2",
+        "Tipo B 197 m2",
+        "Tipo A/E 241 m2, lote 273 m2"
+      ],
+      "forma_pago": "2% separacion, 30% cuota inicial en cuotas, 70% a la entrega",
+      "fiducia": "Fiduciaria Bancolombia (segun corredor, no confirmado)",
+      "licencia": "no encontrado",
+      "amenidades": [
+        "Acceso a Crystal Lagoon de Kristal Malls",
+        "Piscinas",
+        "Club house",
+        "Gimnasio",
+        "Padel/pickleball",
+        "Mini golf",
+        "Parque natural"
+      ],
+      "distancia_mar": "Manzanillo del Mar ~7 km",
+      "renta_corta": "no encontrado",
+      "administracion_cop": null,
+      "sitio_web": "https://cartagenafincaraiz.com/proyectos/bluville-cartagena/",
+      "instagram": "",
+      "fuentes": [
+        "https://www.fincaraiz.com.co/casa-en-venta-en-cartagena-de-indias-cartagena/194166769",
+        "https://www.fincaraiz.com.co/casa-en-venta-en-cartagena-de-indias-cartagena/194278989",
+        "https://www.eluniversal.com.co/economica/2025/10/21/bluville-el-nuevo-icono-residencial-de-lujo-en-la-zona-norte-de-cartagena/",
+        "https://nicanorcarazorealtor.com/blog/bluville-cartagena-casas-en-azul-de-arenas-zona-norte-precios-y-guia-2026/29283"
+      ],
+      "ruta_cotecmar": {
+        "km": 42.0,
+        "min_sin_trafico": 44.4,
+        "min_hora_pico_estimado": "58-71 min (OSRM x1,3-1,6; supuesto de congestion 6:00-7:30 en Variante/Mamonal y cruce de Turbaco o en la ciudad; no medido)"
+      },
+      "alertas": [
+        "Precio desde supera 800 M COP",
+        "Administracion estimada 10.000-12.000 COP/m2 (~1,2-2,9 M/mes, no definitiva)"
+      ],
+      "dudas": [],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/bluville/foto1.jpg",
+          "tipo": "render",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/6a8f1f57d8fcc_infocdn__gr3049320260826101516png.png",
+          "descripcion": "Render fachada Casa Tipo D (https://www.fincaraiz.com.co/casa-en-venta-en-cartagena-de-indias-cartagena/194166769)"
+        },
+        {
+          "archivo": "assets/proyectos/bluville/foto2.jpg",
+          "tipo": "render",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/6a8f1f58b081b_infocdn__gr3049420260826101527png.png",
+          "descripcion": "Render sala-comedor con piscina, Casa Tipo D (https://www.fincaraiz.com.co/casa-en-venta-en-cartagena-de-indias-cartagena/194166769)"
+        },
+        {
+          "archivo": "assets/proyectos/bluville/foto3.jpg",
+          "tipo": "render",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/6a8f1f59982e6_infocdn__gr3049520260826101536png.png",
+          "descripcion": "Render cocina Casa Tipo D (https://www.fincaraiz.com.co/casa-en-venta-en-cartagena-de-indias-cartagena/194166769)"
+        },
+        {
+          "archivo": "assets/proyectos/bluville/foto4.jpg",
+          "tipo": "zona_comun",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/6ab7f911995ba_infocdn__gr30492520260918121311jpg.jpg",
+          "descripcion": "Vista aerea de Kristal Malls / Crystal Lagoon en Azul de Arenas (render o foto del corredor) (https://www.fincaraiz.com.co/casa-en-venta-en-cartagena-de-indias-cartagena/194278989)"
+        }
+      ],
+      "ya_en_base": true
+    },
+    {
+      "slug": "prado-verde-le-perle",
+      "nombre": "Prado Verde Le Perle - Villas Mediterraneas",
+      "variantes_nombre": [
+        "Le Perle",
+        "La Perle Villas",
+        "PradoVerde Le Perle"
+      ],
+      "tipo": "casa",
+      "desarrollador": "Prado Verde / Especialmente S.A.S.",
+      "promotora": "Promotora Grupo Prado Verde S.A.S. (probable)",
+      "constructora": "no encontrado",
+      "nit": "900936297-2 (Promotora Grupo Prado Verde S.A.S., einforma)",
+      "macroproyecto": "ninguno",
+      "ubicacion": "Via a Manzanillo del Mar, frente a la Granja de los Abuelos (Ruta 90 km 12 segun anuncio), Zona Norte",
+      "lat": 10.5193851,
+      "lon": -75.4776568,
+      "fuente_coordenadas": "pin fincaraiz anuncio 193848596 (otro anuncio, 194696168, tiene pin en 10.4734 que parece erroneo)",
+      "antes_del_peaje": true,
+      "estado": "terminado",
+      "entrega": "Villas construidas y habitadas (antiguedad 1-8 anos en anuncios)",
+      "lanzamiento": "",
+      "unidades_total": null,
+      "precio_desde_cop": 2550000000,
+      "precio_hasta_cop": 2600000000,
+      "fecha_precio": "2026-12-02",
+      "area_desde_m2": 280,
+      "area_hasta_m2": 280,
+      "precio_m2_cop": 9107000,
+      "habitaciones": "5 hab con bano, piscina privada 8x4, 2 parqueaderos",
+      "tipologias": [
+        "Villa 2 pisos 280 m2: 2.550-2.600 M (reventa / para estrenar)"
+      ],
+      "forma_pago": "Reventa; acepta permuta segun anuncio",
+      "fiducia": "no aplica (terminado); original no encontrado",
+      "licencia": "no encontrado",
+      "amenidades": [
+        "Piscina tipo laguna",
+        "Gimnasio",
+        "Cancha de tenis",
+        "Cancha multiple",
+        "Parque lineal",
+        "Parque de mascotas",
+        "Porteria 24 h, concierge",
+        "Paneles solares y reuso de aguas"
+      ],
+      "distancia_mar": "~1-2 km a Manzanillo del Mar (estimado)",
+      "renta_corta": "no encontrado",
+      "administracion_cop": 1100000,
+      "sitio_web": "https://especialmente.com.co/prado-verde-le-perle/",
+      "instagram": "@pradoverdeproyectos",
+      "fuentes": [
+        "https://www.fincaraiz.com.co/casa-en-venta-en-cartagena/193848596",
+        "https://www.fincaraiz.com.co/casa-en-venta-en-manzanillo-cartagena/194696168",
+        "https://especialmente.com.co/prado-verde-le-perle/"
+      ],
+      "ruta_cotecmar": {
+        "km": 43.9,
+        "min_sin_trafico": 47.9,
+        "min_hora_pico_estimado": "62-77 min (OSRM x1,3-1,6; supuesto de congestion 6:00-7:30 en Variante/Mamonal y cruce de Turbaco o en la ciudad; no medido)"
+      },
+      "alertas": [
+        "Precio desde supera 800 M COP"
+      ],
+      "dudas": [],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/prado-verde-le-perle/logo.png",
+          "tipo": "logo",
+          "url_origen": "https://especialmente.com.co/wp-content/uploads/2020/09/pradoverde-le-perle-1.png",
+          "descripcion": "Logo"
+        },
+        {
+          "archivo": "assets/proyectos/prado-verde-le-perle/foto1.jpg",
+          "tipo": "fachada",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/6a4fa2ef62c6e_infocdn__ptgc7swyboalzljmiqqawrptmc9rssznuidmotyypng.png",
+          "descripcion": "Fachada de villa terminada en Le Perle (https://www.fincaraiz.com.co/casa-en-venta-en-cartagena/193848596)"
+        },
+        {
+          "archivo": "assets/proyectos/prado-verde-le-perle/foto2.jpg",
+          "tipo": "fachada",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/6a4fa3348a85c_infocdn__a2p7pz3ofxx1isuduiwhbmajpyewaeg19bqdlqeupng.png",
+          "descripcion": "Fachada de villa de 2 pisos (https://www.fincaraiz.com.co/casa-en-venta-en-cartagena/193848596)"
+        },
+        {
+          "archivo": "assets/proyectos/prado-verde-le-perle/foto3.jpg",
+          "tipo": "fachada",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/6a4fa48994bb9_infocdn__94x4kco5s3hetfmt293rkmsly9expymkooyfl5ulpng.png",
+          "descripcion": "Calle interna con villas (https://www.fincaraiz.com.co/casa-en-venta-en-cartagena/193848596)"
+        },
+        {
+          "archivo": "assets/proyectos/prado-verde-le-perle/foto4.jpg",
+          "tipo": "villa",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/6b1068c76e9ec_infocdn__94375-1-1777320959jpg.jpg",
+          "descripcion": "Interior doble altura de villa para estrenar (https://www.fincaraiz.com.co/casa-en-venta-en-manzanillo-cartagena/194696168)"
+        },
+        {
+          "archivo": "assets/proyectos/prado-verde-le-perle/foto5.jpg",
+          "tipo": "render",
+          "url_origen": "https://especialmente.com.co/wp-content/uploads/2020/09/slider-leperle01.jpg",
+          "descripcion": "Render aereo del conjunto (sitio Especialmente)"
+        }
+      ],
+      "ya_en_base": true
+    },
+    {
+      "slug": "lagos-de-mozambique",
+      "nombre": "Lagos de Mozambique",
+      "variantes_nombre": [
+        "Club Deportivo Lagos de Mozambique"
+      ],
+      "tipo": "casa",
+      "desarrollador": "No encontrado con certeza; vinculado al Grupo Empresarial Diaz",
+      "promotora": "no encontrado",
+      "constructora": "no encontrado",
+      "nit": null,
+      "macroproyecto": "ninguno",
+      "ubicacion": "Corredor Ruta 90, Zona Norte; \"vecino de Azul de Arenas\" segun un anuncio",
+      "lat": null,
+      "lon": null,
+      "fuente_coordenadas": "no encontrado",
+      "antes_del_peaje": true,
+      "estado": "en construccion",
+      "entrega": "Primeras casas jun-2027 (voceros, El Universal 2026-06-19); cada casa 1 ano despues del 30% inicial",
+      "lanzamiento": "",
+      "unidades_total": null,
+      "precio_desde_cop": null,
+      "precio_hasta_cop": null,
+      "fecha_precio": "",
+      "area_desde_m2": null,
+      "area_hasta_m2": null,
+      "precio_m2_cop": null,
+      "habitaciones": "no encontrado",
+      "tipologias": [
+        "Casas amplias (sin areas publicadas)"
+      ],
+      "forma_pago": "30% de abono inicial, construccion en 1 ano",
+      "fiducia": "no encontrado",
+      "licencia": "no encontrado",
+      "amenidades": [
+        "Club deportivo (canchas de futbol, padel)",
+        "Lagos"
+      ],
+      "distancia_mar": "no encontrado",
+      "renta_corta": "no encontrado",
+      "administracion_cop": null,
+      "sitio_web": "no encontrado",
+      "instagram": "@cdlagosdemozambique",
+      "fuentes": [
+        "https://www.eluniversal.com.co/economica/2026/06/19/asi-nace-el-proyecto-que-impulsara-la-gran-transformacion-de-la-ruta-90-de-cartagena/",
+        "https://www.eluniversal.com.co/cartagena/2026/10/18/lagos-de-mozambique-apuesta-por-el-deporte-y-el-crecimiento-urbano-en-cartagena/"
+      ],
+      "ruta_cotecmar": {
+        "km": null,
+        "min_sin_trafico": null,
+        "min_hora_pico_estimado": "no calculado: coordenadas del proyecto no encontradas"
+      },
+      "alertas": [
+        "Sin precios, sin constructora, sin fiducia ni licencia publicadas",
+        "Contenido mayormente publirreportaje"
+      ],
+      "dudas": [
+        "Ubicacion exacta y precios no encontrados"
+      ],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/lagos-de-mozambique/foto1.jpg",
+          "tipo": "render",
+          "url_origen": "https://www.eluniversal.com.co/resizer/v2/lagos-de-mozambique-QA5S3E2TORA6XPVK5C6EGU52SM.jpeg?auth=046e0624bcce81e6735c5b5281b50349c28b33525525cb541138089b06072899&smart=true&width=1200&height=800&quality=70",
+          "descripcion": "Imagen de casa modelo publicada en El Universal"
+        },
+        {
+          "archivo": "assets/proyectos/lagos-de-mozambique/foto2.jpg",
+          "tipo": "zona_comun",
+          "url_origen": "https://www.eluniversal.com.co/resizer/v2/lagos-de-mozambique-XFXGMGDQHFAFLPRKLRKH7RMV4Y.JPG?auth=0fdc0647aab39cedaf5542558feb5b7849949396d45e0e96327db5dd5e09af8f&smart=true&width=1200&height=800&quality=70",
+          "descripcion": "Foto aerea de obra (lagos y vias) publicada en El Universal"
+        }
+      ],
+      "ya_en_base": true
+    },
+    {
+      "slug": "barcelona-de-indias",
+      "nombre": "Barcelona de Indias (casas)",
+      "variantes_nombre": [
+        "Conjunto Residencial Barcelona de Indias",
+        "Etapas Gaudi, Miro, Pedralbes, Sarria"
+      ],
+      "tipo": "mixto",
+      "desarrollador": "no encontrado",
+      "promotora": "no encontrado",
+      "constructora": "no encontrado",
+      "nit": null,
+      "macroproyecto": "Barcelona de Indias",
+      "ubicacion": "Manzanillo del Mar / Via al Mar km ~10, Zona Norte",
+      "lat": 10.5207,
+      "lon": -75.4687,
+      "fuente_coordenadas": "pin fincaraiz anuncio 191984311",
+      "antes_del_peaje": true,
+      "estado": "entregado",
+      "entrega": "Condominio consolidado; casas usadas y lotes en etapa Sarria",
+      "lanzamiento": "",
+      "unidades_total": null,
+      "precio_desde_cop": 1850000000,
+      "precio_hasta_cop": 4600000000,
+      "fecha_precio": "2026-12-08 (fincaraiz)",
+      "area_desde_m2": 250,
+      "area_hasta_m2": 740,
+      "precio_m2_cop": 7800000,
+      "habitaciones": "4-5 hab; casas de 2 niveles con piscina; lotes 600-1.200 m2",
+      "tipologias": [
+        "Etapas Gaudi y Miro: casas 135-300 m2",
+        "Pedralbes: casas ~450 m2",
+        "Sarria: lotes 600 m2 (790-980 M)",
+        "Reventas 250 m2/600 m2 lote: 1.950 M"
+      ],
+      "forma_pago": "no encontrado",
+      "fiducia": "no aplica (reventa)",
+      "licencia": "no encontrado",
+      "amenidades": [
+        "Lagos",
+        "Canchas",
+        "Paseos peatonales",
+        "Seguridad"
+      ],
+      "distancia_mar": "no encontrado",
+      "renta_corta": "no encontrado",
+      "administracion_cop": 1300000,
+      "sitio_web": "",
+      "instagram": "",
+      "fuentes": [
+        "https://www.fincaraiz.com.co/casa-en-venta-en-barcelona-de-indias-cartagena/194571969",
+        "https://www.fincaraiz.com.co/casa-en-venta-en-barceloneta-cartagena/193994837",
+        "https://www.fincaraiz.com.co/casa-en-venta-en-barcelona-de-indias-cartagena/191984311",
+        "https://www.fincaraiz.com.co/casa-en-venta-en-barcelona-de-indias-san-jacinto/192894691"
+      ],
+      "ruta_cotecmar": {
+        "km": 43.5,
+        "min_sin_trafico": 46.4,
+        "min_hora_pico_estimado": "60-74 min (OSRM x1,3-1,6; supuesto de congestion 6:00-7:30 en Variante/Mamonal y cruce de Turbaco o en la ciudad; no medido)"
+      },
+      "alertas": [
+        "Precio desde supera 800 M COP",
+        "Administracion 850.000-1.937.000/mes"
+      ],
+      "dudas": [
+        "Precio/m2 calculado con 1.950 M / 250 m2"
+      ],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/barcelona-de-indias/foto1.jpg",
+          "tipo": "villa",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/6afcf63eab73c_infocdn__gr-venta-casa-en-barcelona-de-ind-1794962438-9965-6367jpeg.jpeg",
+          "descripcion": "Casa con piscina, etapa Sarria (anuncio reventa) (https://www.fincaraiz.com.co/casa-en-venta-en-barcelona-de-indias-cartagena/194571969)"
+        },
+        {
+          "archivo": "assets/proyectos/barcelona-de-indias/foto2.jpg",
+          "tipo": "villa",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/6afcf63f8017a_infocdn__gr-venta-casa-en-barcelona-de-ind-1794962441-76-7157jpeg.jpeg",
+          "descripcion": "Sala de la casa (https://www.fincaraiz.com.co/casa-en-venta-en-barcelona-de-indias-cartagena/194571969)"
+        },
+        {
+          "archivo": "assets/proyectos/barcelona-de-indias/foto3.jpg",
+          "tipo": "villa",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/6afcf64027ce7_infocdn__gr-venta-casa-en-barcelona-de-ind-1794962444-3648-5376jpeg.jpeg",
+          "descripcion": "Gimnasio interior de la casa (https://www.fincaraiz.com.co/casa-en-venta-en-barcelona-de-indias-cartagena/194571969)"
+        },
+        {
+          "archivo": "assets/proyectos/barcelona-de-indias/foto4.jpg",
+          "tipo": "fachada",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/6a57f19314b05_infocdn__1p7ozioiz9yyxbdrpdusmiepl9km9dpcd5kyeg8ejpg.jpg",
+          "descripcion": "Fachada de otra casa en Barcelona de Indias (https://www.fincaraiz.com.co/casa-en-venta-en-barceloneta-cartagena/193994837)"
+        }
+      ],
+      "ya_en_base": true
+    },
+    {
+      "slug": "karibana-casas",
+      "nombre": "Karibana Golf & Beach Condominio (casas y townhouses)",
+      "variantes_nombre": [
+        "Karibana",
+        "Karibana Beach & Golf"
+      ],
+      "tipo": "mixto",
+      "desarrollador": "no encontrado",
+      "promotora": "no encontrado",
+      "constructora": "no encontrado",
+      "nit": null,
+      "macroproyecto": "Karibana",
+      "ubicacion": "Anillo Vial km 12, entre Manzanillo y Punta Canoa",
+      "lat": 10.541673426113,
+      "lon": -75.49151301384,
+      "fuente_coordenadas": "pin fincaraiz anuncio 193752648",
+      "antes_del_peaje": true,
+      "estado": "entregado",
+      "entrega": "Condominio operando (hotel Dreams 270 hab., golf); townhouses nuevos para estrenar en reventa",
+      "lanzamiento": "",
+      "unidades_total": null,
+      "precio_desde_cop": 1280000000,
+      "precio_hasta_cop": 2500000000,
+      "fecha_precio": "2026-12-08 (fincaraiz)",
+      "area_desde_m2": 114,
+      "area_hasta_m2": 400,
+      "precio_m2_cop": 6200000,
+      "habitaciones": "3 hab tipicas; townhouses de 2 niveles con piscina",
+      "tipologias": [
+        "Townhouse 114 m2 con piscina: 1.500 M",
+        "Casa 2 niveles 205-214 m2, lote 162 m2: 1.280-1.300 M",
+        "Casa 115 m2: 1.450 M",
+        "Casa 400 m2: 2.500 M"
+      ],
+      "forma_pago": "no encontrado",
+      "fiducia": "no aplica (reventa)",
+      "licencia": "no encontrado",
+      "amenidades": [
+        "Golf 18 hoyos Nicklaus Design",
+        "Club de playa (1 km de playa concesionada)",
+        "Club house",
+        "Spa",
+        "Tenis",
+        "Piscinas",
+        "Hotel"
+      ],
+      "distancia_mar": "Club de playa propio",
+      "renta_corta": "si segun algunos anuncios (no verificado en reglamento)",
+      "administracion_cop": 350000,
+      "sitio_web": "",
+      "instagram": "",
+      "fuentes": [
+        "https://www.fincaraiz.com.co/casa-en-venta-en-cartagena-de-indias-cartagena/193752648",
+        "https://www.fincaraiz.com.co/casa-en-venta-en-cartagena-de-indias-cartagena/192071224",
+        "https://www.fincaraiz.com.co/casa-en-venta-en-karibana-cartagena/194226246",
+        "https://www.fincaraiz.com.co/casa-en-venta-en-cartagena/192273245"
+      ],
+      "ruta_cotecmar": {
+        "km": 47.9,
+        "min_sin_trafico": 57.9,
+        "min_hora_pico_estimado": "75-93 min (OSRM x1,3-1,6; supuesto de congestion 6:00-7:30 en Variante/Mamonal y cruce de Turbaco o en la ciudad; no medido)"
+      },
+      "alertas": [
+        "Precio desde supera 800 M COP",
+        "Pico estimado 75-93 min",
+        "Membresia del club no incluida segun un anuncio",
+        "Administracion 326.000-1.100.000"
+      ],
+      "dudas": [],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/karibana-casas/foto1.jpg",
+          "tipo": "fachada",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/6a066dbf7682b_infocdn__gr149072920211213065028jpeg.jpeg",
+          "descripcion": "Townhouses en Karibana Golf & Beach (https://www.fincaraiz.com.co/casa-en-venta-en-cartagena-de-indias-cartagena/193752648)"
+        },
+        {
+          "archivo": "assets/proyectos/karibana-casas/foto2.jpg",
+          "tipo": "fachada",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/6a066dc0526f5_infocdn__gr149073020211213065028jpeg.jpeg",
+          "descripcion": "Fila de townhouses (https://www.fincaraiz.com.co/casa-en-venta-en-cartagena-de-indias-cartagena/193752648)"
+        },
+        {
+          "archivo": "assets/proyectos/karibana-casas/foto3.jpg",
+          "tipo": "villa",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/6a066dc1152d8_infocdn__gr-venta-townhouse-karibana-beach-1725984712-0572-8202jpeg.jpeg",
+          "descripcion": "Piscina privada de townhouse (https://www.fincaraiz.com.co/casa-en-venta-en-cartagena-de-indias-cartagena/193752648)"
+        },
+        {
+          "archivo": "assets/proyectos/karibana-casas/foto4.jpg",
+          "tipo": "villa",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/6b0e3c838cce6_infocdn__gr-venta-casa-2-niveles-con-pisci-1740516312-0981-6519jpeg.jpeg",
+          "descripcion": "Vista aerea de casas con piscina junto al campo de golf (https://www.fincaraiz.com.co/casa-en-venta-en-cartagena-de-indias-cartagena/192071224)"
+        }
+      ],
+      "ya_en_base": true
+    },
+    {
+      "slug": "palma-real-casas",
+      "nombre": "Condominio Palma Real (casas)",
+      "variantes_nombre": [
+        "Palma Real Manzanillo del Mar"
+      ],
+      "tipo": "mixto",
+      "desarrollador": "no encontrado",
+      "promotora": "no encontrado",
+      "constructora": "no encontrado",
+      "nit": null,
+      "macroproyecto": "ninguno",
+      "ubicacion": "Km 10 via Manzanillo del Mar, frente al mar",
+      "lat": 10.5157,
+      "lon": -75.4994,
+      "fuente_coordenadas": "pin fincaraiz anuncio 191916130",
+      "antes_del_peaje": true,
+      "estado": "entregado",
+      "entrega": "Condominio consolidado",
+      "lanzamiento": "",
+      "unidades_total": null,
+      "precio_desde_cop": 2380000000,
+      "precio_hasta_cop": 3800000000,
+      "fecha_precio": "2026-12-08",
+      "area_desde_m2": 326,
+      "area_hasta_m2": 510,
+      "precio_m2_cop": 5490000,
+      "habitaciones": "3-5 hab; lotes 782-1.241 m2",
+      "tipologias": [
+        "Casa 510 m2: 2.800 M",
+        "Casa lote 800 m2: 2.380 M",
+        "Casa lote 1.050 m2: 3.800 M"
+      ],
+      "forma_pago": "no encontrado",
+      "fiducia": "no aplica (reventa)",
+      "licencia": "no encontrado",
+      "amenidades": [
+        "Salida directa a la playa",
+        "Club de playa",
+        "Piscina",
+        "Salon social",
+        "Tenis",
+        "Lagos",
+        "Vigilancia"
+      ],
+      "distancia_mar": "Frente al mar (acceso directo)",
+      "renta_corta": "no encontrado",
+      "administracion_cop": 1200000,
+      "sitio_web": "",
+      "instagram": "",
+      "fuentes": [
+        "https://www.fincaraiz.com.co/casa-en-venta-en-manzanillo-cartagena/191916130",
+        "https://www.fincaraiz.com.co/casa-en-venta-en-cartagena-de-indias-cartagena/193606051",
+        "https://www.fincaraiz.com.co/casa-en-venta-en-manzanillo-cartagena/192165136"
+      ],
+      "ruta_cotecmar": {
+        "km": 46.6,
+        "min_sin_trafico": 54.6,
+        "min_hora_pico_estimado": "71-87 min (OSRM x1,3-1,6; supuesto de congestion 6:00-7:30 en Variante/Mamonal y cruce de Turbaco o en la ciudad; no medido)"
+      },
+      "alertas": [
+        "Precio desde supera 800 M COP",
+        "Administracion 1,18-1,4 M/mes"
+      ],
+      "dudas": [
+        "Precio/m2 calculado 2.800 M / 510 m2"
+      ],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/palma-real-casas/foto1.jpg",
+          "tipo": "villa",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/6aff6a813a4d4_infocdn__portadajpg.jpg",
+          "descripcion": "Jardin y piscina de casa en Palma Real (anuncio) (https://www.fincaraiz.com.co/casa-en-venta-en-manzanillo-cartagena/191916130)"
+        },
+        {
+          "archivo": "assets/proyectos/palma-real-casas/foto2.jpg",
+          "tipo": "villa",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/6aff6a823dfa1_infocdn__salajpg.jpg",
+          "descripcion": "Sala con vista a la piscina (https://www.fincaraiz.com.co/casa-en-venta-en-manzanillo-cartagena/191916130)"
+        },
+        {
+          "archivo": "assets/proyectos/palma-real-casas/foto3.jpg",
+          "tipo": "villa",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/6abe7ab97d296_infocdn__gr16278920260408013822jpeg.jpeg",
+          "descripcion": "Casa con piscina, otra unidad en Palma Real (https://www.fincaraiz.com.co/casa-en-venta-en-cartagena-de-indias-cartagena/193606051)"
+        },
+        {
+          "archivo": "assets/proyectos/palma-real/foto1.jpg",
+          "tipo": "render",
+          "url_origen": "https://multimedia.metrocuadrado.com/14924-M6686608/14924-M6686608_49_h.jpg",
+          "descripcion": "Foto anuncio lote Palma Real (Metrocuadrado) (imagen descargada por el censo de lotes)"
+        }
+      ],
+      "ya_en_base": true
+    },
+    {
+      "slug": "canoes-altos-de-guayacanes",
+      "nombre": "Canoes Camino al Mar (casas en Altos de Guayacanes)",
+      "variantes_nombre": [
+        "Canoës",
+        "Canoes"
+      ],
+      "tipo": "casa",
+      "desarrollador": "no encontrado",
+      "promotora": "no encontrado",
+      "constructora": "no encontrado",
+      "nit": null,
+      "macroproyecto": "Altos de Guayacanes",
+      "ubicacion": "Altos de Guayacanes, Punta Canoa, Via al Mar km ~14",
+      "lat": 10.572365864241,
+      "lon": -75.466890335083,
+      "fuente_coordenadas": "pin fincaraiz anuncio 192292387",
+      "antes_del_peaje": true,
+      "estado": "preventa",
+      "entrega": "no encontrado",
+      "lanzamiento": "",
+      "unidades_total": null,
+      "precio_desde_cop": 627750000,
+      "precio_hasta_cop": 775612500,
+      "fecha_precio": "2026-09-26 (fincaraiz Habitar Caribe)",
+      "area_desde_m2": 83.7,
+      "area_hasta_m2": 184,
+      "precio_m2_cop": 7500000,
+      "habitaciones": "2-3 alcobas, un solo nivel con patio",
+      "tipologias": [
+        "Casa 83,7 m2, 2 alc, 3 banos: 627,75 M",
+        "Casa 107,5 m2, 3 alc, 2 banos: 775,61 M",
+        "Casa 184 m2 bajo pedido"
+      ],
+      "forma_pago": "no encontrado",
+      "fiducia": "no encontrado",
+      "licencia": "no encontrado",
+      "amenidades": [
+        "~350 m de playa privada",
+        "Lagos",
+        "Piscinas, jacuzzi",
+        "Club house",
+        "Gimnasio y turco",
+        "Coworking",
+        "Camping"
+      ],
+      "distancia_mar": "Acceso a playa del condominio",
+      "renta_corta": "si (anuncio: \"tiene uso turistico... rentarla cuando no estes\")",
+      "administracion_cop": null,
+      "sitio_web": "",
+      "instagram": "",
+      "fuentes": [
+        "https://www.fincaraiz.com.co/casa-en-venta-en-punta-canoa-cartagena/192292387",
+        "https://www.fincaraiz.com.co/casa-en-venta-en-punta-canoa-cartagena/192292602"
+      ],
+      "ruta_cotecmar": {
+        "km": 42.7,
+        "min_sin_trafico": 52.5,
+        "min_hora_pico_estimado": "68-84 min (OSRM x1,3-1,6; supuesto de congestion 6:00-7:30 en Variante/Mamonal y cruce de Turbaco o en la ciudad; no medido)"
+      },
+      "alertas": [
+        "Uso turistico: verificar si Caja Honor acepta como vivienda",
+        "Casa de un nivel (no 2 pisos)",
+        "Fiducia, licencia y entrega no publicadas"
+      ],
+      "dudas": [],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/canoes-altos-de-guayacanes/foto1.jpg",
+          "tipo": "render",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/6ab81725d4f91_infocdn__gr3049420250421063706jpg.jpg",
+          "descripcion": "Render fachada de casas Canoes (https://www.fincaraiz.com.co/casa-en-venta-en-punta-canoa-cartagena/192292387)"
+        },
+        {
+          "archivo": "assets/proyectos/canoes-altos-de-guayacanes/foto2.jpg",
+          "tipo": "render",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/6ab817269342f_infocdn__gr3049520250421063737jpg.jpg",
+          "descripcion": "Render interior con salida al patio (https://www.fincaraiz.com.co/casa-en-venta-en-punta-canoa-cartagena/192292387)"
+        },
+        {
+          "archivo": "assets/proyectos/canoes-altos-de-guayacanes/foto3.jpg",
+          "tipo": "render",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/6ab817273a0f4_infocdn__gr3049820250421064116jpg.jpg",
+          "descripcion": "Render patio con piscina (https://www.fincaraiz.com.co/casa-en-venta-en-punta-canoa-cartagena/192292387)"
+        }
+      ],
+      "ya_en_base": true
+    },
+    {
+      "slug": "altos-de-guayacanes",
+      "nombre": "Condominio Altos de Guayacanes (casas propias)",
+      "variantes_nombre": [],
+      "tipo": "mixto",
+      "desarrollador": "no encontrado",
+      "promotora": "no encontrado",
+      "constructora": "no encontrado",
+      "nit": null,
+      "macroproyecto": "Altos de Guayacanes",
+      "ubicacion": "Km 14 Via al Mar, salida a playas de Punta Canoa",
+      "lat": 10.572365864241,
+      "lon": -75.466890335083,
+      "fuente_coordenadas": "pin de Canoes (mismo condominio), aproximado",
+      "antes_del_peaje": true,
+      "estado": "entregado",
+      "entrega": "Condominio urbanizado con lotes en reventa",
+      "lanzamiento": "",
+      "unidades_total": null,
+      "precio_desde_cop": 1299000000,
+      "precio_hasta_cop": null,
+      "fecha_precio": "2026-12-08",
+      "area_desde_m2": null,
+      "area_hasta_m2": null,
+      "precio_m2_cop": null,
+      "habitaciones": "",
+      "tipologias": [
+        "Lote 928 m2 frente al lago: 1.299 M",
+        "Casas propias: no se encontraron casas en reventa (ver Canoes para producto nuevo)"
+      ],
+      "forma_pago": "no encontrado",
+      "fiducia": "no encontrado",
+      "licencia": "no encontrado",
+      "amenidades": [
+        "Lagos",
+        "Acceso a playas de Punta Canoa"
+      ],
+      "distancia_mar": "no encontrado",
+      "renta_corta": "no encontrado",
+      "administracion_cop": 950000,
+      "sitio_web": "",
+      "instagram": "",
+      "fuentes": [
+        "https://www.fincaraiz.com.co/lote-en-venta-en-cartagena-de-indias-cartagena/193037381",
+        "https://www.metrocuadrado.com/inmueble/venta-lote-cartagena-de-indias-zona-norte-manzanillo-del-mar/14924-M6123637"
+      ],
+      "ruta_cotecmar": {
+        "km": 42.7,
+        "min_sin_trafico": 52.5,
+        "min_hora_pico_estimado": "68-84 min (OSRM x1,3-1,6; supuesto de congestion 6:00-7:30 en Variante/Mamonal y cruce de Turbaco o en la ciudad; no medido)"
+      },
+      "alertas": [
+        "Precio desde supera 800 M COP"
+      ],
+      "dudas": [
+        "No se encontro anuncio de casa construida en Altos de Guayacanes fuera de Canoes"
+      ],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/altos-de-guayacanes/foto1.jpg",
+          "tipo": "render",
+          "url_origen": "https://multimedia.metrocuadrado.com/14924-M6123637/14924-M6123637_28_h.jpg",
+          "descripcion": "Foto anuncio lote Altos de Guayacanes (Metrocuadrado) (imagen descargada por el censo de lotes)"
+        }
+      ],
+      "ya_en_base": true
+    },
+    {
+      "slug": "aleros-del-country-casas",
+      "nombre": "Urbanizacion Aleros del Country (casas campestres)",
+      "variantes_nombre": [
+        "Aleros del Country",
+        "Aleros"
+      ],
+      "tipo": "mixto",
+      "desarrollador": "no encontrado",
+      "promotora": "no encontrado",
+      "constructora": "no encontrado",
+      "nit": null,
+      "macroproyecto": "ninguno",
+      "ubicacion": "Km 12 Anillo Vial / via Pontezuela, Zona Norte",
+      "lat": 10.539795919848,
+      "lon": -75.455753803253,
+      "fuente_coordenadas": "pin fincaraiz anuncio 193750157",
+      "antes_del_peaje": true,
+      "estado": "entregado",
+      "entrega": "Urbanizacion consolidada; una casa en construccion con entrega 2026",
+      "lanzamiento": "",
+      "unidades_total": null,
+      "precio_desde_cop": 1200000000,
+      "precio_hasta_cop": 3100000000,
+      "fecha_precio": "2026-12-08",
+      "area_desde_m2": 110,
+      "area_hasta_m2": 650,
+      "precio_m2_cop": 3600000,
+      "habitaciones": "3-5 hab; lotes de 1.000 m2",
+      "tipologias": [
+        "Casa 1 planta 110 m2 + terraza 80 m2, lote 1.000 m2, en construccion: 1.200 M",
+        "Casa 2 pisos 420 m2, lote 1.000 m2: 1.500-1.850 M",
+        "Casa moderna 650 m2: 3.100 M"
+      ],
+      "forma_pago": "no encontrado",
+      "fiducia": "no aplica (reventa)",
+      "licencia": "no encontrado",
+      "amenidades": [
+        "Conjunto residencial campestre",
+        "Jardines y bosque nativo"
+      ],
+      "distancia_mar": "no encontrado",
+      "renta_corta": "no encontrado",
+      "administracion_cop": 620000,
+      "sitio_web": "",
+      "instagram": "",
+      "fuentes": [
+        "https://www.fincaraiz.com.co/casa-en-venta-en-cartagena-de-indias-cartagena/193750157",
+        "https://www.fincaraiz.com.co/casa-en-venta-en-cartagena/194230129",
+        "https://www.fincaraiz.com.co/casa-en-venta-en-pontezuela-cartagena/8283909",
+        "https://www.metrocuadrado.com/inmueble/venta-lote-cartagena-de-indias-aleros-del-country/24043-M7068316"
+      ],
+      "ruta_cotecmar": {
+        "km": 39.3,
+        "min_sin_trafico": 42.6,
+        "min_hora_pico_estimado": "55-68 min (OSRM x1,3-1,6; supuesto de congestion 6:00-7:30 en Variante/Mamonal y cruce de Turbaco o en la ciudad; no medido)"
+      },
+      "alertas": [
+        "Precio desde supera 800 M COP",
+        "Administracion 441.000-620.000"
+      ],
+      "dudas": [
+        "Precio/m2 calculado 1.500 M / 420 m2"
+      ],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/aleros-del-country-casas/foto1.jpg",
+          "tipo": "villa",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/6aa16dfb87d23_infocdn__ge5tlohjfhihcmvpkphcax4yhobaim3bsfsld5wsjpg.jpg",
+          "descripcion": "Casa y jardin en Aleros del Country (anuncio) (https://www.fincaraiz.com.co/casa-en-venta-en-cartagena/194230129)"
+        },
+        {
+          "archivo": "assets/proyectos/aleros-del-country-casas/foto2.jpg",
+          "tipo": "fachada",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/6aa16e1182158_infocdn__srnyjljifseudie2xeg8ay85lzajfs964gt6npgxjpg.jpg",
+          "descripcion": "Fachada de la casa (https://www.fincaraiz.com.co/casa-en-venta-en-cartagena/194230129)"
+        },
+        {
+          "archivo": "assets/proyectos/aleros-del-country-casas/foto3.jpg",
+          "tipo": "villa",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/6aa16e18b9637_infocdn__cp4qqgqgi1yn7lnxmcl1gqgttvprrcywocoi5ncajpg.jpg",
+          "descripcion": "Terraza cubierta (https://www.fincaraiz.com.co/casa-en-venta-en-cartagena/194230129)"
+        },
+        {
+          "archivo": "assets/proyectos/aleros-del-country/foto1.jpg",
+          "tipo": "render",
+          "url_origen": "https://multimedia.metrocuadrado.com/24043-M7068316/24043-M7068316_28_h.jpg",
+          "descripcion": "Foto anuncio Aleros del Country (Metrocuadrado) (imagen descargada por el censo de lotes)"
+        }
+      ],
+      "ya_en_base": true
+    },
+    {
+      "slug": "terranova-de-indias",
+      "nombre": "Condominio Residencial Terranova de Indias",
+      "variantes_nombre": [
+        "Terranova",
+        "Condominio Terranova"
+      ],
+      "tipo": "casa",
+      "desarrollador": "no encontrado",
+      "promotora": "no encontrado",
+      "constructora": "no encontrado",
+      "nit": null,
+      "macroproyecto": "ninguno",
+      "ubicacion": "Zona Norte, ~5 min de Manzanillo del Mar (Via al Mar km 12)",
+      "lat": 10.5367,
+      "lon": -75.4712,
+      "fuente_coordenadas": "pin fincaraiz anuncio 192364176",
+      "antes_del_peaje": true,
+      "estado": "entregado",
+      "entrega": "Conjunto consolidado",
+      "lanzamiento": "",
+      "unidades_total": null,
+      "precio_desde_cop": 1980000000,
+      "precio_hasta_cop": 2800000000,
+      "fecha_precio": "2026-12-08",
+      "area_desde_m2": 220,
+      "area_hasta_m2": 450,
+      "precio_m2_cop": 6600000,
+      "habitaciones": "4-5 hab; lotes 420-1.030 m2",
+      "tipologias": [
+        "Casa 300 m2: 1.980 M",
+        "Casa 380 m2 / lote 1.030 m2: 2.080 M",
+        "Casa 220 m2: 2.500 M",
+        "Casa lote 422 m2: 2.800 M"
+      ],
+      "forma_pago": "no encontrado",
+      "fiducia": "no aplica (reventa)",
+      "licencia": "no encontrado",
+      "amenidades": [
+        "Club house",
+        "Piscinas",
+        "Lagos",
+        "Canchas, tenis",
+        "BBQ",
+        "Planta electrica",
+        "Vigilancia 24 h"
+      ],
+      "distancia_mar": "no encontrado",
+      "renta_corta": "no encontrado",
+      "administracion_cop": 1000000,
+      "sitio_web": "",
+      "instagram": "",
+      "fuentes": [
+        "https://www.fincaraiz.com.co/casa-en-venta-en-serena-del-mar-cartagena/192364176",
+        "https://www.fincaraiz.com.co/casa-en-venta-en-barcelona-de-indias-cartagena/191801327",
+        "https://www.fincaraiz.com.co/casa-en-venta-en-condominio-residencial-terranova-cartagena/194156860",
+        "https://www.fincaraiz.com.co/casa-en-venta-en-crespo-cartagena/192831539"
+      ],
+      "ruta_cotecmar": {
+        "km": 43.9,
+        "min_sin_trafico": 48.7,
+        "min_hora_pico_estimado": "63-78 min (OSRM x1,3-1,6; supuesto de congestion 6:00-7:30 en Variante/Mamonal y cruce de Turbaco o en la ciudad; no medido)"
+      },
+      "alertas": [
+        "Precio desde supera 800 M COP",
+        "Administracion 700.000-1.567.000"
+      ],
+      "dudas": [],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/terranova-de-indias/foto1.jpg",
+          "tipo": "fachada",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/68db28d8d6f96_infocdn__gr-venta-en-condominio-terranova-1746717197-2781-1724jpeg.jpeg",
+          "descripcion": "Fachada de casa en Terranova de Indias (https://www.fincaraiz.com.co/casa-en-venta-en-serena-del-mar-cartagena/192364176)"
+        },
+        {
+          "archivo": "assets/proyectos/terranova-de-indias/foto2.jpg",
+          "tipo": "fachada",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/68db28d9c02f3_infocdn__gr-venta-en-condominio-terranova-1746717199-0713-189jpeg.jpeg",
+          "descripcion": "Lateral de la casa (https://www.fincaraiz.com.co/casa-en-venta-en-serena-del-mar-cartagena/192364176)"
+        },
+        {
+          "archivo": "assets/proyectos/terranova-de-indias/foto3.jpg",
+          "tipo": "villa",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/68db28dac09fb_infocdn__gr-venta-en-condominio-terranova-1746717201-033-9869jpeg.jpeg",
+          "descripcion": "Comedor y sala (https://www.fincaraiz.com.co/casa-en-venta-en-serena-del-mar-cartagena/192364176)"
+        },
+        {
+          "archivo": "assets/proyectos/terranova-de-indias/foto4.jpg",
+          "tipo": "fachada",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/6ab4951bc0fe8_infocdn__91721-14-11085734jpeg.jpeg",
+          "descripcion": "Otra casa del conjunto (Calle 7A casa 60) (https://www.fincaraiz.com.co/casa-en-venta-en-condominio-residencial-terranova-cartagena/194156860)"
+        }
+      ],
+      "ya_en_base": false
+    },
+    {
+      "slug": "merlot-casas",
+      "nombre": "Conjunto Merlot",
+      "variantes_nombre": [
+        "Merlot"
+      ],
+      "tipo": "mixto",
+      "desarrollador": "no encontrado",
+      "promotora": "no encontrado",
+      "constructora": "no encontrado",
+      "nit": null,
+      "macroproyecto": "ninguno",
+      "ubicacion": "Zona Norte, ~8 min del Hotel Las Americas, cerca de colegios Jorge Washington/Britanico",
+      "lat": 10.538298125744,
+      "lon": -75.466825962067,
+      "fuente_coordenadas": "pin fincaraiz anuncio 193388075",
+      "antes_del_peaje": true,
+      "estado": "terminado",
+      "entrega": "Casa para estrenar en reventa (2026)",
+      "lanzamiento": "",
+      "unidades_total": null,
+      "precio_desde_cop": 2850000000,
+      "precio_hasta_cop": 2850000000,
+      "fecha_precio": "2026-11-20",
+      "area_desde_m2": 300,
+      "area_hasta_m2": 300,
+      "precio_m2_cop": 9500000,
+      "habitaciones": "4 hab con bano + estudio; lote 840 m2",
+      "tipologias": [
+        "Casa 300 m2, lote 840 m2, piscina: 2.850 M"
+      ],
+      "forma_pago": "no encontrado",
+      "fiducia": "no encontrado",
+      "licencia": "no encontrado",
+      "amenidades": [],
+      "distancia_mar": "no encontrado",
+      "renta_corta": "no encontrado",
+      "administracion_cop": 1100000,
+      "sitio_web": "",
+      "instagram": "",
+      "fuentes": [
+        "https://www.fincaraiz.com.co/casa-en-venta-en-cartagena-de-indias-cartagena/193388075"
+      ],
+      "ruta_cotecmar": {
+        "km": 43.1,
+        "min_sin_trafico": 46.6,
+        "min_hora_pico_estimado": "61-75 min (OSRM x1,3-1,6; supuesto de congestion 6:00-7:30 en Variante/Mamonal y cruce de Turbaco o en la ciudad; no medido)"
+      },
+      "alertas": [
+        "Precio desde supera 800 M COP"
+      ],
+      "dudas": [
+        "Un solo anuncio de casa; desarrollador no encontrado"
+      ],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/merlot-casas/foto1.jpg",
+          "tipo": "render",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/6aff3b8a6e8df_infocdn__gr1202156420260212100236jpeg.jpeg",
+          "descripcion": "Render/fachada de casa para estrenar, Conjunto Merlot (https://www.fincaraiz.com.co/casa-en-venta-en-cartagena-de-indias-cartagena/193388075)"
+        },
+        {
+          "archivo": "assets/proyectos/merlot-casas/foto2.jpg",
+          "tipo": "render",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/6aff3b8bc5b88_infocdn__gr1202155820260212100233jpeg.jpeg",
+          "descripcion": "Interior doble altura (https://www.fincaraiz.com.co/casa-en-venta-en-cartagena-de-indias-cartagena/193388075)"
+        },
+        {
+          "archivo": "assets/proyectos/merlot-casas/foto3.jpg",
+          "tipo": "render",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/6aff3b8c9f44b_infocdn__gr1202155620260212100232jpeg.jpeg",
+          "descripcion": "Sala y cocina (https://www.fincaraiz.com.co/casa-en-venta-en-cartagena-de-indias-cartagena/193388075)"
+        },
+        {
+          "archivo": "assets/proyectos/merlot/foto1.jpg",
+          "tipo": "render",
+          "url_origen": "https://multimedia.metrocuadrado.com/24043-M7068314/24043-M7068314_49_h.jpg",
+          "descripcion": "Foto anuncio lote Merlot (Metrocuadrado) (imagen descargada por el censo de lotes)"
+        }
+      ],
+      "ya_en_base": false
+    },
+    {
+      "slug": "foresta-reservado",
+      "nombre": "Foresta Reservado",
+      "variantes_nombre": [
+        "Foresta Reservado Punta Canoa"
+      ],
+      "tipo": "casa",
+      "desarrollador": "no encontrado",
+      "promotora": "no encontrado (posible pista: Promotora de Canoas S.A.S. en resolucion de tala; no confirmado)",
+      "constructora": "no encontrado",
+      "nit": null,
+      "macroproyecto": "ninguno",
+      "ubicacion": "Km 4,5 via Punta Canoa (sala de ventas), Zona Norte",
+      "lat": 10.558654844458,
+      "lon": -75.458607673645,
+      "fuente_coordenadas": "pin fincaraiz anuncios 191744007/194324749",
+      "antes_del_peaje": true,
+      "estado": "en construccion",
+      "entrega": "Etapas anteriores con casas terminadas en reventa; Etapa 3-A feb-2028, Etapa 3-B oct-2028",
+      "lanzamiento": "",
+      "unidades_total": null,
+      "precio_desde_cop": 730000000,
+      "precio_hasta_cop": 1660000000,
+      "fecha_precio": "2026-09-26 / 2026-11-23 (fincaraiz Habitar Caribe)",
+      "area_desde_m2": 120,
+      "area_hasta_m2": 235,
+      "precio_m2_cop": 6083000,
+      "habitaciones": "3 hab, 2 banos (120 m2); 4 hab + servicio (235 m2)",
+      "tipologias": [
+        "Casa 120 m2, lote 150 m2: obra gris desde 730 M, terminada desde 790 M",
+        "Casa 235 m2, lote 531-556 m2: obra gris 1.594 M, terminada 1.660 M",
+        "Reventa casa terminada 120 m2: 730-750 M",
+        "Reventa 235 m2: 1.250-1.400 M"
+      ],
+      "forma_pago": "10% preventa en 6 cuotas (sep-2026 a feb-2027), 20% en construccion, 70% contra entrega con credito o leasing",
+      "fiducia": "no encontrado",
+      "licencia": "Curaduria 2, licencia 0106 de 2026 (obra nueva segunda etapa \"Foresta Reservado\", Punta Canoa; texto del PDF parcialmente ilegible)",
+      "amenidades": [
+        "Piscina adultos y ninos",
+        "Lago y senderos",
+        "Parque infantil",
+        "Salon social",
+        "Coworking",
+        "Canchas",
+        "Parque de mascotas"
+      ],
+      "distancia_mar": "no encontrado (~3-5 km a Punta Canoa, estimado)",
+      "renta_corta": "no encontrado",
+      "administracion_cop": 1050000,
+      "sitio_web": "",
+      "instagram": "",
+      "fuentes": [
+        "https://www.fincaraiz.com.co/casa-en-venta-en-punta-canoa-cartagena/191744007",
+        "https://www.fincaraiz.com.co/casa-en-venta-en-punta-canoa-cartagena/194324749",
+        "https://www.fincaraiz.com.co/casa-en-venta-en-punta-canoa-cartagena/192890662",
+        "https://www.fincaraiz.com.co/casa-en-venta-en-punta-canoa-cartagena/193535179",
+        "https://seguimientopot.cartagena.gov.co/sites/default/files/documentos/normativa/2026-01/licencia_0106_000100020508000784.pdf"
+      ],
+      "ruta_cotecmar": {
+        "km": 40.1,
+        "min_sin_trafico": 44.2,
+        "min_hora_pico_estimado": "57-71 min (OSRM x1,3-1,6; supuesto de congestion 6:00-7:30 en Variante/Mamonal y cruce de Turbaco o en la ciudad; no medido)"
+      },
+      "alertas": [
+        "Administracion 1.050.000 reportada para casa 235 m2",
+        "Fiducia no publicada; plan 70% contra entrega reduce el riesgo"
+      ],
+      "dudas": [
+        "Licencia 0106 habla de proyecto \"multifamiliar\"; confirmar si es el mismo producto de casas"
+      ],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/foresta-reservado/foto1.jpg",
+          "tipo": "villa",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/6ab7ffb1df6c4_infocdn__gr-foresta-reservado-1701291362-1889-5035jpg.jpg",
+          "descripcion": "Sala de casa modelo 235 m2 (https://www.fincaraiz.com.co/casa-en-venta-en-punta-canoa-cartagena/191744007)"
+        },
+        {
+          "archivo": "assets/proyectos/foresta-reservado/foto2.jpg",
+          "tipo": "villa",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/6ab7ffb2b29c5_infocdn__gr-foresta-reservado-1701291364-6293-6068jpg.jpg",
+          "descripcion": "Comedor de casa modelo (https://www.fincaraiz.com.co/casa-en-venta-en-punta-canoa-cartagena/191744007)"
+        },
+        {
+          "archivo": "assets/proyectos/foresta-reservado/foto3.jpg",
+          "tipo": "villa",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/6ab7ffb37d8cb_infocdn__gr-foresta-reservado-1701291366-6656-9339jpg.jpg",
+          "descripcion": "Cocina de casa modelo (https://www.fincaraiz.com.co/casa-en-venta-en-punta-canoa-cartagena/191744007)"
+        },
+        {
+          "archivo": "assets/proyectos/foresta-reservado/foto4.jpg",
+          "tipo": "entrada",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/6a481d1ddb7fc_infocdn__gr-casa-en-venta-en-foresta-reser-1758312041-3298-2501jpeg.jpeg",
+          "descripcion": "Porteria y letrero de entrada de Foresta Reservado (https://www.fincaraiz.com.co/casa-en-venta-en-punta-canoa-cartagena/193535179)"
+        }
+      ],
+      "ya_en_base": false
+    },
+    {
+      "slug": "santorini-refugio-del-mar",
+      "nombre": "Santorini - Refugio del Mar (Amarilo)",
+      "variantes_nombre": [
+        "Refugio del Mar",
+        "Santorini Refugio del Mar"
+      ],
+      "tipo": "casa",
+      "desarrollador": "Constructora Amarilo",
+      "promotora": "Amarilo",
+      "constructora": "Amarilo",
+      "nit": null,
+      "macroproyecto": "Refugio del Mar (Amarilo)",
+      "ubicacion": "Km 10 Via al Mar, cerca de Serena del Mar",
+      "lat": 10.5241875,
+      "lon": -75.4653125,
+      "fuente_coordenadas": "pin fincaraiz proyecto 193219790 (plus code 7726GGFM+MV)",
+      "antes_del_peaje": true,
+      "estado": "preventa",
+      "entrega": "no encontrado",
+      "lanzamiento": "2026 (primera etapa en lanzamiento)",
+      "unidades_total": null,
+      "precio_desde_cop": 2453279493,
+      "precio_hasta_cop": 2713000000,
+      "fecha_precio": "2026-11-23 / 2026-09-17",
+      "area_desde_m2": 164,
+      "area_hasta_m2": 181,
+      "precio_m2_cop": 14959000,
+      "habitaciones": "no encontrado",
+      "tipologias": [
+        "Casas 164-181 m2 en steel framing"
+      ],
+      "forma_pago": "no encontrado",
+      "fiducia": "no encontrado",
+      "licencia": "no encontrado",
+      "amenidades": [
+        "Piscinas",
+        "Splash pad",
+        "Sauna",
+        "Coworking",
+        "BBQ (en diseno)"
+      ],
+      "distancia_mar": "no encontrado",
+      "renta_corta": "no encontrado",
+      "administracion_cop": null,
+      "sitio_web": "",
+      "instagram": "",
+      "fuentes": [
+        "https://www.fincaraiz.com.co/casa-en-venta-en-cartagena-de-indias-cartagena/194645851",
+        "https://www.fincaraiz.com.co/santorini-casa-en-venta-en-cartagena/193219790"
+      ],
+      "ruta_cotecmar": {
+        "km": 43.8,
+        "min_sin_trafico": 46.2,
+        "min_hora_pico_estimado": "60-74 min (OSRM x1,3-1,6; supuesto de congestion 6:00-7:30 en Variante/Mamonal y cruce de Turbaco o en la ciudad; no medido)"
+      },
+      "alertas": [
+        "Precio desde supera 800 M COP",
+        "Construccion steel framing (liviana)"
+      ],
+      "dudas": [
+        "Fiducia probable por ser Amarilo, pero no publicada"
+      ],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/santorini-refugio-del-mar/foto1.jpg",
+          "tipo": "entrada",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/6b0471516d90c_infocdn__gr30491520261123105232png.png",
+          "descripcion": "Render de la porteria Refugio del Mar - Santorini (https://www.fincaraiz.com.co/casa-en-venta-en-cartagena-de-indias-cartagena/194645851)"
+        },
+        {
+          "archivo": "assets/proyectos/santorini-refugio-del-mar/foto2.jpg",
+          "tipo": "plano",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/6b04715264978_infocdn__gr30491720261123105235png.png",
+          "descripcion": "Mapa de ubicacion del brochure (https://www.fincaraiz.com.co/casa-en-venta-en-cartagena-de-indias-cartagena/194645851)"
+        },
+        {
+          "archivo": "assets/proyectos/santorini-refugio-del-mar/foto3.jpg",
+          "tipo": "render",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/6b047153222d6_infocdn__gr30491620261123105233png.png",
+          "descripcion": "Render masterplan Refugio del Mar (https://www.fincaraiz.com.co/casa-en-venta-en-cartagena-de-indias-cartagena/194645851)"
+        },
+        {
+          "archivo": "assets/proyectos/santorini-refugio-del-mar/foto4.jpg",
+          "tipo": "render",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/69457d02d1f3e_infocdn__ljxx5y5ovjmxbzv0w0ttnmqkkkknunivu0hz4klzjpg.jpg",
+          "descripcion": "Render fachada de casa Santorini (https://www.fincaraiz.com.co/santorini-casa-en-venta-en-cartagena/193219790)"
+        }
+      ],
+      "ya_en_base": false
+    },
+    {
+      "slug": "maranta-contree",
+      "nombre": "Maranta Contree (Conconcreto)",
+      "variantes_nombre": [
+        "Maranta"
+      ],
+      "tipo": "casa",
+      "desarrollador": "Constructora Conconcreto con fondo de inversion socio",
+      "promotora": "no encontrado",
+      "constructora": "Conconcreto",
+      "nit": null,
+      "macroproyecto": "Serena del Mar",
+      "ubicacion": "Serena del Mar, km 8 Via al Mar, frente a Universidad de los Andes",
+      "lat": 10.509332309961,
+      "lon": -75.473885536194,
+      "fuente_coordenadas": "pin fincaraiz anuncio 193951540",
+      "antes_del_peaje": true,
+      "estado": "sobre planos",
+      "entrega": "no encontrado (construccion desde finales de 2026)",
+      "lanzamiento": "oct-2025",
+      "unidades_total": 191,
+      "precio_desde_cop": 1448000000,
+      "precio_hasta_cop": 1888000000,
+      "fecha_precio": "2026-09-26",
+      "area_desde_m2": 125,
+      "area_hasta_m2": 160,
+      "precio_m2_cop": 11584000,
+      "habitaciones": "3 alcobas, 4 banos, 2 parqueaderos; duplex",
+      "tipologias": [
+        "125 m2: 1.448 M",
+        "140 m2: 1.620 M",
+        "160 m2: 1.888 M"
+      ],
+      "forma_pago": "Credito hipotecario hasta 70% / leasing hasta 80%",
+      "fiducia": "no encontrado",
+      "licencia": "no encontrado",
+      "amenidades": [
+        "Piscinas",
+        "Jacuzzi",
+        "Wellness",
+        "Gimnasio",
+        "Canchas",
+        "Parque infantil"
+      ],
+      "distancia_mar": "no encontrado",
+      "renta_corta": "no encontrado",
+      "administracion_cop": null,
+      "sitio_web": "",
+      "instagram": "",
+      "fuentes": [
+        "https://www.fincaraiz.com.co/casa-en-venta-en-serena-del-mar-cartagena/193951540",
+        "https://www.fincaraiz.com.co/casa-en-venta-en-serena-del-mar-cartagena/193951544",
+        "https://www.eluniversal.com.co/economica/2025/10/16/otra-constructora-llega-a-serena-del-mar-con-mas-soluciones-de-vivienda/"
+      ],
+      "ruta_cotecmar": {
+        "km": 43.4,
+        "min_sin_trafico": 46.2,
+        "min_hora_pico_estimado": "60-74 min (OSRM x1,3-1,6; supuesto de congestion 6:00-7:30 en Variante/Mamonal y cruce de Turbaco o en la ciudad; no medido)"
+      },
+      "alertas": [
+        "Precio desde supera 800 M COP"
+      ],
+      "dudas": [],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/maranta-contree/foto1.jpg",
+          "tipo": "render",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/6ab82612e0ed5_infocdn__gr30491420260112030640png.png",
+          "descripcion": "Render fachadas de casas duplex (https://www.fincaraiz.com.co/casa-en-venta-en-serena-del-mar-cartagena/193951540)"
+        },
+        {
+          "archivo": "assets/proyectos/maranta-contree/foto2.jpg",
+          "tipo": "render",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/6ab82614030d8_infocdn__gr3049220260112024816png.png",
+          "descripcion": "Render sala-comedor (https://www.fincaraiz.com.co/casa-en-venta-en-serena-del-mar-cartagena/193951540)"
+        },
+        {
+          "archivo": "assets/proyectos/maranta-contree/foto3.jpg",
+          "tipo": "render",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/6ab82614defae_infocdn__gr3049420260112024816png.png",
+          "descripcion": "Render alcoba (https://www.fincaraiz.com.co/casa-en-venta-en-serena-del-mar-cartagena/193951540)"
+        }
+      ],
+      "ya_en_base": false
+    },
+    {
+      "slug": "sunno-blue-homes",
+      "nombre": "Sunno Blue Homes & Suites",
+      "variantes_nombre": [
+        "Sunno Blue"
+      ],
+      "tipo": "casa",
+      "desarrollador": "no encontrado",
+      "promotora": "ARA S.A.S. (nombre en Ciencuadras; no confirmado)",
+      "constructora": "no encontrado",
+      "nit": null,
+      "macroproyecto": "ninguno",
+      "ubicacion": "Zona Norte, cerca de Laguna Club / Pontezuela",
+      "lat": 10.53372068946,
+      "lon": -75.453958476812,
+      "fuente_coordenadas": "pin fincaraiz anuncio 191902121",
+      "antes_del_peaje": true,
+      "estado": "sobre planos",
+      "entrega": "30-mar-2028 (Ciencuadras)",
+      "lanzamiento": "2024",
+      "unidades_total": 92,
+      "precio_desde_cop": 532350000,
+      "precio_hasta_cop": 1112890000,
+      "fecha_precio": "2026-09-26 (fincaraiz 684 M) / Ciencuadras",
+      "area_desde_m2": 79.5,
+      "area_hasta_m2": 148.9,
+      "precio_m2_cop": 7864000,
+      "habitaciones": "2-3 alcobas, 2-4 banos",
+      "tipologias": [
+        "Casa 87 m2 / lote 87-91 m2, 2 alc: 684,2 M",
+        "Casas 2-3 alc 86,5-148 m2 incl. terrazas",
+        "Suites desde 36 m2 (producto aparte)"
+      ],
+      "forma_pago": "no encontrado",
+      "fiducia": "no encontrado",
+      "licencia": "no encontrado",
+      "amenidades": [
+        "Concepto swim-up",
+        "Club de playa para propietarios",
+        "Spa, jacuzzi, turco",
+        "Padel",
+        "Mini golf",
+        "Gimnasio",
+        "Coworking"
+      ],
+      "distancia_mar": "no encontrado",
+      "renta_corta": "si (anuncio: rentar por Airbnb)",
+      "administracion_cop": null,
+      "sitio_web": "",
+      "instagram": "",
+      "fuentes": [
+        "https://www.ciencuadras.com/proyecto-de-vivienda/ara-sa-sunno-blue-homes-cartagena-2161",
+        "https://www.fincaraiz.com.co/casa-en-venta-en-cartagena-de-indias-cartagena/191902121",
+        "https://www.araujoysegovia.com/wp-content/uploads/2024/07/Sunno_Blue.pdf"
+      ],
+      "ruta_cotecmar": {
+        "km": 36.4,
+        "min_sin_trafico": 43.9,
+        "min_hora_pico_estimado": "57-70 min (OSRM x1,3-1,6; supuesto de congestion 6:00-7:30 en Variante/Mamonal y cruce de Turbaco o en la ciudad; no medido)"
+      },
+      "alertas": [
+        "Condominio vacacional (estrato 5): verificar uso vivienda para Caja Honor",
+        "Fiducia no publicada"
+      ],
+      "dudas": [
+        "Precio/m2 con 684 M / 87 m2"
+      ],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/sunno-blue-homes/foto1.jpg",
+          "tipo": "render",
+          "url_origen": "https://www.araujoysegovia.com/cdn-cgi/imagedelivery/ekKpICcM-e9ABgm04lukSw/5ed89014-5a29-4eb9-ff1a-193595278d00/w=1200,fit=scale-down,q=75,format=auto",
+          "descripcion": "Render publicado en araujoysegovia.com (comercializador) (imagen descargada por otro censo)"
+        },
+        {
+          "archivo": "assets/proyectos/sunno-blue-homes/logo.jpg",
+          "tipo": "logo",
+          "url_origen": "https://www.araujoysegovia.com/cdn-cgi/imagedelivery/ekKpICcM-e9ABgm04lukSw/6bd699c5-e3df-4639-0bdf-db8d20e29400/w=1200,fit=scale-down,q=75,format=auto",
+          "descripcion": "Logo del proyecto (araujoysegovia.com) (imagen descargada por otro censo)"
+        },
+        {
+          "archivo": "assets/proyectos/sunno-blue-homes/foto3.jpg",
+          "tipo": "render",
+          "url_origen": "https://www.araujoysegovia.com/cdn-cgi/imagedelivery/ekKpICcM-e9ABgm04lukSw/859b134a-6925-426f-f44a-88ed83f0e500/w=1200,fit=scale-down,q=75,format=auto",
+          "descripcion": "Render publicado en araujoysegovia.com (comercializador) (imagen descargada por otro censo)"
+        },
+        {
+          "archivo": "assets/proyectos/sunno-blue-homes/foto4.jpg",
+          "tipo": "render",
+          "url_origen": "https://www.araujoysegovia.com/cdn-cgi/imagedelivery/ekKpICcM-e9ABgm04lukSw/1a752fae-e9d5-4fde-2b3e-2a80ac954f00/w=1200,fit=scale-down,q=75,format=auto",
+          "descripcion": "Render publicado en araujoysegovia.com (comercializador) (imagen descargada por otro censo)"
+        },
+        {
+          "archivo": "assets/proyectos/sunno-blue-homes/foto5.jpg",
+          "tipo": "render",
+          "url_origen": "https://www.araujoysegovia.com/cdn-cgi/imagedelivery/ekKpICcM-e9ABgm04lukSw/92262859-7a70-485f-58d5-4c155ebfca00/w=1200,fit=scale-down,q=75,format=auto",
+          "descripcion": "Render publicado en araujoysegovia.com (comercializador) (imagen descargada por otro censo)"
+        }
+      ],
+      "ya_en_base": true
+    },
+    {
+      "slug": "kanora-bay",
+      "nombre": "AKEN MIND Kanora Bay Residences",
+      "variantes_nombre": [
+        "Kanora Bay"
+      ],
+      "tipo": "mixto",
+      "desarrollador": "no confirmado (La Haus: MORROGRANDE SAS)",
+      "promotora": "no encontrado",
+      "constructora": "no encontrado",
+      "nit": null,
+      "macroproyecto": "ninguno",
+      "ubicacion": "Punta Canoa, Via al Mar",
+      "lat": 10.56,
+      "lon": -75.51,
+      "fuente_coordenadas": "aproximada (proyectos_comparados.json)",
+      "antes_del_peaje": true,
+      "estado": "preventa",
+      "entrega": "jul-2028 (AKEN) / 2027 (otra pagina)",
+      "lanzamiento": "",
+      "unidades_total": null,
+      "precio_desde_cop": 508000000,
+      "precio_hasta_cop": null,
+      "fecha_precio": "",
+      "area_desde_m2": 44,
+      "area_hasta_m2": 55,
+      "precio_m2_cop": 9236000,
+      "habitaciones": "1-2 hab",
+      "tipologias": [
+        "Lote 180 m2 + suite 44 m2 o 55 m2: desde 508 M"
+      ],
+      "forma_pago": "no encontrado",
+      "fiducia": "no encontrado",
+      "licencia": "no encontrado",
+      "amenidades": [
+        "Beach club",
+        "Parque de aventura",
+        "Senderos"
+      ],
+      "distancia_mar": "Frente al mar (180 m de playa)",
+      "renta_corta": "si (suite hotelera operada por AKEN)",
+      "administracion_cop": null,
+      "sitio_web": "https://kanorabay.com/",
+      "instagram": "",
+      "fuentes": [
+        "https://kanorabay.com/",
+        "https://www.lahaus.com/pd/cartagena/aken-mind-kanora-bay-residences"
+      ],
+      "ruta_cotecmar": {
+        "km": 45.9,
+        "min_sin_trafico": 53.7,
+        "min_hora_pico_estimado": "70-86 min (OSRM x1,3-1,6; supuesto de congestion 6:00-7:30 en Variante/Mamonal y cruce de Turbaco o en la ciudad; no medido); coordenada aproximada"
+      },
+      "alertas": [
+        "Producto hotelero, no casa familiar de 2 pisos",
+        "Desarrollador sin NIT",
+        "Retirado de La Haus"
+      ],
+      "dudas": [],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/kanora-bay/logo.svg",
+          "tipo": "logo",
+          "url_origen": "https://kanorabay.com/wp-content/uploads/2024/11/KB-LOGO.svg",
+          "descripcion": "Logo Kanora Bay (imagen descargada por el censo de lotes)"
+        },
+        {
+          "archivo": "assets/proyectos/kanora-bay/foto1.jpg",
+          "tipo": "zona_comun",
+          "url_origen": "https://kanorabay.com/wp-content/uploads/2025/04/BEACHCLUB.webp",
+          "descripcion": "Render beach club (imagen descargada por el censo de lotes)"
+        },
+        {
+          "archivo": "assets/proyectos/kanora-bay/foto2.jpg",
+          "tipo": "entrada",
+          "url_origen": "https://kanorabay.com/wp-content/uploads/2025/04/CAR-LOBBY.webp",
+          "descripcion": "Render car lobby (imagen descargada por el censo de lotes)"
+        },
+        {
+          "archivo": "assets/proyectos/kanora-bay/foto3.jpg",
+          "tipo": "plano",
+          "url_origen": "https://kanorabay.com/wp-content/uploads/2025/05/mapa-etapa1.webp",
+          "descripcion": "Mapa etapa 1 (imagen descargada por el censo de lotes)"
+        }
+      ],
+      "ya_en_base": true
+    },
+    {
+      "slug": "szenza",
+      "nombre": "Szenza (lotes para villas)",
+      "variantes_nombre": [],
+      "tipo": "lote",
+      "desarrollador": "no encontrado",
+      "promotora": "Promotora Inverterra (logo)",
+      "constructora": "no encontrado",
+      "nit": null,
+      "macroproyecto": "ninguno",
+      "ubicacion": "Junto a Serena del Mar, Zona Norte",
+      "lat": 10.5,
+      "lon": -75.47,
+      "fuente_coordenadas": "aproximada (lotes_condominios.json)",
+      "antes_del_peaje": true,
+      "estado": "preventa",
+      "entrega": "",
+      "lanzamiento": "",
+      "unidades_total": null,
+      "precio_desde_cop": 189000000,
+      "precio_hasta_cop": null,
+      "fecha_precio": "",
+      "area_desde_m2": 210,
+      "area_hasta_m2": 240,
+      "precio_m2_cop": null,
+      "habitaciones": "",
+      "tipologias": [
+        "Lotes 210-240 m2 desde 189 M; casa/villa la construye el comprador"
+      ],
+      "forma_pago": "no encontrado",
+      "fiducia": "no encontrado (recaudo Bancolombia)",
+      "licencia": "no encontrado",
+      "amenidades": [],
+      "distancia_mar": "no encontrado",
+      "renta_corta": "no encontrado",
+      "administracion_cop": null,
+      "sitio_web": "https://szenzacartagena.com/",
+      "instagram": "",
+      "fuentes": [
+        "https://szenzacartagena.com/",
+        "https://www.metrocuadrado.com/inmueble/venta-lote-cartagena-de-indias-zona-norte-serena-del-mar/16525-M6632466"
+      ],
+      "ruta_cotecmar": {
+        "km": 44.1,
+        "min_sin_trafico": 48.7,
+        "min_hora_pico_estimado": "63-78 min (OSRM x1,3-1,6; supuesto de congestion 6:00-7:30 en Variante/Mamonal y cruce de Turbaco o en la ciudad; no medido); coordenada aproximada"
+      },
+      "alertas": [
+        "No vende casas: solo lotes (la villa se construye aparte)"
+      ],
+      "dudas": [
+        "Detalle en el censo de lotes"
+      ],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/szenza/logo.svg",
+          "tipo": "logo",
+          "url_origen": "https://szenzacartagena.com/wp-content/uploads/2026/04/Logo-Szenza-Azul-.svg",
+          "descripcion": "Logo Szenza (imagen descargada por el censo de lotes)"
+        },
+        {
+          "archivo": "assets/proyectos/szenza/foto1.jpg",
+          "tipo": "render",
+          "url_origen": "https://szenzacartagena.com/wp-content/uploads/2026/04/Szenza-05.webp",
+          "descripcion": "Render del proyecto (imagen descargada por el censo de lotes)"
+        },
+        {
+          "archivo": "assets/proyectos/szenza/foto2.jpg",
+          "tipo": "zona_comun",
+          "url_origen": "https://szenzacartagena.com/wp-content/uploads/2026/04/12.webp",
+          "descripcion": "Render zona comun (imagen descargada por el censo de lotes)"
+        },
+        {
+          "archivo": "assets/proyectos/szenza/foto3.jpg",
+          "tipo": "plano",
+          "url_origen": "https://szenzacartagena.com/wp-content/uploads/2026/04/mapa_ubicacion02.webp",
+          "descripcion": "Mapa de ubicacion (imagen descargada por el censo de lotes)"
+        }
+      ],
+      "ya_en_base": true
+    },
+    {
+      "slug": "male-condominio",
+      "nombre": "Male Condominio (lotes con opcion de villa)",
+      "variantes_nombre": [
+        "Malé"
+      ],
+      "tipo": "lote",
+      "desarrollador": "no encontrado",
+      "promotora": "no encontrado",
+      "constructora": "no encontrado",
+      "nit": null,
+      "macroproyecto": "ninguno",
+      "ubicacion": "Punta Canoa, Via al Mar",
+      "lat": 10.565,
+      "lon": -75.49,
+      "fuente_coordenadas": "aproximada (lotes_condominios.json)",
+      "antes_del_peaje": true,
+      "estado": "preventa",
+      "entrega": "",
+      "lanzamiento": "",
+      "unidades_total": null,
+      "precio_desde_cop": 329898844,
+      "precio_hasta_cop": null,
+      "fecha_precio": "",
+      "area_desde_m2": 253,
+      "area_hasta_m2": 320.7,
+      "precio_m2_cop": null,
+      "habitaciones": "",
+      "tipologias": [
+        "Lotes 253-320,7 m2"
+      ],
+      "forma_pago": "Financiacion hasta 42 meses sin interes; escritura inmediata de contado",
+      "fiducia": "no encontrado",
+      "licencia": "no encontrado",
+      "amenidades": [
+        "Beach club privado",
+        "Piscinas",
+        "Tenis",
+        "Padel",
+        "Gimnasio",
+        "Coworking"
+      ],
+      "distancia_mar": "no encontrado",
+      "renta_corta": "no encontrado",
+      "administracion_cop": null,
+      "sitio_web": "",
+      "instagram": "",
+      "fuentes": [
+        "https://www.metrocuadrado.com/proyecto/male-condominio/24366-C0001"
+      ],
+      "ruta_cotecmar": {
+        "km": 44.4,
+        "min_sin_trafico": 51.4,
+        "min_hora_pico_estimado": "67-82 min (OSRM x1,3-1,6; supuesto de congestion 6:00-7:30 en Variante/Mamonal y cruce de Turbaco o en la ciudad; no medido); coordenada aproximada"
+      },
+      "alertas": [
+        "No se encontraron villas/casas construidas a la venta; solo lotes"
+      ],
+      "dudas": [],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/male-condominio/foto1.jpg",
+          "tipo": "render",
+          "url_origen": "https://multimedia.metrocuadrado.com/24366-C0001-02/24366-C0001-02_1_V1_h.jpg",
+          "descripcion": "Imagen del proyecto Male Condominio (Metrocuadrado) (imagen descargada por el censo de lotes)"
+        },
+        {
+          "archivo": "assets/proyectos/male-condominio/foto2.jpg",
+          "tipo": "render",
+          "url_origen": "https://multimedia.metrocuadrado.com/24366-C0002-02/24366-C0002-02_1_V1_h.jpg",
+          "descripcion": "Imagen etapa Male Beach (Metrocuadrado) (imagen descargada por el censo de lotes)"
+        }
+      ],
+      "ya_en_base": true
+    },
+    {
+      "slug": "kapari",
+      "nombre": "Kapari (lote + casa de playa)",
+      "variantes_nombre": [],
+      "tipo": "mixto",
+      "desarrollador": "no encontrado",
+      "promotora": "no encontrado",
+      "constructora": "no encontrado",
+      "nit": null,
+      "macroproyecto": "ninguno",
+      "ubicacion": "KM 19 Via al Mar, Arroyo de Piedra",
+      "lat": null,
+      "lon": null,
+      "fuente_coordenadas": "no encontrado",
+      "antes_del_peaje": true,
+      "estado": "preventa",
+      "entrega": "",
+      "lanzamiento": "",
+      "unidades_total": null,
+      "precio_desde_cop": 778670000,
+      "precio_hasta_cop": null,
+      "fecha_precio": "",
+      "area_desde_m2": 48,
+      "area_hasta_m2": 106,
+      "precio_m2_cop": 7346000,
+      "habitaciones": "1-2 hab",
+      "tipologias": [
+        "Casa tipo 1: 48 m2",
+        "Casa tipo 2: 106 m2 (2 hab, 2 banos) construccion desde 530,4 M + lote 248,27 m2 desde 248,27 M = 778,67 M"
+      ],
+      "forma_pago": "Separacion 3 M; lote 20% inicial, 65% financiado a 36 meses, 15% final",
+      "fiducia": "no encontrado",
+      "licencia": "no encontrado",
+      "amenidades": [
+        "Club de playa"
+      ],
+      "distancia_mar": "no encontrado",
+      "renta_corta": "si (operador hotelero 15%, Huespedia)",
+      "administracion_cop": null,
+      "sitio_web": "https://kapari.com.co/",
+      "instagram": "",
+      "fuentes": [
+        "https://kapari.com.co/",
+        "https://www.eluniversal.com.co/informe-empresarial/2025/09/17/kapari-macroproyecto-que-transforma-la-zona-norte-de-cartagena/"
+      ],
+      "ruta_cotecmar": {
+        "km": null,
+        "min_sin_trafico": null,
+        "min_hora_pico_estimado": "no calculado: coordenadas del proyecto no encontradas"
+      },
+      "alertas": [
+        "Sin fiducia ni licencia publicadas",
+        "Producto de renta vacacional"
+      ],
+      "dudas": [
+        "Antes del peaje: Arroyo de Piedra parece antes de Marahuaco (Arroyo Grande), no verificado"
+      ],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/kapari/logo.png",
+          "tipo": "logo",
+          "url_origen": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=375,h=210,fit=crop/mxB4r389PMcVyPLR/isotipo-azul-marino_mesa-de-trabajo-1-A1aPRaZlKMfWwq82.png",
+          "descripcion": "Isotipo Kapari (imagen descargada por el censo de lotes)"
+        },
+        {
+          "archivo": "assets/proyectos/kapari/foto1.jpg",
+          "tipo": "render",
+          "url_origen": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1920,fit=crop/mxB4r389PMcVyPLR/kapari-render-5.0_80---imagen-YrDWKbBGw4fkDvRr.jpg",
+          "descripcion": "Render del proyecto (imagen descargada por el censo de lotes)"
+        },
+        {
+          "archivo": "assets/proyectos/kapari/foto2.jpg",
+          "tipo": "plano",
+          "url_origen": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1920,fit=crop/mxB4r389PMcVyPLR/mapa-de-localizacian-kapari_-mp8WaxEEVxIZRjQ1.png",
+          "descripcion": "Mapa de localizacion (imagen descargada por el censo de lotes)"
+        }
+      ],
+      "ya_en_base": false
+    },
+    {
+      "slug": "brisas-de-cartagena",
+      "nombre": "Condominio Brisas de Cartagena",
+      "variantes_nombre": [
+        "Club del Nogal",
+        "Condominio Club del Nogal"
+      ],
+      "tipo": "mixto",
+      "desarrollador": "Xyon Constructora (Feria de Vivienda El Universal)",
+      "promotora": "no encontrado",
+      "constructora": "no encontrado",
+      "nit": null,
+      "macroproyecto": "ninguno",
+      "ubicacion": "Km 14 via Pontezuela-Bayunca",
+      "lat": 10.5397,
+      "lon": -75.4274,
+      "fuente_coordenadas": "pin fincaraiz anuncio 191487382",
+      "antes_del_peaje": true,
+      "estado": "entregado",
+      "entrega": "Infraestructura y club house terminados; lotes de 2019 en reventa",
+      "lanzamiento": "",
+      "unidades_total": 138,
+      "precio_desde_cop": 705000000,
+      "precio_hasta_cop": null,
+      "fecha_precio": "feria El Universal (fecha no indicada)",
+      "area_desde_m2": 130,
+      "area_hasta_m2": 205,
+      "precio_m2_cop": 5423000,
+      "habitaciones": "no encontrado",
+      "tipologias": [
+        "Casas campestres 130/157/185/205 m2 desde 705 M (con lote)",
+        "Lotes 500-552 m2 en reventa: 190-240 M"
+      ],
+      "forma_pago": "no encontrado",
+      "fiducia": "no encontrado",
+      "licencia": "no encontrado",
+      "amenidades": [
+        "Club house",
+        "Piscinas",
+        "Sauna y turco",
+        "Gimnasio",
+        "Spa",
+        "Lagos y playa artificial"
+      ],
+      "distancia_mar": "no encontrado",
+      "renta_corta": "no encontrado",
+      "administracion_cop": 350000,
+      "sitio_web": "",
+      "instagram": "",
+      "fuentes": [
+        "https://portales.eluniversal.com.co/feriadevivienda/proyectos/no-vis/brisas-de-cartagena",
+        "https://www.fincaraiz.com.co/lote-en-venta-en-cartagena-de-indias-cartagena/191487382",
+        "https://acrinmobiliaria.com/lote-en-venta-en-pontezuela-cartagena-colombia-26102.asp"
+      ],
+      "ruta_cotecmar": {
+        "km": 32.9,
+        "min_sin_trafico": 33.5,
+        "min_hora_pico_estimado": "44-54 min (OSRM x1,3-1,6; supuesto de congestion 6:00-7:30 en Variante/Mamonal y cruce de Turbaco o en la ciudad; no medido)"
+      },
+      "alertas": [
+        "Agua posiblemente de pozo; alcantarillado propio hasta ~2027"
+      ],
+      "dudas": [
+        "Precio de casa 705 M de ficha de feria sin fecha"
+      ],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/brisas-de-cartagena/foto1.jpg",
+          "tipo": "zona_comun",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/6b0e3c125e4c5_infocdn__gr-venta-lote-para-construir-en-l-1669473454-3841-1569jpg.jpg",
+          "descripcion": "Foto aerea de lotes y casas construidas (anuncio de lote)"
+        },
+        {
+          "archivo": "assets/proyectos/brisas-de-cartagena/foto2.jpg",
+          "tipo": "plano",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/6b0e3c1359827_infocdn__gr901720221127090452png.png",
+          "descripcion": "Foto aerea con lotes senalados"
+        },
+        {
+          "archivo": "assets/proyectos/brisas-de-cartagena/foto3.jpg",
+          "tipo": "zona_comun",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/6b0e3c145ccce_infocdn__gr901620190422110555png.png",
+          "descripcion": "Render de zona comun / sendero"
+        }
+      ],
+      "ya_en_base": true
+    },
+    {
+      "slug": "palma-de-mallorca",
+      "nombre": "Palma de Mallorca Condominio (lote + casa EGP)",
+      "variantes_nombre": [],
+      "tipo": "mixto",
+      "desarrollador": "no encontrado",
+      "promotora": "EGP Ingenieria & Construcciones S.A.S.",
+      "constructora": "EGP",
+      "nit": "901.935.452-7",
+      "macroproyecto": "ninguno",
+      "ubicacion": "Oriente de la Transversal Via al Mar-Cordialidad, junto al Hospital Serena del Mar",
+      "lat": 10.5077916,
+      "lon": -75.4625555,
+      "fuente_coordenadas": "Google Maps",
+      "antes_del_peaje": true,
+      "estado": "sobre planos",
+      "entrega": "",
+      "lanzamiento": "ene-2026",
+      "unidades_total": 384,
+      "precio_desde_cop": 434980000,
+      "precio_hasta_cop": 900784600,
+      "fecha_precio": "2026-12-07",
+      "area_desde_m2": 101,
+      "area_hasta_m2": 137,
+      "precio_m2_cop": null,
+      "habitaciones": "3-4 hab",
+      "tipologias": [
+        "Casa tipo 1 101 m2 obra blanca ~404 M + lote desde 190 M",
+        "Casa tipo 2 137 m2 ~548 M + lote"
+      ],
+      "forma_pago": "Financiacion directa",
+      "fiducia": "no",
+      "licencia": "no encontrado",
+      "amenidades": [],
+      "distancia_mar": "no encontrado",
+      "renta_corta": "no encontrado",
+      "administracion_cop": null,
+      "sitio_web": "",
+      "instagram": "",
+      "fuentes": [
+        "https://egpiconstrucciones.com/mallorca/",
+        "/home/user/apartamento_cartagena/data/raw/proyectos_comparados.json"
+      ],
+      "ruta_cotecmar": {
+        "km": 35.0,
+        "min_sin_trafico": 37.7,
+        "min_hora_pico_estimado": "49-60 min (OSRM x1,3-1,6; supuesto de congestion 6:00-7:30 en Variante/Mamonal y cruce de Turbaco o en la ciudad; no medido)"
+      },
+      "alertas": [
+        "Sin fiducia",
+        "Promotora nueva (2025)",
+        "Precio = lote + casa, calculo propio"
+      ],
+      "dudas": [],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/palma-de-mallorca/logo.png",
+          "tipo": "logo",
+          "url_origen": "https://mallorca.laspalmasctg.com/gallery/Logo_negro.png",
+          "descripcion": "Logo Palma de Mallorca (imagen descargada por el censo de lotes)"
+        },
+        {
+          "archivo": "assets/proyectos/palma-de-mallorca/foto1.jpg",
+          "tipo": "zona_comun",
+          "url_origen": "https://mallorca.laspalmasctg.com/gallery/zona_social_1.jpg",
+          "descripcion": "Render zona social (imagen descargada por el censo de lotes)"
+        },
+        {
+          "archivo": "assets/proyectos/palma-de-mallorca/foto2.jpg",
+          "tipo": "render",
+          "url_origen": "https://mallorca.laspalmasctg.com/gallery/corredor.jpg",
+          "descripcion": "Render corredor/vias (imagen descargada por el censo de lotes)"
+        },
+        {
+          "archivo": "assets/proyectos/palma-de-mallorca/foto3.jpg",
+          "tipo": "villa",
+          "url_origen": "https://mallorca.laspalmasctg.com/gallery/casa_tipo_1.jpg",
+          "descripcion": "Render casa tipo 1 (imagen descargada por el censo de lotes)"
+        }
+      ],
+      "ya_en_base": true
+    },
+    {
+      "slug": "casa-del-mar-arroyo-de-piedra",
+      "nombre": "Condominio Casa del Mar (Arroyo de Piedra)",
+      "variantes_nombre": [
+        "Casa de Mar km 19"
+      ],
+      "tipo": "casa",
+      "desarrollador": "no encontrado",
+      "promotora": "no encontrado",
+      "constructora": "no encontrado",
+      "nit": null,
+      "macroproyecto": "ninguno",
+      "ubicacion": "Via al Mar, Arroyo de Piedra (~km 19)",
+      "lat": 10.613658146693,
+      "lon": -75.453480549144,
+      "fuente_coordenadas": "pin fincaraiz anuncio 192880857",
+      "antes_del_peaje": true,
+      "estado": "entregado",
+      "entrega": "",
+      "lanzamiento": "",
+      "unidades_total": null,
+      "precio_desde_cop": 1400000000,
+      "precio_hasta_cop": null,
+      "fecha_precio": "2026-09-25",
+      "area_desde_m2": 240,
+      "area_hasta_m2": 240,
+      "precio_m2_cop": 5833000,
+      "habitaciones": "3 hab con bano, piscina, lote 800 m2",
+      "tipologias": [
+        "Casa 240 m2, lote 800 m2: 1.400 M"
+      ],
+      "forma_pago": "no encontrado",
+      "fiducia": "no encontrado",
+      "licencia": "no encontrado",
+      "amenidades": [
+        "Acceso privado a la playa",
+        "Seguridad 24/7"
+      ],
+      "distancia_mar": "Acceso directo",
+      "renta_corta": "no encontrado",
+      "administracion_cop": 1000000,
+      "sitio_web": "",
+      "instagram": "",
+      "fuentes": [
+        "https://www.fincaraiz.com.co/casa-en-venta-en-arroyo-de-piedra-cartagena/192880857"
+      ],
+      "ruta_cotecmar": {
+        "km": 46.7,
+        "min_sin_trafico": 51.0,
+        "min_hora_pico_estimado": "66-82 min (OSRM x1,3-1,6; supuesto de congestion 6:00-7:30 en Variante/Mamonal y cruce de Turbaco o en la ciudad; no medido)"
+      },
+      "alertas": [
+        "Precio desde supera 800 M COP"
+      ],
+      "dudas": [
+        "Antes del peaje: peaje Marahuaco esta en PR 16 (Arroyo Grande); Arroyo de Piedra parece antes, no verificado con mapa"
+      ],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/casa-del-mar-arroyo-de-piedra/foto1.jpg",
+          "tipo": "villa",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/68db29e321aaf_infocdn__gr-venta-casa-en-casa-del-mar-con-1758055746-5591-4141jpeg.jpeg",
+          "descripcion": "Casa con piscina en Condominio Casa del Mar (anuncio) (https://www.fincaraiz.com.co/casa-en-venta-en-arroyo-de-piedra-cartagena/192880857)"
+        },
+        {
+          "archivo": "assets/proyectos/casa-del-mar-arroyo-de-piedra/foto2.jpg",
+          "tipo": "villa",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/68db29e41042c_infocdn__gr-venta-casa-en-casa-del-mar-con-1758055749-3996-3325jpeg.jpeg",
+          "descripcion": "Piscina y fachada posterior (https://www.fincaraiz.com.co/casa-en-venta-en-arroyo-de-piedra-cartagena/192880857)"
+        },
+        {
+          "archivo": "assets/proyectos/casa-del-mar-arroyo-de-piedra/foto3.jpg",
+          "tipo": "villa",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/68db29e4e7e54_infocdn__gr-venta-casa-en-casa-del-mar-con-1758055752-5567-835jpeg.jpeg",
+          "descripcion": "Terraza con barra BBQ (https://www.fincaraiz.com.co/casa-en-venta-en-arroyo-de-piedra-cartagena/192880857)"
+        }
+      ],
+      "ya_en_base": false
+    },
+    {
+      "slug": "estuario-serena-del-mar",
+      "nombre": "Estuario (Serena del Mar)",
+      "variantes_nombre": [],
+      "tipo": "lote",
+      "desarrollador": "Novus Civitas",
+      "promotora": "no encontrado",
+      "constructora": "no encontrado",
+      "nit": null,
+      "macroproyecto": "Serena del Mar",
+      "ubicacion": "Isla en Serena del Mar con muelle a canales navegables",
+      "lat": null,
+      "lon": null,
+      "fuente_coordenadas": "",
+      "antes_del_peaje": true,
+      "estado": "en construccion",
+      "entrega": "~3 anos desde dic-2025 (El Universal)",
+      "lanzamiento": "",
+      "unidades_total": 99,
+      "precio_desde_cop": null,
+      "precio_hasta_cop": null,
+      "fecha_precio": "",
+      "area_desde_m2": null,
+      "area_hasta_m2": null,
+      "precio_m2_cop": null,
+      "habitaciones": "",
+      "tipologias": [
+        "99 lotes (todos vendidos); 9 casas en construccion por propietarios"
+      ],
+      "forma_pago": "no encontrado",
+      "fiducia": "no encontrado",
+      "licencia": "no encontrado",
+      "amenidades": [],
+      "distancia_mar": "no encontrado",
+      "renta_corta": "no encontrado",
+      "administracion_cop": null,
+      "sitio_web": "",
+      "instagram": "",
+      "fuentes": [
+        "https://www.eluniversal.com.co/economica/2025/12/15/los-nuevos-desarrollos-que-tendra-serena-del-mar-en-cartagena-en-el-2026/",
+        "https://www.fincaraiz.com.co/lote-en-venta-en-serena-del-mar-cartagena/193837071"
+      ],
+      "ruta_cotecmar": {
+        "km": null,
+        "min_sin_trafico": null,
+        "min_hora_pico_estimado": "no calculado: coordenadas del proyecto no encontradas"
+      },
+      "alertas": [
+        "Solo lotes en reventa (1.500 m2), precio muy alto"
+      ],
+      "dudas": [
+        "Coordenadas no encontradas"
+      ],
+      "imagenes": [],
+      "ya_en_base": false
+    }
+  ]
+}

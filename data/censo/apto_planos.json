@@ -1,0 +1,3415 @@
+{
+  "generated_at": "2026-12-08",
+  "peaje": {
+    "nombre": "Peaje Marahuaco (Concesion Ruta Costera / Via al Mar Cartagena-Barranquilla, Ruta 90A)",
+    "lat": 10.5745,
+    "lon": -75.4505,
+    "fuente": "OpenStreetMap nodos 60098193 (10.5745457,-75.4507194) y 2538689832 (10.5744891,-75.4504160) barrier=toll_booth name='Peaje Marahuaco' sobre Via Barranquilla-Cartagena ref 90A (editado 2026-03-16), consultado via api.openstreetmap.org 2026-12-08. Prensa: El Universal 2023-04-05 ('caseta de Marahuaco, ubicada en la Via del Mar'; alcalde pedia moverla al km 42 Loma de Arena) y reportes que lo ubican en km 16-17 jurisdiccion de Arroyo Grande en vez del km 43 planeado; tarifa cat. 1 22.200 COP desde 16-ene-2026 (El Heraldo). Queda ~2 km al norte de Doral (Km 13 Anillo Vial) y antes de Arroyo de Piedra; la via a Punta Canoa se desprende al sur del peaje (sin peaje). OSRM peaje->COTECMAR: 41,5 km / 46 min sin trafico.",
+    "notas": "Limite aplicado: lat < 10.5745 sobre el corredor 90A. LOOM/Luwana/Anaiwa (Arroyo Grande/Arroyo de Piedra, lat ~10.636) quedan despues del peaje."
+  },
+  "segmento": "Apartamentos sobre planos, preventa o en construccion (entrega 2026-2030), Zona Norte hasta el peaje Marahuaco",
+  "excluidos_del_segmento": [
+    "Castelo (Prodesa): terminado segun estrenarvivienda; reventa",
+    "Morros Eos / Kai / Io / Zoe / Eco: entregados",
+    "Canoes - Camino al Mar (Altos de Guayacanes): son casas, no apartamentos (Araujo y Segovia)",
+    "Maranta Contree (Conconcreto) y Alaia (Colpatria): casas",
+    "AKEN Mind Kanora Bay: lote + suite hotelera (ya en base)",
+    "Male Condominio / Male Beach, Ferrat by Monaco: lotes en Punta Canoa"
+  ],
+  "no_verificados": [
+    "Bivrantti Beach Club (La Boquilla): solo aparece en un listado de LaHaus via buscador; sin otra fuente",
+    "AMARE (Punta Canoa): solo en listado de LaHaus via buscador",
+    "Baltique (Cielo Mar): solo mencionado en un resultado de busqueda",
+    "Szenza: segun PropertiesCol son lotes, no apartamentos"
+  ],
+  "proyectos": [
+    {
+      "slug": "botanika",
+      "nombre": "Botanika Serena del Mar",
+      "variantes_nombre": [
+        "Botánika",
+        "Botanika Condominio"
+      ],
+      "tipo": "apto_planos",
+      "desarrollador": "Grupo DAER",
+      "promotora": "Promotora Botanika S.A.S.",
+      "constructora": "Grupo DAER",
+      "nit": "901.545.696-3 (Promotora Botanika S.A.S., segun base previa)",
+      "macroproyecto": "Serena del Mar",
+      "ubicacion": "Serena del Mar, Zona Coral, a ~700 m de Playa Muralla (playa concesionada)",
+      "lat": 10.5175969,
+      "lon": -75.4901746,
+      "fuente_coordenadas": "aproximada heredada de proyectos_comparados.json (no oficial)",
+      "antes_del_peaje": true,
+      "estado": "en construccion",
+      "entrega": "Etapa 4: dic-2027 (LaHaus, segun base previa); etapa 1 prometida 2S-2025 sin entrega confirmada",
+      "lanzamiento": "no encontrado",
+      "unidades_total": 600,
+      "precio_desde_cop": 650127807,
+      "precio_hasta_cop": null,
+      "fecha_precio": "2026-12-08 (portal Serena del Mar); LaHaus dic-2026: B2 68 m2 desde 583.152.378",
+      "area_desde_m2": 82.98,
+      "area_hasta_m2": null,
+      "precio_m2_cop": null,
+      "habitaciones": "2 hab + estudio, 2 banos",
+      "tipologias": [
+        "A 71 m2 priv.",
+        "A2 71 m2",
+        "B 68 m2",
+        "B2 68 m2",
+        "E 71 m2",
+        "F 68 m2"
+      ],
+      "forma_pago": "no encontrado",
+      "fiducia": "Alianza Fiduciaria (Fideicomiso Parqueo Lote Botanika, segun base previa)",
+      "licencia": "Curaduria 2: Res. 0102/2024 (etapas 1-2) y Res. 0063/2025 (etapas 3-4) segun base previa",
+      "amenidades": [
+        "Club house",
+        "Piscina familiar, jacuzzi y tiki bar",
+        "Piscina de ninos",
+        "Canchas deportivas",
+        "Paseos peatonales",
+        "+33 amenidades"
+      ],
+      "distancia_mar": "~700 m (portal Serena del Mar)",
+      "renta_corta": "no encontrado",
+      "administracion_cop": 539370,
+      "sitio_web": "https://botanikaserenadelmar.com/",
+      "instagram": "",
+      "fuentes": [
+        "https://serenadelmar.com.co/properties/botanika/",
+        "https://domusinmobiliaria.vip/blog/proyectos-serena-del-mar-cartagena/"
+      ],
+      "ruta_cotecmar": {
+        "km": 45.5,
+        "min_sin_trafico": 52,
+        "min_hora_pico_estimado": "68-83 min (OSRM sin trafico x1,3-1,6 por hora pico 6:00-7:30 en Perimetral/Pedro de Heredia/Variante; supuesto, no medido)"
+      },
+      "alertas": [
+        "Precio no incluye parqueadero segun portal Serena del Mar",
+        "Entrega de etapa 1 no confirmada (fecha original 2S-2025)"
+      ],
+      "dudas": [],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/botanika/logo.png",
+          "tipo": "logo",
+          "url_origen": "https://serenadelmar.com.co/wp-content/uploads/elementor/thumbs/thumbnail_logo-botanika-blanco-06-phuqh5puwnxnoe5ow9pe00bntvujcrll41nqw969s0.png",
+          "descripcion": "Logo del proyecto (portal Serena del Mar)"
+        },
+        {
+          "archivo": "assets/proyectos/botanika/foto1.jpg",
+          "tipo": "render",
+          "url_origen": "https://serenadelmar.com.co/wp-content/uploads/2021/12/Botanika-1-3.jpg",
+          "descripcion": "Render del proyecto publicado en el portal oficial de Serena del Mar"
+        },
+        {
+          "archivo": "assets/proyectos/botanika/foto2.jpg",
+          "tipo": "render",
+          "url_origen": "https://serenadelmar.com.co/wp-content/uploads/2021/12/Botanika.jpg",
+          "descripcion": "Render del proyecto publicado en el portal oficial de Serena del Mar"
+        }
+      ],
+      "ya_en_base": true
+    },
+    {
+      "slug": "morros-park-2",
+      "nombre": "Morros Park 2",
+      "variantes_nombre": [
+        "morros park II",
+        "Morros Park"
+      ],
+      "tipo": "apto_planos",
+      "desarrollador": "Epic Diseno + Construccion con Novus Civitas",
+      "promotora": "no encontrado",
+      "constructora": "Epic Diseno + Construccion",
+      "nit": null,
+      "macroproyecto": "Serena del Mar",
+      "ubicacion": "Linea de playa de Serena del Mar (Manzanillo del Mar), parque 'verde azul' a pocos pasos de la playa",
+      "lat": 10.51786,
+      "lon": -75.49598,
+      "fuente_coordenadas": "aproximada: pin de Morros Aura (fincaraiz 193364829), edificios contiguos en la linea de playa",
+      "antes_del_peaje": true,
+      "estado": "preventa",
+      "entrega": "2029 (morros.com.co segun base previa)",
+      "lanzamiento": "2025-12-27",
+      "unidades_total": 240,
+      "precio_desde_cop": 701350000,
+      "precio_hasta_cop": 1718100000,
+      "fecha_precio": "2026-12-08 portal Serena del Mar (desde); morros.com.co 2026-12-06 (hasta)",
+      "area_desde_m2": 51.25,
+      "area_hasta_m2": 186.6,
+      "precio_m2_cop": 13254000,
+      "habitaciones": "1, 2 y 3 alcobas",
+      "tipologias": [
+        "55,2 m2 731,75 M",
+        "113,35 m2 1.309 M",
+        "130,4 m2 1.718 M"
+      ],
+      "forma_pago": "no encontrado",
+      "fiducia": "Alianza Fiduciaria (citada por El Tiempo para Morros Vita; Park 2 no confirmado)",
+      "licencia": "no encontrado",
+      "amenidades": [
+        "Piscinas",
+        "Zona lounge",
+        "Jacuzzi",
+        "Parque que se une al mar"
+      ],
+      "distancia_mar": "pocos pasos (segunda linea)",
+      "renta_corta": "no encontrado",
+      "administracion_cop": null,
+      "sitio_web": "https://morrospark.com",
+      "instagram": "",
+      "fuentes": [
+        "https://serenadelmar.com.co/properties/morros-park/",
+        "https://morros.com.co/",
+        "https://www.eluniversal.com.co/informe-empresarial/2026/01/06/morros-park-2-la-nueva-opcion-habitacional-en-serena-del-mar/"
+      ],
+      "ruta_cotecmar": {
+        "km": 46.1,
+        "min_sin_trafico": 54,
+        "min_hora_pico_estimado": "70-86 min (OSRM sin trafico x1,3-1,6 por hora pico 6:00-7:30 en Perimetral/Pedro de Heredia/Variante; supuesto, no medido)"
+      },
+      "alertas": [
+        "Precio > 650 M en todas las tipologias"
+      ],
+      "dudas": [],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/morros-park-2/foto1.jpg",
+          "tipo": "render",
+          "url_origen": "https://serenadelmar.com.co/wp-content/uploads/2026/05/Morros-Park-1.jpg",
+          "descripcion": "Render del proyecto publicado en el portal oficial de Serena del Mar"
+        },
+        {
+          "archivo": "assets/proyectos/morros-park-2/foto2.jpg",
+          "tipo": "render",
+          "url_origen": "https://serenadelmar.com.co/wp-content/uploads/2026/05/Morros-Park-4-scaled.jpg",
+          "descripcion": "Render del proyecto publicado en el portal oficial de Serena del Mar"
+        },
+        {
+          "archivo": "assets/proyectos/morros-park-2/foto3.jpg",
+          "tipo": "render",
+          "url_origen": "https://serenadelmar.com.co/wp-content/uploads/2026/05/Morros-Park-5-scaled.jpg",
+          "descripcion": "Render del proyecto publicado en el portal oficial de Serena del Mar"
+        },
+        {
+          "archivo": "assets/proyectos/morros-park-2/foto4.jpg",
+          "tipo": "render",
+          "url_origen": "https://serenadelmar.com.co/wp-content/uploads/2022/11/Morros-Park-1.png",
+          "descripcion": "Render del proyecto publicado en el portal oficial de Serena del Mar"
+        }
+      ],
+      "ya_en_base": true
+    },
+    {
+      "slug": "morros-vita",
+      "nombre": "Morros Vita",
+      "variantes_nombre": [],
+      "tipo": "apto_planos",
+      "desarrollador": "Epic Diseno + Construccion con Novus Civitas",
+      "promotora": "no encontrado",
+      "constructora": "Epic Diseno + Construccion",
+      "nit": null,
+      "macroproyecto": "Serena del Mar",
+      "ubicacion": "Primera linea de playa de Serena del Mar, salida directa a la playa",
+      "lat": 10.51786,
+      "lon": -75.49598,
+      "fuente_coordenadas": "aproximada: pin de Morros Aura (fincaraiz), mismo frente de playa",
+      "antes_del_peaje": true,
+      "estado": "en construccion",
+      "entrega": "finales de 2028 (30 meses desde mar-2026, El Universal / El Tiempo)",
+      "lanzamiento": "no encontrado",
+      "unidades_total": 226,
+      "precio_desde_cop": 549090000,
+      "precio_hasta_cop": 1659680000,
+      "fecha_precio": "2026-12-08 portal Serena del Mar (desde 38,5 m2); morros.com.co 2026-12-06",
+      "area_desde_m2": 38.5,
+      "area_hasta_m2": 109.3,
+      "precio_m2_cop": 14262000,
+      "habitaciones": "estudio, 1-3 alcobas",
+      "tipologias": [],
+      "forma_pago": "no encontrado",
+      "fiducia": "Alianza Fiduciaria (punto de equilibrio nov-2025 y requisitos de Alianza Fiduciaria, El Tiempo)",
+      "licencia": "no encontrado",
+      "amenidades": [
+        "Piscinas",
+        "Salida directa a playa"
+      ],
+      "distancia_mar": "frente al mar",
+      "renta_corta": "no encontrado",
+      "administracion_cop": null,
+      "sitio_web": "https://morros.com.co/",
+      "instagram": "",
+      "fuentes": [
+        "https://serenadelmar.com.co/properties/morros-vita/",
+        "https://www.eltiempo.com/mas-contenido/morros-vita-inicia-construccion-3540702",
+        "https://www.eluniversal.com.co/informe-empresarial/2026/03/12/morros-vita-asi-sera-el-ultimo-proyecto-en-la-linea-de-playa-de-serena-del-mar/"
+      ],
+      "ruta_cotecmar": {
+        "km": 46.1,
+        "min_sin_trafico": 54,
+        "min_hora_pico_estimado": "70-86 min (OSRM sin trafico x1,3-1,6 por hora pico 6:00-7:30 en Perimetral/Pedro de Heredia/Variante; supuesto, no medido)"
+      },
+      "alertas": [
+        "Unidad 'desde' es de 38,5 m2 (aparta-estudio); 2 alcobas > 1.100 M"
+      ],
+      "dudas": [],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/morros-vita/foto1.jpg",
+          "tipo": "render",
+          "url_origen": "https://serenadelmar.com.co/wp-content/uploads/2024/12/Morros-Vita.jpg",
+          "descripcion": "Render del proyecto publicado en el portal oficial de Serena del Mar"
+        },
+        {
+          "archivo": "assets/proyectos/morros-vita/foto2.jpg",
+          "tipo": "render",
+          "url_origen": "https://serenadelmar.com.co/wp-content/uploads/2024/12/Morros-Vita-2-1.jpg",
+          "descripcion": "Render del proyecto publicado en el portal oficial de Serena del Mar"
+        },
+        {
+          "archivo": "assets/proyectos/morros-vita/foto3.jpg",
+          "tipo": "render",
+          "url_origen": "https://serenadelmar.com.co/wp-content/uploads/2024/12/Morros-Vita-4.jpg",
+          "descripcion": "Render del proyecto publicado en el portal oficial de Serena del Mar"
+        }
+      ],
+      "ya_en_base": true
+    },
+    {
+      "slug": "morros-aura",
+      "nombre": "Morros Aura",
+      "variantes_nombre": [],
+      "tipo": "apto_planos",
+      "desarrollador": "Epic Diseno + Construccion con Novus Civitas",
+      "promotora": "no encontrado",
+      "constructora": "Epic Diseno + Construccion",
+      "nit": null,
+      "macroproyecto": "Serena del Mar",
+      "ubicacion": "Linea de playa de Serena del Mar (penultimo proyecto frente al mar)",
+      "lat": 10.51786,
+      "lon": -75.49598,
+      "fuente_coordenadas": "pin fincaraiz 193364829 (cesion Morros Aura)",
+      "antes_del_peaje": true,
+      "estado": "en construccion",
+      "entrega": "julio 2027 (base previa); un anuncio de cesion dic-2026 dice 2028",
+      "lanzamiento": "no encontrado",
+      "unidades_total": null,
+      "precio_desde_cop": 688520000,
+      "precio_hasta_cop": 1298010000,
+      "fecha_precio": "2026-12-08 portal Serena del Mar; morros.com.co 2026-12-06",
+      "area_desde_m2": 45,
+      "area_hasta_m2": 109.5,
+      "precio_m2_cop": 15300000,
+      "habitaciones": "1-3 alcobas",
+      "tipologias": [],
+      "forma_pago": "no encontrado",
+      "fiducia": "no encontrado",
+      "licencia": "no encontrado",
+      "amenidades": [
+        "Piscinas",
+        "Carril de nado",
+        "Jacuzzi",
+        "Spa",
+        "Gimnasio"
+      ],
+      "distancia_mar": "frente al mar",
+      "renta_corta": "no encontrado",
+      "administracion_cop": null,
+      "sitio_web": "https://morros.com.co/",
+      "instagram": "",
+      "fuentes": [
+        "https://serenadelmar.com.co/properties/morros-aura/",
+        "https://www.fincaraiz.com.co/apartamento-en-venta-en-manzanillo-cartagena/193364829"
+      ],
+      "ruta_cotecmar": {
+        "km": 46.1,
+        "min_sin_trafico": 54,
+        "min_hora_pico_estimado": "70-86 min (OSRM sin trafico x1,3-1,6 por hora pico 6:00-7:30 en Perimetral/Pedro de Heredia/Variante; supuesto, no medido)"
+      },
+      "alertas": [
+        "Precio > 650 M",
+        "Fecha de entrega se corre de 2027 a 2028 segun cesion"
+      ],
+      "dudas": [],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/morros-aura/foto1.jpg",
+          "tipo": "render",
+          "url_origen": "https://serenadelmar.com.co/wp-content/uploads/2023/12/Morros-Aura.jpg",
+          "descripcion": "Render del proyecto publicado en el portal oficial de Serena del Mar"
+        },
+        {
+          "archivo": "assets/proyectos/morros-aura/foto2.jpg",
+          "tipo": "render",
+          "url_origen": "https://serenadelmar.com.co/wp-content/uploads/2023/12/Morros-Aura-4.jpg",
+          "descripcion": "Render del proyecto publicado en el portal oficial de Serena del Mar"
+        },
+        {
+          "archivo": "assets/proyectos/morros-aura/foto3.jpg",
+          "tipo": "render",
+          "url_origen": "https://serenadelmar.com.co/wp-content/uploads/2023/12/Morros-Aura-1-1.jpg",
+          "descripcion": "Render del proyecto publicado en el portal oficial de Serena del Mar"
+        },
+        {
+          "archivo": "assets/proyectos/morros-aura/foto4.jpg",
+          "tipo": "render",
+          "url_origen": "https://serenadelmar.com.co/wp-content/uploads/2023/12/Morros-Aura-3-1.jpg",
+          "descripcion": "Render del proyecto publicado en el portal oficial de Serena del Mar"
+        }
+      ],
+      "ya_en_base": true
+    },
+    {
+      "slug": "trevi",
+      "nombre": "Trevi",
+      "variantes_nombre": [],
+      "tipo": "apto_planos",
+      "desarrollador": "Prodesa y Cia S.A.",
+      "promotora": "no encontrado",
+      "constructora": "Prodesa",
+      "nit": "800.200.598-2",
+      "macroproyecto": "Serena del Mar",
+      "ubicacion": "Serena del Mar, Zona Gran Canal, cerca de la terminal de transportes Zona Norte",
+      "lat": 10.505645,
+      "lon": -75.472684,
+      "fuente_coordenadas": "estrenarvivienda.com/trevi/42621 (pin generico compartido con Castelo/Inawa; aproximado)",
+      "antes_del_peaje": true,
+      "estado": "en construccion",
+      "entrega": "no encontrado",
+      "lanzamiento": "no encontrado",
+      "unidades_total": 262,
+      "precio_desde_cop": 570000000,
+      "precio_hasta_cop": null,
+      "fecha_precio": "estrenarvivienda dic-2026; portal Serena del Mar: desde 578 M",
+      "area_desde_m2": 66.52,
+      "area_hasta_m2": 88,
+      "precio_m2_cop": 8569000,
+      "habitaciones": "2 hab, 2 banos",
+      "tipologias": [],
+      "forma_pago": "no encontrado",
+      "fiducia": "Credicorp Capital (estrenarvivienda)",
+      "licencia": "no encontrado",
+      "amenidades": [
+        "Piscina",
+        "Bahia para asoleadoras",
+        "Guarderia",
+        "Gimnasio",
+        "Salon comunal"
+      ],
+      "distancia_mar": "no encontrado",
+      "renta_corta": "no encontrado",
+      "administracion_cop": null,
+      "sitio_web": "https://prodesa.com/proyecto-de-vivienda/cartagena/serena-del-mar/",
+      "instagram": "",
+      "fuentes": [
+        "https://serenadelmar.com.co/properties/trevi/",
+        "https://www.estrenarvivienda.com/trevi/42621",
+        "https://www.lahaus.com/pd/cartagena/trevi"
+      ],
+      "ruta_cotecmar": {
+        "km": 42.9,
+        "min_sin_trafico": 45,
+        "min_hora_pico_estimado": "58-72 min (OSRM sin trafico x1,3-1,6 por hora pico 6:00-7:30 en Perimetral/Pedro de Heredia/Variante; supuesto, no medido)"
+      },
+      "alertas": [],
+      "dudas": [
+        "Fecha de entrega no publicada; varias torres ya entregadas (reventas 2024)"
+      ],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/trevi/logo.png",
+          "tipo": "logo",
+          "url_origen": "https://serenadelmar.com.co/wp-content/uploads/elementor/thumbs/Logo-Trevi-ov8clirdvg6jfxl0i7ytlpnka7t108iadphy4t4yzk.png",
+          "descripcion": "Logo del proyecto (portal Serena del Mar)"
+        },
+        {
+          "archivo": "assets/proyectos/trevi/foto1.jpg",
+          "tipo": "render",
+          "url_origen": "https://serenadelmar.com.co/wp-content/uploads/2022/01/Trevi.png",
+          "descripcion": "Render del proyecto publicado en el portal oficial de Serena del Mar"
+        },
+        {
+          "archivo": "assets/proyectos/trevi/foto2.jpg",
+          "tipo": "render",
+          "url_origen": "https://serenadelmar.com.co/wp-content/uploads/2023/05/Trevi-1.jpg",
+          "descripcion": "Render del proyecto publicado en el portal oficial de Serena del Mar"
+        },
+        {
+          "archivo": "assets/proyectos/trevi/foto3.jpg",
+          "tipo": "render",
+          "url_origen": "https://serenadelmar.com.co/wp-content/uploads/2023/05/Trevi.jpg",
+          "descripcion": "Render del proyecto publicado en el portal oficial de Serena del Mar"
+        }
+      ],
+      "ya_en_base": false
+    },
+    {
+      "slug": "strada",
+      "nombre": "Strada",
+      "variantes_nombre": [],
+      "tipo": "apto_planos",
+      "desarrollador": "Prodesa y Cia S.A.",
+      "promotora": "no encontrado",
+      "constructora": "Prodesa",
+      "nit": "800.200.598-2",
+      "macroproyecto": "Serena del Mar",
+      "ubicacion": "Serena del Mar, Zona Gran Canal, franja aledana a Trevi y Castelo, cerca del Hospital",
+      "lat": 10.515644,
+      "lon": -75.470045,
+      "fuente_coordenadas": "estrenarvivienda.com/strada/44703",
+      "antes_del_peaje": true,
+      "estado": "en construccion",
+      "entrega": "no encontrado",
+      "lanzamiento": "no encontrado",
+      "unidades_total": 278,
+      "precio_desde_cop": 412000000,
+      "precio_hasta_cop": null,
+      "fecha_precio": "estrenarvivienda dic-2026 (portal SdM: desde 426 M)",
+      "area_desde_m2": 42.61,
+      "area_hasta_m2": null,
+      "precio_m2_cop": 9669000,
+      "habitaciones": "1-2 hab",
+      "tipologias": [],
+      "forma_pago": "no encontrado",
+      "fiducia": "Credicorp Capital (estrenarvivienda)",
+      "licencia": "no encontrado",
+      "amenidades": [
+        "Gimnasio",
+        "Piscina"
+      ],
+      "distancia_mar": "no encontrado",
+      "renta_corta": "no encontrado",
+      "administracion_cop": null,
+      "sitio_web": "https://prodesa.com/",
+      "instagram": "",
+      "fuentes": [
+        "https://serenadelmar.com.co/properties/strada/",
+        "https://www.estrenarvivienda.com/strada/44703"
+      ],
+      "ruta_cotecmar": {
+        "km": 42.8,
+        "min_sin_trafico": 46,
+        "min_hora_pico_estimado": "60-74 min (OSRM sin trafico x1,3-1,6 por hora pico 6:00-7:30 en Perimetral/Pedro de Heredia/Variante; supuesto, no medido)"
+      },
+      "alertas": [],
+      "dudas": [],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/strada/foto1.jpg",
+          "tipo": "render",
+          "url_origen": "https://serenadelmar.com.co/wp-content/uploads/2023/04/Strada-1.png",
+          "descripcion": "Render del proyecto publicado en el portal oficial de Serena del Mar"
+        },
+        {
+          "archivo": "assets/proyectos/strada/foto2.jpg",
+          "tipo": "render",
+          "url_origen": "https://serenadelmar.com.co/wp-content/uploads/2022/11/Strada-4.jpg",
+          "descripcion": "Render del proyecto publicado en el portal oficial de Serena del Mar"
+        },
+        {
+          "archivo": "assets/proyectos/strada/foto3.jpg",
+          "tipo": "render",
+          "url_origen": "https://serenadelmar.com.co/wp-content/uploads/2022/11/Strada-3-1.jpg",
+          "descripcion": "Render del proyecto publicado en el portal oficial de Serena del Mar"
+        }
+      ],
+      "ya_en_base": false
+    },
+    {
+      "slug": "praseo",
+      "nombre": "Praseo",
+      "variantes_nombre": [],
+      "tipo": "apto_planos",
+      "desarrollador": "Prodesa y Cia S.A.",
+      "promotora": "no encontrado",
+      "constructora": "Prodesa",
+      "nit": "800.200.598-2",
+      "macroproyecto": "Serena del Mar",
+      "ubicacion": "Serena del Mar, Zona Coral, segunda linea del mar de Manzanillo, acceso por via Manzanillo del Mar",
+      "lat": 10.5175,
+      "lon": -75.487,
+      "fuente_coordenadas": "aproximada (Zona Coral, junto a Botanika/Capriella); no oficial",
+      "antes_del_peaje": true,
+      "estado": "en construccion",
+      "entrega": "no encontrado",
+      "lanzamiento": "no encontrado",
+      "unidades_total": 592,
+      "precio_desde_cop": 440000000,
+      "precio_hasta_cop": null,
+      "fecha_precio": "2026-12-08 portal Serena del Mar (LaHaus: ~387 M antiguo)",
+      "area_desde_m2": 49,
+      "area_hasta_m2": null,
+      "precio_m2_cop": 8980000,
+      "habitaciones": "1-2 hab (split)",
+      "tipologias": [],
+      "forma_pago": "no encontrado",
+      "fiducia": "no encontrado",
+      "licencia": "no encontrado",
+      "amenidades": [],
+      "distancia_mar": "~5 min (segunda linea)",
+      "renta_corta": "no encontrado",
+      "administracion_cop": null,
+      "sitio_web": "https://prodesa.com/",
+      "instagram": "",
+      "fuentes": [
+        "https://serenadelmar.com.co/properties/praseo/",
+        "https://www.lahaus.com/pd/cartagena/praseo",
+        "https://domusinmobiliaria.vip/blog/proyectos-serena-del-mar-cartagena/"
+      ],
+      "ruta_cotecmar": {
+        "km": 45.0,
+        "min_sin_trafico": 52,
+        "min_hora_pico_estimado": "68-83 min (OSRM sin trafico x1,3-1,6 por hora pico 6:00-7:30 en Perimetral/Pedro de Heredia/Variante; supuesto, no medido)"
+      },
+      "alertas": [],
+      "dudas": [
+        "Fiducia y entrega no publicadas"
+      ],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/praseo/foto1.jpg",
+          "tipo": "render",
+          "url_origen": "https://serenadelmar.com.co/wp-content/uploads/2023/04/Praseo-5.png",
+          "descripcion": "Render del proyecto publicado en el portal oficial de Serena del Mar"
+        },
+        {
+          "archivo": "assets/proyectos/praseo/foto2.jpg",
+          "tipo": "render",
+          "url_origen": "https://serenadelmar.com.co/wp-content/uploads/2022/11/Praseo-3.png",
+          "descripcion": "Render del proyecto publicado en el portal oficial de Serena del Mar"
+        },
+        {
+          "archivo": "assets/proyectos/praseo/foto3.jpg",
+          "tipo": "render",
+          "url_origen": "https://serenadelmar.com.co/wp-content/uploads/2022/11/Praseo-4.png",
+          "descripcion": "Render del proyecto publicado en el portal oficial de Serena del Mar"
+        },
+        {
+          "archivo": "assets/proyectos/praseo/foto4.jpg",
+          "tipo": "render",
+          "url_origen": "https://serenadelmar.com.co/wp-content/uploads/2022/11/Praseo-1.png",
+          "descripcion": "Render del proyecto publicado en el portal oficial de Serena del Mar"
+        }
+      ],
+      "ya_en_base": false
+    },
+    {
+      "slug": "capriella",
+      "nombre": "Capriella",
+      "variantes_nombre": [],
+      "tipo": "apto_planos",
+      "desarrollador": "Prodesa y Cia S.A.",
+      "promotora": "no encontrado",
+      "constructora": "Prodesa",
+      "nit": "800.200.598-2",
+      "macroproyecto": "Serena del Mar",
+      "ubicacion": "Serena del Mar, Zona Coral, a 5 min de la playa concesionada, cerca de Manzanillo del Mar",
+      "lat": 10.5175,
+      "lon": -75.487,
+      "fuente_coordenadas": "aproximada (Zona Coral); no oficial",
+      "antes_del_peaje": true,
+      "estado": "en construccion",
+      "entrega": "no encontrado",
+      "lanzamiento": "no encontrado",
+      "unidades_total": 480,
+      "precio_desde_cop": null,
+      "precio_hasta_cop": null,
+      "fecha_precio": "",
+      "area_desde_m2": 58,
+      "area_hasta_m2": null,
+      "precio_m2_cop": null,
+      "habitaciones": "2 alc.",
+      "tipologias": [],
+      "forma_pago": "no encontrado",
+      "fiducia": "no encontrado",
+      "licencia": "no encontrado",
+      "amenidades": [
+        "Zonas de juegos",
+        "Piscina adultos y ninos",
+        "Coworking",
+        "Senderos",
+        "Salon de ejercicios",
+        "BBQ"
+      ],
+      "distancia_mar": "no encontrado",
+      "renta_corta": "no encontrado",
+      "administracion_cop": null,
+      "sitio_web": "https://prodesa.com/",
+      "instagram": "",
+      "fuentes": [
+        "https://serenadelmar.com.co/properties/capriella/",
+        "https://domusinmobiliaria.vip/blog/proyectos-serena-del-mar-cartagena/"
+      ],
+      "ruta_cotecmar": {
+        "km": 45.0,
+        "min_sin_trafico": 52,
+        "min_hora_pico_estimado": "68-83 min (OSRM sin trafico x1,3-1,6 por hora pico 6:00-7:30 en Perimetral/Pedro de Heredia/Variante; supuesto, no medido)"
+      },
+      "alertas": [],
+      "dudas": [
+        "Precio de constructora no publicado; reventas 360-390 M (zona_norte.json)",
+        "Varias torres ya entregadas"
+      ],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/capriella/foto1.jpg",
+          "tipo": "render",
+          "url_origen": "https://serenadelmar.com.co/wp-content/uploads/2022/11/Capriella.jpg",
+          "descripcion": "Render del proyecto publicado en el portal oficial de Serena del Mar"
+        },
+        {
+          "archivo": "assets/proyectos/capriella/foto2.jpg",
+          "tipo": "render",
+          "url_origen": "https://serenadelmar.com.co/wp-content/uploads/2023/05/Capriella-1.jpg",
+          "descripcion": "Render del proyecto publicado en el portal oficial de Serena del Mar"
+        },
+        {
+          "archivo": "assets/proyectos/capriella/foto3.jpg",
+          "tipo": "render",
+          "url_origen": "https://serenadelmar.com.co/wp-content/uploads/2023/05/Capriella.jpg",
+          "descripcion": "Render del proyecto publicado en el portal oficial de Serena del Mar"
+        }
+      ],
+      "ya_en_base": false
+    },
+    {
+      "slug": "san-marco",
+      "nombre": "San Marco Serena del Mar",
+      "variantes_nombre": [],
+      "tipo": "apto_planos",
+      "desarrollador": "Amarilo S.A.S.",
+      "promotora": "no encontrado",
+      "constructora": "Amarilo",
+      "nit": null,
+      "macroproyecto": "Serena del Mar",
+      "ubicacion": "Serena del Mar, agrupacion 21 lote Gran Canal 2, entre Palladio (norte) y lote Gran Canal 3A; Boulevard Serenisima",
+      "lat": 10.500220637635,
+      "lon": -75.471469575562,
+      "fuente_coordenadas": "amarilo.com.co/proyecto/san-marco-serena-del-mar (mapa)",
+      "antes_del_peaje": true,
+      "estado": "sobre planos",
+      "entrega": "2027 (fincaraiz)",
+      "lanzamiento": "no encontrado",
+      "unidades_total": 380,
+      "precio_desde_cop": 558000000,
+      "precio_hasta_cop": 1100000000,
+      "fecha_precio": "fincaraiz act. 2026-10-21",
+      "area_desde_m2": 60,
+      "area_hasta_m2": 115,
+      "precio_m2_cop": 9300000,
+      "habitaciones": "1-3 hab",
+      "tipologias": [
+        "60 m2 558 M",
+        "76 m2 758 M",
+        "94 m2 926 M",
+        "104 m2 1.030 M",
+        "115 m2 1.100 M"
+      ],
+      "forma_pago": "Financiacion 70% (fincaraiz)",
+      "fiducia": "no encontrado",
+      "licencia": "no encontrado",
+      "amenidades": [],
+      "distancia_mar": "no encontrado",
+      "renta_corta": "no encontrado",
+      "administracion_cop": null,
+      "sitio_web": "https://amarilo.com.co/proyecto/san-marco-serena-del-mar",
+      "instagram": "",
+      "fuentes": [
+        "https://amarilo.com.co/proyecto/san-marco-serena-del-mar",
+        "https://www.fincaraiz.com.co/san-marco-apartamento-en-venta-en-serena-del-mar-cartagena/10806438",
+        "https://serenadelmar.com.co/properties/san-marco/"
+      ],
+      "ruta_cotecmar": {
+        "km": 44.2,
+        "min_sin_trafico": 49,
+        "min_hora_pico_estimado": "64-78 min (OSRM sin trafico x1,3-1,6 por hora pico 6:00-7:30 en Perimetral/Pedro de Heredia/Variante; supuesto, no medido)"
+      },
+      "alertas": [],
+      "dudas": [],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/san-marco/logo.png",
+          "tipo": "logo",
+          "url_origen": "https://serenadelmar.com.co/wp-content/uploads/elementor/thumbs/Logo-Amarilo-pknvo1as1iitof3qzte95oc655y28fx4hhnjeluqrk.png",
+          "descripcion": "Logo de la constructora Amarilo (portal Serena del Mar); no es logo propio del proyecto"
+        },
+        {
+          "archivo": "assets/proyectos/san-marco/foto1.jpg",
+          "tipo": "render",
+          "url_origen": "https://serenadelmar.com.co/wp-content/uploads/2024/04/San-Marco-2.jpg",
+          "descripcion": "Render del proyecto publicado en el portal oficial de Serena del Mar"
+        },
+        {
+          "archivo": "assets/proyectos/san-marco/foto2.jpg",
+          "tipo": "render",
+          "url_origen": "https://serenadelmar.com.co/wp-content/uploads/2024/03/San-Marco-5.jpg",
+          "descripcion": "Render del proyecto publicado en el portal oficial de Serena del Mar"
+        },
+        {
+          "archivo": "assets/proyectos/san-marco/foto3.jpg",
+          "tipo": "render",
+          "url_origen": "https://serenadelmar.com.co/wp-content/uploads/2024/03/San-Marco-4.jpg",
+          "descripcion": "Render del proyecto publicado en el portal oficial de Serena del Mar"
+        },
+        {
+          "archivo": "assets/proyectos/san-marco/foto4.jpg",
+          "tipo": "render",
+          "url_origen": "https://serenadelmar.com.co/wp-content/uploads/2024/03/San-Marco-6.jpg",
+          "descripcion": "Render del proyecto publicado en el portal oficial de Serena del Mar"
+        }
+      ],
+      "ya_en_base": false
+    },
+    {
+      "slug": "torrechiara",
+      "nombre": "Torrechiara",
+      "variantes_nombre": [
+        "Torre Chiara"
+      ],
+      "tipo": "apto_planos",
+      "desarrollador": "Amarilo S.A.S.",
+      "promotora": "no encontrado",
+      "constructora": "Amarilo",
+      "nit": null,
+      "macroproyecto": "Serena del Mar",
+      "ubicacion": "Serena del Mar, Zona Gran Canal, frente a la Calle Comercial y cerca del Hospital",
+      "lat": 10.504,
+      "lon": -75.471,
+      "fuente_coordenadas": "aproximada (Gran Canal, junto a Hospital Serena del Mar); no oficial",
+      "antes_del_peaje": true,
+      "estado": "en construccion",
+      "entrega": "no encontrado",
+      "lanzamiento": "no encontrado",
+      "unidades_total": 400,
+      "precio_desde_cop": 486831852,
+      "precio_hasta_cop": null,
+      "fecha_precio": "2026-12-08 portal Serena del Mar",
+      "area_desde_m2": 54,
+      "area_hasta_m2": 77,
+      "precio_m2_cop": 9015000,
+      "habitaciones": "hasta 2 hab + estudio",
+      "tipologias": [],
+      "forma_pago": "no encontrado",
+      "fiducia": "no encontrado",
+      "licencia": "no encontrado",
+      "amenidades": [
+        "Salon de juegos",
+        "Gimnasio",
+        "Terraza bar y BBQ",
+        "Piscinas",
+        "Jacuzzi, turco y sauna",
+        "Cancha multiple"
+      ],
+      "distancia_mar": "no encontrado",
+      "renta_corta": "no encontrado",
+      "administracion_cop": null,
+      "sitio_web": "",
+      "instagram": "",
+      "fuentes": [
+        "https://serenadelmar.com.co/properties/torre-chiara/",
+        "https://amarilo.com.co/grandes-desarrollos/serena-del-mar",
+        "https://www.ciencuadras.com/proyecto-de-vivienda/amarilo-s-a-s-torrechiara-cartagena-2259"
+      ],
+      "ruta_cotecmar": {
+        "km": 43.2,
+        "min_sin_trafico": 46,
+        "min_hora_pico_estimado": "60-74 min (OSRM sin trafico x1,3-1,6 por hora pico 6:00-7:30 en Perimetral/Pedro de Heredia/Variante; supuesto, no medido)"
+      },
+      "alertas": [],
+      "dudas": [
+        "Domus: 'en construccion, en entrega y en venta'; fecha de entrega de unidades en venta no publicada"
+      ],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/torrechiara/logo.png",
+          "tipo": "logo",
+          "url_origen": "https://serenadelmar.com.co/wp-content/uploads/elementor/thumbs/Torre-chiara-logo-Blanco-owjghyrjlidivdi23z5dcu9szi2t7xhbb93ey42iow.png",
+          "descripcion": "Logo del proyecto (portal Serena del Mar)"
+        },
+        {
+          "archivo": "assets/proyectos/torrechiara/foto1.jpg",
+          "tipo": "render",
+          "url_origen": "https://serenadelmar.com.co/wp-content/uploads/2021/06/Torrechiara.png",
+          "descripcion": "Render del proyecto publicado en el portal oficial de Serena del Mar"
+        },
+        {
+          "archivo": "assets/proyectos/torrechiara/foto2.jpg",
+          "tipo": "render",
+          "url_origen": "https://serenadelmar.com.co/wp-content/uploads/2020/09/Torrechiara-2.jpg",
+          "descripcion": "Render del proyecto publicado en el portal oficial de Serena del Mar"
+        },
+        {
+          "archivo": "assets/proyectos/torrechiara/foto3.jpg",
+          "tipo": "render",
+          "url_origen": "https://serenadelmar.com.co/wp-content/uploads/2020/09/Torrechiara.jpg",
+          "descripcion": "Render del proyecto publicado en el portal oficial de Serena del Mar"
+        }
+      ],
+      "ya_en_base": false
+    },
+    {
+      "slug": "palladio",
+      "nombre": "Palladio",
+      "variantes_nombre": [],
+      "tipo": "apto_planos",
+      "desarrollador": "Amarilo S.A.S.",
+      "promotora": "no encontrado",
+      "constructora": "Amarilo",
+      "nit": null,
+      "macroproyecto": "Serena del Mar",
+      "ubicacion": "Serena del Mar, Zona Gran Canal, vista al Gran Canal, contiguo al norte de San Marco",
+      "lat": 10.5012,
+      "lon": -75.4712,
+      "fuente_coordenadas": "inferida: contiguo al norte de San Marco (descripcion fincaraiz)",
+      "antes_del_peaje": true,
+      "estado": "en construccion",
+      "entrega": "no encontrado",
+      "lanzamiento": "no encontrado",
+      "unidades_total": null,
+      "precio_desde_cop": 495218000,
+      "precio_hasta_cop": 746000000,
+      "fecha_precio": "2026-12-08 portal SdM; Metrocuadrado 61 m2 655 M / 78 m2 746 M",
+      "area_desde_m2": 55,
+      "area_hasta_m2": 78,
+      "precio_m2_cop": 9004000,
+      "habitaciones": "1-3 hab",
+      "tipologias": [],
+      "forma_pago": "no encontrado",
+      "fiducia": "no encontrado",
+      "licencia": "no encontrado",
+      "amenidades": [
+        "Business office",
+        "Gimnasio",
+        "Solarium",
+        "Cuarto de masajes"
+      ],
+      "distancia_mar": "no encontrado",
+      "renta_corta": "no encontrado",
+      "administracion_cop": null,
+      "sitio_web": "",
+      "instagram": "",
+      "fuentes": [
+        "https://serenadelmar.com.co/properties/palladio/",
+        "https://www.metrocuadrado.com/proyecto/palladio/17855-C0042-01",
+        "https://domusinmobiliaria.vip/blog/proyectos-serena-del-mar-cartagena/"
+      ],
+      "ruta_cotecmar": {
+        "km": 44.5,
+        "min_sin_trafico": 50,
+        "min_hora_pico_estimado": "65-80 min (OSRM sin trafico x1,3-1,6 por hora pico 6:00-7:30 en Perimetral/Pedro de Heredia/Variante; supuesto, no medido)"
+      },
+      "alertas": [],
+      "dudas": [
+        "Domus: 'en construccion y en entrega'; hay reventas de 2024. Confirmar si quedan unidades sobre planos"
+      ],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/palladio/foto1.jpg",
+          "tipo": "render",
+          "url_origen": "https://serenadelmar.com.co/wp-content/uploads/2019/08/Palladio_cover2_Serena_del_Mar_Cartagena.jpg",
+          "descripcion": "Render del proyecto publicado en el portal oficial de Serena del Mar"
+        }
+      ],
+      "ya_en_base": false
+    },
+    {
+      "slug": "zinnia",
+      "nombre": "Zinnia Club House",
+      "variantes_nombre": [],
+      "tipo": "apto_planos",
+      "desarrollador": "Mejia Villegas Constructores S.A.",
+      "promotora": "no encontrado",
+      "constructora": "Mejia Villegas",
+      "nit": null,
+      "macroproyecto": "Serena del Mar",
+      "ubicacion": "Serena del Mar, al lado del Gran Canal, a pocos metros de la Universidad de los Andes, vista a lagos",
+      "lat": 10.5076,
+      "lon": -75.4716,
+      "fuente_coordenadas": "aproximada: OSM Universidad de los Andes Sede Caribe (10.5076385,-75.4715599), proyecto contiguo",
+      "antes_del_peaje": true,
+      "estado": "en construccion",
+      "entrega": "Etapa 2: entrega inmediata; etapas siguientes en construccion (mejiavillegas.com)",
+      "lanzamiento": "no encontrado",
+      "unidades_total": null,
+      "precio_desde_cop": 563805000,
+      "precio_hasta_cop": null,
+      "fecha_precio": "mejiavillegas.com dic-2026 (portal SdM: 596 M)",
+      "area_desde_m2": 61.74,
+      "area_hasta_m2": 116.6,
+      "precio_m2_cop": 9132000,
+      "habitaciones": "1-3 hab",
+      "tipologias": [],
+      "forma_pago": "no encontrado",
+      "fiducia": "no encontrado",
+      "licencia": "no encontrado",
+      "amenidades": [
+        "Club House >1.400 m2",
+        "14 torres",
+        "Vista a lagos"
+      ],
+      "distancia_mar": "no encontrado",
+      "renta_corta": "no encontrado",
+      "administracion_cop": null,
+      "sitio_web": "https://mejiavillegas.com/proyectos/zinnia/",
+      "instagram": "",
+      "fuentes": [
+        "https://mejiavillegas.com/proyectos/zinnia/",
+        "https://serenadelmar.com.co/properties/zinnia-2/"
+      ],
+      "ruta_cotecmar": {
+        "km": 42.9,
+        "min_sin_trafico": 46,
+        "min_hora_pico_estimado": "60-74 min (OSRM sin trafico x1,3-1,6 por hora pico 6:00-7:30 en Perimetral/Pedro de Heredia/Variante; supuesto, no medido)"
+      },
+      "alertas": [],
+      "dudas": [],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/zinnia/foto1.jpg",
+          "tipo": "render",
+          "url_origen": "https://serenadelmar.com.co/wp-content/uploads/2021/06/Zinnia.png",
+          "descripcion": "Render del proyecto publicado en el portal oficial de Serena del Mar"
+        },
+        {
+          "archivo": "assets/proyectos/zinnia/foto2.jpg",
+          "tipo": "render",
+          "url_origen": "https://mejiavillegas.com/wp-content/uploads/2026/01/8f2333f78e5570c14e2717df1eeaa2aa.jpg",
+          "descripcion": "Imagen de mejiavillegas.com (Zinnia)"
+        }
+      ],
+      "ya_en_base": false
+    },
+    {
+      "slug": "inawa",
+      "nombre": "Inawa Serena del Mar",
+      "variantes_nombre": [],
+      "tipo": "apto_planos",
+      "desarrollador": "Constructora Colpatria",
+      "promotora": "no encontrado",
+      "constructora": "Constructora Colpatria",
+      "nit": null,
+      "macroproyecto": "Serena del Mar",
+      "ubicacion": "Serena del Mar, Zona Coral, a 5 min de la playa concesionada",
+      "lat": 10.505645,
+      "lon": -75.472684,
+      "fuente_coordenadas": "estrenarvivienda.com/inawa/45133 (pin generico, aproximado)",
+      "antes_del_peaje": true,
+      "estado": "en construccion",
+      "entrega": "3T-2027 (estrenarvivienda)",
+      "lanzamiento": "no encontrado",
+      "unidades_total": 720,
+      "precio_desde_cop": 652003236,
+      "precio_hasta_cop": 701036209,
+      "fecha_precio": "portal SdM dic-2026: 652 M; estrenarvivienda: 701 M (73,17 m2); Feria Tu Casa ago-2026: 684,9 M",
+      "area_desde_m2": 73.17,
+      "area_hasta_m2": null,
+      "precio_m2_cop": 8911000,
+      "habitaciones": "2 hab, 2 banos",
+      "tipologias": [],
+      "forma_pago": "no encontrado",
+      "fiducia": "Alianza Fiduciaria (estrenarvivienda)",
+      "licencia": "no encontrado",
+      "amenidades": [
+        "Salon social",
+        "Senderos",
+        "Piscinas"
+      ],
+      "distancia_mar": "~5 min",
+      "renta_corta": "no encontrado",
+      "administracion_cop": null,
+      "sitio_web": "",
+      "instagram": "",
+      "fuentes": [
+        "https://serenadelmar.com.co/properties/inawa/",
+        "https://www.estrenarvivienda.com/inawa/45133",
+        "https://www.eluniversal.com.co/cartagena/2026/08/21/feria-tu-casa-2026-en-gran-manzana-vivienda-vis-y-no-vis-desde-153-millones/"
+      ],
+      "ruta_cotecmar": {
+        "km": 42.9,
+        "min_sin_trafico": 45,
+        "min_hora_pico_estimado": "58-72 min (OSRM sin trafico x1,3-1,6 por hora pico 6:00-7:30 en Perimetral/Pedro de Heredia/Variante; supuesto, no medido)"
+      },
+      "alertas": [],
+      "dudas": [],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/inawa/foto1.jpg",
+          "tipo": "render",
+          "url_origen": "https://serenadelmar.com.co/wp-content/uploads/2023/04/Inawa.png",
+          "descripcion": "Render del proyecto publicado en el portal oficial de Serena del Mar"
+        },
+        {
+          "archivo": "assets/proyectos/inawa/foto2.jpg",
+          "tipo": "render",
+          "url_origen": "https://serenadelmar.com.co/wp-content/uploads/2023/03/Inawa-1-1.jpg",
+          "descripcion": "Render del proyecto publicado en el portal oficial de Serena del Mar"
+        },
+        {
+          "archivo": "assets/proyectos/inawa/foto3.jpg",
+          "tipo": "render",
+          "url_origen": "https://serenadelmar.com.co/wp-content/uploads/2023/03/Inawa-2.jpg",
+          "descripcion": "Render del proyecto publicado en el portal oficial de Serena del Mar"
+        }
+      ],
+      "ya_en_base": false
+    },
+    {
+      "slug": "brenta",
+      "nombre": "Brenta",
+      "variantes_nombre": [],
+      "tipo": "apto_planos",
+      "desarrollador": "Cusezar",
+      "promotora": "no encontrado",
+      "constructora": "Cusezar",
+      "nit": null,
+      "macroproyecto": "Serena del Mar",
+      "ubicacion": "Serena del Mar, Zona Portal (cerca de Tierra Baja / Terminal de Transporte del Norte)",
+      "lat": 10.506837,
+      "lon": -75.470923,
+      "fuente_coordenadas": "estrenarvivienda.com/brenta/51214",
+      "antes_del_peaje": true,
+      "estado": "sobre planos",
+      "entrega": "1T-2028 (estrenarvivienda)",
+      "lanzamiento": "feb-2026",
+      "unidades_total": 1344,
+      "precio_desde_cop": 288000000,
+      "precio_hasta_cop": 308000000,
+      "fecha_precio": "estrenarvivienda dic-2026; portal SdM: 150 SMMLV, ref. ~308 M estimado a 2028",
+      "area_desde_m2": 33.08,
+      "area_hasta_m2": 48.07,
+      "precio_m2_cop": null,
+      "habitaciones": "1-2 hab (VIS)",
+      "tipologias": [
+        "VIS 150 SMMLV"
+      ],
+      "forma_pago": "no encontrado",
+      "fiducia": "no encontrado",
+      "licencia": "no encontrado",
+      "amenidades": [
+        "Piscinas",
+        "Gimnasio",
+        "BBQ",
+        "Zona mascotas",
+        "Sendero de trote",
+        "Salones sociales"
+      ],
+      "distancia_mar": "no encontrado",
+      "renta_corta": "no encontrado",
+      "administracion_cop": null,
+      "sitio_web": "",
+      "instagram": "",
+      "fuentes": [
+        "https://serenadelmar.com.co/properties/brenta/",
+        "https://www.estrenarvivienda.com/brenta/51214",
+        "https://www.eluniversal.com.co/economica/2026/02/20/cusezar-debuta-en-cartagena-y-trae-1334-unidades-de-vis-en-serena-del-mar/"
+      ],
+      "ruta_cotecmar": {
+        "km": 42.8,
+        "min_sin_trafico": 45,
+        "min_hora_pico_estimado": "58-72 min (OSRM sin trafico x1,3-1,6 por hora pico 6:00-7:30 en Perimetral/Pedro de Heredia/Variante; supuesto, no medido)"
+      },
+      "alertas": [
+        "VIS: precio atado a SMMLV del ano de escrituracion; aptos muy pequenos (33-48 m2)",
+        "Obra gris (sin pintura ni estuco) segun estrenarvivienda"
+      ],
+      "dudas": [],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/brenta/foto1.jpg",
+          "tipo": "render",
+          "url_origen": "https://serenadelmar.com.co/wp-content/uploads/2026/02/Brenta-1-1.jpg",
+          "descripcion": "Render del proyecto publicado en el portal oficial de Serena del Mar"
+        },
+        {
+          "archivo": "assets/proyectos/brenta/foto2.jpg",
+          "tipo": "render",
+          "url_origen": "https://serenadelmar.com.co/wp-content/uploads/2026/02/BRENTA-6.jpg",
+          "descripcion": "Render del proyecto publicado en el portal oficial de Serena del Mar"
+        },
+        {
+          "archivo": "assets/proyectos/brenta/foto3.jpg",
+          "tipo": "render",
+          "url_origen": "https://serenadelmar.com.co/wp-content/uploads/2026/02/Brenta-3-1.jpg",
+          "descripcion": "Render del proyecto publicado en el portal oficial de Serena del Mar"
+        }
+      ],
+      "ya_en_base": false
+    },
+    {
+      "slug": "diporto",
+      "nombre": "Diporto Gran Canal",
+      "variantes_nombre": [],
+      "tipo": "apto_planos",
+      "desarrollador": "Conaltura con Novus Civitas",
+      "promotora": "no encontrado",
+      "constructora": "Conaltura",
+      "nit": null,
+      "macroproyecto": "Serena del Mar",
+      "ubicacion": "Serena del Mar, Zona Gran Canal, con muelle privado y conexion al mar",
+      "lat": 10.505,
+      "lon": -75.473,
+      "fuente_coordenadas": "aproximada (Gran Canal); no oficial",
+      "antes_del_peaje": true,
+      "estado": "sobre planos",
+      "entrega": "no encontrado",
+      "lanzamiento": "2026",
+      "unidades_total": null,
+      "precio_desde_cop": 706000000,
+      "precio_hasta_cop": null,
+      "fecha_precio": "2026-12-08 portal Serena del Mar",
+      "area_desde_m2": 64.5,
+      "area_hasta_m2": 121.75,
+      "precio_m2_cop": 10946000,
+      "habitaciones": "",
+      "tipologias": [],
+      "forma_pago": "no encontrado",
+      "fiducia": "no encontrado",
+      "licencia": "no encontrado",
+      "amenidades": [
+        "Piscina panoramica",
+        "Coworking",
+        "Mirador al Gran Canal",
+        "Muelle privado",
+        "Salon de hobbies",
+        "Salon social con terraza"
+      ],
+      "distancia_mar": "no encontrado",
+      "renta_corta": "no encontrado",
+      "administracion_cop": null,
+      "sitio_web": "",
+      "instagram": "",
+      "fuentes": [
+        "https://serenadelmar.com.co/properties/diporto/",
+        "https://domusinmobiliaria.vip/blog/proyectos-serena-del-mar-cartagena/",
+        "https://www.eluniversal.com.co/cartagena/2026/04/22/feria-tu-casa-2026-en-cartagena-mas-de-22-proyectos-vis-y-no-vis-disponibles-desde-este-viernes/"
+      ],
+      "ruta_cotecmar": {
+        "km": 42.9,
+        "min_sin_trafico": 45,
+        "min_hora_pico_estimado": "58-72 min (OSRM sin trafico x1,3-1,6 por hora pico 6:00-7:30 en Perimetral/Pedro de Heredia/Variante; supuesto, no medido)"
+      },
+      "alertas": [
+        "Precio > 650 M"
+      ],
+      "dudas": [],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/diporto/foto1.jpg",
+          "tipo": "render",
+          "url_origen": "https://serenadelmar.com.co/wp-content/uploads/2026/05/Diporto-5.jpg",
+          "descripcion": "Render del proyecto publicado en el portal oficial de Serena del Mar"
+        },
+        {
+          "archivo": "assets/proyectos/diporto/foto2.jpg",
+          "tipo": "render",
+          "url_origen": "https://serenadelmar.com.co/wp-content/uploads/2026/05/Diporto-4-scaled.jpg",
+          "descripcion": "Render del proyecto publicado en el portal oficial de Serena del Mar"
+        },
+        {
+          "archivo": "assets/proyectos/diporto/foto3.jpg",
+          "tipo": "render",
+          "url_origen": "https://serenadelmar.com.co/wp-content/uploads/2026/05/Diporto-3-scaled.jpg",
+          "descripcion": "Render del proyecto publicado en el portal oficial de Serena del Mar"
+        }
+      ],
+      "ya_en_base": false
+    },
+    {
+      "slug": "coralia-nativa",
+      "nombre": "Coralia Nativa",
+      "variantes_nombre": [
+        "Coralia"
+      ],
+      "tipo": "apto_planos",
+      "desarrollador": "Conaltura",
+      "promotora": "no encontrado",
+      "constructora": "Conaltura",
+      "nit": null,
+      "macroproyecto": "Serena del Mar",
+      "ubicacion": "Serena del Mar, Zona Coral",
+      "lat": 10.5175,
+      "lon": -75.487,
+      "fuente_coordenadas": "aproximada (Zona Coral); no oficial",
+      "antes_del_peaje": true,
+      "estado": "en construccion",
+      "entrega": "no encontrado",
+      "lanzamiento": "no encontrado",
+      "unidades_total": null,
+      "precio_desde_cop": 628100000,
+      "precio_hasta_cop": null,
+      "fecha_precio": "2026-12-08 portal Serena del Mar",
+      "area_desde_m2": 73.31,
+      "area_hasta_m2": 98.6,
+      "precio_m2_cop": 8568000,
+      "habitaciones": "",
+      "tipologias": [],
+      "forma_pago": "no encontrado",
+      "fiducia": "no encontrado",
+      "licencia": "no encontrado",
+      "amenidades": [
+        "Experiencia tipo resort",
+        "Operador de renta corta"
+      ],
+      "distancia_mar": "no encontrado",
+      "renta_corta": "si (modelo de rentas cortas con operador profesional, portal SdM)",
+      "administracion_cop": null,
+      "sitio_web": "",
+      "instagram": "",
+      "fuentes": [
+        "https://serenadelmar.com.co/properties/coralia/",
+        "https://domusinmobiliaria.vip/blog/proyectos-serena-del-mar-cartagena/"
+      ],
+      "ruta_cotecmar": {
+        "km": 45.0,
+        "min_sin_trafico": 52,
+        "min_hora_pico_estimado": "68-83 min (OSRM sin trafico x1,3-1,6 por hora pico 6:00-7:30 en Perimetral/Pedro de Heredia/Variante; supuesto, no medido)"
+      },
+      "alertas": [],
+      "dudas": [
+        "Fiducia, entrega y comision del operador no publicadas"
+      ],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/coralia-nativa/foto1.jpg",
+          "tipo": "render",
+          "url_origen": "https://serenadelmar.com.co/wp-content/uploads/2023/10/Coralia.jpg",
+          "descripcion": "Render del proyecto publicado en el portal oficial de Serena del Mar"
+        },
+        {
+          "archivo": "assets/proyectos/coralia-nativa/foto2.jpg",
+          "tipo": "render",
+          "url_origen": "https://serenadelmar.com.co/wp-content/uploads/2026/02/Coralia-Nativa-1.jpg",
+          "descripcion": "Render del proyecto publicado en el portal oficial de Serena del Mar"
+        },
+        {
+          "archivo": "assets/proyectos/coralia-nativa/foto3.jpg",
+          "tipo": "render",
+          "url_origen": "https://serenadelmar.com.co/wp-content/uploads/2026/02/Coralia-Nativa-3.jpeg",
+          "descripcion": "Render del proyecto publicado en el portal oficial de Serena del Mar"
+        },
+        {
+          "archivo": "assets/proyectos/coralia-nativa/foto4.jpg",
+          "tipo": "render",
+          "url_origen": "https://serenadelmar.com.co/wp-content/uploads/2026/02/Coralia-Nativa-3.jpg",
+          "descripcion": "Render del proyecto publicado en el portal oficial de Serena del Mar"
+        }
+      ],
+      "ya_en_base": false
+    },
+    {
+      "slug": "varenna",
+      "nombre": "Varenna",
+      "variantes_nombre": [],
+      "tipo": "apto_planos",
+      "desarrollador": "Cicon + Constructora EMMA",
+      "promotora": "no encontrado",
+      "constructora": "Cicon / EMMA",
+      "nit": null,
+      "macroproyecto": "Serena del Mar",
+      "ubicacion": "Serena del Mar",
+      "lat": 10.505,
+      "lon": -75.473,
+      "fuente_coordenadas": "aproximada (Serena del Mar); no oficial",
+      "antes_del_peaje": true,
+      "estado": "en construccion",
+      "entrega": "no encontrado",
+      "lanzamiento": "no encontrado",
+      "unidades_total": 387,
+      "precio_desde_cop": 766705083,
+      "precio_hasta_cop": null,
+      "fecha_precio": "2026-12-08 portal Serena del Mar",
+      "area_desde_m2": 73.67,
+      "area_hasta_m2": null,
+      "precio_m2_cop": 10407000,
+      "habitaciones": "",
+      "tipologias": [],
+      "forma_pago": "no encontrado",
+      "fiducia": "no encontrado",
+      "licencia": "no encontrado",
+      "amenidades": [
+        "Piscina infinita",
+        "Spa, sauna, turco",
+        "Gimnasio",
+        "Rooftop deck",
+        "Coworking",
+        "Parque mascotas"
+      ],
+      "distancia_mar": "no encontrado",
+      "renta_corta": "no encontrado",
+      "administracion_cop": null,
+      "sitio_web": "",
+      "instagram": "",
+      "fuentes": [
+        "https://serenadelmar.com.co/properties/varenna/",
+        "https://www.lahaus.com/nuevo/varenna-serena-del-mar/cartagena",
+        "https://domusinmobiliaria.vip/blog/proyectos-serena-del-mar-cartagena/"
+      ],
+      "ruta_cotecmar": {
+        "km": 42.9,
+        "min_sin_trafico": 45,
+        "min_hora_pico_estimado": "58-72 min (OSRM sin trafico x1,3-1,6 por hora pico 6:00-7:30 en Perimetral/Pedro de Heredia/Variante; supuesto, no medido)"
+      },
+      "alertas": [
+        "Precio > 650 M"
+      ],
+      "dudas": [
+        "LaHaus lo marca 'ya no disponible'; Domus 'en construccion y en venta'"
+      ],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/varenna/logo.png",
+          "tipo": "logo",
+          "url_origen": "https://serenadelmar.com.co/wp-content/uploads/elementor/thumbs/Varenna_logo_blanco-04-p83ahtwl1k0uoxoajs5oe41ca21t0czyma3vbb1w5c.png",
+          "descripcion": "Logo del proyecto (portal Serena del Mar)"
+        },
+        {
+          "archivo": "assets/proyectos/varenna/foto1.jpg",
+          "tipo": "render",
+          "url_origen": "https://serenadelmar.com.co/wp-content/uploads/2021/06/Varenna.png",
+          "descripcion": "Render del proyecto publicado en el portal oficial de Serena del Mar"
+        },
+        {
+          "archivo": "assets/proyectos/varenna/foto2.jpg",
+          "tipo": "render",
+          "url_origen": "https://serenadelmar.com.co/wp-content/uploads/2021/05/Varenna-1-1.jpg",
+          "descripcion": "Render del proyecto publicado en el portal oficial de Serena del Mar"
+        },
+        {
+          "archivo": "assets/proyectos/varenna/foto3.jpg",
+          "tipo": "render",
+          "url_origen": "https://serenadelmar.com.co/wp-content/uploads/2021/05/Varenna.jpg",
+          "descripcion": "Render del proyecto publicado en el portal oficial de Serena del Mar"
+        }
+      ],
+      "ya_en_base": false
+    },
+    {
+      "slug": "meraki",
+      "nombre": "Meraki",
+      "variantes_nombre": [],
+      "tipo": "apto_planos",
+      "desarrollador": "Meraki (marca propia; razon social no encontrada)",
+      "promotora": "no encontrado",
+      "constructora": "no encontrado",
+      "nit": null,
+      "macroproyecto": "Serena del Mar",
+      "ubicacion": "Serena del Mar, Zona Campanos, vista al campo de golf y zona Los Lagos",
+      "lat": 10.499,
+      "lon": -75.479,
+      "fuente_coordenadas": "aproximada (Zona Campanos); no oficial",
+      "antes_del_peaje": true,
+      "estado": "en construccion",
+      "entrega": "no encontrado",
+      "lanzamiento": "no encontrado",
+      "unidades_total": null,
+      "precio_desde_cop": 1236672000,
+      "precio_hasta_cop": null,
+      "fecha_precio": "2026-12-08 portal Serena del Mar (LaHaus antiguo: ~676 M)",
+      "area_desde_m2": 66,
+      "area_hasta_m2": 289.64,
+      "precio_m2_cop": null,
+      "habitaciones": "",
+      "tipologias": [],
+      "forma_pago": "no encontrado",
+      "fiducia": "no encontrado",
+      "licencia": "no encontrado",
+      "amenidades": [
+        "Club residencial 10.000 m2",
+        "Restaurante",
+        "Cava",
+        "Cine",
+        "Coworking"
+      ],
+      "distancia_mar": "no encontrado",
+      "renta_corta": "no encontrado",
+      "administracion_cop": null,
+      "sitio_web": "",
+      "instagram": "",
+      "fuentes": [
+        "https://serenadelmar.com.co/properties/meraki-2/",
+        "https://www.lahaus.com/ed/cartagena/meraki"
+      ],
+      "ruta_cotecmar": {
+        "km": 44.4,
+        "min_sin_trafico": 50,
+        "min_hora_pico_estimado": "65-80 min (OSRM sin trafico x1,3-1,6 por hora pico 6:00-7:30 en Perimetral/Pedro de Heredia/Variante; supuesto, no medido)"
+      },
+      "alertas": [
+        "Precio > 800 M"
+      ],
+      "dudas": [],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/meraki/foto1.jpg",
+          "tipo": "render",
+          "url_origen": "https://serenadelmar.com.co/wp-content/uploads/2025/01/Meraki.jpg",
+          "descripcion": "Render del proyecto publicado en el portal oficial de Serena del Mar"
+        },
+        {
+          "archivo": "assets/proyectos/meraki/foto2.jpg",
+          "tipo": "render",
+          "url_origen": "https://serenadelmar.com.co/wp-content/uploads/2019/08/Meraki-4.png",
+          "descripcion": "Render del proyecto publicado en el portal oficial de Serena del Mar"
+        },
+        {
+          "archivo": "assets/proyectos/meraki/foto3.jpg",
+          "tipo": "render",
+          "url_origen": "https://serenadelmar.com.co/wp-content/uploads/2019/08/Meraki-6.jpg",
+          "descripcion": "Render del proyecto publicado en el portal oficial de Serena del Mar"
+        },
+        {
+          "archivo": "assets/proyectos/meraki/foto4.jpg",
+          "tipo": "render",
+          "url_origen": "https://serenadelmar.com.co/wp-content/uploads/2019/08/Meraki-1-2.jpg",
+          "descripcion": "Render del proyecto publicado en el portal oficial de Serena del Mar"
+        }
+      ],
+      "ya_en_base": false
+    },
+    {
+      "slug": "altozano",
+      "nombre": "Altozano",
+      "variantes_nombre": [],
+      "tipo": "apto_planos",
+      "desarrollador": "Arias Serna Saravia con Novus Civitas",
+      "promotora": "no encontrado",
+      "constructora": "Arias Serna Saravia",
+      "nit": null,
+      "macroproyecto": "Serena del Mar",
+      "ubicacion": "Serena del Mar, Zona Campanos, sobre un cerro con vista al golf y al lago de Estuario",
+      "lat": 10.499,
+      "lon": -75.479,
+      "fuente_coordenadas": "aproximada (Zona Campanos); no oficial",
+      "antes_del_peaje": true,
+      "estado": "en construccion",
+      "entrega": "2a etapa en construccion y lanzamiento de 3a etapa (El Universal 2025-12-15)",
+      "lanzamiento": "no encontrado",
+      "unidades_total": null,
+      "precio_desde_cop": 1544000000,
+      "precio_hasta_cop": null,
+      "fecha_precio": "2026-12-08 portal Serena del Mar",
+      "area_desde_m2": 85,
+      "area_hasta_m2": 239.07,
+      "precio_m2_cop": null,
+      "habitaciones": "",
+      "tipologias": [],
+      "forma_pago": "no encontrado",
+      "fiducia": "no encontrado",
+      "licencia": "no encontrado",
+      "amenidades": [
+        "Club house con lounge bar",
+        "Jacuzzis",
+        "Piscinas",
+        "Senderos ecologicos",
+        "Restaurante mediterraneo"
+      ],
+      "distancia_mar": "no encontrado",
+      "renta_corta": "no encontrado",
+      "administracion_cop": null,
+      "sitio_web": "",
+      "instagram": "",
+      "fuentes": [
+        "https://serenadelmar.com.co/properties/altozano/",
+        "https://www.eluniversal.com.co/economica/2025/12/15/los-nuevos-desarrollos-que-tendra-serena-del-mar-en-cartagena-en-el-2026/"
+      ],
+      "ruta_cotecmar": {
+        "km": 44.4,
+        "min_sin_trafico": 50,
+        "min_hora_pico_estimado": "65-80 min (OSRM sin trafico x1,3-1,6 por hora pico 6:00-7:30 en Perimetral/Pedro de Heredia/Variante; supuesto, no medido)"
+      },
+      "alertas": [
+        "Precio > 800 M"
+      ],
+      "dudas": [],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/altozano/foto1.jpg",
+          "tipo": "render",
+          "url_origen": "https://serenadelmar.com.co/wp-content/uploads/2019/08/altozano-amenidades01.jpg",
+          "descripcion": "Render del proyecto publicado en el portal oficial de Serena del Mar"
+        },
+        {
+          "archivo": "assets/proyectos/altozano/foto2.jpg",
+          "tipo": "render",
+          "url_origen": "https://serenadelmar.com.co/wp-content/uploads/2019/08/Altozano-2.png",
+          "descripcion": "Render del proyecto publicado en el portal oficial de Serena del Mar"
+        }
+      ],
+      "ya_en_base": false
+    },
+    {
+      "slug": "altana",
+      "nombre": "Altana",
+      "variantes_nombre": [],
+      "tipo": "apto_planos",
+      "desarrollador": "Grupo DAER",
+      "promotora": "no encontrado",
+      "constructora": "Grupo DAER",
+      "nit": null,
+      "macroproyecto": "Serena del Mar",
+      "ubicacion": "Serena del Mar, Zona Gran Canal",
+      "lat": 10.505,
+      "lon": -75.473,
+      "fuente_coordenadas": "aproximada (Gran Canal); no oficial",
+      "antes_del_peaje": true,
+      "estado": "en construccion",
+      "entrega": "no encontrado",
+      "lanzamiento": "no encontrado",
+      "unidades_total": null,
+      "precio_desde_cop": 402162483,
+      "precio_hasta_cop": null,
+      "fecha_precio": "2026-12-08 portal Serena del Mar (no incluye parqueadero)",
+      "area_desde_m2": 61.92,
+      "area_hasta_m2": null,
+      "precio_m2_cop": 6495000,
+      "habitaciones": "",
+      "tipologias": [],
+      "forma_pago": "no encontrado",
+      "fiducia": "no encontrado",
+      "licencia": "no encontrado",
+      "amenidades": [
+        "Altanas privadas",
+        "Piscina infinita",
+        "Club de ninos",
+        "Rooftop",
+        "Coworking cafe",
+        "Lock-in suites"
+      ],
+      "distancia_mar": "no encontrado",
+      "renta_corta": "no encontrado",
+      "administracion_cop": null,
+      "sitio_web": "",
+      "instagram": "",
+      "fuentes": [
+        "https://serenadelmar.com.co/properties/altana/",
+        "https://domusinmobiliaria.vip/blog/proyectos-serena-del-mar-cartagena/"
+      ],
+      "ruta_cotecmar": {
+        "km": 42.9,
+        "min_sin_trafico": 45,
+        "min_hora_pico_estimado": "58-72 min (OSRM sin trafico x1,3-1,6 por hora pico 6:00-7:30 en Perimetral/Pedro de Heredia/Variante; supuesto, no medido)"
+      },
+      "alertas": [],
+      "dudas": [
+        "Base previa: Altana 380 unidades con reventas de 2021; Domus lo lista 'en construccion, en entrega y en venta'. Confirmar si hay etapa nueva sobre planos y si el precio publicado sigue vigente"
+      ],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/altana/logo.png",
+          "tipo": "logo",
+          "url_origen": "https://serenadelmar.com.co/wp-content/uploads/elementor/thumbs/Logo-Atlanta-122x122-oc134hi3wuau6pbva5teng2308u5nd4wjpyoaauogo.png",
+          "descripcion": "Logo del proyecto (portal Serena del Mar)"
+        },
+        {
+          "archivo": "assets/proyectos/altana/foto1.jpg",
+          "tipo": "render",
+          "url_origen": "https://serenadelmar.com.co/wp-content/uploads/2019/11/Copia-de-PROYECTO-ALTANA-GRUPO-DEAR.png",
+          "descripcion": "Render del proyecto publicado en el portal oficial de Serena del Mar"
+        }
+      ],
+      "ya_en_base": false
+    },
+    {
+      "slug": "bali-serena",
+      "nombre": "Bali Serena del Mar",
+      "variantes_nombre": [],
+      "tipo": "mixto",
+      "desarrollador": "Pulso",
+      "promotora": "no encontrado",
+      "constructora": "Pulso",
+      "nit": null,
+      "macroproyecto": "Serena del Mar",
+      "ubicacion": "Serena del Mar (master plan), 14 min del Centro y 26 min de Mamonal segun promotor",
+      "lat": null,
+      "lon": null,
+      "fuente_coordenadas": "no encontrado",
+      "antes_del_peaje": true,
+      "estado": "preventa",
+      "entrega": "no encontrado",
+      "lanzamiento": "pre-lanzamiento (Domus nov-2026)",
+      "unidades_total": null,
+      "precio_desde_cop": null,
+      "precio_hasta_cop": null,
+      "fecha_precio": "",
+      "area_desde_m2": 35,
+      "area_hasta_m2": null,
+      "precio_m2_cop": null,
+      "habitaciones": "apartamentos desde 35 m2 y casas desde 125 m2",
+      "tipologias": [],
+      "forma_pago": "no encontrado",
+      "fiducia": "no encontrado",
+      "licencia": "no encontrado",
+      "amenidades": [
+        "Playa balinesa con cuerpo de agua",
+        "Comercio tematico",
+        "Gimnasio",
+        "Jacuzzi"
+      ],
+      "distancia_mar": "no encontrado",
+      "renta_corta": "si (apartamentos destinados a rentas cortas, portal SdM)",
+      "administracion_cop": null,
+      "sitio_web": "",
+      "instagram": "",
+      "fuentes": [
+        "https://serenadelmar.com.co/properties/bali/",
+        "https://domusinmobiliaria.vip/blog/proyectos-serena-del-mar-cartagena/"
+      ],
+      "ruta_cotecmar": {
+        "km": null,
+        "min_sin_trafico": null,
+        "min_hora_pico_estimado": "no calculado (sin coordenadas)"
+      },
+      "alertas": [],
+      "dudas": [
+        "No confundir con 'Bali - Parque Heredia' (VIS, otro proyecto)",
+        "Precio no publicado"
+      ],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/bali-serena/foto1.jpg",
+          "tipo": "render",
+          "url_origen": "https://serenadelmar.com.co/wp-content/uploads/2026/10/Bali-1.jpg",
+          "descripcion": "Render del proyecto publicado en el portal oficial de Serena del Mar"
+        },
+        {
+          "archivo": "assets/proyectos/bali-serena/foto2.jpg",
+          "tipo": "render",
+          "url_origen": "https://serenadelmar.com.co/wp-content/uploads/2026/10/Bali-4.jpg",
+          "descripcion": "Render del proyecto publicado en el portal oficial de Serena del Mar"
+        },
+        {
+          "archivo": "assets/proyectos/bali-serena/foto3.jpg",
+          "tipo": "render",
+          "url_origen": "https://serenadelmar.com.co/wp-content/uploads/2026/10/Bali-3.jpg",
+          "descripcion": "Render del proyecto publicado en el portal oficial de Serena del Mar"
+        }
+      ],
+      "ya_en_base": false
+    },
+    {
+      "slug": "kabah",
+      "nombre": "Mayacoba Kabah",
+      "variantes_nombre": [
+        "Kabah"
+      ],
+      "tipo": "apto_planos",
+      "desarrollador": "Constructora Bolivar",
+      "promotora": "no encontrado",
+      "constructora": "Constructora Bolivar",
+      "nit": null,
+      "macroproyecto": "Mayacoba",
+      "ubicacion": "Mayacoba, Manzanillo del Mar, Zona Norte",
+      "lat": 10.529829107802565,
+      "lon": -75.46353354232808,
+      "fuente_coordenadas": "constructorabolivar.com (schema latitude/longitude)",
+      "antes_del_peaje": true,
+      "estado": "sobre planos",
+      "entrega": "2029 (ciencuadras, segun base previa)",
+      "lanzamiento": "no encontrado",
+      "unidades_total": null,
+      "precio_desde_cop": 317358980,
+      "precio_hasta_cop": 340030000,
+      "fecha_precio": "constructorabolivar.com 2026-12-08",
+      "area_desde_m2": 50,
+      "area_hasta_m2": null,
+      "precio_m2_cop": 6801000,
+      "habitaciones": "1-2 alc. (VIS)",
+      "tipologias": [
+        "Tipo 50: 50/44 m2, 2 alc, 340.030.000",
+        "Altillo+terraza 1 alc 317.358.980"
+      ],
+      "forma_pago": "no encontrado",
+      "fiducia": "no encontrado",
+      "licencia": "no encontrado",
+      "amenidades": [
+        "4 piscinas",
+        "Coworking",
+        "Voley playa",
+        "Terraza",
+        "Gimnasio",
+        "Certificacion EDGE"
+      ],
+      "distancia_mar": "no encontrado",
+      "renta_corta": "no encontrado",
+      "administracion_cop": null,
+      "sitio_web": "https://www.constructorabolivar.com/proyectos-vivienda/cartagena/kabah",
+      "instagram": "",
+      "fuentes": [
+        "https://www.constructorabolivar.com/proyectos-vivienda/cartagena/kabah",
+        "https://www.fincaraiz.com.co/mayacoba-kabah-apartamento-en-venta-en-manzanillo-cartagena/194683029"
+      ],
+      "ruta_cotecmar": {
+        "km": 41.3,
+        "min_sin_trafico": 44,
+        "min_hora_pico_estimado": "57-70 min (OSRM sin trafico x1,3-1,6 por hora pico 6:00-7:30 en Perimetral/Pedro de Heredia/Variante; supuesto, no medido)"
+      },
+      "alertas": [
+        "VIS pequeno (44 m2 privados), entrega lejana"
+      ],
+      "dudas": [],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/kabah/logo.png",
+          "tipo": "logo",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/6b0dbc7d857a3_infocdn__qjipcvanqsuukg3fvjftahietqn03led9xbfopkxpng.png",
+          "descripcion": "Logo del proyecto (Fincaraiz)"
+        },
+        {
+          "archivo": "assets/proyectos/kabah/foto1.jpg",
+          "tipo": "render",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/6b0dbc7e4f34b_infocdn__jvptrus39coqseqvvnqqnuzo075kaccq0yktyne8jpg.jpg",
+          "descripcion": "Imagen publicada en el anuncio del proyecto en Fincaraiz"
+        },
+        {
+          "archivo": "assets/proyectos/kabah/foto2.jpg",
+          "tipo": "render",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/6b0dbc7ed6219_infocdn__alipkinaevqgyi0oohlmb9iqohg6rwzetivwjlvujpg.jpg",
+          "descripcion": "Imagen publicada en el anuncio del proyecto en Fincaraiz"
+        },
+        {
+          "archivo": "assets/proyectos/kabah/foto3.jpg",
+          "tipo": "render",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/6b0dbc7e147a9_infocdn__phg2uyn6en4ppyjji3b77dkyy7mkwksevivnhr8kjpg.jpg",
+          "descripcion": "Imagen publicada en el anuncio del proyecto en Fincaraiz"
+        },
+        {
+          "archivo": "assets/proyectos/kabah/foto4.jpg",
+          "tipo": "render",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/6b0dbc7ebea51_infocdn__xj36ajbz9kmvb4r6k9tlmjy3umrf6au0bvsbtwfjjpg.jpg",
+          "descripcion": "Imagen publicada en el anuncio del proyecto en Fincaraiz"
+        }
+      ],
+      "ya_en_base": true
+    },
+    {
+      "slug": "isola-praia",
+      "nombre": "Isola Praia",
+      "variantes_nombre": [
+        "Ísola Praia"
+      ],
+      "tipo": "apto_planos",
+      "desarrollador": "Constructora Bolivar",
+      "promotora": "no encontrado",
+      "constructora": "Constructora Bolivar",
+      "nit": null,
+      "macroproyecto": "Mayacoba / Manzanillo",
+      "ubicacion": "Primera linea de playa, Manzanillo del Mar",
+      "lat": 10.526022,
+      "lon": -75.4945081,
+      "fuente_coordenadas": "fincaraiz 194666553",
+      "antes_del_peaje": true,
+      "estado": "en construccion",
+      "entrega": "1T-2027 (estrenarvivienda) / 2027 (fincaraiz)",
+      "lanzamiento": "no encontrado",
+      "unidades_total": null,
+      "precio_desde_cop": 832750000,
+      "precio_hasta_cop": 2551688152,
+      "fecha_precio": "constructorabolivar.com 2026-12-08",
+      "area_desde_m2": 51,
+      "area_hasta_m2": 155,
+      "precio_m2_cop": 16328000,
+      "habitaciones": "1-3 alc.",
+      "tipologias": [
+        "Tipo 50 piso 1: 832,75 M",
+        "Tipo 77: 1.131-1.529 M",
+        "Tipo 131: 1.940-2.531 M",
+        "Tipo 155: 2.552 M"
+      ],
+      "forma_pago": "no encontrado",
+      "fiducia": "Fiduciaria Davivienda (estrenarvivienda)",
+      "licencia": "no encontrado",
+      "amenidades": [
+        "Club de playa",
+        "Piscinas",
+        "Gimnasio",
+        "Terrazas BBQ",
+        "Yoga"
+      ],
+      "distancia_mar": "primera linea de playa",
+      "renta_corta": "no encontrado",
+      "administracion_cop": null,
+      "sitio_web": "https://www.constructorabolivar.com/proyectos-vivienda/cartagena/isola-praia",
+      "instagram": "",
+      "fuentes": [
+        "https://www.constructorabolivar.com/proyectos-vivienda/cartagena/isola-praia",
+        "https://www.estrenarvivienda.com/isola-praia/47255",
+        "https://www.fincaraiz.com.co/isola-praia-apartamento-en-venta-en-cartagena/194666553"
+      ],
+      "ruta_cotecmar": {
+        "km": 46.6,
+        "min_sin_trafico": 55,
+        "min_hora_pico_estimado": "72-88 min (OSRM sin trafico x1,3-1,6 por hora pico 6:00-7:30 en Perimetral/Pedro de Heredia/Variante; supuesto, no medido)"
+      },
+      "alertas": [
+        "Precio > 800 M"
+      ],
+      "dudas": [],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/isola-praia/logo.png",
+          "tipo": "logo",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/6b086e63df712_infocdn__a694w296bmaoqdeqx2ksciundbgq9fslhb3wrfqtpng.png",
+          "descripcion": "Logo del proyecto (Fincaraiz)"
+        },
+        {
+          "archivo": "assets/proyectos/isola-praia/foto1.jpg",
+          "tipo": "render",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/6b086e66b4ab4_infocdn__m0lwbr8xjrf5gqxy92yn5v215y69nh6rdd5pmnkejpg.jpg",
+          "descripcion": "Imagen publicada en el anuncio del proyecto en Fincaraiz"
+        },
+        {
+          "archivo": "assets/proyectos/isola-praia/foto2.jpg",
+          "tipo": "render",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/6b086e66610c0_infocdn__p3mpdznffszkqf0fszg7n84qioi53fhdhlinpxx4jpg.jpg",
+          "descripcion": "Imagen publicada en el anuncio del proyecto en Fincaraiz"
+        },
+        {
+          "archivo": "assets/proyectos/isola-praia/foto3.jpg",
+          "tipo": "render",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/6b086e669c74a_infocdn__owr4s8l32hfzb72jfyu2pybztlsytyosrr0f30gnjpg.jpg",
+          "descripcion": "Imagen publicada en el anuncio del proyecto en Fincaraiz"
+        },
+        {
+          "archivo": "assets/proyectos/isola-praia/foto4.jpg",
+          "tipo": "render",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/6b086e66da9fa_infocdn__v3tjuechimczky7xp2cxih3dt3q8q6etdtdzijxrjpg.jpg",
+          "descripcion": "Imagen publicada en el anuncio del proyecto en Fincaraiz"
+        },
+        {
+          "archivo": "assets/proyectos/isola-praia/foto5.jpg",
+          "tipo": "fachada",
+          "url_origen": "https://cbolivarstorageprod.blob.core.windows.net/files-v2/2024-11/galeria-fachada-isola-praia.webp",
+          "descripcion": "Fachada (render) en constructorabolivar.com"
+        }
+      ],
+      "ya_en_base": false
+    },
+    {
+      "slug": "isola-sole",
+      "nombre": "Isola Sole",
+      "variantes_nombre": [
+        "Ísola Solé",
+        "Sole"
+      ],
+      "tipo": "apto_planos",
+      "desarrollador": "Constructora Bolivar",
+      "promotora": "no encontrado",
+      "constructora": "Constructora Bolivar",
+      "nit": null,
+      "macroproyecto": "Mayacoba / Manzanillo",
+      "ubicacion": "Manzanillo del Mar; sala de ventas C.C. Las Ramblas local 508 (Entrada Manzanillo, I-90A #10)",
+      "lat": 10.52661955855665,
+      "lon": -75.4938486,
+      "fuente_coordenadas": "constructorabolivar.com (schema)",
+      "antes_del_peaje": true,
+      "estado": "en construccion",
+      "entrega": "30-12-2028 (Metrocuadrado)",
+      "lanzamiento": "no encontrado",
+      "unidades_total": null,
+      "precio_desde_cop": 540170000,
+      "precio_hasta_cop": 1118450000,
+      "fecha_precio": "constructorabolivar.com 2026-12-08 (tipo 36 piso 1 555,98 M; otro 'desde' 540,17 M)",
+      "area_desde_m2": 36,
+      "area_hasta_m2": 59,
+      "precio_m2_cop": 15005000,
+      "habitaciones": "1-2 alc.",
+      "tipologias": [
+        "Tipo 36 (32,5 m2 priv.)",
+        "Tipo 70 esquinero 59 m2 892,5 M",
+        "Tipo 70 piso 6 1.118 M"
+      ],
+      "forma_pago": "no encontrado",
+      "fiducia": "no encontrado",
+      "licencia": "no encontrado",
+      "amenidades": [
+        "Piscina",
+        "Zonas verdes",
+        "Zona infantil"
+      ],
+      "distancia_mar": "no encontrado",
+      "renta_corta": "si (brochure para inversionistas con proyecciones de renta corta)",
+      "administracion_cop": null,
+      "sitio_web": "https://www.constructorabolivar.com/proyectos-vivienda/cartagena/isola-sole",
+      "instagram": "",
+      "fuentes": [
+        "https://www.constructorabolivar.com/proyectos-vivienda/cartagena/isola-sole",
+        "https://www.metrocuadrado.com/proyecto/isola-sole/1614-C0150-01",
+        "https://www.fincaraiz.com.co/isola-sole-apartamento-en-venta-en-cartagena/194669414"
+      ],
+      "ruta_cotecmar": {
+        "km": 46.6,
+        "min_sin_trafico": 55,
+        "min_hora_pico_estimado": "72-88 min (OSRM sin trafico x1,3-1,6 por hora pico 6:00-7:30 en Perimetral/Pedro de Heredia/Variante; supuesto, no medido)"
+      },
+      "alertas": [
+        "Unidad 'desde' es de 36 m2; ~15 M/m2"
+      ],
+      "dudas": [],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/isola-sole/logo.png",
+          "tipo": "logo",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/6b08e221a3008_infocdn__bzwnscwwv02ydlxekwowurojccujds5juhqta0wxpng.png",
+          "descripcion": "Logo del proyecto (Fincaraiz)"
+        },
+        {
+          "archivo": "assets/proyectos/isola-sole/foto1.jpg",
+          "tipo": "render",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/6b08e222c0b34_infocdn__jm5rfj0apkjwg4mgf1rs0alcuvgmounm31yi3jxkjpg.jpg",
+          "descripcion": "Imagen publicada en el anuncio del proyecto en Fincaraiz"
+        },
+        {
+          "archivo": "assets/proyectos/isola-sole/foto2.jpg",
+          "tipo": "render",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/699cc08c2a7cb_infocdn__5ezsszcmyl59ww43p5mtyov4bmdcuzwg8yd10bx7jpg.jpg",
+          "descripcion": "Imagen publicada en el anuncio del proyecto en Fincaraiz"
+        },
+        {
+          "archivo": "assets/proyectos/isola-sole/foto3.jpg",
+          "tipo": "render",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/699cc08c1e91e_infocdn__euq7kms4mlgvmtkmjbxxiyz7iikrm2gvi2tnaldijpg.jpg",
+          "descripcion": "Imagen publicada en el anuncio del proyecto en Fincaraiz"
+        },
+        {
+          "archivo": "assets/proyectos/isola-sole/foto4.jpg",
+          "tipo": "render",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/699cc08c231b6_infocdn__m2dzuzcadlyesis4e0tm5xrquejdkbeaha0ikksqjpg.jpg",
+          "descripcion": "Imagen publicada en el anuncio del proyecto en Fincaraiz"
+        }
+      ],
+      "ya_en_base": false
+    },
+    {
+      "slug": "palmaia",
+      "nombre": "Palmaia Mayacoba",
+      "variantes_nombre": [],
+      "tipo": "apto_planos",
+      "desarrollador": "no encontrado",
+      "promotora": "no encontrado",
+      "constructora": "no encontrado",
+      "nit": null,
+      "macroproyecto": "Mayacoba",
+      "ubicacion": "Mayacoba, Manzanillo del Mar",
+      "lat": 10.5296,
+      "lon": -75.4636,
+      "fuente_coordenadas": "aproximada: ficha de Kabah en Mayacoba (base previa)",
+      "antes_del_peaje": true,
+      "estado": "en venta (estado de obra no encontrado)",
+      "entrega": "no encontrado",
+      "lanzamiento": "no encontrado",
+      "unidades_total": null,
+      "precio_desde_cop": 489519907,
+      "precio_hasta_cop": null,
+      "fecha_precio": "snippet de portal, 2026-12-06 (base previa)",
+      "area_desde_m2": 40,
+      "area_hasta_m2": 87,
+      "precio_m2_cop": null,
+      "habitaciones": "",
+      "tipologias": [],
+      "forma_pago": "no encontrado",
+      "fiducia": "no encontrado",
+      "licencia": "no encontrado",
+      "amenidades": [
+        "Piscinas tipo playa y de nado",
+        "Jacuzzis",
+        "Padel",
+        "Gimnasio",
+        "Coworking"
+      ],
+      "distancia_mar": "no encontrado",
+      "renta_corta": "si segun intermediario (licencia de rentas cortas)",
+      "administracion_cop": null,
+      "sitio_web": "",
+      "instagram": "",
+      "fuentes": [
+        "https://casaencasa-co.com/proyectos/mayacoba-palmaia/ (404)",
+        "https://multihomes.co/propiedades/palmaia-mayacoba/ (404)"
+      ],
+      "ruta_cotecmar": {
+        "km": 41.3,
+        "min_sin_trafico": 44,
+        "min_hora_pico_estimado": "57-70 min (OSRM sin trafico x1,3-1,6 por hora pico 6:00-7:30 en Perimetral/Pedro de Heredia/Variante; supuesto, no medido)"
+      },
+      "alertas": [
+        "Desarrollador no identificado; paginas de intermediarios caidas"
+      ],
+      "dudas": [],
+      "imagenes": [],
+      "ya_en_base": true
+    },
+    {
+      "slug": "verdenzza",
+      "nombre": "Verdenzza Club Residencial",
+      "variantes_nombre": [],
+      "tipo": "apto_planos",
+      "desarrollador": "Conasel Ingenieria S.A.S.",
+      "promotora": "no encontrado",
+      "constructora": "Conasel Ingenieria S.A.S.",
+      "nit": null,
+      "macroproyecto": "ninguno",
+      "ubicacion": "Zona Norte, detras de Serena del Mar, frente al futuro Kristal Mall, 1,7 km del C.C. Las Ramblas (sector Manzanillo)",
+      "lat": 10.511685,
+      "lon": -75.453236,
+      "fuente_coordenadas": "fincaraiz 193941738",
+      "antes_del_peaje": true,
+      "estado": "sobre planos",
+      "entrega": "12/8/2028 (fincaraiz 'fecha de finalizacion')",
+      "lanzamiento": "no encontrado",
+      "unidades_total": null,
+      "precio_desde_cop": 346750000,
+      "precio_hasta_cop": 383093000,
+      "fecha_precio": "fincaraiz act. 2026-11-30",
+      "area_desde_m2": 55,
+      "area_hasta_m2": 59.5,
+      "precio_m2_cop": 6305000,
+      "habitaciones": "2 hab, 2 banos",
+      "tipologias": [],
+      "forma_pago": "30% cuota inicial, 70% financiacion (fincaraiz)",
+      "fiducia": "no encontrado",
+      "licencia": "no encontrado",
+      "amenidades": [
+        "Ascensor",
+        "Piscina adultos y ninos",
+        "Bar",
+        "Zona infantil",
+        "Salon social"
+      ],
+      "distancia_mar": "no encontrado",
+      "renta_corta": "si (torre de uso turistico separada de la residencial, fincaraiz)",
+      "administracion_cop": null,
+      "sitio_web": "",
+      "instagram": "",
+      "fuentes": [
+        "https://www.fincaraiz.com.co/verdenzza-club-residencial-de-la-zona-norte-de-cartagena-apartamento-en-venta-en-manzanillo-cartagena/193941738",
+        "https://www.eluniversal.com.co/informe-empresarial/2025/10/29/verdenzza-el-proyecto-que-transforma-la-vida-residencial-en-la-zona-norte-de-cartagena/"
+      ],
+      "ruta_cotecmar": {
+        "km": 33.9,
+        "min_sin_trafico": 35,
+        "min_hora_pico_estimado": "46-56 min (OSRM sin trafico x1,3-1,6 por hora pico 6:00-7:30 en Perimetral/Pedro de Heredia/Variante; supuesto, no medido)"
+      },
+      "alertas": [],
+      "dudas": [
+        "Fiducia no publicada"
+      ],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/verdenzza/foto1.jpg",
+          "tipo": "render",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/6aa8880cb29ae_infocdn__rpkgkk5iiphjvmlmycgtatzkh4yyrjqxwp4ggqw0png.png",
+          "descripcion": "Imagen publicada en el anuncio del proyecto en Fincaraiz"
+        },
+        {
+          "archivo": "assets/proyectos/verdenzza/foto2.jpg",
+          "tipo": "render",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/6aa8880d15b74_infocdn__0ys50ypww5kjc5n9tzmdlkvpjp6g73v8opptjbnzpng.png",
+          "descripcion": "Imagen publicada en el anuncio del proyecto en Fincaraiz"
+        },
+        {
+          "archivo": "assets/proyectos/verdenzza/foto3.jpg",
+          "tipo": "render",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/6aa8880cb34fd_infocdn__qh1k0m7bmhbn7mrqzbpe5qar3mzz60unfplnynyepng.png",
+          "descripcion": "Imagen publicada en el anuncio del proyecto en Fincaraiz"
+        },
+        {
+          "archivo": "assets/proyectos/verdenzza/foto4.jpg",
+          "tipo": "render",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/6aa8880c95c1d_infocdn__cwtwvazdspqamb2sgvawegi9oivn2tc0opnu3cm3png.png",
+          "descripcion": "Imagen publicada en el anuncio del proyecto en Fincaraiz"
+        }
+      ],
+      "ya_en_base": false
+    },
+    {
+      "slug": "porto-wayepo",
+      "nombre": "Porto Wayepo",
+      "variantes_nombre": [],
+      "tipo": "apto_planos",
+      "desarrollador": "no encontrado",
+      "promotora": "no encontrado",
+      "constructora": "no encontrado",
+      "nit": null,
+      "macroproyecto": "ninguno",
+      "ubicacion": "Manzanillo del Mar, frente al Condominio Palma Real, embarcadero en el arroyo Guayepo",
+      "lat": 10.518214324107,
+      "lon": -75.494914054871,
+      "fuente_coordenadas": "pin de anuncio fincaraiz 192055923 (Habitar Caribe)",
+      "antes_del_peaje": true,
+      "estado": "en construccion",
+      "entrega": "Septiembre 2025 segun anuncio (vencida; estado real no confirmado)",
+      "lanzamiento": "no encontrado",
+      "unidades_total": null,
+      "precio_desde_cop": 434820001,
+      "precio_hasta_cop": null,
+      "fecha_precio": "fincaraiz 192055923 act. 2026-08-29 (40 m2); LaHaus snippet ~444 M",
+      "area_desde_m2": 40.52,
+      "area_hasta_m2": 89.32,
+      "precio_m2_cop": 10870000,
+      "habitaciones": "hasta 2 hab, 2 banos",
+      "tipologias": [],
+      "forma_pago": "no encontrado",
+      "fiducia": "no encontrado",
+      "licencia": "no encontrado",
+      "amenidades": [
+        "Piscina",
+        "Embarcadero",
+        "Gimnasio",
+        "Coworking",
+        "Cancha multiple",
+        "Game room"
+      ],
+      "distancia_mar": "no encontrado",
+      "renta_corta": "no encontrado",
+      "administracion_cop": null,
+      "sitio_web": "",
+      "instagram": "",
+      "fuentes": [
+        "https://www.fincaraiz.com.co/apartamento-en-venta-en-cartagena-de-indias-cartagena/192055923"
+      ],
+      "ruta_cotecmar": {
+        "km": 45.9,
+        "min_sin_trafico": 53,
+        "min_hora_pico_estimado": "69-85 min (OSRM sin trafico x1,3-1,6 por hora pico 6:00-7:30 en Perimetral/Pedro de Heredia/Variante; supuesto, no medido)"
+      },
+      "alertas": [
+        "Desarrollador no identificado",
+        "Fecha de entrega vencida"
+      ],
+      "dudas": [],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/porto-wayepo/foto1.jpg",
+          "tipo": "render",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/67b9d9cb2bdbe_infocdn__gr30491420231129014510jpg.jpg",
+          "descripcion": "Imagen publicada en el anuncio del proyecto en Fincaraiz"
+        },
+        {
+          "archivo": "assets/proyectos/porto-wayepo/foto2.jpg",
+          "tipo": "render",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/67b9d9cbe2292_infocdn__gr30491320231129014509jpg.jpg",
+          "descripcion": "Imagen publicada en el anuncio del proyecto en Fincaraiz"
+        },
+        {
+          "archivo": "assets/proyectos/porto-wayepo/foto3.jpg",
+          "tipo": "render",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/67b9d9cc86f6a_infocdn__gr30491620231129014510jpg.jpg",
+          "descripcion": "Imagen publicada en el anuncio del proyecto en Fincaraiz"
+        },
+        {
+          "archivo": "assets/proyectos/porto-wayepo/foto4.jpg",
+          "tipo": "render",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/67b9d9cd3a883_infocdn__gr30491020231129011807jpg.jpg",
+          "descripcion": "Imagen publicada en el anuncio del proyecto en Fincaraiz"
+        }
+      ],
+      "ya_en_base": false
+    },
+    {
+      "slug": "playa-escondida",
+      "nombre": "Playa Escondida Resort Residencial",
+      "variantes_nombre": [],
+      "tipo": "apto_planos",
+      "desarrollador": "Flormorado + AR Construcciones (etapas I-II)",
+      "promotora": "no encontrado",
+      "constructora": "AR Construcciones / Flormorado",
+      "nit": null,
+      "macroproyecto": "ninguno",
+      "ubicacion": "Manzanillo del Mar, lote de 240.000 m2, 6 etapas de torres de 6 pisos",
+      "lat": 10.5295993,
+      "lon": -75.4889708,
+      "fuente_coordenadas": "fincaraiz 10966878 / estrenarvivienda 46377",
+      "antes_del_peaje": true,
+      "estado": "sobre planos",
+      "entrega": "30-01-2028 (Metrocuadrado) / 1T-2028 (estrenarvivienda)",
+      "lanzamiento": "no encontrado",
+      "unidades_total": null,
+      "precio_desde_cop": 626000000,
+      "precio_hasta_cop": 1895000000,
+      "fecha_precio": "Araujo y Segovia dic-2026 (626 M); Metrocuadrado 749 M; fincaraiz 829 M",
+      "area_desde_m2": 40,
+      "area_hasta_m2": 124,
+      "precio_m2_cop": null,
+      "habitaciones": "1-2 hab",
+      "tipologias": [
+        "Acqua tipo 1-4",
+        "Terra tipo 1 y 4"
+      ],
+      "forma_pago": "no encontrado",
+      "fiducia": "no encontrado",
+      "licencia": "Solo licencia de sala de ventas encontrada (Curaduria 2, rad. 13001-2-23-0301, base previa)",
+      "amenidades": [],
+      "distancia_mar": "vista a la playa",
+      "renta_corta": "no encontrado",
+      "administracion_cop": null,
+      "sitio_web": "",
+      "instagram": "",
+      "fuentes": [
+        "https://www.araujoysegovia.com/proyectos/cartagena/playa-escondida-manzanillo-del-mar-cartagena/",
+        "https://www.metrocuadrado.com/proyecto/playa-escondida/1572-C0061-02",
+        "https://www.fincaraiz.com.co/playa-escondida-apartamento-en-venta-en-2-localidad-de-la-virgen-y-turistica-cartagena/10966878"
+      ],
+      "ruta_cotecmar": {
+        "km": 46.2,
+        "min_sin_trafico": 54,
+        "min_hora_pico_estimado": "70-86 min (OSRM sin trafico x1,3-1,6 por hora pico 6:00-7:30 en Perimetral/Pedro de Heredia/Variante; supuesto, no medido)"
+      },
+      "alertas": [
+        "Precios muy dispares entre portales (626-829 M desde)"
+      ],
+      "dudas": [],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/playa-escondida/foto1.jpg",
+          "tipo": "render",
+          "url_origen": "https://s3.amazonaws.com/static-prod-asset.fincaraiz.com.co/site/fincaraiz_service/media/listing/5b7910fb-90f3-4775-8515-cf7a37039654/photos/5b7910fb-90f3-4775-8515-cf7a37039654_1_True_fc877e05-d067-4a76-b828-4dd59bec55b1.jpg",
+          "descripcion": "Imagen publicada en el anuncio del proyecto en Fincaraiz"
+        },
+        {
+          "archivo": "assets/proyectos/playa-escondida/foto2.jpg",
+          "tipo": "render",
+          "url_origen": "https://s3.amazonaws.com/static-prod-asset.fincaraiz.com.co/site/fincaraiz_service/media/listing/5b7910fb-90f3-4775-8515-cf7a37039654/photos/5b7910fb-90f3-4775-8515-cf7a37039654_2_False_82fc9348-fe31-46d6-8fff-efa354cf31d9.jpg",
+          "descripcion": "Imagen publicada en el anuncio del proyecto en Fincaraiz"
+        },
+        {
+          "archivo": "assets/proyectos/playa-escondida/foto3.jpg",
+          "tipo": "render",
+          "url_origen": "https://s3.amazonaws.com/static-prod-asset.fincaraiz.com.co/site/fincaraiz_service/media/listing/5b7910fb-90f3-4775-8515-cf7a37039654/photos/5b7910fb-90f3-4775-8515-cf7a37039654_3_False_3c92eb0b-d22e-4e66-a4df-66e7cc3cf4ba.jpg",
+          "descripcion": "Imagen publicada en el anuncio del proyecto en Fincaraiz"
+        },
+        {
+          "archivo": "assets/proyectos/playa-escondida/foto4.jpg",
+          "tipo": "render",
+          "url_origen": "https://s3.amazonaws.com/static-prod-asset.fincaraiz.com.co/site/fincaraiz_service/media/listing/5b7910fb-90f3-4775-8515-cf7a37039654/photos/5b7910fb-90f3-4775-8515-cf7a37039654_4_False_c7ff2735-2158-479e-b0e7-2e9d14c5039a.jpg",
+          "descripcion": "Imagen publicada en el anuncio del proyecto en Fincaraiz"
+        },
+        {
+          "archivo": "assets/proyectos/playa-escondida/foto5.jpg",
+          "tipo": "render",
+          "url_origen": "https://multimedia.metrocuadrado.com/1572-C0061-10/1572-C0061-10_1_V2_p.jpg",
+          "descripcion": "Imagen del anuncio en Metrocuadrado"
+        }
+      ],
+      "ya_en_base": true
+    },
+    {
+      "slug": "heritage-karibana",
+      "nombre": "Heritage Cartagena Luxury Lofts at Karibana",
+      "variantes_nombre": [
+        "Heritage"
+      ],
+      "tipo": "apto_planos",
+      "desarrollador": "Bahia II Construcciones / Construcciones Karibana Etapa 2 S.A.S. (inconsistente)",
+      "promotora": "no encontrado",
+      "constructora": "no encontrado",
+      "nit": null,
+      "macroproyecto": "Karibana",
+      "ubicacion": "Dentro de Karibana Beach & Golf, Km 12 Anillo Vial, primera linea de playa",
+      "lat": 10.545224317559,
+      "lon": -75.492558560791,
+      "fuente_coordenadas": "mapa de araujoysegovia.com",
+      "antes_del_peaje": true,
+      "estado": "en construccion",
+      "entrega": "julio 2027 (LaHaus, base previa)",
+      "lanzamiento": "no encontrado",
+      "unidades_total": null,
+      "precio_desde_cop": 610393000,
+      "precio_hasta_cop": 1146800000,
+      "fecha_precio": "Araujo y Segovia dic-2026",
+      "area_desde_m2": 39.4,
+      "area_hasta_m2": 73.1,
+      "precio_m2_cop": 15492000,
+      "habitaciones": "1-2 alc. amoblados",
+      "tipologias": [],
+      "forma_pago": "Separacion 10 M, 18 cuotas, ~60% a la entrega (LaHaus)",
+      "fiducia": "Alianza Fiduciaria (LaHaus, base previa)",
+      "licencia": "no encontrado",
+      "amenidades": [
+        "3 piscinas",
+        "Jacuzzi",
+        "Pool bar",
+        "Gimnasio",
+        "Coworking",
+        "Golf Karibana"
+      ],
+      "distancia_mar": "no encontrado",
+      "renta_corta": "si (operador Wellcome)",
+      "administracion_cop": 275660,
+      "sitio_web": "",
+      "instagram": "",
+      "fuentes": [
+        "https://www.araujoysegovia.com/proyectos/cartagena/heritage-cartagena-luxury-lofts-at-karibana-manzanillo-del-mar-cartagena/",
+        "https://www.lahaus.com/pd/cartagena/heritage-cartagena-luxury-lofts-at-karibana"
+      ],
+      "ruta_cotecmar": {
+        "km": 48.8,
+        "min_sin_trafico": 62,
+        "min_hora_pico_estimado": "81-99 min (OSRM sin trafico x1,3-1,6 por hora pico 6:00-7:30 en Perimetral/Pedro de Heredia/Variante; supuesto, no medido)"
+      },
+      "alertas": [
+        "Entrega corrida varias veces",
+        "Razon social del desarrollador inconsistente"
+      ],
+      "dudas": [],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/heritage-karibana/foto1.jpg",
+          "tipo": "render",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/6ab812fd87187_infocdn__gr3049520231129120420jpg.jpg",
+          "descripcion": "Imagen del anuncio de Habitar Caribe en Fincaraiz (191744027)"
+        },
+        {
+          "archivo": "assets/proyectos/heritage-karibana/foto2.jpg",
+          "tipo": "render",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/6ab812fe34873_infocdn__gr30491320231129120422jpg.jpg",
+          "descripcion": "Imagen del anuncio de Habitar Caribe en Fincaraiz (191744027)"
+        },
+        {
+          "archivo": "assets/proyectos/heritage-karibana/foto3.jpg",
+          "tipo": "render",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/6ab812ff01587_infocdn__gr3049420231129120419jpg.jpg",
+          "descripcion": "Imagen del anuncio de Habitar Caribe en Fincaraiz (191744027)"
+        },
+        {
+          "archivo": "assets/proyectos/heritage-karibana/foto4.jpg",
+          "tipo": "render",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/6ab812fbe367f_infocdn__gr3049120231129120353png.png",
+          "descripcion": "Imagen del anuncio de Habitar Caribe en Fincaraiz (191744027)"
+        }
+      ],
+      "ya_en_base": true
+    },
+    {
+      "slug": "kristal-blu",
+      "nombre": "Kristal Blu",
+      "variantes_nombre": [],
+      "tipo": "apto_planos",
+      "desarrollador": "Arquitectura & Concreto",
+      "promotora": "no encontrado",
+      "constructora": "Arquitectura & Concreto",
+      "nit": null,
+      "macroproyecto": "Azul de Arenas",
+      "ubicacion": "Azul de Arenas, Km 12 Anillo Vial, esquina Via al Mar con Ruta 90, frente a entrada de Manzanillo del Mar",
+      "lat": 10.51,
+      "lon": -75.47,
+      "fuente_coordenadas": "aproximada heredada (no oficial)",
+      "antes_del_peaje": true,
+      "estado": "en construccion",
+      "entrega": "contradictoria: 2S-2026 / 1S-2028 / macroproyecto 1S-2029 (base previa)",
+      "lanzamiento": "no encontrado",
+      "unidades_total": null,
+      "precio_desde_cop": 377000000,
+      "precio_hasta_cop": 1070000000,
+      "fecha_precio": "micasaaldia (fecha no indicada, base previa)",
+      "area_desde_m2": 35,
+      "area_hasta_m2": 136,
+      "precio_m2_cop": null,
+      "habitaciones": "estudio, 1-2 alc.",
+      "tipologias": [],
+      "forma_pago": "no encontrado",
+      "fiducia": "Alianza Fiduciaria (logos del sitio) / Fiduciaria Bancolombia (corredor)",
+      "licencia": "no encontrado",
+      "amenidades": [
+        "Laguna Crystal Lagoons",
+        "Club house",
+        "Spa",
+        "Tenis",
+        "Lap pool",
+        "Coworking"
+      ],
+      "distancia_mar": "no encontrado",
+      "renta_corta": "si (normatividad turistica)",
+      "administracion_cop": null,
+      "sitio_web": "https://arquitecturayconcreto.com/proyectos/caribe/kristal-blu/",
+      "instagram": "",
+      "fuentes": [
+        "https://arquitecturayconcreto.com/proyectos/caribe/kristal-blu/",
+        "https://www.eluniversal.com.co/informe-empresarial/2025/04/21/arquitectura-y-concreto-transforma-cartagena-con-kristal-malls-bluville-y-kristal-blu/"
+      ],
+      "ruta_cotecmar": {
+        "km": 42.4,
+        "min_sin_trafico": 45,
+        "min_hora_pico_estimado": "58-72 min (OSRM sin trafico x1,3-1,6 por hora pico 6:00-7:30 en Perimetral/Pedro de Heredia/Variante; supuesto, no medido)"
+      },
+      "alertas": [
+        "Cesiones de derechos a 930-1.030 M (~11 M/m2)"
+      ],
+      "dudas": [],
+      "imagenes": [],
+      "ya_en_base": true
+    },
+    {
+      "slug": "baia-kristal",
+      "nombre": "Baia Kristal (etapas en construccion)",
+      "variantes_nombre": [
+        "Bahia Kristal",
+        "Vela Village",
+        "Prive",
+        "Kabo",
+        "Kala"
+      ],
+      "tipo": "apto_planos",
+      "desarrollador": "AED Constructores S.A.S.",
+      "promotora": "no encontrado",
+      "constructora": "AED Constructores",
+      "nit": null,
+      "macroproyecto": "Baia Kristal",
+      "ubicacion": "Anillo Vial / Via al Mar, Pontezuela - Km 12, laguna Crystal Lagoons",
+      "lat": 10.5358906,
+      "lon": -75.4584075,
+      "fuente_coordenadas": "fincaraiz 194274850",
+      "antes_del_peaje": true,
+      "estado": "en construccion",
+      "entrega": "Octubre 2026 (fincaraiz) para unidades publicadas; etapas 2-3 y Vela Village sin fecha",
+      "lanzamiento": "no encontrado",
+      "unidades_total": null,
+      "precio_desde_cop": 720844800,
+      "precio_hasta_cop": 1055084450,
+      "fecha_precio": "fincaraiz act. 2026-11-19",
+      "area_desde_m2": 76.71,
+      "area_hasta_m2": 97.97,
+      "precio_m2_cop": 9120000,
+      "habitaciones": "2 hab",
+      "tipologias": [],
+      "forma_pago": "30% cuota inicial (2 meses) y 70% credito (fincaraiz)",
+      "fiducia": "no encontrado",
+      "licencia": "no encontrado",
+      "amenidades": [
+        "Laguna Crystal Lagoons ~3,2 ha",
+        "Beach club",
+        "Lazy river",
+        "Tenis",
+        "Golf (Kala)"
+      ],
+      "distancia_mar": "no encontrado",
+      "renta_corta": "no encontrado",
+      "administracion_cop": null,
+      "sitio_web": "",
+      "instagram": "",
+      "fuentes": [
+        "https://www.fincaraiz.com.co/baia-kristal-apartamento-en-venta-en-bahia-kristal-cartagena/194274850"
+      ],
+      "ruta_cotecmar": {
+        "km": 39.9,
+        "min_sin_trafico": 43,
+        "min_hora_pico_estimado": "56-69 min (OSRM sin trafico x1,3-1,6 por hora pico 6:00-7:30 en Perimetral/Pedro de Heredia/Variante; supuesto, no medido)"
+      },
+      "alertas": [
+        "Precio > 650 M"
+      ],
+      "dudas": [],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/baia-kristal/foto1.jpg",
+          "tipo": "render",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/6aac5e93349f2_infocdn__7fvieuitn14meibnsc4ebolcnonuj2qu5ijpndvgjpg.jpg",
+          "descripcion": "Imagen publicada en el anuncio del proyecto en Fincaraiz"
+        },
+        {
+          "archivo": "assets/proyectos/baia-kristal/foto2.jpg",
+          "tipo": "render",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/6aac5e9294689_infocdn__neprrxsoh2lyvdcuoda7zyjzblhejkzwe4grtlgkjpg.jpg",
+          "descripcion": "Imagen publicada en el anuncio del proyecto en Fincaraiz"
+        },
+        {
+          "archivo": "assets/proyectos/baia-kristal/foto3.jpg",
+          "tipo": "render",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/6aac5e92f0698_infocdn__pgvzcq04srsrhj8wg8dfkud0ztepgwtoxju8unnijpg.jpg",
+          "descripcion": "Imagen publicada en el anuncio del proyecto en Fincaraiz"
+        },
+        {
+          "archivo": "assets/proyectos/baia-kristal/foto4.jpg",
+          "tipo": "render",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/6aac5e92f3f4e_infocdn__48wntb55vizpg3o7o6vahvjqdihlyrydfqgapcmdjpg.jpg",
+          "descripcion": "Imagen publicada en el anuncio del proyecto en Fincaraiz"
+        }
+      ],
+      "ya_en_base": true
+    },
+    {
+      "slug": "oliv-cartagena",
+      "nombre": "OLIV Cartagena",
+      "variantes_nombre": [
+        "OLIV LIVA",
+        "OLIV SEIVA"
+      ],
+      "tipo": "apto_planos",
+      "desarrollador": "AED Constructores y J&S Constructora",
+      "promotora": "no encontrado",
+      "constructora": "AED / J&S",
+      "nit": null,
+      "macroproyecto": "ninguno (vecino de Baia Kristal)",
+      "ubicacion": "Pontezuela Km 12, 7 ha; sala de ventas Anillo Vial Km 12-655 Torre AED Baia Kristal",
+      "lat": 10.5359,
+      "lon": -75.4584,
+      "fuente_coordenadas": "aproximada: sala de ventas en Baia Kristal (ubicacion exacta del lote no encontrada)",
+      "antes_del_peaje": true,
+      "estado": "sobre planos",
+      "entrega": "31-12-2029 (Metrocuadrado, snippet)",
+      "lanzamiento": "no encontrado",
+      "unidades_total": 432,
+      "precio_desde_cop": 580000000,
+      "precio_hasta_cop": null,
+      "fecha_precio": "Metrocuadrado snippet (56,14 m2), dic-2026",
+      "area_desde_m2": 56.14,
+      "area_hasta_m2": null,
+      "precio_m2_cop": 10331000,
+      "habitaciones": "LIVA 2-3 alc. (residencial); SEIVA 1-2 alc. (uso turistico)",
+      "tipologias": [],
+      "forma_pago": "no encontrado",
+      "fiducia": "Alianza Fiduciaria (Metrocuadrado)",
+      "licencia": "no encontrado",
+      "amenidades": [],
+      "distancia_mar": "no encontrado",
+      "renta_corta": "si en torres SEIVA; no en LIVA",
+      "administracion_cop": null,
+      "sitio_web": "",
+      "instagram": "",
+      "fuentes": [
+        "https://www.metrocuadrado.com/proyecto/oliv-cartagena/24509-C0001-01"
+      ],
+      "ruta_cotecmar": {
+        "km": 39.9,
+        "min_sin_trafico": 43,
+        "min_hora_pico_estimado": "56-69 min (OSRM sin trafico x1,3-1,6 por hora pico 6:00-7:30 en Perimetral/Pedro de Heredia/Variante; supuesto, no medido)"
+      },
+      "alertas": [],
+      "dudas": [
+        "Ficha de Metrocuadrado da 404 al consultar; datos solo de snippet",
+        "Precio 580 M no atribuido explicitamente a OLIV"
+      ],
+      "imagenes": [],
+      "ya_en_base": false
+    },
+    {
+      "slug": "reserva-90-nuo",
+      "nombre": "Reserva 90 NUO",
+      "variantes_nombre": [
+        "Reserva 90"
+      ],
+      "tipo": "apto_planos",
+      "desarrollador": "Mejia Villegas Constructores S.A.",
+      "promotora": "no encontrado",
+      "constructora": "Mejia Villegas",
+      "nit": null,
+      "macroproyecto": "ninguno",
+      "ubicacion": "Zona Norte sobre la via 90A",
+      "lat": 10.51517,
+      "lon": -75.46231,
+      "fuente_coordenadas": "mapa embebido en reserva90.com/nuo",
+      "antes_del_peaje": true,
+      "estado": "sobre planos",
+      "entrega": "no encontrado",
+      "lanzamiento": "nuevo lanzamiento 2026",
+      "unidades_total": 192,
+      "precio_desde_cop": 280000000,
+      "precio_hasta_cop": 320000000,
+      "fecha_precio": "reserva90.com/nuo 2026-12-08 (mejiavillegas: 299-320 M)",
+      "area_desde_m2": 51.91,
+      "area_hasta_m2": null,
+      "precio_m2_cop": null,
+      "habitaciones": "2-3 alc., 2 banos",
+      "tipologias": [],
+      "forma_pago": "no encontrado",
+      "fiducia": "si (menciona 'Fiducia'; entidad no nombrada)",
+      "licencia": "no encontrado",
+      "amenidades": [
+        "Piscina adultos y ninos",
+        "Salon social",
+        "Gimnasio",
+        "Cancha multiple",
+        "Solarium"
+      ],
+      "distancia_mar": "no encontrado",
+      "renta_corta": "no encontrado",
+      "administracion_cop": null,
+      "sitio_web": "https://reserva90.com/nuo/",
+      "instagram": "",
+      "fuentes": [
+        "https://reserva90.com/nuo/",
+        "https://mejiavillegas.com/proyectos/reserva-90/"
+      ],
+      "ruta_cotecmar": {
+        "km": 34.9,
+        "min_sin_trafico": 36,
+        "min_hora_pico_estimado": "47-58 min (OSRM sin trafico x1,3-1,6 por hora pico 6:00-7:30 en Perimetral/Pedro de Heredia/Variante; supuesto, no medido)"
+      },
+      "alertas": [
+        "Precio = menor entre pactado y tope VIS 150 SMMLV a la escrituracion"
+      ],
+      "dudas": [],
+      "imagenes": [],
+      "ya_en_base": true
+    },
+    {
+      "slug": "doral-country",
+      "nombre": "Doral Country",
+      "variantes_nombre": [],
+      "tipo": "apto_planos",
+      "desarrollador": "Doral Cartagena (Grupo Brieva + Grupo Rincon)",
+      "promotora": "no encontrado",
+      "constructora": "no encontrado",
+      "nit": null,
+      "macroproyecto": "Doral Cartagena",
+      "ubicacion": "Parcelacion Doral DC, Bayunca sector Los Cerezos, Km 13 Anillo Vial / Via al Mar 90A",
+      "lat": 10.5549,
+      "lon": -75.4606,
+      "fuente_coordenadas": "base previa (satelite/foto aerea), ~2 km al sur del peaje",
+      "antes_del_peaje": true,
+      "estado": "preventa",
+      "entrega": "no encontrado",
+      "lanzamiento": "lanzamiento (doralcartagena.com)",
+      "unidades_total": null,
+      "precio_desde_cop": null,
+      "precio_hasta_cop": null,
+      "fecha_precio": "",
+      "area_desde_m2": 42,
+      "area_hasta_m2": 70,
+      "precio_m2_cop": null,
+      "habitaciones": "apartamentos para vivir e invertir",
+      "tipologias": [],
+      "forma_pago": "no encontrado",
+      "fiducia": "no ('No cuenta con fiduciaria' segun comercializador, base previa)",
+      "licencia": "no encontrado",
+      "amenidades": [],
+      "distancia_mar": "no encontrado",
+      "renta_corta": "no encontrado",
+      "administracion_cop": null,
+      "sitio_web": "https://www.doralcartagena.com/country/",
+      "instagram": "",
+      "fuentes": [
+        "https://www.doralcartagena.com/",
+        "https://www.doralcartagena.com/country/"
+      ],
+      "ruta_cotecmar": {
+        "km": 40.0,
+        "min_sin_trafico": 45,
+        "min_hora_pico_estimado": "58-72 min (OSRM sin trafico x1,3-1,6 por hora pico 6:00-7:30 en Perimetral/Pedro de Heredia/Variante; supuesto, no medido)"
+      },
+      "alertas": [
+        "Sin fiducia",
+        "Precio no publicado"
+      ],
+      "dudas": [],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/doral-country/logo.png",
+          "tipo": "logo",
+          "url_origen": "https://www.doralcartagena.com/wp-content/uploads/2026/07/logo.png",
+          "descripcion": "Logo Doral Country (doralcartagena.com/country)"
+        },
+        {
+          "archivo": "assets/proyectos/doral-country/foto1.jpg",
+          "tipo": "render",
+          "url_origen": "https://www.doralcartagena.com/wp-content/uploads/2026/07/gallery-1-scaled.webp",
+          "descripcion": "Imagen de doralcartagena.com"
+        },
+        {
+          "archivo": "assets/proyectos/doral-country/foto2.jpg",
+          "tipo": "render",
+          "url_origen": "https://www.doralcartagena.com/wp-content/uploads/2026/07/manifesto.webp",
+          "descripcion": "Imagen de doralcartagena.com"
+        },
+        {
+          "archivo": "assets/proyectos/doral-country/foto3.jpg",
+          "tipo": "render",
+          "url_origen": "https://www.doralcartagena.com/wp-content/uploads/2026/07/tipo-a.jpg",
+          "descripcion": "Imagen de doralcartagena.com"
+        }
+      ],
+      "ya_en_base": true
+    },
+    {
+      "slug": "doral-suites",
+      "nombre": "Doral Suites",
+      "variantes_nombre": [],
+      "tipo": "apto_planos",
+      "desarrollador": "Doral Suites S.A.S. (NIT 901.602.295)",
+      "promotora": "no encontrado",
+      "constructora": "no encontrado",
+      "nit": "901.602.295",
+      "macroproyecto": "Doral Cartagena",
+      "ubicacion": "Km 13 Anillo Vial / Via al Mar 90A, Doral Cartagena",
+      "lat": 10.5549,
+      "lon": -75.4606,
+      "fuente_coordenadas": "base previa",
+      "antes_del_peaje": true,
+      "estado": "terminado",
+      "entrega": "en operacion (Agoda '90A Doral Suites'); ultimas unidades a la venta",
+      "lanzamiento": "no encontrado",
+      "unidades_total": null,
+      "precio_desde_cop": null,
+      "precio_hasta_cop": null,
+      "fecha_precio": "",
+      "area_desde_m2": null,
+      "area_hasta_m2": null,
+      "precio_m2_cop": null,
+      "habitaciones": "aparta-suites para invertir",
+      "tipologias": [],
+      "forma_pago": "no encontrado",
+      "fiducia": "no (base previa)",
+      "licencia": "no encontrado",
+      "amenidades": [],
+      "distancia_mar": "no encontrado",
+      "renta_corta": "si (aparta-suites en operacion turistica)",
+      "administracion_cop": null,
+      "sitio_web": "https://www.doralcartagena.com/",
+      "instagram": "",
+      "fuentes": [
+        "https://www.doralcartagena.com/"
+      ],
+      "ruta_cotecmar": {
+        "km": 40.0,
+        "min_sin_trafico": 45,
+        "min_hora_pico_estimado": "58-72 min (OSRM sin trafico x1,3-1,6 por hora pico 6:00-7:30 en Perimetral/Pedro de Heredia/Variante; supuesto, no medido)"
+      },
+      "alertas": [
+        "Ya construido: se lista por completitud; no es sobre planos"
+      ],
+      "dudas": [],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/doral-suites/logo.png",
+          "tipo": "logo",
+          "url_origen": "https://www.doralcartagena.com/wp-content/uploads/2025/04/logo-sin-fondo.png",
+          "descripcion": "Logo Doral Cartagena (marca paraguas)"
+        }
+      ],
+      "ya_en_base": true
+    },
+    {
+      "slug": "sunno-blue-suites",
+      "nombre": "Sunno Blue Suites",
+      "variantes_nombre": [],
+      "tipo": "apto_planos",
+      "desarrollador": "no encontrado",
+      "promotora": "no encontrado",
+      "constructora": "no encontrado",
+      "nit": null,
+      "macroproyecto": "ninguno (Sunno Beach)",
+      "ubicacion": "Zona Norte, a ~700 m del D1 Baia Kristal (Pontezuela / Anillo Vial)",
+      "lat": 10.534661006341214,
+      "lon": -75.45450253032602,
+      "fuente_coordenadas": "mapa de araujoysegovia.com",
+      "antes_del_peaje": true,
+      "estado": "preventa",
+      "entrega": "30/12/2028 (ciencuadras, snippet)",
+      "lanzamiento": "no encontrado",
+      "unidades_total": null,
+      "precio_desde_cop": 328593000,
+      "precio_hasta_cop": 499200000,
+      "fecha_precio": "Araujo y Segovia dic-2026",
+      "area_desde_m2": 36,
+      "area_hasta_m2": 82,
+      "precio_m2_cop": 9128000,
+      "habitaciones": "",
+      "tipologias": [
+        "A",
+        "A'",
+        "A/S",
+        "B",
+        "B/S",
+        "C",
+        "C/S",
+        "Rooftop collection"
+      ],
+      "forma_pago": "no encontrado",
+      "fiducia": "no encontrado",
+      "licencia": "no encontrado",
+      "amenidades": [
+        "Concepto swim-up (terraza conectada a piscina)"
+      ],
+      "distancia_mar": "no encontrado",
+      "renta_corta": "si (condominio swim-up con opcion de rentas cortas)",
+      "administracion_cop": null,
+      "sitio_web": "",
+      "instagram": "",
+      "fuentes": [
+        "https://www.araujoysegovia.com/proyectos/cartagena/sunno-blue-suites-zona-norte-cartagena/",
+        "https://www.ciencuadras.com/proyecto-comercial/ara-sa-sunno-blue-suites-cartagena-2167"
+      ],
+      "ruta_cotecmar": {
+        "km": 36.5,
+        "min_sin_trafico": 44,
+        "min_hora_pico_estimado": "57-70 min (OSRM sin trafico x1,3-1,6 por hora pico 6:00-7:30 en Perimetral/Pedro de Heredia/Variante; supuesto, no medido)"
+      },
+      "alertas": [],
+      "dudas": [
+        "Desarrollador no identificado (comercializa Araujo y Segovia)"
+      ],
+      "imagenes": [],
+      "ya_en_base": false
+    },
+    {
+      "slug": "sunno-blue-homes",
+      "nombre": "Sunno Blue Homes",
+      "variantes_nombre": [],
+      "tipo": "mixto",
+      "desarrollador": "no encontrado",
+      "promotora": "no encontrado",
+      "constructora": "no encontrado",
+      "nit": null,
+      "macroproyecto": "ninguno (Sunno Beach)",
+      "ubicacion": "Zona Norte, junto a Sunno Blue Suites (~700 m del D1 Baia Kristal)",
+      "lat": 10.534604660364248,
+      "lon": -75.45454502018403,
+      "fuente_coordenadas": "mapa de araujoysegovia.com",
+      "antes_del_peaje": true,
+      "estado": "en construccion",
+      "entrega": "no encontrado",
+      "lanzamiento": "no encontrado",
+      "unidades_total": null,
+      "precio_desde_cop": 684166248,
+      "precio_hasta_cop": 1176000000,
+      "fecha_precio": "Araujo y Segovia dic-2026",
+      "area_desde_m2": 79.5,
+      "area_hasta_m2": 148.9,
+      "precio_m2_cop": 8606000,
+      "habitaciones": "2 alc.",
+      "tipologias": [],
+      "forma_pago": "no encontrado",
+      "fiducia": "no encontrado",
+      "licencia": "no encontrado",
+      "amenidades": [],
+      "distancia_mar": "no encontrado",
+      "renta_corta": "si (swim-up con opcion de rentas cortas)",
+      "administracion_cop": null,
+      "sitio_web": "",
+      "instagram": "",
+      "fuentes": [
+        "https://www.araujoysegovia.com/proyectos/cartagena/sunno-blue-homes-zona-norte-cartagena/"
+      ],
+      "ruta_cotecmar": {
+        "km": 36.5,
+        "min_sin_trafico": 44,
+        "min_hora_pico_estimado": "57-70 min (OSRM sin trafico x1,3-1,6 por hora pico 6:00-7:30 en Perimetral/Pedro de Heredia/Variante; supuesto, no medido)"
+      },
+      "alertas": [
+        "Precio > 650 M"
+      ],
+      "dudas": [
+        "Casas y suites: tipo mixto"
+      ],
+      "imagenes": [],
+      "ya_en_base": false
+    },
+    {
+      "slug": "mawala-bahia-secreta",
+      "nombre": "Mawala Bahia Secreta",
+      "variantes_nombre": [],
+      "tipo": "apto_planos",
+      "desarrollador": "no encontrado",
+      "promotora": "no encontrado",
+      "constructora": "no encontrado",
+      "nit": null,
+      "macroproyecto": "Altos de Guayacanes (Punta Canoa)",
+      "ubicacion": "Punta Canoa - Altos de Guayacanes, frente al mar",
+      "lat": 10.571981030339,
+      "lon": -75.501242971511,
+      "fuente_coordenadas": "aproximada: pin de Canoes/Altos de Guayacanes (araujoysegovia); pin propio del anuncio es erroneo",
+      "antes_del_peaje": true,
+      "estado": "sobre planos",
+      "entrega": "no encontrado",
+      "lanzamiento": "no encontrado",
+      "unidades_total": null,
+      "precio_desde_cop": 631251087,
+      "precio_hasta_cop": null,
+      "fecha_precio": "fincaraiz 191402456 act. 2026-09-10 (suite 32,85 m2); otro anuncio 'desde 720 M'",
+      "area_desde_m2": 32.85,
+      "area_hasta_m2": null,
+      "precio_m2_cop": 19216000,
+      "habitaciones": "suites hoteleras",
+      "tipologias": [],
+      "forma_pago": "no encontrado",
+      "fiducia": "no encontrado",
+      "licencia": "no encontrado",
+      "amenidades": [
+        "Piscina infinita",
+        "Restaurante",
+        "Bar de playa",
+        "Gym",
+        "Coworking"
+      ],
+      "distancia_mar": "no encontrado",
+      "renta_corta": "si (modelo hotelero de renta colectiva)",
+      "administracion_cop": null,
+      "sitio_web": "",
+      "instagram": "",
+      "fuentes": [
+        "https://www.fincaraiz.com.co/apartamento-en-venta-en-punta-canoa-cartagena/191402456"
+      ],
+      "ruta_cotecmar": {
+        "km": 45.8,
+        "min_sin_trafico": 54,
+        "min_hora_pico_estimado": "70-86 min (OSRM sin trafico x1,3-1,6 por hora pico 6:00-7:30 en Perimetral/Pedro de Heredia/Variante; supuesto, no medido)"
+      },
+      "alertas": [
+        "Condo-hotel: no apto para vivienda permanente ni cesantias",
+        "Desarrollador no identificado"
+      ],
+      "dudas": [],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/mawala-bahia-secreta/foto1.jpg",
+          "tipo": "render",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/6aa34e32dad8b_infocdn__gr36923320231003121904jpg.jpg",
+          "descripcion": "Imagen publicada en el anuncio del proyecto en Fincaraiz"
+        },
+        {
+          "archivo": "assets/proyectos/mawala-bahia-secreta/foto2.jpg",
+          "tipo": "render",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/6aa34e33d0fc6_infocdn__gr36923620231003121913jpg.jpg",
+          "descripcion": "Imagen publicada en el anuncio del proyecto en Fincaraiz"
+        },
+        {
+          "archivo": "assets/proyectos/mawala-bahia-secreta/foto3.jpg",
+          "tipo": "render",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/6aa34e34b7ccf_infocdn__gr36923220231003121900jpg.jpg",
+          "descripcion": "Imagen publicada en el anuncio del proyecto en Fincaraiz"
+        },
+        {
+          "archivo": "assets/proyectos/mawala-bahia-secreta/foto4.jpg",
+          "tipo": "render",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/6aa34e35a4768_infocdn__gr36923420231003121906jpg.jpg",
+          "descripcion": "Imagen publicada en el anuncio del proyecto en Fincaraiz"
+        }
+      ],
+      "ya_en_base": false
+    },
+    {
+      "slug": "mediterranea-towers",
+      "nombre": "Mediterranea Towers",
+      "variantes_nombre": [],
+      "tipo": "apto_planos",
+      "desarrollador": "Ingesaenz (con Constructora Valderrama)",
+      "promotora": "no encontrado",
+      "constructora": "Ingesaenz Constructores",
+      "nit": null,
+      "macroproyecto": "ninguno",
+      "ubicacion": "Cielo Mar, Cl. 20 #18-24, Via al Mar diagonal al Hotel Las Americas",
+      "lat": 10.4560356,
+      "lon": -75.5051298,
+      "fuente_coordenadas": "fincaraiz 6081209",
+      "antes_del_peaje": true,
+      "estado": "en construccion",
+      "entrega": "Torre 1 en entregas; Torre 2 94% (ingesaenz.com); fincaraiz: 8/2026",
+      "lanzamiento": "no encontrado",
+      "unidades_total": null,
+      "precio_desde_cop": 587325000,
+      "precio_hasta_cop": 721000000,
+      "fecha_precio": "fincaraiz act. 2026-11-27",
+      "area_desde_m2": 83,
+      "area_hasta_m2": 100,
+      "precio_m2_cop": 7076000,
+      "habitaciones": "2-3 alc.",
+      "tipologias": [],
+      "forma_pago": "30% en 3 meses, 70% credito (fincaraiz)",
+      "fiducia": "no encontrado",
+      "licencia": "no encontrado",
+      "amenidades": [
+        "Club house",
+        "+15 amenidades"
+      ],
+      "distancia_mar": "no encontrado",
+      "renta_corta": "no encontrado",
+      "administracion_cop": null,
+      "sitio_web": "https://ingesaenz.com/proyectos/mediterranea/",
+      "instagram": "",
+      "fuentes": [
+        "https://ingesaenz.com/proyectos/mediterranea/",
+        "https://www.fincaraiz.com.co/mediterranea-towers-apartamento-en-venta-en-cielo-mar-cartagena/6081209"
+      ],
+      "ruta_cotecmar": {
+        "km": 25.2,
+        "min_sin_trafico": 45,
+        "min_hora_pico_estimado": "58-72 min (OSRM sin trafico x1,3-1,6 por hora pico 6:00-7:30 en Perimetral/Pedro de Heredia/Variante; supuesto, no medido)"
+      },
+      "alertas": [
+        "Ultimas 5-6 unidades"
+      ],
+      "dudas": [],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/mediterranea-towers/foto1.jpg",
+          "tipo": "render",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/69681cac47e92_infocdn__q1sjxhtqawpskvpazzuweckqginz1ibjmlbdvgtkjpg.jpg",
+          "descripcion": "Imagen publicada en el anuncio del proyecto en Fincaraiz"
+        },
+        {
+          "archivo": "assets/proyectos/mediterranea-towers/foto2.jpg",
+          "tipo": "render",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/69681caba9988_infocdn__al04aqxcoykt0909lzjdb1ima3xe9lhcflpn5vcxjpg.jpg",
+          "descripcion": "Imagen publicada en el anuncio del proyecto en Fincaraiz"
+        },
+        {
+          "archivo": "assets/proyectos/mediterranea-towers/foto3.jpg",
+          "tipo": "render",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/69681cabad410_infocdn__3vjjwwf1xvlj9yyeuibtqyrebovkk1ewney7d7wejpg.jpg",
+          "descripcion": "Imagen publicada en el anuncio del proyecto en Fincaraiz"
+        },
+        {
+          "archivo": "assets/proyectos/mediterranea-towers/foto4.jpg",
+          "tipo": "render",
+          "url_origen": "https://cdn2.infocasas.com.uy/repo/img/69681cabb06b9_infocdn__usrfmzsvauxwssnk17yykgangqzrsdpamnxseb5njpg.jpg",
+          "descripcion": "Imagen publicada en el anuncio del proyecto en Fincaraiz"
+        }
+      ],
+      "ya_en_base": false
+    },
+    {
+      "slug": "oceani-towers",
+      "nombre": "Oceani Towers",
+      "variantes_nombre": [],
+      "tipo": "apto_planos",
+      "desarrollador": "Ingesaenz",
+      "promotora": "no encontrado",
+      "constructora": "Ingesaenz Constructores",
+      "nit": null,
+      "macroproyecto": "ninguno",
+      "ubicacion": "Cielo Mar, La Boquilla",
+      "lat": null,
+      "lon": null,
+      "fuente_coordenadas": "no encontrado (Cielo Mar; sala Cl. 20 #18-24)",
+      "antes_del_peaje": true,
+      "estado": "en construccion",
+      "entrega": "Torre 1 en entrega; Torre 2 en construccion (95%)",
+      "lanzamiento": "no encontrado",
+      "unidades_total": null,
+      "precio_desde_cop": null,
+      "precio_hasta_cop": null,
+      "fecha_precio": "",
+      "area_desde_m2": 56,
+      "area_hasta_m2": 102,
+      "precio_m2_cop": null,
+      "habitaciones": "",
+      "tipologias": [
+        "56 m2",
+        "75 m2",
+        "88 m2",
+        "102 m2"
+      ],
+      "forma_pago": "no encontrado",
+      "fiducia": "no encontrado",
+      "licencia": "no encontrado",
+      "amenidades": [],
+      "distancia_mar": "no encontrado",
+      "renta_corta": "no encontrado",
+      "administracion_cop": null,
+      "sitio_web": "https://ingesaenz.com/proyectos/oceani/",
+      "instagram": "",
+      "fuentes": [
+        "https://ingesaenz.com/proyectos/oceani/"
+      ],
+      "ruta_cotecmar": {
+        "km": null,
+        "min_sin_trafico": null,
+        "min_hora_pico_estimado": "no calculado (sin coordenadas)"
+      },
+      "alertas": [],
+      "dudas": [
+        "Precio no publicado en texto"
+      ],
+      "imagenes": [],
+      "ya_en_base": false
+    },
+    {
+      "slug": "entreaguas",
+      "nombre": "Entreaguas",
+      "variantes_nombre": [],
+      "tipo": "apto_planos",
+      "desarrollador": "Ingesaenz",
+      "promotora": "no encontrado",
+      "constructora": "Ingesaenz Constructores",
+      "nit": null,
+      "macroproyecto": "ninguno",
+      "ubicacion": "Barrio Cielo Mar, vista al mar y a la Cienaga de la Virgen",
+      "lat": null,
+      "lon": null,
+      "fuente_coordenadas": "no encontrado",
+      "antes_del_peaje": true,
+      "estado": "preventa",
+      "entrega": "no encontrado",
+      "lanzamiento": "no encontrado",
+      "unidades_total": null,
+      "precio_desde_cop": null,
+      "precio_hasta_cop": null,
+      "fecha_precio": "",
+      "area_desde_m2": null,
+      "area_hasta_m2": null,
+      "precio_m2_cop": null,
+      "habitaciones": "1-3 alc. con balcon",
+      "tipologias": [
+        "4 tipos",
+        "2 torres de 15 pisos"
+      ],
+      "forma_pago": "no encontrado",
+      "fiducia": "no encontrado",
+      "licencia": "no encontrado",
+      "amenidades": [],
+      "distancia_mar": "no encontrado",
+      "renta_corta": "no encontrado",
+      "administracion_cop": null,
+      "sitio_web": "https://ingesaenz.com/proyectos/entreaguas/",
+      "instagram": "",
+      "fuentes": [
+        "https://ingesaenz.com/proyectos/entreaguas/"
+      ],
+      "ruta_cotecmar": {
+        "km": null,
+        "min_sin_trafico": null,
+        "min_hora_pico_estimado": "no calculado (sin coordenadas)"
+      },
+      "alertas": [],
+      "dudas": [
+        "Precio y entrega no publicados; Torre 1 70% vendida"
+      ],
+      "imagenes": [],
+      "ya_en_base": false
+    },
+    {
+      "slug": "bulan",
+      "nombre": "Bulan Sky Line",
+      "variantes_nombre": [
+        "Bulan"
+      ],
+      "tipo": "apto_planos",
+      "desarrollador": "no encontrado",
+      "promotora": "no encontrado",
+      "constructora": "no encontrado",
+      "nit": null,
+      "macroproyecto": "ninguno",
+      "ubicacion": "Cielo Mar, vista a la Cienaga de la Virgen y Playa Azul",
+      "lat": 10.4576083333333,
+      "lon": -75.5059277777778,
+      "fuente_coordenadas": "proyectos-inmobiliarios.com Cod 431",
+      "antes_del_peaje": true,
+      "estado": "preventa",
+      "entrega": "julio 2027 (ficha Sala de Ventas, snippet)",
+      "lanzamiento": "no encontrado",
+      "unidades_total": 96,
+      "precio_desde_cop": 520000000,
+      "precio_hasta_cop": null,
+      "fecha_precio": "proyectos-inmobiliarios.com (fecha no indicada)",
+      "area_desde_m2": 65.77,
+      "area_hasta_m2": 114.25,
+      "precio_m2_cop": null,
+      "habitaciones": "aptos con 2 puertas para doble renta",
+      "tipologias": [],
+      "forma_pago": "no encontrado",
+      "fiducia": "no encontrado",
+      "licencia": "no encontrado",
+      "amenidades": [],
+      "distancia_mar": "no encontrado",
+      "renta_corta": "si (orientado a inversion/renta)",
+      "administracion_cop": null,
+      "sitio_web": "",
+      "instagram": "",
+      "fuentes": [
+        "https://www.proyectos-inmobiliarios.com/proyecto.asp?Cod_Propiedad=431",
+        "https://www.proyectos-inmobiliarios.com/nuevos-desarrollos-en-cartagena-para-booking-y-airbnb.asp"
+      ],
+      "ruta_cotecmar": {
+        "km": 25.0,
+        "min_sin_trafico": 45,
+        "min_hora_pico_estimado": "58-72 min (OSRM sin trafico x1,3-1,6 por hora pico 6:00-7:30 en Perimetral/Pedro de Heredia/Variante; supuesto, no medido)"
+      },
+      "alertas": [],
+      "dudas": [
+        "Desarrollador no identificado"
+      ],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/bulan/foto1.jpg",
+          "tipo": "zona_comun",
+          "url_origen": "https://www.proyectos-inmobiliarios.com/Admin_Inmobiliaria/Archivos/Propiedades/Propiedad_431/Archivo_5418/Big_1-Piscina.jpg",
+          "descripcion": "Imagen de proyectos-inmobiliarios.com (Cod 431)"
+        },
+        {
+          "archivo": "assets/proyectos/bulan/foto2.jpg",
+          "tipo": "zona_comun",
+          "url_origen": "https://www.proyectos-inmobiliarios.com/Admin_Inmobiliaria/Archivos/Propiedades/Propiedad_431/Archivo_5420/Big_3-lobby.jpg",
+          "descripcion": "Imagen de proyectos-inmobiliarios.com (Cod 431)"
+        }
+      ],
+      "ya_en_base": false
+    },
+    {
+      "slug": "soterrey",
+      "nombre": "Soterrey",
+      "variantes_nombre": [],
+      "tipo": "apto_planos",
+      "desarrollador": "no encontrado",
+      "promotora": "no encontrado",
+      "constructora": "no encontrado",
+      "nit": null,
+      "macroproyecto": "ninguno",
+      "ubicacion": "Cielo Mar, cerca de playa con Bandera Azul, ~414 m del Hotel Las Americas",
+      "lat": 10.456942225208161,
+      "lon": -75.50543904304504,
+      "fuente_coordenadas": "mapa de araujoysegovia.com",
+      "antes_del_peaje": true,
+      "estado": "preventa",
+      "entrega": "30/06/2028 (ciencuadras, snippet)",
+      "lanzamiento": "no encontrado",
+      "unidades_total": 66,
+      "precio_desde_cop": 685363792,
+      "precio_hasta_cop": 966212661,
+      "fecha_precio": "Araujo y Segovia dic-2026",
+      "area_desde_m2": 66.5,
+      "area_hasta_m2": 96.5,
+      "precio_m2_cop": 10306000,
+      "habitaciones": "1-3 alc. (15 pisos)",
+      "tipologias": [],
+      "forma_pago": "no encontrado",
+      "fiducia": "no encontrado",
+      "licencia": "no encontrado",
+      "amenidades": [],
+      "distancia_mar": "no encontrado",
+      "renta_corta": "no encontrado",
+      "administracion_cop": null,
+      "sitio_web": "",
+      "instagram": "",
+      "fuentes": [
+        "https://www.araujoysegovia.com/proyectos/cartagena/soterrey-cielo-mar-cartagena/",
+        "https://www.ciencuadras.com/proyecto-de-vivienda/ara-sa-soterrey-cartagena-2162"
+      ],
+      "ruta_cotecmar": {
+        "km": 25.1,
+        "min_sin_trafico": 45,
+        "min_hora_pico_estimado": "58-72 min (OSRM sin trafico x1,3-1,6 por hora pico 6:00-7:30 en Perimetral/Pedro de Heredia/Variante; supuesto, no medido)"
+      },
+      "alertas": [
+        "Precio > 650 M"
+      ],
+      "dudas": [
+        "Desarrollador no identificado"
+      ],
+      "imagenes": [],
+      "ya_en_base": false
+    },
+    {
+      "slug": "jardines-de-manzanillo",
+      "nombre": "Jardines de Manzanillo",
+      "variantes_nombre": [],
+      "tipo": "apto_planos",
+      "desarrollador": "no encontrado",
+      "promotora": "no encontrado",
+      "constructora": "no encontrado",
+      "nit": null,
+      "macroproyecto": "no encontrado",
+      "ubicacion": "No clara: Metrocuadrado lo ubica en 'Eusebio Vargas' (sala de ventas Av. del Arsenal #8B-45); nombre sugiere Manzanillo",
+      "lat": null,
+      "lon": null,
+      "fuente_coordenadas": "no encontrado",
+      "antes_del_peaje": true,
+      "estado": "sobre planos",
+      "entrega": "30-06-2029 (Metrocuadrado)",
+      "lanzamiento": "no encontrado",
+      "unidades_total": null,
+      "precio_desde_cop": 309500000,
+      "precio_hasta_cop": null,
+      "fecha_precio": "Metrocuadrado dic-2026",
+      "area_desde_m2": 48,
+      "area_hasta_m2": 57,
+      "precio_m2_cop": null,
+      "habitaciones": "VIS, estrato 3",
+      "tipologias": [],
+      "forma_pago": "no encontrado",
+      "fiducia": "no encontrado",
+      "licencia": "no encontrado",
+      "amenidades": [],
+      "distancia_mar": "no encontrado",
+      "renta_corta": "no encontrado",
+      "administracion_cop": null,
+      "sitio_web": "",
+      "instagram": "",
+      "fuentes": [
+        "https://www.metrocuadrado.com/proyecto/jardines-de-manzanillo/17855-C0041-01"
+      ],
+      "ruta_cotecmar": {
+        "km": null,
+        "min_sin_trafico": null,
+        "min_hora_pico_estimado": "no calculado (sin coordenadas)"
+      },
+      "alertas": [],
+      "dudas": [
+        "Ubicacion real no confirmada; podria estar fuera de la Zona Norte",
+        "Mismo anunciante que Palladio en Metrocuadrado (codigo 17855)"
+      ],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/jardines-de-manzanillo/foto1.jpg",
+          "tipo": "render",
+          "url_origen": "https://multimedia.metrocuadrado.com/17855-C0041-01/17855-C0041-01_1_V2_p.jpg",
+          "descripcion": "Imagen del anuncio en Metrocuadrado"
+        },
+        {
+          "archivo": "assets/proyectos/jardines-de-manzanillo/foto2.jpg",
+          "tipo": "render",
+          "url_origen": "https://multimedia.metrocuadrado.com/17855-C0041-01/17855-C0041-01_2_V2_p.jpg",
+          "descripcion": "Imagen del anuncio en Metrocuadrado"
+        },
+        {
+          "archivo": "assets/proyectos/jardines-de-manzanillo/foto3.jpg",
+          "tipo": "render",
+          "url_origen": "https://multimedia.metrocuadrado.com/17855-C0041-01/17855-C0041-01_3_V2_p.jpg",
+          "descripcion": "Imagen del anuncio en Metrocuadrado"
+        }
+      ],
+      "ya_en_base": false
+    },
+    {
+      "slug": "riviera-del-norte",
+      "nombre": "Riviera del Norte",
+      "variantes_nombre": [],
+      "tipo": "mixto",
+      "desarrollador": "no encontrado",
+      "promotora": "no encontrado",
+      "constructora": "no encontrado",
+      "nit": null,
+      "macroproyecto": "ninguno",
+      "ubicacion": "Pontezuela, Zona Norte (a 5 min del nuevo aeropuerto segun su sitio)",
+      "lat": null,
+      "lon": null,
+      "fuente_coordenadas": "no encontrado",
+      "antes_del_peaje": true,
+      "estado": "sobre planos",
+      "entrega": "no encontrado",
+      "lanzamiento": "no encontrado",
+      "unidades_total": null,
+      "precio_desde_cop": null,
+      "precio_hasta_cop": null,
+      "fecha_precio": "",
+      "area_desde_m2": 114,
+      "area_hasta_m2": 118,
+      "precio_m2_cop": null,
+      "habitaciones": "no encontrado",
+      "tipologias": [],
+      "forma_pago": "no encontrado",
+      "fiducia": "no encontrado",
+      "licencia": "no encontrado",
+      "amenidades": [],
+      "distancia_mar": "no encontrado",
+      "renta_corta": "no encontrado",
+      "administracion_cop": null,
+      "sitio_web": "",
+      "instagram": "",
+      "fuentes": [
+        "https://rivieradelnorte.com/proyecto",
+        "https://www.eluniversal.com.co/cartagena/2026/04/22/feria-tu-casa-2026-en-cartagena-mas-de-22-proyectos-vis-y-no-vis-disponibles-desde-este-viernes/"
+      ],
+      "ruta_cotecmar": {
+        "km": null,
+        "min_sin_trafico": null,
+        "min_hora_pico_estimado": "no calculado (sin coordenadas)"
+      },
+      "alertas": [],
+      "dudas": [
+        "Feria Tu Casa lo lista como 'apartamentos No VIS en Pontezuela'; un resultado de busqueda habla de lotes desde 380 M"
+      ],
+      "imagenes": [],
+      "ya_en_base": false
+    }
+  ]
+}
