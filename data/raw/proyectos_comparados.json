@@ -2284,6 +2284,241 @@
         "https://www.forbesargentina.com/negocios/se-propusieron-revolucionar-industria-hospitalidad-hoy-tienen-sedes-mar-plata-miami-n7916",
         "https://mapcarta.com/19688188"
       ]
+    },
+    {
+      "name_given": "Castelo (variantes revisadas: Castelo, Castello, Castelo Residencial, Castelo Condominio, Castillo, Castelo Cartagena, Castelo Serena del Mar, Castelo Barcelona de Indias)",
+      "real_name": "Conjunto Residencial Castelo (Castelo R.P.H.C.), Serena del Mar, zona 'Gran Canal', Cartagena. Proyecto de APARTAMENTOS de Prodesa (su 3er proyecto en Serena del Mar, despues de Portelo y Portanova). Es el unico 'Castelo' encontrado en Cartagena (2026-12-08). 'Castello' aparece solo como grafia alterna en anuncios del mismo conjunto; 'Castillo' solo devuelve a Rafael Simon del Castillo (presidente de Novus Civitas, gestor de Serena del Mar) y a Castillogrande; en Barcelona de Indias no hay 'Castelo'. No vende lotes ni casas.",
+      "developer": "Prodesa y Cia S.A., NIT 800.200.598-2, sociedad anonima constituida 30-jun-1993 (EMIS), sede Bogota (Cra 19 #90-10 piso 7, Edificio Camacol), presidente Juan Antonio Pardo Soto, ~305 empleados (2024, EMIS); constructora nacional grande con decenas de proyectos (Soacha, Barranquilla, Cali, Ibague, Cartagena: Castelo, Trevi, Strada, Praseo). Gestor/urbanizador del macroproyecto: Novus Civitas / Empresa de Desarrollo Serena del Mar. Vinculo con La Reserva, San Martin Group, EGP, Patrimofy/Promotora Rubik, Coletta & Fazzi, Inverterra o Grupo ADOS: no encontrado (ninguno).",
+      "location": "Serena del Mar (corregimiento Tierra Baja), Anillo Vial / Via al Mar km ~8, zona Gran Canal, frente a la Universidad de los Andes sede Caribe y cerca del Centro Hospitalario Serena del Mar. NO esta en Bayunca ni dentro del Macroproyecto La Reserva.",
+      "lat": 10.505646,
+      "lon": -75.472684,
+      "coords_note": "Coordenadas del enlace de mapa del listado de estrenarvivienda.com (proyecto Castelo); quedan ~250 m al SO del edificio OSM 'Universidad de los Andes - Sede Caribe' (10.5076,-75.4716), consistente con anuncios que lo ubican frente a Uniandes. No verificadas contra Google Maps.",
+      "sells": "apartamento",
+      "lot_sizes_m2": "No aplica (no vende lotes).",
+      "lot_price": "No aplica.",
+      "lot_price_m2": "No aplica.",
+      "house_sizes_m2": "Apartamentos: 1 hab. 46,78-54,87 m2; 2 hab. 49,7-63 m2 (62,80 m2 construidos / 56,70 m2 privados + balcon 5,86 m2); 2 hab. + estudio 93 m2. Un anuncio 'Castello' de 117 m2 (Torre A1, edificio de 10 pisos) no cuadra con las torres de 5-6 pisos de Castelo: posible otro conjunto o error del anuncio. 9 torres (4 rectangulares + 5 ovaladas), 5 pisos (+altillo), 1 ascensor por torre; 333 (Prodesa/BMA) o 368 unidades (Serena del Mar/anuncios).",
+      "house_price": "Reventa 2026 (fincaraiz): 1 hab. 53,4 m2 450 M (ene-2026, ~8,4 M/m2); 1 hab. 46,78 m2 490 M (jul-2026, ~10,5 M/m2); 2 hab. 62 m2 520 M (mar-2026, ~8,4 M/m2); 2 hab.+estudio 93 m2 680 M (abr-2026, ~7,3 M/m2). Lista del desarrollador (estrenarvivienda, sin fecha): 62,80 m2 desde 645 M; 54,87 m2 desde 735 M. Serena del Mar web: desde US$203.535 (sin fecha). Ciencuadras 2020: 49,7 m2 721 M (dato viejo/incoherente).",
+      "payment_plan": "Plan de pago del desarrollador: no encontrado. Al ser reventa de unidad terminada: pago de contado o credito hipotecario/leasing (estrenarvivienda simula financiacion 70-80% a 20 anos). Aplica Caja Honor (cesantias + credito 9% EA) y FNA porque es vivienda terminada y escriturable a nombre del comprador.",
+      "price_dates_and_sources": [
+        "https://www.fincaraiz.com.co/apartamento-en-venta-en-serena-del-mar-cartagena/193280988 : 450 M, 53,4 m2, 1 hab., piso 4, admin 343.000, 'permite rentas vacacionales', ingresado 2026-01-16 (Nicanor Carazo); pagina marca 'No disponible'",
+        "https://www.fincaraiz.com.co/apartamento-en-venta-en-serena-del-mar-cartagena/194039877 : 490 M, 46,78 m2, 1 hab., piso 5, admin 400.000, publicado 2026-07-27; pagina marca 'No disponible'",
+        "https://www.fincaraiz.com.co/apartamento-en-venta-en-serena-del-mar-cartagena/193577174 : 520 M, 62 m2, 2 hab./2 banos, piso 5, estrato 4, publicado 2026-03-29 (Toro International)",
+        "https://www.fincaraiz.com.co/apartamento-en-venta-en-serena-del-mar-cartagena/193627068 : 680 M, 93 m2, 2 hab.+estudio, admin 480.000, estrato 5, 'permiso turistico', publicado 2026-04-14",
+        "https://www.fincaraiz.com.co/apartamento-en-venta-en-serena-del-mar-cartagena/193834668 : 1.100 M, 117,24 m2, 'Castello' Torre A1 apto 104, edificio 10 pisos, publicado 2026-06-03 (dudoso que sea Castelo)",
+        "https://www.estrenarvivienda.com/serena-del-mar-castelo/41159 : desarrollador 645 M (62,80 m2) y 735 M (54,87 m2), estado 'Terminado', fiduciaria Credicorp Capital, sin fecha; consultado 2026-12-08",
+        "https://www.ciencuadras.com/proyecto-de-vivienda/prodesa-y-cia-sa-castelo-cartagena-1129 : 721 M, 49,7 m2, entrega 28-feb-2023, publicado 2020-11-27"
+      ],
+      "status": "Construido/terminado (estrenarvivienda 'Terminado'; Serena del Mar lo marca 'Delivered'); inicio de obra feb-2022 (blog Prodesa 2022-02-28). Hay reventas 'para estrenar' en 2026.",
+      "delivery": "Fecha oficial de entrega: no encontrada. Referencias: Serena del Mar 'fase 1 estimada 2022'; Ciencuadras 28-feb-2023 (fecha de 2020, anterior al inicio de obra de 2022, poco fiable). Entregado a mas tardar 2025-2026 segun anuncios de reventa.",
+      "titled": "Probable (unidades terminadas en PH, reventas con escritura); certificado de tradicion de cada unidad no consultado.",
+      "fiducia": "Credicorp Capital Fiduciaria (segun estrenarvivienda; tipo de encargo/patrimonio autonomo no indicado). Para una reventa la fiducia ya no protege al comprador: lo relevante es el folio de matricula del apartamento.",
+      "land_use_license": "Licencia de construccion especifica de Castelo: no encontrada (busqueda en seguimientopot.cartagena.gov.co y web). Esta dentro de la Parcelacion Serena del Mar, con licencias de Curaduria Urbana 2 (p. ej. Res. 0145 de 25-abr-2025 'Estuarios', urbanizador Empresa de Desarrollo Serena del Mar; Res. 0110 para Prodesa en Parcela 2, Agrupacion A-11, Coral 5, que parece otro proyecto). Uso: vivienda (residencial). Clase de suelo: no confirmada (portales dicen estrato 3, 4, 5 o 'rural': incoherente).",
+      "utilities": "Acueducto y alcantarillado de Aguas de Cartagena en Serena del Mar. Incidente de calidad de agua: 29-may-2025 DADIS ordeno no consumir agua de la llave en Serena del Mar; 5-jun-2025 Acuacar dijo superado, causa no aclarada. Energia: Afinia (no confirmado para el conjunto); planta electrica para zonas comunes (web Serena del Mar). Gas: no encontrado.",
+      "construction_rules": "No aplica (apartamento terminado).",
+      "admin_fee": "343.000 a 480.000 COP/mes segun anuncio (2026).",
+      "short_term_rental": "Al parecer permitida: anuncios de 2026 dicen 'permite las rentas vacacionales' y 'permiso turistico'. Reglamento de PH, operador obligatorio, comision y RNT: no encontrado. Verificar en el reglamento de PH y con la administracion (Ley 2068 de 2020 exige RNT y autorizacion en el reglamento).",
+      "amenities": [
+        "Piscina adultos y ninos / parque acuatico",
+        "Lobby tipo hotel",
+        "Gimnasio",
+        "BBQ",
+        "Salon social",
+        "Coworking",
+        "Zona infantil / ludoteca",
+        "Cancha de voley playa",
+        "Senderos y zonas verdes",
+        "Lavanderia",
+        "Parqueadero cubierto + visitantes",
+        "Planta electrica zonas comunes",
+        "Locales comerciales en primer piso",
+        "Vigilancia 24/7",
+        "Certificacion HQE"
+      ],
+      "distance_to_sea": "~5 min en auto a la playa segun Prodesa; distancia exacta no medida (aprox. 1,5-2 km en linea recta, estimacion propia sobre el mapa). No es frente al mar.",
+      "commute_cotecmar_min_estimate": "OSRM: 42,9 km y 45 min sin trafico; hora pico estimada 59-72 min (central ~65). Excede el objetivo de 40-50 min.",
+      "red_flags": [
+        "No es el producto buscado: apartamento de 47-93 m2 (1 ascensor por torre), no casa ni lote para casa de 2 pisos.",
+        "Agua: emergencia sanitaria de mayo-2025 en Serena del Mar (DADIS prohibio consumir agua de la llave; causa no aclarada).",
+        "Datos inconsistentes entre portales: 333 vs 368 unidades, estrato 3/4/5/'rural', precios del desarrollador (645-735 M) muy por encima de reventas (450-520 M); anuncio 'Castello' 117 m2 en edificio de 10 pisos no cuadra.",
+        "Renta corta solo afirmada por corredores; reglamento de PH y RNT no verificados.",
+        "Trayecto 45 min sin trafico, ~60-70 en hora pico por Pontezuela-Bayunca-Variante.",
+        "Licencia de construccion de Castelo no localizada publicamente.",
+        "Quejas/demandas especificas sobre Castelo: no encontradas (busqueda web y El Universal)."
+      ],
+      "budget_fit": "Si cabe: 1 hab. 450-490 M, 2 hab. 62 m2 ~520 M; 93 m2 680 M excede 620 M. Ventaja sobre lotes: producto terminado, escriturable, desarrollador grande, usa Caja Honor/cesantias y credito hipotecario. Desventaja: no es casa; area pequena; precio/m2 ~7,3-10,5 M (vs Doral casas ~545-600 M con mas area y lote propio).",
+      "listings": [
+        {
+          "url": "https://www.fincaraiz.com.co/apartamento-en-venta-en-serena-del-mar-cartagena/193280988",
+          "type": "apartamento reventa 1 hab.",
+          "area_m2": 53.4,
+          "price_cop": 450000000,
+          "note": "2026-01-16, admin 343.000, renta vacacional permitida segun anuncio; 'No disponible'"
+        },
+        {
+          "url": "https://www.fincaraiz.com.co/apartamento-en-venta-en-serena-del-mar-cartagena/194039877",
+          "type": "apartamento reventa 1 hab.",
+          "area_m2": 46.78,
+          "price_cop": 490000000,
+          "note": "2026-07-27, admin 400.000; 'No disponible'"
+        },
+        {
+          "url": "https://www.fincaraiz.com.co/apartamento-en-venta-en-serena-del-mar-cartagena/193577174",
+          "type": "apartamento reventa 2 hab.",
+          "area_m2": 62,
+          "price_cop": 520000000,
+          "note": "2026-03-29, estrato 4"
+        },
+        {
+          "url": "https://www.fincaraiz.com.co/apartamento-en-venta-en-serena-del-mar-cartagena/193627068",
+          "type": "apartamento reventa 2 hab.+estudio",
+          "area_m2": 93,
+          "price_cop": 680000000,
+          "note": "2026-04-14, admin 480.000, permiso turistico"
+        },
+        {
+          "url": "https://www.fincaraiz.com.co/apartamento-en-venta-en-serena-del-mar-cartagena/193834668",
+          "type": "apartamento reventa 2 hab.+estudio ('Castello')",
+          "area_m2": 117.24,
+          "price_cop": 1100000000,
+          "note": "2026-06-03; edificio de 10 pisos, posiblemente no es Castelo"
+        },
+        {
+          "url": "https://www.estrenarvivienda.com/serena-del-mar-castelo/41159",
+          "type": "apartamento desarrollador",
+          "area_m2": 62.8,
+          "price_cop": 645000000,
+          "note": "desde; sin fecha; estado Terminado"
+        }
+      ],
+      "verificacion_2026_12_08": {
+        "1_promotora_y_constructora": {
+          "resultado": "Prodesa y Cia S.A., NIT 800.200.598-2, constituida 30-jun-1993, Bogota, presidente Juan Antonio Pardo Soto, ~305 empleados (2024). Promotora y constructora de Castelo. Macroproyecto gestionado por Novus Civitas. Sin vinculo con La Reserva, San Martin Group, EGP, Patrimofy/Promotora Rubik, Coletta & Fazzi, Inverterra ni Grupo ADOS.",
+          "fuentes": [
+            "https://empresite.eleconomistaamerica.co/PRODESA-COMPANIA-SA.html",
+            "https://www.emis.cn/php/company-profile/CO/Prodesa_Y_Cia_SA_en_1189053.html",
+            "https://prodesa.com/blog/proyecto-vivienda-desarrollo-urbano/tercer-proyecto-serena-mar",
+            "https://prodesa.com/proyecto-de-vivienda/cartagena/serena-del-mar/",
+            "https://www.fincaraiz.com.co/apartamento-en-venta-en-serena-del-mar-cartagena/193577174"
+          ]
+        },
+        "2_historial_resenas_quejas": {
+          "resultado": "Prodesa entrego Portelo y Portanova en Serena del Mar (blog Prodesa 2022) y tiene decenas de proyectos en el pais; anuncia expansion a Punta Cana. Quejas o demandas especificas sobre Castelo: no encontradas (busqueda web, El Universal). Resenas de Google Maps: no consultadas (no accesible).",
+          "fuentes": [
+            "https://prodesa.com/blog/proyecto-vivienda-desarrollo-urbano/tercer-proyecto-serena-mar",
+            "https://www.portafolio.co/negocios/empresas/la-constructora-colombiana-prodesa-inicia-su-expansion-internacional-con-un-proyecto-de-vivienda-en-punta-cana-500840"
+          ]
+        },
+        "3_fiducia": {
+          "resultado": "Credicorp Capital Fiduciaria segun estrenarvivienda; tipo no indicado. Irrelevante para reventa: verificar folio de matricula, gravamenes y paz y salvo de administracion.",
+          "fuentes": [
+            "https://www.estrenarvivienda.com/serena-del-mar-castelo/41159"
+          ]
+        },
+        "4_licencias_y_suelo": {
+          "resultado": "Licencia de Castelo no encontrada. Parcelacion Serena del Mar con licencias de Curaduria 2 (Res. 0145/2025 Estuarios; Res. 0110 Prodesa A-11 Coral 5, al parecer otro proyecto). Uso residencial. Clase de suelo y estrato: incoherentes entre portales (3/4/5/rural).",
+          "fuentes": [
+            "https://seguimientopot.cartagena.gov.co/sites/default/files/documentos/normativa/2026-01/licencia_0110_000100021170000736.pdf",
+            "https://seguimientopot.cartagena.gov.co/sites/default/files/documentos/normativa/2026-01/licencia_0145_undefined766.pdf",
+            "https://www.estrenarvivienda.com/serena-del-mar-castelo/41159",
+            "https://www.fincaraiz.com.co/apartamento-en-venta-en-serena-del-mar-cartagena/193577174",
+            "https://www.fincaraiz.com.co/apartamento-en-venta-en-serena-del-mar-cartagena/193627068"
+          ]
+        },
+        "5_terreno": {
+          "resultado": "Propietario del lote de Castelo: no encontrado (probablemente fideicomiso del proyecto con Credicorp; urbanizador de la parcelacion: Empresa de Desarrollo Serena del Mar). Gravamenes: no publicos; pedir certificado de tradicion de la unidad.",
+          "fuentes": [
+            "https://www.estrenarvivienda.com/serena-del-mar-castelo/41159",
+            "https://seguimientopot.cartagena.gov.co/sites/default/files/documentos/normativa/2026-01/licencia_0145_undefined766.pdf"
+          ]
+        },
+        "6_producto_precio_pago": {
+          "resultado": "Apartamentos 1 hab. (46,78-54,87 m2), 2 hab. (62-63 m2), 2 hab.+estudio (93 m2). Reventas 2026: 450, 490, 520 y 680 M. Lista desarrollador 645-735 M sin fecha. Acabados 100% (estrenarvivienda), 1 parqueadero y deposito en anuncios. Plan de pago del desarrollador: no encontrado.",
+          "fuentes": [
+            "https://www.fincaraiz.com.co/apartamento-en-venta-en-serena-del-mar-cartagena/193280988",
+            "https://www.fincaraiz.com.co/apartamento-en-venta-en-serena-del-mar-cartagena/194039877",
+            "https://www.fincaraiz.com.co/apartamento-en-venta-en-serena-del-mar-cartagena/193577174",
+            "https://www.fincaraiz.com.co/apartamento-en-venta-en-serena-del-mar-cartagena/193627068",
+            "https://www.estrenarvivienda.com/serena-del-mar-castelo/41159",
+            "https://serenadelmar.com.co/en/properties/castelo/"
+          ]
+        },
+        "7_reglas_construccion": {
+          "resultado": "No aplica (apartamento terminado).",
+          "fuentes": []
+        },
+        "8_obra_y_entrega": {
+          "resultado": "Inicio de obra feb-2022; estado 'Terminado'/'Delivered'; fecha oficial de entrega no encontrada (Serena del Mar decia fase 1 en 2022; Ciencuadras feb-2023).",
+          "fuentes": [
+            "https://prodesa.com/blog/proyecto-vivienda-desarrollo-urbano/tercer-proyecto-serena-mar",
+            "https://www.estrenarvivienda.com/serena-del-mar-castelo/41159",
+            "https://serenadelmar.com.co/en/properties/castelo/",
+            "https://www.ciencuadras.com/proyecto-de-vivienda/prodesa-y-cia-sa-castelo-cartagena-1129"
+          ]
+        },
+        "9_servicios_publicos": {
+          "resultado": "Acueducto/alcantarillado Aguas de Cartagena; incidente de agua contaminada mayo-2025 (DADIS), declarado superado 5-jun-2025. Planta electrica zonas comunes. Gas: no encontrado. Via de acceso pavimentada (Anillo Vial / Via al Mar).",
+          "fuentes": [
+            "https://www.eluniversal.com.co/cartagena/2025/05/29/dadis-ordena-a-residentes-de-serena-del-mar-no-consumir-agua-de-la-llave/",
+            "https://www.eluniversal.com.co/cartagena/2025/06/05/incidente-en-serena-del-mar-fue-superado-aguas-de-cartagena/",
+            "https://serenadelmar.com.co/en/properties/castelo/"
+          ]
+        },
+        "10_administracion_zonas_comunes_mar": {
+          "resultado": "Administracion 343.000-480.000 COP/mes. Piscinas, gimnasio, coworking, BBQ, salon social, voley playa, senderos, vigilancia 24/7. Playa a ~5 min en auto (Prodesa).",
+          "fuentes": [
+            "https://www.fincaraiz.com.co/apartamento-en-venta-en-serena-del-mar-cartagena/193280988",
+            "https://www.fincaraiz.com.co/apartamento-en-venta-en-serena-del-mar-cartagena/194039877",
+            "https://www.fincaraiz.com.co/apartamento-en-venta-en-serena-del-mar-cartagena/193627068",
+            "https://serenadelmar.com.co/en/properties/castelo/",
+            "https://prodesa.com/blog/proyecto-vivienda-desarrollo-urbano/tercer-proyecto-serena-mar"
+          ]
+        },
+        "11_renta_corta": {
+          "resultado": "Anuncios afirman que permite rentas vacacionales y que hay unidades con 'permiso turistico'. Reglamento de PH, operador obligatorio y comision: no encontrados.",
+          "fuentes": [
+            "https://www.fincaraiz.com.co/apartamento-en-venta-en-serena-del-mar-cartagena/193280988",
+            "https://www.fincaraiz.com.co/apartamento-en-venta-en-serena-del-mar-cartagena/193627068"
+          ]
+        },
+        "12_ubicacion_y_ruta": {
+          "resultado": "Serena del Mar, Gran Canal, frente a Uniandes Caribe (10.505646,-75.472684). OSRM: 42,9 km, 45,1 min sin trafico por Via al Mar 90A - Pontezuela - Bayunca - Variante de Cartagena - Via Mamonal; alternativa por la ciudad (via Crespo) 35,4 km / 62,8 min sin trafico. Hora pico estimada 59-72 min.",
+          "fuentes": [
+            "https://www.estrenarvivienda.com/serena-del-mar-castelo/41159",
+            "https://nominatim.openstreetmap.org (OSM way 1082170787, Universidad de los Andes - Sede Caribe, 10.5076385,-75.4715599)",
+            "https://router.project-osrm.org/route/v1/driving/-75.472684,10.505646;-75.5076226,10.3264994?overview=false"
+          ]
+        }
+      },
+      "ruta_cotecmar": {
+        "origen_lat": 10.505646,
+        "origen_lon": -75.472684,
+        "km": 42.9,
+        "min_sin_trafico": 45.1,
+        "min_hora_pico_estimado": "59-72 (central ~65)",
+        "supuesto": "OSRM (router.project-osrm.org, 2026-12-08) flujo libre x1,3-1,6 para salida 6:00-7:30 am. Ruta: Via Barranquilla-Cartagena (90A) -> Via a Pontezuela -> Pontezuela-Bayunca -> Ruta 90 -> Variante de Cartagena -> Via Mamonal; trafico pesado en la Variante y en la entrada a Mamonal por cambio de turno; via rural de 2 carriles Pontezuela-Bayunca. Alternativa por la ciudad (punto de paso Crespo) 35,4 km y 62,8 min sin trafico, peor. Sin datos publicos de trafico tipico; posibles peajes de la Variante no verificados. OSRM ajusto el origen 45 m a la via.",
+        "fuente_coordenadas": "Enlace de mapa del listado https://www.estrenarvivienda.com/serena-del-mar-castelo/41159 (10.505646,-75.472684); coherente con OSM 'Universidad de los Andes - Sede Caribe' (way 1082170787) ~250 m al NE"
+      },
+      "sources": [
+        "https://www.estrenarvivienda.com/serena-del-mar-castelo/41159",
+        "https://serenadelmar.com.co/en/properties/castelo/",
+        "https://prodesa.com/blog/proyecto-vivienda-desarrollo-urbano/tercer-proyecto-serena-mar",
+        "https://prodesa.com/proyecto-de-vivienda/cartagena/serena-del-mar/",
+        "https://bmaestudio.com.ar/proyectos/castelo-serena-del-mar-colombia/",
+        "https://www.ciencuadras.com/proyecto-de-vivienda/prodesa-y-cia-sa-castelo-cartagena-1129",
+        "https://www.fincaraiz.com.co/apartamento-en-venta-en-serena-del-mar-cartagena/193280988",
+        "https://www.fincaraiz.com.co/apartamento-en-venta-en-serena-del-mar-cartagena/194039877",
+        "https://www.fincaraiz.com.co/apartamento-en-venta-en-serena-del-mar-cartagena/193577174",
+        "https://www.fincaraiz.com.co/apartamento-en-venta-en-serena-del-mar-cartagena/193627068",
+        "https://www.fincaraiz.com.co/apartamento-en-venta-en-serena-del-mar-cartagena/193834668",
+        "https://empresite.eleconomistaamerica.co/PRODESA-COMPANIA-SA.html",
+        "https://www.emis.cn/php/company-profile/CO/Prodesa_Y_Cia_SA_en_1189053.html",
+        "https://www.eluniversal.com.co/cartagena/2025/05/29/dadis-ordena-a-residentes-de-serena-del-mar-no-consumir-agua-de-la-llave/",
+        "https://www.eluniversal.com.co/cartagena/2025/06/05/incidente-en-serena-del-mar-fue-superado-aguas-de-cartagena/",
+        "https://seguimientopot.cartagena.gov.co/sites/default/files/documentos/normativa/2026-01/licencia_0110_000100021170000736.pdf",
+        "https://seguimientopot.cartagena.gov.co/sites/default/files/documentos/normativa/2026-01/licencia_0145_undefined766.pdf",
+        "https://www.larepublica.co/empresas/inside-con-rafael-simon-del-castillo-presidente-de-novus-civitas-gestor-de-serena-del-mar-4214982"
+      ]
     }
   ]
 }
