@@ -1,0 +1,137 @@
+{
+  "slug": "coralia-nativa",
+  "nombre": "Coralia Nativa (Conaltura, Serena del Mar)",
+  "verificado_el": "2026-12-08",
+  "puntos": {
+    "1_promotora": {
+      "hallazgo": "Desarrolla y construye Conaltura; la razon social que figura como titular de la licencia es CONALTURA CONSTRUCCION Y VIVIENDA S.A.S. (Medellin; constituida 15-sep-1999 segun EMIS; empresa B Corp). Anunciante en Fincaraiz: 'CONALTURA CONSTRUCCION Y VIVIENDA'. NIT: no encontrado (RUES/einforma no consultables por bot; buscado en EMIS, D&B, B Corp, directorios). Representante legal: no encontrado. Serena del Mar (Novus Civitas) solo comercializa en su centro de ventas.",
+      "fuentes": [
+        "https://www.conaltura.com/producto/coralia-nativa-apartamentos/",
+        "https://seguimientopot.cartagena.gov.co/sites/default/files/documentos/normativa/2025-07/licencia_0013_000100024903000674.pdf",
+        "https://www.fincaraiz.com.co/proyectos-vivienda/coralia/15017359",
+        "https://emis.cn/php/company-profile/CO/Conaltura_Construccion_y_Vivienda_SAS_en_1189179.html",
+        "https://www.bcorporation.net/find-a-b-corp/company/conaltura-construccin-y-vivienda-s-a/"
+      ]
+    },
+    "2_historial": {
+      "hallazgo": "Constructora grande: brochure 2026 declara +150 proyectos, +30.000 viviendas entregadas, +2,5 millones de m2; Portafolio reporta que duplico ventas en 2025 y entrego 2.500 viviendas ese ano. En Serena del Mar es su primer proyecto conocido (Coralia, 186 aptos, en construccion), sin entregas propias aun en Cartagena. Quejas/demandas especificas sobre Coralia: no encontradas (busqueda web y El Universal). Resenas Google Maps: no accesibles.",
+      "fuentes": [
+        "https://www.conaltura.com/wp-content/uploads/2026/05/Brochure-Coralia-Nativa-apartamentos-Serena-del-Mar-Conaltura.pdf",
+        "https://www.portafolio.co/mis-finanzas/vivienda/conaltura-duplica-sus-ventas-en-2025-y-lidera-el-sector-con-2-500-viviendas-entregadas-484252",
+        "https://domusinmobiliaria.vip/blog/proyectos-serena-del-mar-cartagena/"
+      ]
+    },
+    "3_fiducia": {
+      "hallazgo": "No encontrada. Ni la web de Conaltura, ni el brochure 2026, ni Serena del Mar, ni Fincaraiz nombran fiduciaria, tipo de encargo ni cuenta de recaudo. Otros proyectos de Serena del Mar usan Alianza Fiduciaria, pero no hay evidencia para Coralia Nativa. No se sabe si los pagos del comprador van a una fiducia o directo a la constructora.",
+      "fuentes": [
+        "https://www.conaltura.com/producto/coralia-nativa-apartamentos/",
+        "https://www.conaltura.com/wp-content/uploads/2026/05/Brochure-Coralia-Nativa-apartamentos-Serena-del-Mar-Conaltura.pdf",
+        "https://serenadelmar.com.co/properties/coralia/",
+        "https://www.fincaraiz.com.co/proyectos-vivienda/coralia/15017359"
+      ]
+    },
+    "4_licencias_y_uso": {
+      "hallazgo": "Licencia de construccion Resolucion No. 0013 de 13-ene-2025 (Curaduria Urbana de Cartagena; numero de curaduria no leido) a favor de Conaltura Construccion y Vivienda S.A.S. para 'Coralia', descrita como EDIFICIO DE APARTAMENTOS TURISTICOS de cinco pisos mas altillo en la parcelacion Serena del Mar (parcela 3). Coincide con la planta de Coralia Nativa (pisos 1-5 + altillo). PDF bloqueado (HTTP 403); datos via fragmentos del buscador. Fincaraiz: 'los apartamentos cuentan con licencia turistica'. USO: TURISTICO, no vivienda. Implicacion: las cesantias de Caja Honor exigen uso de VIVIENDA y los creditos hipotecarios de vivienda (Caja Honor, FNA) podrian no aplicar a una unidad con uso turistico; debe confirmarse por escrito con Caja Honor antes de cualquier pago. Vigencia: no leida.",
+      "fuentes": [
+        "https://seguimientopot.cartagena.gov.co/sites/default/files/documentos/normativa/2025-07/licencia_0013_000100024903000674.pdf",
+        "https://www.fincaraiz.com.co/proyectos-vivienda/coralia/15017359",
+        "https://www.conaltura.com/producto/coralia-nativa-apartamentos/"
+      ]
+    },
+    "5_terreno": {
+      "hallazgo": "Lote en la parcelacion Serena del Mar, Zona Coral, parcela 3 (segun fragmento de la licencia). Propietario actual (fideicomiso o Conaltura), matricula inmobiliaria y gravamenes: no encontrados. Pedir certificado de tradicion.",
+      "fuentes": [
+        "https://seguimientopot.cartagena.gov.co/sites/default/files/documentos/normativa/2025-07/licencia_0013_000100024903000674.pdf"
+      ]
+    },
+    "6_producto_precio": {
+      "hallazgo": "Torre Nativa: aptos de 2-3 habitaciones y hasta 3 banos; areas construidas tipo A 74,25 m2, B 85,65 m2, A5 91,30 m2, B5 98,60 m2, altillos A6 63,90 m2 + 27,40 m2 terraza y B6 66,85 m2 + 31,75 m2 terraza; piso 1 con terrazas de 8,90-15,75 m2. Precio oficial Conaltura (2026-12-08): 'desde $698.200.000, incluye parqueadero, precio variable segun disponibilidad'. Portal Serena del Mar (2026-12-08): desde $628.100.000 (73,31-98,60 m2). La misma pagina de Conaltura muestra un simulador 'precio actual desde $490.000.000' para 71 m2 (contradictorio, probablemente de otra torre/etapa). Plan de pago, separacion y cuota inicial: no publicados. Mobiliario disenado para turismo (incluido o no: no claro).",
+      "fuentes": [
+        "https://www.conaltura.com/producto/coralia-nativa-apartamentos/",
+        "https://www.conaltura.com/wp-content/uploads/2026/05/Brochure-Coralia-Nativa-apartamentos-Serena-del-Mar-Conaltura.pdf",
+        "https://serenadelmar.com.co/properties/coralia/"
+      ]
+    },
+    "7_reglas_construccion": {
+      "hallazgo": "No aplica (apartamento).",
+      "fuentes": []
+    },
+    "8_estado_obra": {
+      "hallazgo": "Conaltura lista 'Coralia Nativa, torre 5' entre lanzamientos; Serena del Mar y un indice externo lo marcan 'en construccion' (probablemente Coralia etapa 1, 186 aptos). Fecha oficial de entrega de Coralia Nativa: no publicada. Avance real (fotos fechadas, noticias): no encontrado.",
+      "fuentes": [
+        "https://www.conaltura.com/producto/coralia-nativa-apartamentos/",
+        "https://serenadelmar.com.co/properties/coralia/",
+        "https://benjaminfercher.at/bautraeger-index/projekt/pr-co-0014-coralia-nativa/",
+        "https://conaltura.com/wp-content/uploads/2025/01/1873-BROCHURE%20DIGITAL%20CORALIA%20V12-comp..pdf"
+      ]
+    },
+    "9_servicios_publicos": {
+      "hallazgo": "Serena del Mar: agua potable por red de Aguas de Cartagena; energia, alcantarillado, aseo y agua de reuso via Celsia (operador del macroproyecto). Gas: no encontrado. Incidentes: alerta DADIS por agua (may-2025), racionamiento 25-30 may-2026 en la Zona Norte; El Universal (8-nov-2026) reporta que Acuacar viene negando factibilidades en la Zona Norte por insuficiencia de agua. Proyecto con certificacion EDGE (ahorro de agua/energia). Conexion especifica de Coralia: no confirmada.",
+      "fuentes": [
+        "https://www.larepublica.co/empresas/serena-del-mar-un-nuevo-concepto-de-ciudad-que-responde-a-las-necesidades-actuales-3145558",
+        "https://www.eluniversal.com.co/cartagena/2025/05/29/dadis-ordena-a-residentes-de-serena-del-mar-no-consumir-agua-de-la-llave/",
+        "https://www.eluniversal.com.co/cartagena/2026/05/22/racionamiento-de-agua-en-cartagena-50000-usuarios-afectados-del-25-al-30-de-mayo-barrios-y-horarios/",
+        "https://www.eluniversal.com.co/cartagena/2026/11/08/piden-agilizar-obras-para-garantizar-el-agua-potable-en-la-zona-norte-de-cartagena/",
+        "https://www.conaltura.com/producto/coralia-nativa-apartamentos/"
+      ]
+    },
+    "10_administracion_mar": {
+      "hallazgo": "Administracion: no publicada. Amenidades: gimnasio, piscina, jacuzzi, rooftop, malecon, senderos, salon social, BBQ, coworking, lobby, salon de juegos, parque infantil. Mar: 'a 800 m de la playa' / tercera linea de la playa concesionada Murallas (brochure); Serena del Mar dice ~700 m de Playa Muralla. No medido.",
+      "fuentes": [
+        "https://www.conaltura.com/producto/coralia-nativa-apartamentos/",
+        "https://www.conaltura.com/wp-content/uploads/2026/05/Brochure-Coralia-Nativa-apartamentos-Serena-del-Mar-Conaltura.pdf",
+        "https://serenadelmar.com.co/properties/coralia/"
+      ]
+    },
+    "11_renta_corta": {
+      "hallazgo": "Producto disenado para renta corta: 'modelo de rentas cortas con operador profesional'; brochure: 'se forma una bolsa unica de unidades con rotacion estrategica', presencia en al menos 10 plataformas, informes mensuales; el propietario puede usar su unidad. Indica un operador elegido por la constructora (de facto obligatorio, no confirmado en contrato). Nombre del operador, comision y RNT: no publicados. Ocupacion citada por el brochure: 47,1% promedio, ADR USD 148,33. Simulador Conaltura: 13,09% de rendimiento sujeto a condiciones. Reglamento de PH: no publico. Regla legal: la vivienda turistica en propiedad horizontal solo es licita si el reglamento de PH la autoriza expresamente (art. 34 Ley 1558 de 2012, mod. art. 144 Decreto Ley 2106 de 2019) y el prestador tiene RNT vigente (Decreto 1836 de 2021); si el reglamento calla, no esta permitida y la copropiedad puede multar.",
+      "fuentes": [
+        "https://www.conaltura.com/producto/coralia-nativa-apartamentos/",
+        "https://www.conaltura.com/wp-content/uploads/2026/05/Brochure-Coralia-Nativa-apartamentos-Serena-del-Mar-Conaltura.pdf",
+        "https://www.fincaraiz.com.co/proyectos-vivienda/coralia/15017359",
+        "https://www.gerencie.com/airbnb-vivienda-turistica-en-la-propiedad-horizontal.html"
+      ]
+    },
+    "12_ubicacion_ruta": {
+      "hallazgo": "Coordenada oficial del proyecto: no publicada (Conaltura enlaza solo 'via al Mar Km 8'; su enlace de Waze apunta a 10.4497,-75.5151, que no es Serena del Mar; el mapa del portal SdM esta rotulado 'Botanika'). Se uso la coordenada de Zona Coral de Serena del Mar 10.5175969,-75.4901746 (reverse OSM: Via Manzanillo del Mar, Serena del Mar), aproximada. OSRM 2026-12-08: 45,5 km / 52 min sin trafico por Via Manzanillo del Mar -> Via Barranquilla-Cartagena (90A) -> Pontezuela -> Bayunca -> Variante de Cartagena -> Via Mamonal. Hora pico 6:00-7:30 estimada x1,3-1,6 = 68-83 min (supuesto: mayor parte via rural/variante, tramo final de Mamonal congestionado). No hay datos publicos de trafico tipico accesibles. El '26 minutos a Mamonal' que anuncia Conaltura no es creible. Excede el limite de ~1 hora.",
+      "fuentes": [
+        "https://router.project-osrm.org/route/v1/driving/-75.4901746,10.5175969;-75.5076226,10.3264994?overview=false",
+        "https://www.conaltura.com/producto/coralia-nativa-apartamentos/"
+      ]
+    }
+  },
+  "rubrica": {
+    "fiducia": "no_encontrado",
+    "licencia": "numero_verificado",
+    "estado": "sobre_planos",
+    "escritura": "a_la_entrega",
+    "constructor_trayectoria": "grande_con_entregas",
+    "servicios": "acueducto_y_alcantarillado",
+    "uso": "turistico",
+    "renta_corta": "anunciada",
+    "precio_confirmado_cop": 698200000,
+    "area_m2": 63.9,
+    "precio_m2_cop": null,
+    "administracion_cop": null,
+    "ruta_km": 45.5,
+    "ruta_min_sin_trafico": 52
+  },
+  "alertas": [
+    "Licencia Res. 0013 de 13-ene-2025 describe 'edificio de apartamentos turisticos': uso turistico, probablemente incompatible con cesantias Caja Honor (exigen vivienda) y con credito hipotecario de vivienda.",
+    "Precio desde 698,2 M (Conaltura, con parqueadero) o 628,1 M (portal SdM): en o por encima del tope del presupuesto (620 M).",
+    "Fiducia no nombrada en ninguna fuente publica.",
+    "Ruta 52 min sin trafico / 68-83 min en hora pico estimada: fuera del limite de ~1 hora.",
+    "Precios contradictorios entre canales (490 / 628,1 / 698,2 M).",
+    "Fecha de entrega no publicada."
+  ],
+  "dudas_para_el_comprador": [
+    "Preguntar a Caja Honor por escrito si acepta cesantias o credito para una unidad con licencia de 'apartamento turistico'.",
+    "Pedir a Conaltura: nombre de la fiduciaria, tipo de encargo y cuenta donde se consignan las cuotas.",
+    "Pedir copia de la Res. 0013/2025 y del borrador de reglamento de PH (uso, operador obligatorio, comision).",
+    "Nombre del operador de renta corta, comision, permanencia minima en la bolsa y dias de uso propio.",
+    "Fecha de entrega contractual de la torre Nativa y penalidad por atraso.",
+    "Que incluye el precio de 698,2 M (parqueadero, mobiliario turistico) y por que el portal SdM dice 628,1 M."
+  ],
+  "veredicto": "descartar",
+  "resumen": "Constructora grande y solida (Conaltura), pero el edificio esta licenciado como apartamentos turisticos (uso turistico), lo que choca con las cesantias de Caja Honor y el credito de vivienda.\nPrecio desde 628-698 M, en o sobre el tope del presupuesto, fiducia no nombrada y entrega sin fecha publicada.\nRuta OSRM 52 min sin trafico (68-83 en pico): fuera del limite; descartar salvo que se busque solo inversion turistica con otro dinero."
+}

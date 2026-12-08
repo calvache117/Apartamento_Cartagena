@@ -1,0 +1,129 @@
+{
+  "slug": "verdenzza",
+  "nombre": "Verdenzza Club Residencial (Etapa 1 Colinas de Verdenzza)",
+  "verificado_el": "2026-12-08",
+  "puntos": {
+    "1_promotora": {
+      "hallazgo": "La web oficial dice 'Verdenzza es desarrollado en conjunto por Efel y Conasel'. Conasel: CONASEL INGENIERIA S.A.S. (nombre largo citado: Conasel - Ingenieria, Construcciones, Asesorias Electricas y Civiles S.A.S.), NIT 800.223.167-0 segun einforma (no confirmado en RUES), constituida 11-mar-1994 (EMIS), Barrio Marbella, Cartagena, actividad principal registrada: instalaciones electricas. Es quien publica el anuncio en Fincaraiz. EFEL: razon social, NIT y tamano no encontrados (buscado en directorios, El Universal, web; el sitio efel.com.co responde error). Representantes legales: no encontrados. Sala de ventas: Marbella, Edificio Laguna 46, Cra. 3 #46-2.",
+      "fuentes": [
+        "https://verdenzza.conasel.com/es-co/",
+        "https://www.fincaraiz.com.co/verdenzza-club-residencial-de-la-zona-norte-de-cartagena-apartamento-en-venta-en-manzanillo-cartagena/193941738",
+        "https://directorio-empresas.einforma.co/informacion-empresa/conasel-ingenieria-ltda",
+        "https://www.emis.cn/php/company-profile/CO/Conasel_Ingenieria_SAS_en_8157112.html",
+        "https://www.eluniversal.com.co/informe-empresarial/2026/10/26/busca-vivienda-en-la-zona-norte-de-cartagena-verdenzza-esta-por-cerrar-su-primera-etapa/"
+      ]
+    },
+    "2_historial": {
+      "hallazgo": "No se encontraron proyectos de vivienda entregados con escritura por Conasel ni por Efel (busquedas web, El Universal, directorios). Conasel aparece como empresa de ingenieria electrica/civil, no como promotora de vivienda conocida. La prensa sobre Verdenzza es publirreportaje ('Informe Empresarial' de El Universal). Quejas, demandas o resenas: no encontradas.",
+      "fuentes": [
+        "https://directorio-empresas.einforma.co/informacion-empresa/conasel-ingenieria-ltda",
+        "https://www.emis.cn/php/company-profile/CO/Conasel_Ingenieria_SAS_en_8157112.html",
+        "https://www.eluniversal.com.co/informe-empresarial/2025/10/29/verdenzza-el-proyecto-que-transforma-la-vida-residencial-en-la-zona-norte-de-cartagena/",
+        "https://www.eluniversal.com.co/informe-empresarial/2026/10/26/busca-vivienda-en-la-zona-norte-de-cartagena-verdenzza-esta-por-cerrar-su-primera-etapa/"
+      ]
+    },
+    "3_fiducia": {
+      "hallazgo": "Web oficial: 'con la fiducia de Fiduciaria Bogota: tu inversion respaldada de principio a fin'; el logo al pie dice 'Recursos administrados por' Aval Fiduciaria (nombre actual de Fiduciaria Bogota tras su integracion; conviene confirmarlo). Indica que los recursos de los compradores los administra la fiduciaria. Tipo (encargo fiduciario de preventa vs patrimonio autonomo inmobiliario) y nombre del fideicomiso: no publicados. La web declara 'punto de equilibrio alcanzado' y 80% de la etapa 1 vendida.",
+      "fuentes": [
+        "https://verdenzza.conasel.com/es-co/"
+      ]
+    },
+    "4_licencias_y_uso": {
+      "hallazgo": "Licencia de construccion/urbanismo: no encontrada (buscado en seguimientopot.cartagena.gov.co por 'Verdenzza' y 'Colinas de Verdenzza', web oficial, Fincaraiz y El Universal). Uso: mixto segun el promotor; torres residenciales y 'una torre de uso turistico, pensada para renta corta' que opera separada (Fincaraiz, El Universal oct-2026). Estrato 4 estimado (Fincaraiz). Clase de suelo: no encontrada (zona de la Transversal Via al Mar - Cordialidad, probable suelo de expansion; no confirmado).",
+      "fuentes": [
+        "https://www.fincaraiz.com.co/verdenzza-club-residencial-de-la-zona-norte-de-cartagena-apartamento-en-venta-en-manzanillo-cartagena/193941738",
+        "https://www.eluniversal.com.co/informe-empresarial/2026/10/26/busca-vivienda-en-la-zona-norte-de-cartagena-verdenzza-esta-por-cerrar-su-primera-etapa/",
+        "https://verdenzza.conasel.com/es-co/"
+      ]
+    },
+    "5_terreno": {
+      "hallazgo": "Propietario del lote, matricula y gravamenes: no encontrados.",
+      "fuentes": [
+        "https://verdenzza.conasel.com/es-co/",
+        "https://www.fincaraiz.com.co/verdenzza-club-residencial-de-la-zona-norte-de-cartagena-apartamento-en-venta-en-manzanillo-cartagena/193941738"
+      ]
+    },
+    "6_producto_precio": {
+      "hallazgo": "Etapa 1: 7 torres de 6 pisos con ascensor, 8 aptos por piso, 336 aptos, todos de 2 alcobas y 2 banos. Tipo A 55 m2 (pisos 1-4, disponible), tipo B 59,5 m2 (pisos 5-6, ultimas unidades). Precio: desde $346.750.000 (Fincaraiz, publicado por Conasel 1-jul-2026; el censo registro 346,75-383,09 M con actualizacion 30-nov-2026); El Universal 26-oct-2026: 'desde 346 millones'. Plan: 30% cuota inicial (en plazos) y 70% financiacion. Parqueadero: la web muestra parqueaderos en el urbanismo, sin decir si son privados, comunales o incluidos. Acabados: 'modernos', sin detalle.",
+      "fuentes": [
+        "https://www.fincaraiz.com.co/verdenzza-club-residencial-de-la-zona-norte-de-cartagena-apartamento-en-venta-en-manzanillo-cartagena/193941738",
+        "https://www.eluniversal.com.co/informe-empresarial/2026/10/26/busca-vivienda-en-la-zona-norte-de-cartagena-verdenzza-esta-por-cerrar-su-primera-etapa/",
+        "https://verdenzza.conasel.com/es-co/"
+      ]
+    },
+    "7_reglas_construccion": {
+      "hallazgo": "No aplica (apartamento).",
+      "fuentes": []
+    },
+    "8_estado_obra": {
+      "hallazgo": "Sobre planos. Entrega: segundo semestre de 2028 (El Universal oct-2026); Fincaraiz 'fecha de finalizacion 12/8/2028'. Avance real de obra, fotos fechadas o inicio de obra: no encontrados.",
+      "fuentes": [
+        "https://www.eluniversal.com.co/informe-empresarial/2026/10/26/busca-vivienda-en-la-zona-norte-de-cartagena-verdenzza-esta-por-cerrar-su-primera-etapa/",
+        "https://www.fincaraiz.com.co/verdenzza-club-residencial-de-la-zona-norte-de-cartagena-apartamento-en-venta-en-manzanillo-cartagena/193941738"
+      ]
+    },
+    "9_servicios_publicos": {
+      "hallazgo": "No encontrado en la web, Fincaraiz ni prensa (ni operador de agua, ni alcantarillado/PTAR, ni gas). Contexto de zona: El Universal 8-nov-2026 reporta que Aguas de Cartagena viene negando factibilidades de acueducto en la Zona Norte por falta de agua; el alcantarillado publico de Bayunca y Pontezuela iba en 25% en oct-2026. Sin documento del proyecto, el servicio de agua/alcantarillado es un riesgo abierto.",
+      "fuentes": [
+        "https://www.eluniversal.com.co/cartagena/2026/11/08/piden-agilizar-obras-para-garantizar-el-agua-potable-en-la-zona-norte-de-cartagena/",
+        "https://www.eluniversal.com.co/cartagena/2026/10/20/obras-de-alcantarillado-en-bayunca-y-pontezuela-alcanzan-25-de-ejecucion/",
+        "https://verdenzza.conasel.com/es-co/"
+      ]
+    },
+    "10_administracion_mar": {
+      "hallazgo": "Administracion: no publicada. Amenidades etapa 1: piscinas adultos y ninos con bar, splashpad, cafeteria, cine, gimnasio, salon de juegos, arcade, cancha, pets spa, salon de eventos, club house, sendero ecologico, ciclovia, mall de conveniencia. Distancia al mar: no publicada (proyecto tierra adentro, frente al futuro Kristal Malls; 'playas a 2-6 min' segun el promotor, no medido).",
+      "fuentes": [
+        "https://verdenzza.conasel.com/es-co/",
+        "https://www.eluniversal.com.co/informe-empresarial/2025/10/29/verdenzza-el-proyecto-que-transforma-la-vida-residencial-en-la-zona-norte-de-cartagena/"
+      ]
+    },
+    "11_renta_corta": {
+      "hallazgo": "Anunciada solo en una torre de uso turistico separada de las residenciales (Fincaraiz, El Universal). En las torres residenciales de la etapa 1 no consta permiso. Reglamento de PH, RNT, operador y comision: no publicados. Regla legal: la vivienda turistica en propiedad horizontal solo es licita si el reglamento de PH la autoriza expresamente (art. 34 Ley 1558 de 2012, mod. art. 144 Decreto Ley 2106 de 2019) y el prestador tiene RNT vigente (Decreto 1836 de 2021); si el reglamento calla, no esta permitida y la copropiedad puede multar.",
+      "fuentes": [
+        "https://www.fincaraiz.com.co/verdenzza-club-residencial-de-la-zona-norte-de-cartagena-apartamento-en-venta-en-manzanillo-cartagena/193941738",
+        "https://www.eluniversal.com.co/informe-empresarial/2026/10/26/busca-vivienda-en-la-zona-norte-de-cartagena-verdenzza-esta-por-cerrar-su-primera-etapa/",
+        "https://www.gerencie.com/airbnb-vivienda-turistica-en-la-propiedad-horizontal.html"
+      ]
+    },
+    "12_ubicacion_ruta": {
+      "hallazgo": "Coordenada 10.511685, -75.453236 del mapa del anuncio Fincaraiz (no verificada con Google Maps). Sector: Transversal Via al Mar - Cordialidad (Ruta 90), detras de Serena del Mar, frente al futuro Kristal Malls, ~1,7 km del C.C. Las Ramblas. OSRM 2026-12-08: 33,9 km / 35 min sin trafico por Transversal Via al Mar-Cordialidad -> Via Cartagena-Bayunca -> Variante de Cartagena -> Via Mamonal. Hora pico estimada x1,3-1,6 = 46-56 min (supuesto; tramo final de Mamonal suele congestionarse; peajes de la Variante no verificados). Dentro del limite de ~1 hora.",
+      "fuentes": [
+        "https://router.project-osrm.org/route/v1/driving/-75.453236,10.511685;-75.5076226,10.3264994?overview=false",
+        "https://www.fincaraiz.com.co/verdenzza-club-residencial-de-la-zona-norte-de-cartagena-apartamento-en-venta-en-manzanillo-cartagena/193941738"
+      ]
+    }
+  },
+  "rubrica": {
+    "fiducia": "si_nombrada",
+    "licencia": "no_encontrado",
+    "estado": "sobre_planos",
+    "escritura": "a_la_entrega",
+    "constructor_trayectoria": "nueva_o_desconocida",
+    "servicios": "no_encontrado",
+    "uso": "mixto",
+    "renta_corta": "anunciada",
+    "precio_confirmado_cop": 346750000,
+    "area_m2": 55,
+    "precio_m2_cop": 6304545,
+    "administracion_cop": null,
+    "ruta_km": 33.9,
+    "ruta_min_sin_trafico": 35
+  },
+  "alertas": [
+    "Promotores sin historial de vivienda entregada verificable: Conasel es una firma de ingenieria electrica (1994) y EFEL no se pudo identificar.",
+    "Licencia de construccion no encontrada en el portal del POT.",
+    "Servicios de agua y alcantarillado no documentados en una zona donde Acuacar niega factibilidades (nov-2026).",
+    "Renta corta solo en una torre turistica aparte; las torres residenciales probablemente no la permiten.",
+    "Entrega 2S-2028 (dos anos de espera)."
+  ],
+  "dudas_para_el_comprador": [
+    "Pedir contrato de vinculacion con la fiduciaria (Fiduciaria Bogota / Aval Fiduciaria): nombre del fideicomiso, tipo y cuenta de recaudo.",
+    "Pedir numero de licencia de construccion, curaduria y fecha; y certificado de tradicion del lote.",
+    "Pedir certificado de factibilidad/disponibilidad de Aguas de Cartagena y solucion de alcantarillado (red o PTAR).",
+    "Identificar EFEL (razon social y NIT) y proyectos entregados por ambos socios.",
+    "Valor de administracion, parqueadero incluido o aparte, y si la torre residencial permite renta corta.",
+    "Confirmar que la licencia de las torres residenciales es uso vivienda (para cesantias Caja Honor)."
+  ],
+  "veredicto": "aceptable_con_verificaciones",
+  "resumen": "Precio comodo (desde 346,75 M, 55 m2, ~6,3 M/m2), fiducia nombrada (Fiduciaria Bogota/Aval) y la mejor ruta del grupo: 35 min sin trafico, 46-56 en pico.\nPero los promotores (Conasel, empresa electrica, y EFEL, no identificada) no tienen entregas de vivienda verificables y no aparece licencia ni prueba de agua/alcantarillado.\nSolo avanzar si se obtienen licencia, contrato fiduciario y factibilidad de servicios por escrito; renta corta solo en la torre turistica."
+}

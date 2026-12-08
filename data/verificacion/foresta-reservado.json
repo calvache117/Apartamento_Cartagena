@@ -1,0 +1,127 @@
+{
+  "slug": "foresta-reservado",
+  "nombre": "Foresta Reservado",
+  "verificado_el": "2026-12-08",
+  "puntos": {
+    "1_promotora": {
+      "hallazgo": "Gerencia y construccion: 'JAER Group Construcciones' (logo en la ultima pagina del book 2026). Diseno: delcastilloschiffino; corredor: Inmobiliaria Segrera Mutis (expositor en la Feria de Vivienda El Universal). Razon social completa y NIT de JAER: no encontrados (busquedas en buscadores, einforma, empresite sin resultado). La pista 'Promotora de Canoas S.A.S.' (NIT 901.870.319-4, Res. 1641 de 2026) corresponde a otro proyecto ('Altos de Canoa'): descartada para Foresta.",
+      "fuentes": [
+        "https://forestareservado.com/wp-content/uploads/2026/05/BOOK-FORESTA-RESERVADO-2026.pdf",
+        "https://portales.eluniversal.com.co/feriadevivienda/proyectos/no-vis/foresta-reservado",
+        "https://cartagena.gov.co/sites/default/files/transparencia/documentos/2026-08/RES_1641_DE_2026.pdf"
+      ]
+    },
+    "2_historial": {
+      "hallazgo": "Etapa 1 se declara 'exitosa' y entregada; fotos de obra fechadas (dic-2025 a ago-2026) y foto aerea ene-2026 muestran filas de casas de 2 pisos terminadas y habitadas, con porteria y vias, y la etapa 2 en estructura. Hay reventas de casas de etapas anteriores en Fincaraiz (antiguedad 1-8 anos). No se encontraron quejas, demandas ni noticias negativas (busqueda web y El Universal). Trayectoria previa de JAER fuera de Foresta: no encontrada.",
+      "fuentes": [
+        "https://forestareservado.com/",
+        "https://forestareservado.com/wp-content/uploads/2026/02/avance-obra-ene-2026-1-e1770236437741.jpg",
+        "https://www.fincaraiz.com.co/casa-en-venta-en-punta-canoa-cartagena/193535179"
+      ]
+    },
+    "3_fiducia": {
+      "hallazgo": "Alianza Fiduciaria: logo 'logo-fiducia.png' en la web y en el book 2026 bajo 'Con el respaldo de: Fiducia'. Tipo de contrato (encargo fiduciario o patrimonio autonomo) y cuenta de recaudo: no publicados; pedir la carta de vinculacion de Alianza.",
+      "fuentes": [
+        "https://forestareservado.com/",
+        "https://forestareservado.com/wp-content/uploads/2026/05/BOOK-FORESTA-RESERVADO-2026.pdf"
+      ]
+    },
+    "4_licencias": {
+      "hallazgo": "Curaduria Urbana 2 de Cartagena, licencia de construccion 0106 (publicada ene-2026), modalidad obra nueva, 'segunda etapa del proyecto multifamiliar Foresta Reservado', Punta Canoa; cita como antecedente la Resolucion 0326 de 21-sep-2023 de la misma curaduria. Referencia catastral 00-01-0002-0508-000 (sector catastral rural). El PDF esta escaneado y bloqueado a bots (403), asi que vigencia y numero de unidades no se pudieron leer. Licencia de la etapa 3 (en lanzamiento): no encontrada. Clase de suelo segun POT: no confirmada (codigo catastral rural; zona de Punta Canoa). Uso: residencial (licencia 'multifamiliar'; anuncios 'uso residencial').",
+      "fuentes": [
+        "https://seguimientopot.cartagena.gov.co/sites/default/files/documentos/normativa/2026-01/licencia_0106_000100020508000784.pdf"
+      ]
+    },
+    "5_terreno": {
+      "hallazgo": "Propietario del predio y gravamenes: no encontrados (la licencia escaneada no se pudo leer; no hay certificado de tradicion publico). Direccion oficial: K. Anillo via Punta Canoa Km 1 400-Gari.",
+      "fuentes": [
+        "https://forestareservado.com/",
+        "https://seguimientopot.cartagena.gov.co/sites/default/files/documentos/normativa/2026-01/licencia_0106_000100020508000784.pdf"
+      ]
+    },
+    "6_producto": {
+      "hallazgo": "Casa 1: 120 m2 totales (107,24 m2 interiores + 12,76 m2 terrazas), 2 pisos, 3 alcobas, 2,5-3 banos, lote 150 m2. Casa 2: 235 m2 (215 + 20 terrazas), 4 alcobas + home office, lote 300 m2 en el book (los anuncios dicen 366, 387,2 o 531-556 m2: inconsistente). Precios Etapa 3 (Fincaraiz 191744007, Habitar Caribe, vigente 2026): casa 120 m2 obra gris desde 730 M, terminada desde 790 M; casa 235 m2 obra gris 1.594 M, terminada 1.660 M. Reventas: 120 m2 terminada 730-750 M (Fincaraiz 194324749, 28-sep-2026); 235 m2 1.250 M. La Feria de Vivienda El Universal anunciaba 'desde 525 M' (fecha no indicada, probablemente etapa anterior). Plan de pago Etapa 3: 10% en 6 cuotas (sep-2026 a feb-2027), 20% en cuotas mensuales durante obra, 70% contra entrega y escritura con credito o leasing. Incluye: casa 'con o sin acabados' (obra gris o terminada); espacio para piscina privada opcional (4,5 x 2,5 m), no incluida; parqueadero frontal; sistema de reutilizacion del agua de los aires acondicionados para riego; seguridad privada, alarma y CCTV. Especificacion detallada de acabados y cocina: no publicada.",
+      "fuentes": [
+        "https://forestareservado.com/wp-content/uploads/2026/05/BOOK-FORESTA-RESERVADO-2026.pdf",
+        "https://www.fincaraiz.com.co/casa-en-venta-en-punta-canoa-cartagena/191744007",
+        "https://www.fincaraiz.com.co/casa-en-venta-en-punta-canoa-cartagena/194324749",
+        "https://www.fincaraiz.com.co/casa-en-venta-en-punta-canoa-cartagena/192690688",
+        "https://portales.eluniversal.com.co/feriadevivienda/proyectos/no-vis/foresta-reservado"
+      ]
+    },
+    "7_reglas_construccion": {
+      "hallazgo": "No aplica (se vende casa construida, no lote). Construccion tradicional que permite personalizar (book).",
+      "fuentes": [
+        "https://forestareservado.com/wp-content/uploads/2026/05/BOOK-FORESTA-RESERVADO-2026.pdf"
+      ]
+    },
+    "8_estado_obra": {
+      "hallazgo": "Etapa 1 terminada; etapa 2 en construccion con avance mensual publicado (fotos dic-2025 a ago-2026); etapa 3 en lanzamiento ('Ultima etapa'). Entregas Etapa 3-A feb-2028 y 3-B oct-2028 (anuncio Fincaraiz). Foto aerea ene-2026 verificada: casas terminadas, club house en estructura.",
+      "fuentes": [
+        "https://forestareservado.com/",
+        "https://forestareservado.com/wp-content/uploads/2026/02/avance-obra-ene-2026-1-e1770236437741.jpg",
+        "https://www.fincaraiz.com.co/casa-en-venta-en-punta-canoa-cartagena/191744007"
+      ]
+    },
+    "9_servicios": {
+      "hallazgo": "Fuente de agua (Aguas de Cartagena o carrotanque), alcantarillado o planta de tratamiento: no publicados en web, book ni anuncios. Energia: postes y red visibles en la foto aerea. Gas: no encontrado. Via de acceso pavimentada a ~1 km de la Via al Mar por la Via Punta de Canoa.",
+      "fuentes": [
+        "https://forestareservado.com/",
+        "https://forestareservado.com/wp-content/uploads/2026/05/BOOK-FORESTA-RESERVADO-2026.pdf"
+      ]
+    },
+    "10_administracion": {
+      "hallazgo": "Administracion 1.050.000 COP/mes reportada para casa de 235 m2 (Fincaraiz 193535179); para la casa de 120 m2: no encontrada. Zonas comunes: piscinas adultos y ninos, club house, gimnasio, lago, senderos, parque lineal, canchas, parque de mascotas, coworking, BBQ. Distancia al mar: no publicada; el book la describe 'cerca de playas de Punta Canoa y Manzanillo' (estimado 3-5 km).",
+      "fuentes": [
+        "https://www.fincaraiz.com.co/casa-en-venta-en-punta-canoa-cartagena/193535179",
+        "https://forestareservado.com/wp-content/uploads/2026/05/BOOK-FORESTA-RESERVADO-2026.pdf"
+      ]
+    },
+    "11_renta_corta": {
+      "hallazgo": "No se menciona renta corta ni operador en web, book ni anuncios; el producto se vende como vivienda familiar. Reglamento de PH: no encontrado.",
+      "fuentes": [
+        "https://forestareservado.com/",
+        "https://forestareservado.com/wp-content/uploads/2026/05/BOOK-FORESTA-RESERVADO-2026.pdf"
+      ]
+    },
+    "12_ubicacion": {
+      "hallazgo": "Coordenadas oficiales de la sala de ventas / lote (Waze y Google Maps del sitio): 10.5580912, -75.4658611, Via Punta de Canoa km 1. OSRM a COTECMAR: 41,3 km, 46,3 min sin trafico (sale por la Via Punta de Canoa y la Via al Mar, luego Pontezuela-Bayunca, Cordialidad y Variante). Hora pico 6:00-7:30 estimada en 60-74 min (x1,3-1,6; supuesto de congestion en la Variante/Mamonal, no medido). Antes del Peaje Marahuaco: si (lat 10,558 < 10,5745 y la ruta no lo cruza).",
+      "fuentes": [
+        "https://forestareservado.com/",
+        "https://router.project-osrm.org/route/v1/driving/-75.4658611,10.5580912;-75.5076226,10.3264994?overview=false"
+      ]
+    }
+  },
+  "rubrica": {
+    "fiducia": "si_nombrada",
+    "licencia": "numero_verificado",
+    "estado": "en_construccion",
+    "escritura": "a_la_entrega",
+    "constructor_trayectoria": "nueva_o_desconocida",
+    "servicios": "no_encontrado",
+    "uso": "vivienda",
+    "renta_corta": "no_encontrado",
+    "precio_confirmado_cop": 730000000,
+    "area_m2": 120,
+    "precio_m2_cop": 6083333,
+    "administracion_cop": null,
+    "ruta_km": 41.3,
+    "ruta_min_sin_trafico": 46.3
+  },
+  "alertas": [
+    "Precio desde 730 M (obra gris) / 790 M (terminada): por encima del tope de 620 M",
+    "Constructor JAER Group sin razon social ni NIT publicos",
+    "Servicios de agua y alcantarillado no publicados",
+    "Areas de lote de la casa grande inconsistentes entre book y anuncios",
+    "Administracion 1.050.000 en la casa grande: confirmar la de la casa de 120 m2"
+  ],
+  "dudas_para_el_comprador": [
+    "Pedir carta de Alianza Fiduciaria con numero de encargo y tipo de contrato",
+    "Pedir copia legible de la licencia 0106 de 2026 y de la Res. 0326 de 2023, y la licencia de la etapa 3",
+    "Preguntar disponibilidad de Aguas de Cartagena y si hay planta de tratamiento propia",
+    "Pedir razon social y NIT de JAER Group y certificado de tradicion del predio",
+    "Precio de reventa de una casa de 120 m2 de la etapa 1 ya escriturada (permite usar Caja Honor de inmediato)"
+  ],
+  "veredicto": "aceptable_con_verificaciones",
+  "resumen": "Conjunto de casas de 2 pisos con fiducia Alianza, licencia de la Curaduria 2 y etapa 1 entregada con fotos de obra fechadas: el mas solido de los cuatro y de uso vivienda. Problema: la casa de 120 m2 cuesta 730-790 M, sobre el presupuesto, y el constructor (JAER) no tiene NIT publico. Ruta 41 km / 46 min sin trafico, antes del peaje."
+}

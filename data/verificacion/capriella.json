@@ -1,0 +1,132 @@
+{
+  "slug": "capriella",
+  "nombre": "Conjunto Residencial Capriella (Prodesa, Serena del Mar)",
+  "verificado_el": "2026-12-08",
+  "puntos": {
+    "1_promotora": {
+      "hallazgo": "Constructora: PRODESA Y CIA S.A., NIT 800.200.598-2 (NIT tomado de licencias de Prodesa en Serena del Mar publicadas en seguimientopot; Serena del Mar dice 'Prodesa, firma constructora'; corredor 2022: 'Constructora PRODESA SA'). Prodesa usa imagenes de Capriella en su pagina del macroproyecto Serena del Mar, pero Capriella ya no figura entre sus proyectos en venta en Cartagena (Castelo, Praseo, Strada, Trevi). Representante legal: no encontrado.",
+      "fuentes": [
+        "https://serenadelmar.com.co/properties/capriella/",
+        "https://oscarcruzrealtors.com/blog/proyecto-capriella-en-serena-del-mar-apartamentos-cerca-a-la-playa-en-cartagena-de-indias/17118",
+        "https://prodesa.com/macroproyecto/macroproyecto-vivienda-serena-mar",
+        "https://prodesa.com/proyecto-vivienda/cartagena",
+        "https://seguimientopot.cartagena.gov.co/sites/default/files/documentos/normativa/2026-01/licencia_0110_000100021170000736.pdf"
+      ]
+    },
+    "2_historial": {
+      "hallazgo": "Prodesa es una constructora nacional grande con muchos proyectos entregados (su web lista decenas en varias ciudades) y varios en Serena del Mar (Capriella era su 'quinto proyecto' alli en 2022). Capriella: corredor 2022 prometia inicio de obra 1T-2023 y entrega 2S-2025; anuncios de reventa 2026 dicen 'por el momento solo se ha entregado la etapa 1' (posible atraso de etapas siguientes, no confirmado). Quejas, demandas o noticias negativas: no encontradas (busqueda web, El Universal). Existen 21 anuncios de reventa y unidades operando en plataformas de alquiler, lo que confirma que hay torres habitadas.",
+      "fuentes": [
+        "https://oscarcruzrealtors.com/blog/proyecto-capriella-en-serena-del-mar-apartamentos-cerca-a-la-playa-en-cartagena-de-indias/17118",
+        "https://www.fincaraiz.com.co/apartamento-en-venta-en-serena-del-mar-cartagena/193612183",
+        "https://www.cartagenacolumbiahotels.com/en/property/capriella-serena-del-mar.html",
+        "https://prodesa.com/proyecto-vivienda/cartagena"
+      ]
+    },
+    "3_fiducia": {
+      "hallazgo": "Corredor (mar-2022): 'Fiduciaria Davivienda'. Para compra de reventa de un apartamento ya escriturado la fiducia ya no aplica: el pago va al vendedor contra escritura (usar cuenta de garantia o pago al firmar en notaria). Si queda alguna unidad nueva de Prodesa, confirmar la fiducia vigente.",
+      "fuentes": [
+        "https://oscarcruzrealtors.com/blog/proyecto-capriella-en-serena-del-mar-apartamentos-cerca-a-la-playa-en-cartagena-de-indias/17118"
+      ]
+    },
+    "4_licencias_y_uso": {
+      "hallazgo": "Numero de licencia de construccion de Capriella: no encontrado (corredor 2022 decia 'En tramite'; buscado en seguimientopot por 'Capriella' y Prodesa; las resoluciones de Prodesa halladas corresponden a Praseo, parcela 2, 37 torres). Uso: vivienda (conjunto residencial multifamiliar, estrato 4 en la mayoria de anuncios; algunos dicen 5 o 6). Al ser vivienda terminada y escriturable aplica a cesantias Caja Honor y credito hipotecario.",
+      "fuentes": [
+        "https://oscarcruzrealtors.com/blog/proyecto-capriella-en-serena-del-mar-apartamentos-cerca-a-la-playa-en-cartagena-de-indias/17118",
+        "https://serenadelmar.com.co/properties/capriella/",
+        "https://seguimientopot.cartagena.gov.co/sites/default/files/documentos/normativa/2026-01/licencia_0110_000100021170000736.pdf",
+        "https://www.fincaraiz.com.co/apartamento-en-venta-en-serena-del-mar-cartagena/194097085"
+      ]
+    },
+    "5_terreno": {
+      "hallazgo": "Dentro de la parcelacion Serena del Mar, Zona Coral. Matricula y gravamenes: por cada apartamento, pedir certificado de tradicion (debe estar libre de hipoteca del credito constructor y con PH registrada).",
+      "fuentes": [
+        "https://serenadelmar.com.co/properties/capriella/"
+      ]
+    },
+    "6_producto_precio": {
+      "hallazgo": "480 aptos en 30 torres de 4 pisos (4 por piso); ascensor: no encontrado. Aptos de 2 alcobas y 2 banos desde 58 m2. Precio de constructora: no publicado (ya no se vende como proyecto nuevo). Reventa (Fincaraiz): 58 m2 a $350.000.000 (publicado 10-ago-2026, Nicanor Carazo; 'permite las rentas cortas'); otros 2 alc. 58-72 m2 a 380-410 M, y amoblados hasta 590-650 M. Parqueadero: relacion 1:1 para residentes, 72 de visitantes y 144 de bicicletas (Serena del Mar); en reventa confirmar si el parqueadero es privado escriturado o comunal asignado.",
+      "fuentes": [
+        "https://serenadelmar.com.co/properties/capriella/",
+        "https://www.fincaraiz.com.co/apartamento-en-venta-en-serena-del-mar-cartagena/194097085",
+        "https://www.fincaraiz.com.co/apartamento-en-venta-en-serena-del-mar-cartagena/192334940",
+        "https://oscarcruzrealtors.com/blog/proyecto-capriella-en-serena-del-mar-apartamentos-cerca-a-la-playa-en-cartagena-de-indias/17118"
+      ]
+    },
+    "7_reglas_construccion": {
+      "hallazgo": "No aplica (apartamento).",
+      "fuentes": []
+    },
+    "8_estado_obra": {
+      "hallazgo": "Terminado/entregado al menos en la etapa 1 (anuncios: 'solo se ha entregado la etapa 1'); Domus Inmobiliaria lo describe como 'en construccion, en entrega y en venta'. Fecha de entrega de las demas etapas y zonas comunes pendientes: no encontradas.",
+      "fuentes": [
+        "https://www.fincaraiz.com.co/apartamento-en-venta-en-serena-del-mar-cartagena/193612183",
+        "https://domusinmobiliaria.vip/blog/proyectos-serena-del-mar-cartagena/"
+      ]
+    },
+    "9_servicios_publicos": {
+      "hallazgo": "Serena del Mar: agua potable por red de Aguas de Cartagena; energia, alcantarillado, aseo y agua de reuso via Celsia como operador del macroproyecto (no Manzanillo del Mar pueblo, que no tiene alcantarillado). Gas: no encontrado. Incidentes: alerta DADIS por agua (may-2025), racionamiento may-2026. Pedir recibos de servicios del apartamento a comprar.",
+      "fuentes": [
+        "https://www.larepublica.co/empresas/serena-del-mar-un-nuevo-concepto-de-ciudad-que-responde-a-las-necesidades-actuales-3145558",
+        "https://www.eluniversal.com.co/cartagena/2025/05/29/dadis-ordena-a-residentes-de-serena-del-mar-no-consumir-agua-de-la-llave/",
+        "https://www.eluniversal.com.co/cartagena/2026/05/22/racionamiento-de-agua-en-cartagena-50000-usuarios-afectados-del-25-al-30-de-mayo-barrios-y-horarios/",
+        "https://www.eluniversal.com.co/cartagena/2026/11/08/piden-agilizar-obras-para-garantizar-el-agua-potable-en-la-zona-norte-de-cartagena/"
+      ]
+    },
+    "10_administracion_mar": {
+      "hallazgo": "Administracion en anuncios: $245.000/mes (58 m2, Fincaraiz 194097085); rango 196.000-400.000 en 21 anuncios (censo). Amenidades: recepcion, salon multiple, gimnasio, BBQ, piscinas adultos y ninos, juegos, senderos, coworking. Mar: ~5 min a la playa concesionada (Serena del Mar); ~3,5 km por la via Manzanillo del Mar (corredor); ~1,9 km de Playa Manzanillo (sitio de reservas). No medido.",
+      "fuentes": [
+        "https://www.fincaraiz.com.co/apartamento-en-venta-en-serena-del-mar-cartagena/194097085",
+        "https://serenadelmar.com.co/properties/capriella/",
+        "https://oscarcruzrealtors.com/blog/proyecto-capriella-en-serena-del-mar-apartamentos-cerca-a-la-playa-en-cartagena-de-indias/17118",
+        "https://www.cartagenacolumbiahotels.com/en/property/capriella-serena-del-mar.html"
+      ]
+    },
+    "11_renta_corta": {
+      "hallazgo": "Anunciada por vendedores: Fincaraiz 194097085 'PERMITE LAS RENTAS CORTAS'; 9 de 21 anuncios mencionan renta corta/Airbnb; hay unidades en sitios de reservas (p. ej. Torre 6-301, con 'Licence number 265822', probablemente RNT, no confirmado). Reglamento de PH no publico: no se pudo verificar que lo autorice expresamente. Operador obligatorio: no hay (cada propietario elige). Regla legal: la vivienda turistica en propiedad horizontal solo es licita si el reglamento de PH la autoriza expresamente (art. 34 Ley 1558 de 2012, mod. art. 144 Decreto Ley 2106 de 2019) y el prestador tiene RNT vigente (Decreto 1836 de 2021); si el reglamento calla, no esta permitida y la copropiedad puede multar.",
+      "fuentes": [
+        "https://www.fincaraiz.com.co/apartamento-en-venta-en-serena-del-mar-cartagena/194097085",
+        "https://www.cartagenacolumbiahotels.com/en/property/capriella-serena-del-mar.html",
+        "https://www.gerencie.com/airbnb-vivienda-turistica-en-la-propiedad-horizontal.html"
+      ]
+    },
+    "12_ubicacion_ruta": {
+      "hallazgo": "Coordenada 10.51502, -75.49353: mediana de 14 pines de anuncios Fincaraiz (aproximada; no hay mapa oficial). OSRM 2026-12-08: 45,9 km / 53 min sin trafico por Via Manzanillo del Mar -> 90A -> Pontezuela -> Bayunca -> Variante de Cartagena -> Mamonal. Hora pico estimada x1,3-1,6 = 69-85 min (supuesto). Excede el limite de ~1 hora; probar el trayecto real a las 6:00.",
+      "fuentes": [
+        "https://router.project-osrm.org/route/v1/driving/-75.49353,10.51502;-75.5076226,10.3264994?overview=false",
+        "https://www.fincaraiz.com.co/apartamento-en-venta-en-serena-del-mar-cartagena/194097085"
+      ]
+    }
+  },
+  "rubrica": {
+    "fiducia": "si_nombrada",
+    "licencia": "no_encontrado",
+    "estado": "entregado",
+    "escritura": "inmediata",
+    "constructor_trayectoria": "grande_con_entregas",
+    "servicios": "acueducto_y_alcantarillado",
+    "uso": "vivienda",
+    "renta_corta": "anunciada",
+    "precio_confirmado_cop": 350000000,
+    "area_m2": 58,
+    "precio_m2_cop": 6034483,
+    "administracion_cop": 245000,
+    "ruta_km": 45.9,
+    "ruta_min_sin_trafico": 53
+  },
+  "alertas": [
+    "Ruta 53 min sin trafico / 69-85 min pico estimado: fuera del limite de ~1 hora.",
+    "Solo la etapa 1 entregada segun anuncios: posibles obras vecinas y zonas comunes pendientes.",
+    "Renta corta solo afirmada por vendedores; reglamento de PH no verificado.",
+    "Licencia no encontrada (solo dato de 2022 'en tramite').",
+    "Torres de 4 pisos: confirmar si tienen ascensor."
+  ],
+  "dudas_para_el_comprador": [
+    "Pedir el reglamento de PH registrado y verificar que autorice expresamente la vivienda turistica.",
+    "Certificado de tradicion del apartamento elegido (libre de hipoteca, PH registrada) y paz y salvo de administracion.",
+    "Que etapas y zonas comunes faltan por entregar y cuando.",
+    "Parqueadero privado escriturado o comunal asignado.",
+    "Hacer el trayecto real a COTECMAR un dia laboral a las 6:00 am."
+  ],
+  "veredicto": "aceptable_con_verificaciones",
+  "resumen": "Apartamento terminado de Prodesa (NIT 800.200.598-2), uso vivienda, escritura inmediata en reventa desde ~350 M por 58 m2 (~6 M/m2) y administracion ~245 mil; apto para cesantias Caja Honor.\nServicios por red de Serena del Mar y renta corta anunciada por vendedores (falta verificar el reglamento de PH).\nEl punto debil es el trayecto: 53 min sin trafico, 69-85 en pico, por encima del limite."
+}

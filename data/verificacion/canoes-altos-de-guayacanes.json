@@ -1,0 +1,128 @@
+{
+  "slug": "canoes-altos-de-guayacanes",
+  "nombre": "Canoës Camino al Mar (casas en Altos de Guayacanes)",
+  "verificado_el": "2026-12-08",
+  "puntos": {
+    "1_promotora": {
+      "hallazgo": "Gerencia y construccion: Delta (logo 'delta-ingenieria' en canoes.com.co; Delta Ingenieria S.A., Cartagena, fundada 1989, NIT 800.065.590 segun una sola fuente comercial, veritradecorp, no confirmado en RUES) y Escosa (Estructuras de Concreto S.A., con sede en Bogota segun directorios; NIT no encontrado). Arquitecto: Fernando de la Vega. Corredor: Araujo y Segovia. Razon social de la sociedad promotora o fideicomitente: no publicada.",
+      "fuentes": [
+        "https://www.canoes.com.co/desarrolladores-y-aliados/",
+        "https://media.araujoysegovia.com/projects/d3327f5b-6c18-42ee-9686-0e8b68537dcd/presentation/00889fdc-d1a8-42d5-afb9-5ec968c5f519/BOOK%20CANOES.pdf",
+        "https://www.veritradecorp.com/en/colombia/imports-and-exports-delta--ingenieria--s--a/nit-800065590",
+        "https://www.eluniversal.com.co/informe-empresarial/2024/05/17/delta-ingenieria-sa-se-transforma-para-mantenerse-a-la-vanguardia/",
+        "https://emis.cn/php/company-profile/CO/Estructuras_de_Concreto_S_A_Escosa_en_3116783.html"
+      ]
+    },
+    "2_historial": {
+      "hallazgo": "Delta dice tener mas de 30 anos y mas de 400.000 m2 de vivienda entregados en Cartagena; Escosa dice tener casi 30 anos. El Universal (informe empresarial pagado, may-2024) confirma que Delta Ingenieria entro al desarrollo inmobiliario hace ~20 anos. No se identificaron los proyectos entregados ni se hallaron quejas o demandas de Canoes.",
+      "fuentes": [
+        "https://www.canoes.com.co/desarrolladores-y-aliados/",
+        "https://www.eluniversal.com.co/informe-empresarial/2024/05/17/delta-ingenieria-sa-se-transforma-para-mantenerse-a-la-vanguardia/"
+      ]
+    },
+    "3_fiducia": {
+      "hallazgo": "Alianza Fiduciaria (logo en el pie de canoes.com.co y en la contraportada del book, rotulado 'Fiduciaria'). Tipo de contrato: no publicado.",
+      "fuentes": [
+        "https://www.canoes.com.co/",
+        "https://media.araujoysegovia.com/projects/d3327f5b-6c18-42ee-9686-0e8b68537dcd/presentation/00889fdc-d1a8-42d5-afb9-5ec968c5f519/BOOK%20CANOES.pdf"
+      ]
+    },
+    "4_licencias": {
+      "hallazgo": "Licencia de construccion o urbanismo de Canoes: no encontrada (busqueda web y seguimientopot). Licencia del condominio Altos de Guayacanes: no encontrada. Clase de suelo: no encontrada. Uso: los anuncios de Fincaraiz dicen 'Tiene uso turistico, asi que la puedes disfrutar como casa de descanso y rentarla cuando no estes'; Araujo y Segovia dice uso para 'residencia permanente, temporadas de descanso o inversion turistica'. Probable uso turistico o mixto.",
+      "fuentes": [
+        "https://www.fincaraiz.com.co/casa-en-venta-en-punta-canoa-cartagena/192292387",
+        "https://www.araujoysegovia.com/proyectos/cartagena/canoes-zona-norte-cartagena/"
+      ]
+    },
+    "5_terreno": {
+      "hallazgo": "Dentro del condominio de playa Altos de Guayacanes (207 ha, 85% zonas verdes y lagos, 350 m de playa de acceso privado). Propietario del lote de Canoes y gravamenes: no encontrados.",
+      "fuentes": [
+        "https://www.canoes.com.co/ubicacion/altos-guayacanes/"
+      ]
+    },
+    "6_producto": {
+      "hallazgo": "Master plan: 80 casas (la web dice '24 desde 83,7 m2' y '64 de 107,5 m2', que suman 88: inconsistente). Las tres tipologias son de 2 pisos segun los planos de la web, aunque los anuncios de Fincaraiz dicen 'un solo nivel' (contradiccion). Tipo 3: 83,7 m2 en lote de 86,65 m2, 2 alcobas, 3 banos, 627.750.000 COP. Tipo 1: 107,5 m2 en lote de 130 m2 + terraza interior de 51 m2, 3 alcobas, 2 banos, 775.612.500 COP. Tipo 2 bajo pedido: 184 m2 en lote de 325 m2, hasta 1.551.225.000 COP. Precios: Fincaraiz (Habitar Caribe, publicado 21-abr-2025), web 'desde 628 millones' y Araujo y Segovia (dic-2026). Plan de pagos: no publicado. Incluye (especificaciones): estructura NSR-10, red hidraulica 'segun normas de ACUACAR' con tanque de reserva, planta electrica de suplencia total, cocina con mueble RH, meson de granito, estufa y campana, piso ceramico 60x60, divisiones de bano en vidrio; aire acondicionado solo instalaciones. Piscina privada: 'kit de piscina adicional' (no incluida).",
+      "fuentes": [
+        "https://www.canoes.com.co/casas/planos/",
+        "https://www.canoes.com.co/proyecto/master-plan/",
+        "https://www.fincaraiz.com.co/casa-en-venta-en-punta-canoa-cartagena/192292387",
+        "https://www.fincaraiz.com.co/casa-en-venta-en-punta-canoa-cartagena/192292602",
+        "https://www.araujoysegovia.com/proyectos/cartagena/canoes-zona-norte-cartagena/",
+        "https://media.araujoysegovia.com/projects/d3327f5b-6c18-42ee-9686-0e8b68537dcd/specification/502dcb24-6828-4bb4-b102-4b500451d4e5/ESPECIFICACIONES%20Y%20ACABADOS%20CANOES.pdf"
+      ]
+    },
+    "7_reglas_construccion": {
+      "hallazgo": "No aplica (casa construida por el promotor).",
+      "fuentes": []
+    },
+    "8_estado_obra": {
+      "hallazgo": "Sigue en preventa: el book de ventas es de dic-2023 y Araujo y Segovia la mantiene como 'Pre-Venta' en dic-2026. Todas las imagenes de la web (subidas en abr-2026) son renders; no se encontraron fotos de obra, noticias ni fecha de entrega. Sin evidencia de inicio de construccion en 3 anos.",
+      "fuentes": [
+        "https://media.araujoysegovia.com/projects/d3327f5b-6c18-42ee-9686-0e8b68537dcd/presentation/00889fdc-d1a8-42d5-afb9-5ec968c5f519/BOOK%20CANOES.pdf",
+        "https://www.araujoysegovia.com/proyectos/cartagena/canoes-zona-norte-cartagena/",
+        "https://www.canoes.com.co/casas/galeria/"
+      ]
+    },
+    "9_servicios": {
+      "hallazgo": "Las especificaciones citan redes 'de acuerdo a las normas de ACUACAR' y un tanque de reserva, pero no hay certificado de disponibilidad de Aguas de Cartagena publicado. Alcantarillado o planta de tratamiento: no encontrado. Energia: subestacion y transformador propios, planta electrica de suplencia total.",
+      "fuentes": [
+        "https://media.araujoysegovia.com/projects/d3327f5b-6c18-42ee-9686-0e8b68537dcd/specification/502dcb24-6828-4bb4-b102-4b500451d4e5/ESPECIFICACIONES%20Y%20ACABADOS%20CANOES.pdf"
+      ]
+    },
+    "10_administracion": {
+      "hallazgo": "Administracion de Canoes: no publicada. El unico dato es de 950.000 COP/mes para un lote del condominio Altos de Guayacanes (Metrocuadrado), que puede no aplicar a Canoes. Zonas comunes: piscina de adultos con jacuzzi, piscina de ninos, solarium, 2 salones sociales, BBQ, gimnasio, turco, coworking, camping, sendero ecologico y acceso privado a la playa (Ensenada del Gato).",
+      "fuentes": [
+        "https://www.metrocuadrado.com/inmueble/venta-lote-cartagena-de-indias-zona-norte-manzanillo-del-mar/14924-M6123637",
+        "https://www.canoes.com.co/proyecto/canoes-camino-al-mar/"
+      ]
+    },
+    "11_renta_corta": {
+      "hallazgo": "Anunciada: 'tiene uso turistico... rentarla cuando no estes' (Fincaraiz) e 'inversion turistica' (Araujo y Segovia). Operador obligatorio y reglamento de PH: no encontrados.",
+      "fuentes": [
+        "https://www.fincaraiz.com.co/casa-en-venta-en-punta-canoa-cartagena/192292387",
+        "https://www.araujoysegovia.com/proyectos/cartagena/canoes-zona-norte-cartagena/"
+      ]
+    },
+    "12_ubicacion": {
+      "hallazgo": "Sala de negocios en el km 2 de la Via Punta Canoa, dentro de Altos de Guayacanes. Pin Fincaraiz 192292387: 10.572366, -75.466890 (aproximado). OSRM a COTECMAR: 42,7 km, 52,5 min sin trafico; el condominio se conecta con la Via Punta de Canoa cerca de 10.5626, -75.4710. Hora pico estimada 68-84 min (x1,3-1,6; supuesto no medido). Antes del Peaje Marahuaco: si; la web lo afirma ('antes del Peaje Marahuaco') y la ruta de OSRM no pasa por el peaje (punto mas cercano a ~1,8 km).",
+      "fuentes": [
+        "https://www.canoes.com.co/proyecto/canoes-camino-al-mar/",
+        "https://www.canoes.com.co/contacto/",
+        "https://router.project-osrm.org/route/v1/driving/-75.466890335083,10.572365864241;-75.5076226,10.3264994?overview=false"
+      ]
+    }
+  },
+  "rubrica": {
+    "fiducia": "si_nombrada",
+    "licencia": "no_encontrado",
+    "estado": "preventa",
+    "escritura": "incierta",
+    "constructor_trayectoria": "mediana_con_entregas",
+    "servicios": "parcial_o_alternativo",
+    "uso": "turistico",
+    "renta_corta": "anunciada",
+    "precio_confirmado_cop": 627750000,
+    "area_m2": 83.7,
+    "precio_m2_cop": 7500000,
+    "administracion_cop": null,
+    "ruta_km": 42.7,
+    "ruta_min_sin_trafico": 52.5
+  },
+  "alertas": [
+    "3 anos en preventa (book dic-2023) sin evidencia de obra: solo renders",
+    "Uso turistico declarado en anuncios: riesgo para las cesantias de Caja Honor y el credito hipotecario",
+    "Licencia no encontrada",
+    "La casa de 3 alcobas cuesta 776 M, sobre el presupuesto; la de 628 M tiene 2 alcobas y un lote de 86,65 m2",
+    "El trayecto mas largo de los cuatro: 52,5 min sin trafico, 68-84 min estimados en hora pico",
+    "Areas y numero de pisos contradictorios entre la web y los anuncios"
+  ],
+  "dudas_para_el_comprador": [
+    "Pedir la licencia de construccion con su uso, y el punto de equilibrio de ventas que exige la fiducia para iniciar obra",
+    "Pedir fecha de inicio de obra y fecha de entrega comprometidas en la promesa",
+    "Confirmar el uso de suelo con la curaduria (vivienda o turistico) antes de contar con Caja Honor",
+    "Administracion real de Canoes mas la del macrocondominio Altos de Guayacanes",
+    "Disponibilidad de agua de ACUACAR y tratamiento de aguas residuales"
+  ],
+  "veredicto": "riesgoso",
+  "resumen": "Proyecto de casas de 2 pisos dentro de Altos de Guayacanes, con fiducia Alianza y un constructor local antiguo (Delta Ingenieria). Lleva desde 2023 en preventa sin fotos de obra, sin licencia publica y vendido como de uso turistico. Ademas cuesta 628-776 M, sobre el presupuesto, y es el mas lejano de COTECMAR (52 min sin trafico)."
+}

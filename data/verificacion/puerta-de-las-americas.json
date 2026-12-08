@@ -1,0 +1,120 @@
+{
+  "slug": "puerta-de-las-americas",
+  "nombre": "Conjunto Puerta de las Americas (apartamentos) y lotes de 1.000 m2 contiguos",
+  "verificado_el": "2026-12-08",
+  "puntos": {
+    "1_promotora": {
+      "hallazgo": "Constructora y promotora original: no encontradas (busqueda web, anuncios de Fincaraiz, Cartagena Norte, Mercadolibre y Habitar Caribe; el hilo de Skyscrapercity sobre el proyecto esta tras un muro de pago). Es una reventa de conjunto terminado. Lotes: los anuncia Habitar Caribe SAS; el propietario o loteador no se identifica.",
+      "fuentes": [
+        "https://www.fincaraiz.com.co/apartamento-en-venta-en-puerta-de-las-americas-cartagena/191744199",
+        "https://www.skyscrapercity.com/threads/cartagena-puerta-de-las-am%C3%A9ricas.846658/"
+      ]
+    },
+    "2_historial": {
+      "hallazgo": "Conjunto entregado: 11 torres con ascensor en cerca de 6,5 ha (anuncio 191744199). La antiguedad declarada varia entre 9-15 y 16-30 anos segun el anuncio. No se encontraron quejas, demandas ni noticias negativas. Resenas en Google Maps: no consultables por bloqueo de bots.",
+      "fuentes": [
+        "https://www.fincaraiz.com.co/apartamento-en-venta-en-puerta-de-las-americas-cartagena/191744199"
+      ]
+    },
+    "3_fiducia": {
+      "hallazgo": "No aplica: apartamentos terminados y lotes en reventa, con pago contra escritura.",
+      "fuentes": []
+    },
+    "4_licencias": {
+      "hallazgo": "Licencia original de los apartamentos: no encontrada. Lotes: los anuncios dicen 'libres para construir', pero no hay licencia de parcelacion o urbanismo ni norma publicada. Clase de suelo: no encontrada. Uso: residencial (anuncios 'zona residencial', 'condominio residencial').",
+      "fuentes": [
+        "https://www.fincaraiz.com.co/lote-en-venta-en-cartagena-de-indias-cartagena/193739754",
+        "https://cartagenanorte.com/propiedad/puerta-de-las-americas-105mts/"
+      ]
+    },
+    "5_terreno": {
+      "hallazgo": "Apartamentos con folio individual (vivienda usada escriturable; verificar el certificado de tradicion de cada unidad). Lotes: titulo y propietario no declarados; el anuncio 192156049 da 1997 como ano de referencia. Gravamenes: no encontrados.",
+      "fuentes": [
+        "https://www.fincaraiz.com.co/lote-en-venta-en-cartagena-de-indias-cartagena/192156049"
+      ]
+    },
+    "6_producto": {
+      "hallazgo": "Apartamentos (reventa, precios de anuncios activos en 2026): 1 alcoba de 60-63 m2 a 335-380 M; 2 alcobas de 71 m2 a 450 M (Fincaraiz 191744199, piso 3, estrato 6, administracion 370.000, publicado 29-nov-2024); 2 alcobas de 75-80 m2 a 485-550 M; 3 alcobas de 105 m2 a 550-580 M (Cartagena Norte, con 3 aires acondicionados). El precio incluye cocina integral, parqueadero y deposito. Lotes de 1.000 m2 estrato 5, todos anunciados por Habitar Caribe: 310 M (193739754, 12-may-2026, administracion 600.000), 480 M (193984188, 13-jul-2026, administracion 600.000) y 600 M (192156049, 17-mar-2025, administracion 383.000). Que haya precios tan distintos para lotes iguales del mismo agente es inusual. Pago: de contado o con credito; los apartamentos admiten Caja Honor y FNA por ser vivienda terminada.",
+      "fuentes": [
+        "https://www.fincaraiz.com.co/apartamento-en-venta-en-puerta-de-las-americas-cartagena/191744199",
+        "https://cartagenanorte.com/propiedad/puerta-de-las-americas-105mts/",
+        "https://www.fincaraiz.com.co/lote-en-venta-en-cartagena-de-indias-cartagena/193739754",
+        "https://www.fincaraiz.com.co/lote-en-venta-en-cartagena-de-indias-cartagena/193984188",
+        "https://www.fincaraiz.com.co/lote-en-venta-en-cartagena-de-indias-cartagena/192156049"
+      ]
+    },
+    "7_reglas_construccion": {
+      "hallazgo": "Lotes: pisos, aislamientos, area minima y maxima, plazo para construir, constructor obligatorio y disenos aprobados: no publicados. Tampoco esta claro si los lotes estan dentro del conjunto o en una parcelacion vecina ('junto a Puerta de las Americas').",
+      "fuentes": [
+        "https://www.fincaraiz.com.co/lote-en-venta-en-cartagena-de-indias-cartagena/193984188"
+      ]
+    },
+    "8_estado_obra": {
+      "hallazgo": "Apartamentos terminados y habitados (fotos de anuncios: piscina y torres). Lotes: urbanizacion existente con porteria y vigilancia 24/7; estado de las vias internas y de las redes: no documentado.",
+      "fuentes": [
+        "https://www.fincaraiz.com.co/apartamento-en-venta-en-puerta-de-las-americas-cartagena/191744199",
+        "https://www.fincaraiz.com.co/lote-en-venta-en-cartagena-de-indias-cartagena/193739754"
+      ]
+    },
+    "9_servicios": {
+      "hallazgo": "Agua, alcantarillado o planta de tratamiento: no declarados en ningun anuncio. Los apartamentos estan habitados, por lo que se suponen servicios en operacion (sin confirmar el proveedor). Los anuncios mencionan planta electrica para zonas comunes. Lotes: servicios no declarados.",
+      "fuentes": [
+        "https://cartagenanorte.com/propiedad/puerta-de-las-americas-2/"
+      ]
+    },
+    "10_administracion": {
+      "hallazgo": "Apartamentos: 329.000 a 709.000 COP/mes segun anuncios (370.000 en el anuncio 191744199). Lotes: 383.000 a 600.000 COP/mes. Zonas comunes: club house con spa, sauna, turco, gimnasio, jacuzzis, piscina tipo lago, cancha de tenis, cancha multiple y de futbol, senderos y parque infantil. Distancia al mar: no publicada; estimada en 2-3 km a Manzanillo del Mar.",
+      "fuentes": [
+        "https://www.fincaraiz.com.co/apartamento-en-venta-en-puerta-de-las-americas-cartagena/191744199",
+        "https://cartagenanorte.com/propiedad/puerta-de-las-americas-105mts/"
+      ]
+    },
+    "11_renta_corta": {
+      "hallazgo": "Ningun anuncio la menciona y los avisos de arriendo son de largo plazo. Reglamento de PH: no encontrado. Por la Ley 675 de 2001 y la Ley 1558 de 2012, la vivienda turistica en propiedad horizontal requiere que el reglamento la autorice expresamente.",
+      "fuentes": [
+        "https://news.airbnb.com/ea/conozca-informacion-importante-sobre-la-regulacion-para-viviendas-turistica/",
+        "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-puerta-de-las-americas-cartagena/193985139"
+      ]
+    },
+    "12_ubicacion": {
+      "hallazgo": "Km 12 de la Via al Mar (Anillo Vial, Cartagena-Barranquilla), sector Pontezuela / Bahia Kristal. OSM 'Puerta de las Americas - Residencial': 10.5324277, -75.4573456; mediana de pines de anuncios: 10.53277, -75.45868. OSRM a COTECMAR: 39,9 km, 43,1 min sin trafico desde el pin de los apartamentos; 40,0 km, 43,5 min desde el punto OSM de los lotes. Hora pico estimada 56-69 min (x1,3-1,6; supuesto no medido). Antes del Peaje Marahuaco: si (~4,7 km al sur).",
+      "fuentes": [
+        "https://photon.komoot.io/api/?q=Puerta%20de%20las%20Americas",
+        "https://router.project-osrm.org/route/v1/driving/-75.45868,10.53277;-75.5076226,10.3264994?overview=false",
+        "https://router.project-osrm.org/route/v1/driving/-75.4573456,10.5324277;-75.5076226,10.3264994?overview=false"
+      ]
+    }
+  },
+  "rubrica": {
+    "fiducia": "no",
+    "licencia": "no_encontrado",
+    "estado": "entregado",
+    "escritura": "inmediata",
+    "constructor_trayectoria": "nueva_o_desconocida",
+    "servicios": "no_encontrado",
+    "uso": "vivienda",
+    "renta_corta": "no_encontrado",
+    "precio_confirmado_cop": 450000000,
+    "area_m2": 71,
+    "precio_m2_cop": 6338028,
+    "administracion_cop": 370000,
+    "ruta_km": 39.9,
+    "ruta_min_sin_trafico": 43.1
+  },
+  "alertas": [
+    "Son apartamentos, no casa: solo cubre la opcion de apartamento del comprador",
+    "Constructora original desconocida; edificios de 9 a 30 anos: revisar estado de la estructura, los ascensores y las cuotas extraordinarias",
+    "Renta corta no verificada en el reglamento",
+    "Lotes de 1.000 m2: ubicacion, titulo, servicios, norma de construccion y situacion juridica sin confirmar, y precios de 310 a 600 M para el mismo producto del mismo agente",
+    "Rubrica calculada sobre el apartamento de 2 alcobas (450 M); los lotes se valoran por separado como riesgosos"
+  ],
+  "dudas_para_el_comprador": [
+    "Certificado de tradicion y paz y salvo de administracion de la unidad elegida",
+    "Copia del reglamento de PH: ¿permite arriendo turistico?",
+    "Acta de la ultima asamblea: cuotas extraordinarias, estado de ascensores e impermeabilizacion",
+    "Lotes: ¿dentro de que conjunto o parcelacion estan?, certificado de tradicion, licencia de parcelacion, norma urbanistica y disponibilidad de acueducto y alcantarillado",
+    "Lotes: ¿por que el mismo lote de 1.000 m2 se anuncia a 310, 480 y 600 M?"
+  ],
+  "veredicto": "aceptable_con_verificaciones",
+  "resumen": "Conjunto de apartamentos terminado y escriturable (2 alcobas de 71-80 m2 a 450-550 M, administracion ~370.000), dentro del presupuesto, con Caja Honor y FNA aplicables y a 40 km / 43 min de COTECMAR. No se conoce la constructora y el reglamento de renta corta no esta verificado. Los lotes de 1.000 m2 'junto a' Puerta de las Americas son riesgosos: sin titulo, norma ni servicios confirmados, y con precios incoherentes."
+}

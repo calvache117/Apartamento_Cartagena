@@ -1,0 +1,131 @@
+{
+  "slug": "isola-sole",
+  "nombre": "Isola Sole (Constructora Bolivar, Manzanillo)",
+  "verificado_el": "2026-12-08",
+  "puntos": {
+    "1_promotora": {
+      "hallazgo": "Constructora Bolivar (Grupo Bolivar). Razon social: CONSTRUCTORA BOLIVAR BOGOTA S.A., NIT 860.513.493-1 (documento judicial y einforma; Calle 134 No. 72-31, Bogota; CIIU construccion de edificios residenciales). DIMAR 2026 confirma que 'Constructora Bolivar Bogota S.A.' es quien tramita la concesion de playa de la urbanizacion Isola en Manzanillo del Mar. Representante legal: no encontrado.",
+      "fuentes": [
+        "https://www.constructorabolivar.com/proyectos-vivienda/cartagena/isola-sole",
+        "https://directorio-empresas.einforma.co/informacion-empresa/constructora-bolivar-bogota-sa",
+        "https://www.dimar.mil.co/sites/default/files/informes/PDFA-aviso-004-2026_0.pdf"
+      ]
+    },
+    "2_historial": {
+      "hallazgo": "Constructora grande y con muchas entregas en Colombia (Grupo Bolivar). Antecedente negativo: la SIC le formulo pliego de cargos (Res. 11961 de 11-mar-2025) por el proyecto Buenavista Living (Colina Campestre, Barranquilla) por presuntos incumplimientos de plazos de entrega y publicidad que no aclaraba que era VIS; compradores reportan alzas de precio. En Cartagena/Manzanillo tiene Isola Praia y Kabah. Quejas especificas de Isola Sole: no encontradas.",
+      "fuentes": [
+        "https://www.elespectador.com/economia/la-sic-investiga-a-constructora-bolivar-por-el-proyecto-buenavista-living-noticias-hoy/",
+        "https://www.infobae.com/colombia/2024/10/20/quejas-por-demoras-en-proyecto-de-vivienda-buena-vista-living-ofertado-por-la-constructora-bolivar/",
+        "https://www.constructorabolivar.com/proyectos-vivienda/cartagena/isola-sole"
+      ]
+    },
+    "3_fiducia": {
+      "hallazgo": "Estrenar Vivienda (portal) indica fiduciaria 'Davivienda' (Fiduciaria Davivienda, del mismo Grupo Bolivar); la web de la constructora y Ciencuadras no la nombran. Tipo de encargo y cuenta de recaudo: no publicados. Confirmar en la promesa.",
+      "fuentes": [
+        "https://www.estrenarvivienda.com/isola-sole/47489",
+        "https://www.ciencuadras.com/proyecto-de-vivienda/constructora-bolivar-sole-cartagena-2537",
+        "https://www.constructorabolivar.com/proyectos-vivienda/cartagena/isola-sole"
+      ]
+    },
+    "4_licencias_y_uso": {
+      "hallazgo": "Licencia de construccion: no encontrada (buscado 'Isola Sole', 'Isola' y Constructora Bolivar en seguimientopot.cartagena.gov.co y buscadores). Brochure: el proyecto se desarrolla en la 'urbanizacion Isola, lote 2 subetapa 2'. La constructora lo clasifica como 'proyecto de vivienda NO VIS' en una 'zona residencial y hotelera'; estrato 6 estimado (brochure) aunque Ciencuadras dice 4. Uso declarado vivienda, pero vendido con proyecciones de renta corta; el uso real en la licencia no se pudo leer.",
+      "fuentes": [
+        "https://www.constructorabolivar.com/proyectos-vivienda/cartagena/isola-sole",
+        "https://cbolivarstorageprod.blob.core.windows.net/files-v2/2026-03/Isola%20Sole%20Brochure.pdf",
+        "https://cbolivarstoragedev.blob.core.windows.net/fileslive-2023-20-11/2025-04/brochure-isola-sole-inversionistas.pdf",
+        "https://www.ciencuadras.com/proyecto-de-vivienda/constructora-bolivar-sole-cartagena-2537"
+      ]
+    },
+    "5_terreno": {
+      "hallazgo": "Urbanizacion Isola, lote 2 subetapa 2 (brochure). Propietario, matricula y gravamenes: no encontrados. DIMAR: Constructora Bolivar Bogota S.A. pide concesion maritima de ~25.086 m2 de playa en Manzanillo del Mar para Isola Praia (club de playa).",
+      "fuentes": [
+        "https://cbolivarstorageprod.blob.core.windows.net/files-v2/2026-03/Isola%20Sole%20Brochure.pdf",
+        "https://www.dimar.mil.co/sites/default/files/informes/PDFA-aviso-004-2026_0.pdf"
+      ]
+    },
+    "6_producto_precio": {
+      "hallazgo": "3 etapas; etapa 1 torre de 6 pisos. Tipologias (constructorabolivar.com, 2026-12-08): Tipo 36 piso 1 y pisos 2-5: 36 m2 construidos / 32,5 m2 privados, 1 alcoba, desde $555.980.000; Tipo 36 esquinero 46 m2 (vendido; 'desde' $540.170.000 en el selector); Tipo 70 esquinero 59 m2 / 53 privados, 1 alcoba, $892.490.000; Tipo 70 (vendido) $791.460.000; Tipo 70 piso 6 56 m2 / 50 privados, $1.118.450.000. Estrenar Vivienda: desde $539.476.770. Ciencuadras: $573,3-892,5 M. Plan de pago: no publicado (simuladores con 20-30% cuota inicial). Parqueadero: la constructora lista 'parqueaderos comunales'; Estrenar Vivienda dice 1 cubierto; Ciencuadras 0-1. Ninguna unidad tiene 2 alcobas.",
+      "fuentes": [
+        "https://www.constructorabolivar.com/proyectos-vivienda/cartagena/isola-sole",
+        "https://www.estrenarvivienda.com/isola-sole/47489",
+        "https://www.ciencuadras.com/proyecto-de-vivienda/constructora-bolivar-sole-cartagena-2537"
+      ]
+    },
+    "7_reglas_construccion": {
+      "hallazgo": "No aplica (apartamento).",
+      "fuentes": []
+    },
+    "8_estado_obra": {
+      "hallazgo": "Estado comercial 'En venta' / 'sobre planos'. Entrega oficial aproximada: etapa 1 I trimestre 2028, etapa 2 II trimestre 2028, etapa 3 III trimestre 2028 (constructora y brochure); Ciencuadras dice 31-12-2027 y Metrocuadrado 30-12-2028. El club deportivo inicia con la entrega de la etapa 3. Avance real: la web tiene pestana 'Avance de obra' sin datos legibles; fotos fechadas: no encontradas.",
+      "fuentes": [
+        "https://www.constructorabolivar.com/proyectos-vivienda/cartagena/isola-sole",
+        "https://cbolivarstorageprod.blob.core.windows.net/files-v2/2026-03/Isola%20Sole%20Brochure.pdf",
+        "https://www.ciencuadras.com/proyecto-de-vivienda/constructora-bolivar-sole-cartagena-2537"
+      ]
+    },
+    "9_servicios_publicos": {
+      "hallazgo": "No documentado por el proyecto. Contexto: Manzanillo del Mar no tiene alcantarillado; en abr-2026 la Alcaldia anuncio que el alcantarillado (~15 mil millones) esta 'en fase de estructuracion', sin fechas; tambien hay compromisos pendientes de agua potable. Manzanillo del Mar figuro en el racionamiento de Aguas de Cartagena de may-2026. Solucion propia (PTAR) de la urbanizacion Isola: no encontrada. Riesgo alto sin documento de factibilidad.",
+      "fuentes": [
+        "https://www.eluniversal.com.co/cartagena/2026/04/25/anuncian-inversiones-y-solucion-de-alcantarillado-para-manzanillo-del-mar/",
+        "https://www.eluniversal.com.co/cartagena/2026/04/30/agua-potable-para-manzanillo-alcaldia-anuncia-compromisos-con-la-comunidad/",
+        "https://www.eluniversal.com.co/cartagena/2026/05/22/racionamiento-de-agua-en-cartagena-50000-usuarios-afectados-del-25-al-30-de-mayo-barrios-y-horarios/",
+        "https://www.constructorabolivar.com/proyectos-vivienda/cartagena/isola-sole"
+      ]
+    },
+    "10_administracion_mar": {
+      "hallazgo": "Administracion estimada $8.000 por m2 (brochure inversionistas): ~$288.000/mes para 36 m2; el propio escenario financiero del brochure usa $400.000/mes. Amenidades: piscinas adultos/ninos, club de playa, lobby, sport bar, gimnasio, coworking, BBQ, yoga, edificio comunal, club deportivo compartido con Isola Praia (padel, tenis, cancha multiple). Mar: cerca de Playa Manzanillo, con club de playa propio; distancia exacta no publicada.",
+      "fuentes": [
+        "https://cbolivarstoragedev.blob.core.windows.net/fileslive-2023-20-11/2025-04/brochure-isola-sole-inversionistas.pdf",
+        "https://cbolivarstorageprod.blob.core.windows.net/files-v2/2026-03/Isola%20Sole%20Brochure.pdf",
+        "https://www.constructorabolivar.com/proyectos-vivienda/cartagena/isola-sole"
+      ]
+    },
+    "11_renta_corta": {
+      "hallazgo": "Anunciada por la constructora: brochure para inversionistas con datos de AirDNA de Manzanillo (49% ocupacion, tarifa ~$559.200/noche) y escenarios de 20-30% TIR anual. Servicios 'operados por un operador especializado los primeros 24 meses y posteriormente el operador podra cambiar' (operador no nombrado). Fee de operador usado en las proyecciones: 12% (no es contrato). Descargo: la constructora no garantiza rentabilidad. Reglamento de PH y RNT: no publicados. Regla legal: la vivienda turistica en propiedad horizontal solo es licita si el reglamento de PH la autoriza expresamente (art. 34 Ley 1558 de 2012, mod. art. 144 Decreto Ley 2106 de 2019) y el prestador tiene RNT vigente (Decreto 1836 de 2021); si el reglamento calla, no esta permitida y la copropiedad puede multar.",
+      "fuentes": [
+        "https://cbolivarstoragedev.blob.core.windows.net/fileslive-2023-20-11/2025-04/brochure-isola-sole-inversionistas.pdf",
+        "https://www.gerencie.com/airbnb-vivienda-turistica-en-la-propiedad-horizontal.html"
+      ]
+    },
+    "12_ubicacion_ruta": {
+      "hallazgo": "Coordenada 10.52661955855665, -75.4938486 del schema.org de constructorabolivar.com (bloque de ubicacion asociado a la sala de ventas 'Isola - C.C. Las Ramblas', Entrada Manzanillo I-90A #10, local 508; no se confirmo si es el lote o la sala). OSRM 2026-12-08: 46,6 km / 55 min sin trafico por Via Manzanillo del Mar -> 90A -> Pontezuela -> Bayunca -> Variante de Cartagena -> Mamonal. Hora pico estimada x1,3-1,6 = 72-88 min (supuesto). Excede el limite de ~1 hora.",
+      "fuentes": [
+        "https://router.project-osrm.org/route/v1/driving/-75.4938486,10.52661955855665;-75.5076226,10.3264994?overview=false",
+        "https://www.constructorabolivar.com/proyectos-vivienda/cartagena/isola-sole"
+      ]
+    }
+  },
+  "rubrica": {
+    "fiducia": "si_nombrada",
+    "licencia": "no_encontrado",
+    "estado": "sobre_planos",
+    "escritura": "a_la_entrega",
+    "constructor_trayectoria": "grande_con_entregas",
+    "servicios": "no_encontrado",
+    "uso": "vivienda",
+    "renta_corta": "anunciada",
+    "precio_confirmado_cop": 555980000,
+    "area_m2": 36,
+    "precio_m2_cop": 15443889,
+    "administracion_cop": 288000,
+    "ruta_km": 46.6,
+    "ruta_min_sin_trafico": 55
+  },
+  "alertas": [
+    "Solo apartamentos de 1 alcoba (32,5-53 m2 privados): no sirve como vivienda familiar.",
+    "~15,4 M/m2 construido: el mas caro del grupo; 556 M por 36 m2.",
+    "Manzanillo del Mar sin alcantarillado publico (proyecto en estructuracion, sin fecha) y con compromisos pendientes de agua potable.",
+    "Ruta 55 min sin trafico / 72-88 min pico estimado: fuera del limite.",
+    "Antecedente SIC (pliego de cargos 2025) contra Constructora Bolivar por atrasos en Buenavista Living.",
+    "Fiducia solo nombrada por un portal; licencia no encontrada."
+  ],
+  "dudas_para_el_comprador": [
+    "Pedir licencia de construccion y uso aprobado (vivienda vs turistico).",
+    "Como se resuelven agua potable y alcantarillado (PTAR propia o red) y quien lo opera.",
+    "Confirmar Fiduciaria Davivienda y la cuenta de recaudo.",
+    "Parqueadero privado o comunal, y si esta incluido en el precio.",
+    "Nombre, contrato y comision real del operador de renta corta tras los primeros 24 meses."
+  ],
+  "veredicto": "descartar",
+  "resumen": "Constructora grande (Constructora Bolivar Bogota S.A., NIT 860.513.493-1) con fiducia Davivienda segun un portal, pero el producto son estudios de 1 alcoba de 32,5 m2 privados desde 556 M (~15,4 M/m2).\nEn Manzanillo del Mar, sin alcantarillado publico y con agua pendiente; licencia no encontrada; entrega 2028.\nRuta 55 min sin trafico (72-88 pico): no sirve ni como hogar ni encaja en el trayecto; descartar."
+}

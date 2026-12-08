@@ -1,0 +1,130 @@
+{
+  "slug": "reserva-90-nuo",
+  "nombre": "Reserva 90 NUO (Mejia Villegas, Via 90A)",
+  "verificado_el": "2026-12-08",
+  "puntos": {
+    "1_promotora": {
+      "hallazgo": "'Un proyecto de' MVC (Mejia Villegas Constructores) y Entrelagos (logos en reserva90.com; Entrelagos es un proyecto/local entregado por la misma firma; si es una sociedad promotora aparte: no encontrado). Razon social: MEJIA VILLEGAS CONSTRUCTORES S.A. (copyright de mejiavillegas.com), NIT 890.406.491-6 (Empresite 8904064916; Veritrade 890406491; DV no confirmado en DIAN/RUES). Fundada 1986, sede Cra 20A #29B-91 Pie de la Popa, Cartagena. Representante legal: no encontrado.",
+      "fuentes": [
+        "https://reserva90.com/nuo/",
+        "https://reserva90.com/wp-content/uploads/2025/08/logos-desarrolladores-reserva-901.png",
+        "https://mejiavillegas.com/",
+        "https://empresite.eleconomistaamerica.co/MEJIA-VILLEGAS-CONSTRUCTORES-SA.html",
+        "https://www.veritradecorp.com/en/colombia/imports-y-exports-mejia-villegas-constructores-sa/nit-890406491",
+        "https://emis.cn/php/company-profile/CO/Mejia_Villegas_Constructores_SA_en_1206241.html"
+      ]
+    },
+    "2_historial": {
+      "hallazgo": "Constructora cartagenera mediana con 40 anos: '+200 obras ejecutadas', '+4.800 familias', hoteles, centros comerciales y obras civiles. Vivienda entregada que lista su web: Sienna Club House, Bari Club House, Terra Club House, Mare Club House y Entrelagos (Cartagena), Nuo (Bogota); Country Club House con 'entrega inmediata'; en curso Crystal Bay Tower, Itaca Tower, Oporto, Zinnia Club House (Serena del Mar, con Novus Civitas). El Universal 2021 promocionaba Sienna Club House con entrega inmediata. Quejas, demandas o noticias negativas contra Mejia Villegas: no encontradas (busqueda web y El Universal). Fechas de escritura de cada entrega: no verificadas.",
+      "fuentes": [
+        "https://mejiavillegas.com/proyectos/",
+        "https://mejiavillegas.com/",
+        "https://www.eluniversal.com.co/informe-empresarial/2021/09/24/sienna-club-house-vivienda-nueva-para-entrega-inmediata/"
+      ]
+    },
+    "3_fiducia": {
+      "hallazgo": "La pagina de NUO muestra la seccion 'Con el respaldo de Fiducia' con el logo de ALIANZA FIDUCIARIA (imagen leida). Tipo de encargo y nombre del fideicomiso: no publicados; al estar en lista de espera (preventa), lo normal es encargo fiduciario de preventa hasta punto de equilibrio. Confirmar que las consignaciones van a cuenta de Alianza y no a la constructora.",
+      "fuentes": [
+        "https://reserva90.com/nuo/",
+        "https://reserva90.com/wp-content/uploads/2025/08/Mesa-de-trabajo-13-1.png"
+      ]
+    },
+    "4_licencias_y_uso": {
+      "hallazgo": "Licencia de construccion: no encontrada (buscado en seguimientopot.cartagena.gov.co y buscadores por 'Reserva 90', Mejia Villegas, Entrelagos). Uso: VIVIENDA de Interes Social (nota legal de la web: 'El valor de la vivienda correspondera al menor valor entre el precio pactado y el tope maximo establecido para VIS, 150 SMMLV vigentes al momento de la escrituracion'). Compatible en principio con cesantias Caja Honor y credito de vivienda. Clase de suelo: no encontrada.",
+      "fuentes": [
+        "https://reserva90.com/nuo/",
+        "https://mejiavillegas.com/proyectos/reserva-90/"
+      ]
+    },
+    "5_terreno": {
+      "hallazgo": "Propietario del lote, matricula y gravamenes: no encontrados. Pedir certificado de tradicion.",
+      "fuentes": [
+        "https://reserva90.com/nuo/"
+      ]
+    },
+    "6_producto_precio": {
+      "hallazgo": "4 torres de 5 pisos + altillo, 192 aptos. Apto tipo: 60,88 m2 construidos / 54,16 m2 privados + balcon 4,60 m2, 3 alcobas (o 2 alcobas con balcon tipo terraza), 2 banos, cocina, zona de ropas. Altillo: 51,91 m2 construidos / 46,05 privados + terraza 19,43 m2. Precio: NUO 'desde $280 millones' + 'parqueadero privado $40 millones' (reserva90.com/nuo, 2026-12-08); reserva90.com/inicio dice 270 M; mejiavillegas.com: encabezado desde 320 M y tipologia desde 270 M. VIS: precio final = menor entre lo pactado y 150 SMMLV a la escrituracion. Con el SMMLV 2026 de $1.750.905 (Decreto 0159 de 2026, transitorio) el tope seria $262.635.750, inferior a 280 M; a la escrituracion (2027-2028) el tope subira con el salario minimo. Plan de pago: no publicado ('conoce nuestros planes de financiacion').",
+      "fuentes": [
+        "https://reserva90.com/nuo/",
+        "https://reserva90.com/inicio/",
+        "https://mejiavillegas.com/proyectos/reserva-90/",
+        "https://normograma.mintic.gov.co/mintic/compilacion/docs/decreto_0159_2026.htm"
+      ]
+    },
+    "7_reglas_construccion": {
+      "hallazgo": "No aplica (apartamento).",
+      "fuentes": []
+    },
+    "8_estado_obra": {
+      "hallazgo": "Reserva 90 (primera fase) aparece 'vendido / sin disponibilidad'; NUO es 'nuevo lanzamiento' con lista de espera (preventa). Mejia Villegas lo marca 'Comercializacion'. Fecha de entrega y avance de obra: no publicados; noticias o fotos fechadas: no encontradas.",
+      "fuentes": [
+        "https://reserva90.com/nuo/",
+        "https://reserva90.com/inicio/",
+        "https://mejiavillegas.com/proyectos/"
+      ]
+    },
+    "9_servicios_publicos": {
+      "hallazgo": "No documentado por el proyecto. Contexto: sector de la Transversal Via al Mar - Cordialidad (Canalete) en la Zona Norte; Aguas de Cartagena viene negando factibilidades en la Zona Norte (El Universal 8-nov-2026); alcantarillado de Bayunca-Pontezuela al 25% en oct-2026. Sin dato del proyecto: pedir factibilidad de acueducto y solucion de alcantarillado.",
+      "fuentes": [
+        "https://www.eluniversal.com.co/cartagena/2026/11/08/piden-agilizar-obras-para-garantizar-el-agua-potable-en-la-zona-norte-de-cartagena/",
+        "https://www.eluniversal.com.co/cartagena/2026/10/20/obras-de-alcantarillado-en-bayunca-y-pontezuela-alcanzan-25-de-ejecucion/"
+      ]
+    },
+    "10_administracion_mar": {
+      "hallazgo": "Administracion: no publicada. Amenidades: piscina adultos y ninos, salon social, parque infantil, cancha multiple, gimnasio, solarium, senderos biosaludables, conjunto cerrado. Mar: no publicado; mejiavillegas.com dice 'Via al mar - Cordialidad 800 mts' (ambiguo: parece distancia a la via, no al mar). Proyecto tierra adentro.",
+      "fuentes": [
+        "https://reserva90.com/nuo/",
+        "https://mejiavillegas.com/proyectos/reserva-90/"
+      ]
+    },
+    "11_renta_corta": {
+      "hallazgo": "No mencionada en ninguna fuente (ni permitida ni prohibida). Es VIS de uso vivienda; reglamento de PH no publico. Regla legal: la vivienda turistica en propiedad horizontal solo es licita si el reglamento de PH la autoriza expresamente (art. 34 Ley 1558 de 2012, mod. art. 144 Decreto Ley 2106 de 2019) y el prestador tiene RNT vigente (Decreto 1836 de 2021); si el reglamento calla, no esta permitida y la copropiedad puede multar.",
+      "fuentes": [
+        "https://reserva90.com/nuo/",
+        "https://mejiavillegas.com/proyectos/reserva-90/",
+        "https://www.gerencie.com/airbnb-vivienda-turistica-en-la-propiedad-horizontal.html"
+      ]
+    },
+    "12_ubicacion_ruta": {
+      "hallazgo": "Coordenada 10.51517, -75.46231 del mapa embebido en reserva90.com/nuo (oficial del proyecto); reverse OSM: Transversal Via al Mar - Carretera de la Cordialidad, Canalete. OSRM 2026-12-08: 34,9 km / 36 min sin trafico por Transversal Via al Mar-Cordialidad -> Via Cartagena-Bayunca -> Variante de Cartagena -> Via Mamonal. Hora pico estimada x1,3-1,6 = 47-58 min (supuesto; peajes de la Variante no verificados). Dentro del limite de ~1 hora.",
+      "fuentes": [
+        "https://router.project-osrm.org/route/v1/driving/-75.46231,10.51517;-75.5076226,10.3264994?overview=false",
+        "https://reserva90.com/nuo/"
+      ]
+    }
+  },
+  "rubrica": {
+    "fiducia": "si_nombrada",
+    "licencia": "no_encontrado",
+    "estado": "preventa",
+    "escritura": "a_la_entrega",
+    "constructor_trayectoria": "mediana_con_entregas",
+    "servicios": "no_encontrado",
+    "uso": "vivienda",
+    "renta_corta": "no_encontrado",
+    "precio_confirmado_cop": 280000000,
+    "area_m2": 60.88,
+    "precio_m2_cop": 4599212,
+    "administracion_cop": null,
+    "ruta_km": 34.9,
+    "ruta_min_sin_trafico": 36
+  },
+  "alertas": [
+    "Es VIS: precio = menor entre lo pactado y 150 SMMLV a la escrituracion; con el SMMLV 2026 (decreto transitorio) el tope seria 262,6 M, por debajo del 'desde 280 M' anunciado. El parqueadero (40 M) se vende aparte.",
+    "Restriccion de reventa VIS: la prohibicion de transferir por 5 anos aplica solo si se recibe subsidio 100% en especie (art. 13 Ley 2079 de 2021, que elimino la restriccion para otras modalidades); verificar si algun subsidio que reciba (p. ej. de Caja Honor o caja de compensacion) impone condiciones propias.",
+    "Licencia, fecha de entrega y plan de pago no publicados; esta en lista de espera.",
+    "Servicios de agua y alcantarillado no documentados en zona con factibilidades negadas.",
+    "Renta corta no mencionada: no contar con ese ingreso."
+  ],
+  "dudas_para_el_comprador": [
+    "Pedir licencia de construccion (numero, curaduria, fecha) y certificado de tradicion del lote.",
+    "Confirmar con Alianza Fiduciaria el encargo de preventa, condiciones de punto de equilibrio y cuenta de recaudo.",
+    "Fecha de entrega contractual y plan de pagos (separacion, cuota inicial, saldo).",
+    "Como aplicara el tope VIS al precio final y si el parqueadero de 40 M queda fuera del tope.",
+    "Si el reglamento de PH permitira renta corta y el valor estimado de administracion.",
+    "Factibilidad de Aguas de Cartagena y solucion de alcantarillado.",
+    "Confirmar con Caja Honor que la VIS sobre planos con fiducia califica para cesantias/credito y si su subsidio impone restriccion de venta."
+  ],
+  "veredicto": "aceptable_con_verificaciones",
+  "resumen": "Constructora local mediana con entregas (Mejia Villegas, desde 1986), fiducia Alianza (logo en la web), uso vivienda VIS compatible con cesantias Caja Honor y la segunda mejor ruta: 36 min sin trafico, 47-58 en pico.\nPrecio muy bajo para el presupuesto (280 M + 40 M parqueadero, ~61 m2, 3 alcobas), pero esta en preventa sin licencia, entrega ni plan de pago publicados.\nNo es casa ni tiene renta corta anunciada; verificar licencia, encargo fiduciario y servicios antes de separar."
+}
