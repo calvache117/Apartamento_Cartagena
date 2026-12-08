@@ -1,0 +1,139 @@
+{
+  "slug": "vista-kanoa",
+  "nombre": "Vista Kanoa Condominio (vacacional), Punta Canoa",
+  "verificado_el": "2026-12-08",
+  "puntos": {
+    "1_promotora": {
+      "hallazgo": "La pagina oficial solo muestra logos: Promotora = marca 'El fin del Afan' (sin razon social ni NIT encontrados); Diseno + estructuracion = 'Modular Home Company' (empresa de arquitectura modular de Cartagena, 'Registered in Florida, USA'); Gerencia comercial = Patrimofy (pie: 'Patrimofy Real Estate S.A.S.'); Banco de recaudo = Bancolombia. Otro corredor: Aurea Investment Capital S.A.S. Ninguna fuente nombra la sociedad propietaria del lote ni su NIT.",
+      "fuentes": [
+        "https://patrimofy.com/es/vista-kanoa",
+        "https://patrimofy.com/Vista%20Kanoa/extracted_images/vk_partner_promotora.png",
+        "https://modular.raya-digital.com/",
+        "https://aureacapital.co/en/product/hat/"
+      ]
+    },
+    "2_historial": {
+      "hallazgo": "Promotora sin historial identificable. Modular Home Company muestra remodelaciones de hoteles en el Centro y Tierra Bomba, no condominios entregados. Patrimofy comercializa LOOM, Luwana, Anaiwa, Palma de Mallorca (proyectos sin fiducia segun verificaciones previas). Quejas/resenas: no encontradas.",
+      "fuentes": [
+        "https://modular.raya-digital.com/",
+        "https://patrimofy.com/es/vista-kanoa"
+      ]
+    },
+    "3_fiducia": {
+      "hallazgo": "NO hay fiducia: 'Banco de recaudo' Bancolombia y 'financiacion directa' 36 meses sin intereses (separacion 2 M, 20% a la promesa, 70% en 36 cuotas, 10% contra entrega y escritura).",
+      "fuentes": [
+        "https://patrimofy.com/es/vista-kanoa"
+      ]
+    },
+    "4_licencias": {
+      "hallazgo": "Licencia de PARCELACION: Resolucion No. 0222 de 18-jun-2025, Curaduria Urbana No. 2, 'por la cual se concede licencia de parcelacion al proyecto Vista Kanoa sobre predio ubicado en el Corregimiento de Punta Canoa, denominado Lote 3', clasificado NO VIS (referencia catastral en el nombre del archivo: 000100023335000914). La pagina dice tambien 'licencia de construccion' (sin numero, no encontrada). Clase de suelo: no leida (PDF bloqueado); por estar en corregimiento con licencia de parcelacion es suelo rural/suburbano. Reglamento de PH con uso 'residencial y turistico'.",
+      "fuentes": [
+        "https://seguimientopot.cartagena.gov.co/sites/default/files/documentos/normativa/2026-02/licencia_0222_000100023335000914.pdf (snippets de busqueda; PDF bloqueado por Cloudflare)",
+        "https://patrimofy.com/es/vista-kanoa"
+      ]
+    },
+    "5_terreno": {
+      "hallazgo": "'El lote matriz cuenta con su propia matricula inmobiliaria y referencia catastral, libre de gravamenes' (sitio; numero no publicado). Predio 'Lote 3', Punta Canoa. Propietario: no encontrado. Matriculas individuales por lote: NO existen aun publicamente; se escritura al pagar el 10% final.",
+      "fuentes": [
+        "https://patrimofy.com/es/vista-kanoa"
+      ]
+    },
+    "6_producto": {
+      "hallazgo": "API publica del mapa (https://patrimofy.com/api/lots/vista-kanoa, 2026-12-08): 91 lotes; etapas 1-2 = 61 lotes (25 vendidos, 36 disponibles); etapa 3 = 30 lotes no liberados. Precios: 136 m2 a 134.640.000 (18 lotes) y 150 m2 a 148.500.000 (73 lotes) = 990.000 COP/m2. La pagina dice 53 disponibles/8 vendidos (desactualizado frente a la API). En 2025 Aurea anunciaba 'desde 122 M'. Casas opcionales del proyecto: Kanoa Essential 64 m2 + lote 162,2 M; Kanoa Home 90 m2 (2 niveles, 2 hab, 1 bano) + lote 150 m2: 360 M (406 M con jacuzzi). Costo total con casa propia de 100-120 m2: 525-617 M (lote 135-149 M + 390-468 M).",
+      "fuentes": [
+        "https://patrimofy.com/api/lots/vista-kanoa",
+        "https://patrimofy.com/es/vista-kanoa",
+        "https://aureacapital.co/en/product/hat/"
+      ]
+    },
+    "7_reglas_construccion": {
+      "hallazgo": "Modelos propios: Tipo 1 para lotes de 136 m2 y Tipo 2 (2 niveles, 63,6 m2 cerrados + 26,4 m2 balcones) para 150 m2. Indice de ocupacion, aislamientos, altura, plazo y si se permite diseno propio: NO publicados. En 150 m2 una casa de 120 m2 en 2 pisos exige ~60 m2 de huella (40%): verificar contra la norma.",
+      "fuentes": [
+        "https://patrimofy.com/es/vista-kanoa"
+      ]
+    },
+    "8_estado_obra": {
+      "hallazgo": "Lanzamiento (etapas 1 y 2). Entrega del urbanismo: fecha no publicada. Sin fotos fechadas de obra.",
+      "fuentes": [
+        "https://patrimofy.com/es/vista-kanoa"
+      ]
+    },
+    "9_servicios": {
+      "hallazgo": "Solo la etiqueta 'Servicios publicos' en cada lote de la API. Fuente del agua, alcantarillado/PTAR, energia y gas: NO especificados. El Distrito incluye a Punta Canoa en el proyecto de conduccion de agua potable anunciado en nov-2026 (deficit actual).",
+      "fuentes": [
+        "https://patrimofy.com/api/lots/vista-kanoa",
+        "https://primertiempo.co/ciudadpt/agua-para-la-zona-norte-mil-viviendas-mejoradas-y-nueve-canales-intervenidos-asi-seria-el-paquete-de-obras-de-dumek-turbay/"
+      ]
+    },
+    "10_administracion": {
+      "hallazgo": "Administracion: no publicada. A 900 m de la playa de Punta Canoa. Amenidades: piscina, solarium, zona zen. Riesgo de inundacion: no encontrado; erosion costera documentada en Punta Canoa (feb-2026) no afecta directamente a 900 m.",
+      "fuentes": [
+        "https://patrimofy.com/es/vista-kanoa"
+      ]
+    },
+    "11_renta_corta": {
+      "hallazgo": "Anunciada: 'reglamento de PH con uso residencial y turistico, habilita rentas cortas'; Modular Home Company habla de 'mixed-use' y 10-12% de ROI proyectado. Operador/comision: no publicado.",
+      "fuentes": [
+        "https://patrimofy.com/es/vista-kanoa",
+        "https://modular.raya-digital.com/"
+      ]
+    },
+    "12_ubicacion_ruta": {
+      "hallazgo": "Coordenada exacta NO publicada: el schema.org del sitio da 10.535,-75.495 (generica, cae cerca de Karibana). El mapa oficial ('KM 17 VIA AL MAR, PUNTA CANOA') ubica el proyecto al noreste del pueblo de Punta Canoa, con acceso por la 'Via Punta Canoa', que sale de la Via al Mar ANTES del peaje. Con un punto aproximado en la Via Punta de Canoa (10.5600,-75.4950) OSRM da 45,5 km y 53,3 min sin trafico (schema: 46,9 km / 55,6 min); hora pico estimada 69-85 min. 'Km 17' no corresponde al kilometraje de la Via al Mar en el acceso: la salida a Punta Canoa (10.5595,-75.4556) esta unos 1,7 km al sur del Peaje Marahuaco (OSM 60098193) y la ruta no cruza el peaje. Conclusion: antes del peaje, pero confirmar el pin exacto.",
+      "fuentes": [
+        "https://router.project-osrm.org/route/v1/driving/-75.495,10.56;-75.5076226,10.3264994?overview=false",
+        "https://api.openstreetmap.org/api/0.6/node/60098193 (Peaje Marahuaco, 10.5745457,-75.4507194)",
+        "https://patrimofy.com/Vista%20Kanoa/MAPA%20VISTA%20KANOA.webp"
+      ]
+    }
+  },
+  "rubrica": {
+    "fiducia": "no",
+    "licencia": "numero_verificado",
+    "estado": "preventa",
+    "escritura": "a_la_entrega",
+    "constructor_trayectoria": "nueva_o_desconocida",
+    "servicios": "no_encontrado",
+    "uso": "mixto",
+    "renta_corta": "anunciada",
+    "precio_confirmado_cop": 148500000,
+    "area_m2": 150,
+    "precio_m2_cop": 990000,
+    "administracion_cop": null,
+    "ruta_km": 45.5,
+    "ruta_min_sin_trafico": 53.3
+  },
+  "estimacion_costo_total": {
+    "supuesto": "Casa de 2 pisos de 100-120 m2 a 3.000.000 COP/m2 + 30% de extras (diseno, licencia, conexiones, cerramiento, imprevistos) = 390-468 M COP; no incluye administracion durante la obra ni gastos notariales/registro (~1,5-2% del lote).",
+    "lote_cop": [
+      134640000,
+      148500000
+    ],
+    "casa_cop": [
+      390000000,
+      468000000
+    ],
+    "total_cop": [
+      524640000,
+      616500000
+    ],
+    "dentro_presupuesto_480_620M": true
+  },
+  "alertas": [
+    "Sin fiducia: pagos a cuenta de recaudo en Bancolombia de una promotora sin razon social publicada",
+    "Lotes de 136-150 m2: casa familiar de 2 pisos muy ajustada",
+    "Uso residencial y turistico (condominio vacacional): validar con Caja Honor/FNA",
+    "Servicios publicos sin detalle (agua/alcantarillado)",
+    "Trayecto 53 min sin trafico (69-85 en pico); coordenada aproximada",
+    "Disponibilidad publicada en la pagina (53/8) no coincide con la API (36 disponibles/25 vendidos)"
+  ],
+  "dudas_para_el_comprador": [
+    "Razon social y NIT de la promotora ('El fin del Afan') y titular del Lote 3",
+    "Copia de la Res. 0222 de 2025 y de la licencia de construccion citada",
+    "Norma de ocupacion y altura por lote; si se permite diseno propio",
+    "Fuente de agua y sistema de alcantarillado",
+    "Ubicacion exacta (pin de Google Maps)"
+  ],
+  "veredicto": "riesgoso",
+  "resumen": "La licencia de parcelacion existe (Res. 0222 de 18-jun-2025, Curaduria 2, Lote 3, Punta Canoa) y el lote es el mas barato (135-149 M; total con casa 525-617 M). Pero es una preventa sin fiducia de una promotora sin nombre legal, de uso turistico, con lotes de 136-150 m2 y servicios sin detalle. Queda antes del peaje, aunque a ~53 min sin trafico."
+}

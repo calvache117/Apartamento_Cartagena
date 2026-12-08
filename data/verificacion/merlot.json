@@ -1,0 +1,125 @@
+{
+  "slug": "merlot",
+  "nombre": "Condominio / Urbanizacion Merlot (Condominio Residencial Merlot), Zona Norte",
+  "verificado_el": "2026-12-08",
+  "puntos": {
+    "1_promotora": {
+      "hallazgo": "Desarrollador, razon social y NIT: NO ENCONTRADOS (busquedas web y portales). Se vende solo por corredores: Domus Inmobiliaria Cartagena, Oscar Cruz Realtor, Ronald Carvajal Cabrales, Velez Palomino, ByG Inmobiliarios.",
+      "fuentes": [
+        "https://www.metrocuadrado.com/inmueble/venta-lote-cartagena-de-indias-merlot/24043-M7068314",
+        "https://www.fincaraiz.com.co/lote-en-venta-en-condominio-residencial-merlot-cartagena/192833773"
+      ]
+    },
+    "2_historial": {
+      "hallazgo": "Condominio pequeno ya habitado: casas terminadas en reventa (casa 300 m2 en lote 840 m2 a 2.850 M; casa 600 m2 a 2.500 M; casa a 1.250 M). Un snippet de Mitula dice '36 lotes, 50% ya desarrollado' (no verificado). Quejas: no encontradas.",
+      "fuentes": [
+        "https://www.fincaraiz.com.co/casa-en-venta-en-cartagena-de-indias-cartagena/193388075",
+        "https://velezpalomino.com/casa-venta-zona-norte-cartagena-de-indias/6330610"
+      ]
+    },
+    "3_fiducia": {
+      "hallazgo": "No aplica (reventa entre particulares).",
+      "fuentes": []
+    },
+    "4_licencias": {
+      "hallazgo": "Licencia de parcelacion/urbanismo y curaduria: NO ENCONTRADAS. Un anuncio Metrocuadrado (15916-M4746686, lote 576 m2 a 350 M) dice que el lote tiene estudios estructurales, planos y licencia de construccion (numero no publicado). Clase de suelo: no confirmada. Un anuncio ofrece un lote de 620 m2 'para proyecto multifamiliar', lo que contradice un condominio unifamiliar: verificar norma.",
+      "fuentes": [
+        "https://www.metrocuadrado.com/inmueble/venta-lote-o-casalote-cartagena-de-indias-na/15916-M4746686/",
+        "https://www.metrocuadrado.com/inmueble/venta-lote-cartagena-de-indias-merlot/24043-M7068314"
+      ]
+    },
+    "5_terreno": {
+      "hallazgo": "Matriculas individuales: no publicadas; una casa se anuncia como 'Merlot lote 3'. Probable titulo individual por ser condominio con casas vendidas, no verificado.",
+      "fuentes": [
+        "https://www.fincaraiz.com.co/casa-en-venta-en-cartagena-de-indias-cartagena/193388075"
+      ]
+    },
+    "6_producto": {
+      "hallazgo": "Lotes abiertos: 620 m2 a 300 M (484.000/m2, admin 900.000, Domus, Metrocuadrado); 850-855 m2 (20x40) a 550 M (647.000/m2, admin 1.000.000, fincaraiz 192833773, actualizado 2026-09-25, estrato 6); 576 m2 a 350 M con licencia (Metrocuadrado); 1.120 m2 a 800 M (ByG, retirado). Costo total con casa 100-120 m2 sobre el lote mas barato (300 M): 690-768 M, por encima de 620 M.",
+      "fuentes": [
+        "https://www.metrocuadrado.com/inmueble/venta-lote-cartagena-de-indias-merlot/24043-M7068314",
+        "https://www.fincaraiz.com.co/lote-en-venta-en-condominio-residencial-merlot-cartagena/192833773",
+        "https://www.metrocuadrado.com/inmueble/venta-lote-o-casalote-cartagena-de-indias-na/15916-M4746686/"
+      ]
+    },
+    "7_reglas_construccion": {
+      "hallazgo": "Anuncio Oscar Cruz: 'porcentaje de construccion aproximado 50% en dos niveles'. Domus: 'sin disenos previos, libertad total'. Aislamientos, plazo y reglamento: no encontrados.",
+      "fuentes": [
+        "https://www.fincaraiz.com.co/lote-en-venta-en-condominio-residencial-merlot-cartagena/192833773"
+      ]
+    },
+    "8_estado_obra": {
+      "hallazgo": "Urbanizacion cerrada existente con vigilancia 24/7, zonas verdes y casas nuevas (2026). Fecha de entrega del urbanismo: no encontrada.",
+      "fuentes": [
+        "https://www.fincaraiz.com.co/casa-en-venta-en-cartagena-de-indias-cartagena/193388075"
+      ]
+    },
+    "9_servicios": {
+      "hallazgo": "Anuncios de casas: instalacion de gas, planta electrica. Fuente de agua y alcantarillado: no indicados.",
+      "fuentes": [
+        "https://www.fincaraiz.com.co/casa-en-venta-en-cartagena-de-indias-cartagena/193388075"
+      ]
+    },
+    "10_administracion": {
+      "hallazgo": "900.000-1.100.000 COP/mes (lotes y casas). Mar: anuncios dicen 'acceso rapido a playas de Manzanillo'; uno habla de 'acceso directo al mar' (no verificado). Riesgo de inundacion: no encontrado.",
+      "fuentes": [
+        "https://www.metrocuadrado.com/inmueble/venta-lote-cartagena-de-indias-merlot/24043-M7068314",
+        "https://www.fincaraiz.com.co/lote-en-venta-en-condominio-residencial-merlot-cartagena/192833773"
+      ]
+    },
+    "11_renta_corta": {
+      "hallazgo": "No encontrada.",
+      "fuentes": []
+    },
+    "12_ubicacion_ruta": {
+      "hallazgo": "Pins: fincaraiz casa 10.538298,-75.466826; fincaraiz lote 850 m2 10.536389,-75.467196; Metrocuadrado 10.533551,-75.47161 (cerca de Laguna Club / Serena del Mar). OSRM (pin casa): 43,1 km, 46,6 min sin trafico (pin Metrocuadrado 44,2 km/49,5 min) por Via al Mar > Via a Pontezuela > Cordialidad > Variante > Mamonal. Hora pico estimada 61-75 min. Antes del Peaje Marahuaco: si.",
+      "fuentes": [
+        "https://router.project-osrm.org/route/v1/driving/-75.466825962067,10.538298125744;-75.5076226,10.3264994?overview=false",
+        "https://api.openstreetmap.org/api/0.6/node/60098193 (Peaje Marahuaco, 10.5745457,-75.4507194)"
+      ]
+    }
+  },
+  "rubrica": {
+    "fiducia": "no_encontrado",
+    "licencia": "no_encontrado",
+    "estado": "entregado",
+    "escritura": "incierta",
+    "constructor_trayectoria": "nueva_o_desconocida",
+    "servicios": "no_encontrado",
+    "uso": "vivienda",
+    "renta_corta": "no_encontrado",
+    "precio_confirmado_cop": 300000000,
+    "area_m2": 620,
+    "precio_m2_cop": 484000,
+    "administracion_cop": 900000,
+    "ruta_km": 43.1,
+    "ruta_min_sin_trafico": 46.6
+  },
+  "estimacion_costo_total": {
+    "supuesto": "Casa de 2 pisos de 100-120 m2 a 3.000.000 COP/m2 + 30% de extras (diseno, licencia, conexiones, cerramiento, imprevistos) = 390-468 M COP; no incluye administracion durante la obra ni gastos notariales/registro (~1,5-2% del lote).",
+    "lote_cop": [
+      300000000,
+      550000000
+    ],
+    "casa_cop": [
+      390000000,
+      468000000
+    ],
+    "total_cop": [
+      690000000,
+      1018000000
+    ],
+    "dentro_presupuesto_480_620M": false
+  },
+  "alertas": [
+    "Administracion de 900.000-1.100.000 al mes",
+    "Lote mas barato 300 M; con casa el total es 690-768 M, por encima del tope",
+    "Desarrollador y licencia no encontrados; un anuncio sugiere uso multifamiliar",
+    "Trayecto 46,6 min sin trafico, 61-75 en pico"
+  ],
+  "dudas_para_el_comprador": [
+    "Si se considera: certificado de tradicion del lote de 620 m2, reglamento (unifamiliar o multifamiliar) y fuente de agua/alcantarillado"
+  ],
+  "veredicto": "descartar",
+  "resumen": "Condominio pequeno y consolidado de estrato 5-6 sin desarrollador ni licencia identificables. Lotes de 576-1.120 m2 a 300-800 M y administracion de ~1 M/mes. El total con casa supera el presupuesto y el trayecto (61-75 min en pico) excede el objetivo."
+}

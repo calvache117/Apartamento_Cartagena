@@ -1,0 +1,135 @@
+{
+  "slug": "monaco-condominio-de-playa",
+  "nombre": "Monaco Condominio de Playa (etapas Larvotto, Porto Hercules, Montecarlo) y su continuacion Ferrat by Monaco, Punta Canoa",
+  "verificado_el": "2026-12-08",
+  "puntos": {
+    "1_promotora": {
+      "hallazgo": "Promotor (logo del sitio): 'Vivienda & Paisajismo - Arquitectura y Urbanismo'; el formulario autoriza datos para 'las sociedades Vivienda & Paisajismo y Araujo & Segovia'. EMIS lista 'Vivienda y Paisajismo S.A.S.', Cartagena (Marbella, Edificio Laguna, oficina 8-06), constituida el 18-jul-2018, construccion de edificios residenciales; NIT y representante legal: NO ENCONTRADOS (detras de pago). Corredor: Araujo & Segovia (inmobiliaria con sedes en Cartagena, Bogota, Barranquilla, Santa Marta, Monteria). Banco de recaudo: BBVA.",
+      "fuentes": [
+        "https://www.monacocartagena.com/contactenos",
+        "https://www.monacocartagena.com/imagenes/logo_vp.png",
+        "https://www.emis.cn/php/company-profile/CO/Vivienda_y_Paisajismo_SAS_en_14119314.html"
+      ]
+    },
+    "2_historial": {
+      "hallazgo": "Etapas vendidas: el sistema de cotizacion del sitio (contenido.php, 2026-12-08) muestra Larvotto 72/72 lotes VENDIDOS y Montecarlo 42 vendidos + 1 'opcionado' de 43. Entrega/escrituracion de etapas anteriores: no encontrada. El mismo grupo lanzo 'Ferrat by Monaco' (266 lotes en 13 ha, preventa). Quejas/demandas: no encontradas.",
+      "fuentes": [
+        "https://www.monacocartagena.com/cotizar",
+        "https://www.araujoysegovia.com/proyectos/cartagena/ferrat-by-monaco-etapa-1-punta-canoa-cartagena/"
+      ]
+    },
+    "3_fiducia": {
+      "hallazgo": "No se nombra fiducia: 'banco de recaudo' BBVA y 'credito directo del constructor' a 60 meses (modelo 'Progressive Housing'). Ferrat: tampoco se menciona fiducia.",
+      "fuentes": [
+        "https://www.monacocartagena.com/",
+        "https://www.monacocartagena.com/cotizar"
+      ]
+    },
+    "4_licencias": {
+      "hallazgo": "Numero de licencia de parcelacion de Monaco o Ferrat: NO ENCONTRADO (busqueda en seguimientopot por snippets; aparecen otras parcelaciones en Punta Canoa como Res. 0363 de oct-2025 'La Fanfarrona Lo B', sin vinculo confirmado). El sitio solo dice que las especificaciones 'seran las aprobadas por la curaduria urbana'. Uso: residencial con 'rentas de corta estadia contempladas'. Suelo: rural/suburbano probable (corregimiento de Punta Canoa).",
+      "fuentes": [
+        "https://www.monacocartagena.com/",
+        "https://www.araujoysegovia.com/proyectos/cartagena/ferrat-by-monaco-etapa-2-punta-canoa-cartagena/"
+      ]
+    },
+    "5_terreno": {
+      "hallazgo": "Propietario y matricula: no publicados. Ferrat: terreno de 130.000 m2 (62.865 m2 de lotes, 30.000 de vias, 21.000 de zonas comunes).",
+      "fuentes": [
+        "https://media.araujoysegovia.com/projects/67f61a88-192c-4539-b97a-4c7328456329/specification/8d77e4da-91a0-4fc8-81a3-f666131cdb50/Especificaciones%20Tecnicas%20Proyecto%20Ferrat%202025%2019%20agosto.pdf"
+      ]
+    },
+    "6_producto": {
+      "hallazgo": "Monaco: Larvotto 200-400 m2 a 940.000/m2 (188-376 M), agotada; Montecarlo 242-901 m2 a 1.100.000/m2 (266,6-990,8 M), queda 1 lote 'opcionado' (lote 12, 298,7 m2, 328,57 M). Para comprar hoy: reventa (no se encontro ningun anuncio abierto) o Ferrat by Monaco en preventa: Etapa 1 lotes 200-221 m2 a 291.469.672-303.973.600; Etapa 2 lote 221 m2, rango 265.200.000-449.792.250 (Araujo & Segovia, 2026-12-08). Costo total con casa 100-120 m2 (Ferrat 265 M): 655-733 M; con el maximo permitido de 110 m2 en lote de 220 m2: ~694 M.",
+      "fuentes": [
+        "https://www.monacocartagena.com/cotizar",
+        "https://www.araujoysegovia.com/proyectos/cartagena/ferrat-by-monaco-etapa-1-punta-canoa-cartagena/",
+        "https://www.araujoysegovia.com/proyectos/cartagena/ferrat-by-monaco-etapa-2-punta-canoa-cartagena/"
+      ]
+    },
+    "7_reglas_construccion": {
+      "hallazgo": "Ferrat (especificaciones 19-ago-2025): construccion OBLIGATORIA bajo el reglamento y concepto arquitectonico (fachadas); hasta 2 pisos. Lote tipo 1 de 220 m2 (13x17 m, 251 unidades): retiros 5 m frontal, 1 m posterior, 1 m laterales; ocupacion 48,96 m2; piso 1 48,96 m2 + piso 2 61,06 m2 (= ~110 m2) + pergola 28 m2; cerramiento vegetal de 2 m. Lote tipo 2 de 400 m2: 105 + 136 m2. Plazo para construir: no indicado. Monaco: compra por modulos (lote, modulo zona social, full house) con disenos del promotor.",
+      "fuentes": [
+        "https://media.araujoysegovia.com/projects/67f61a88-192c-4539-b97a-4c7328456329/specification/8d77e4da-91a0-4fc8-81a3-f666131cdb50/Especificaciones%20Tecnicas%20Proyecto%20Ferrat%202025%2019%20agosto.pdf",
+        "https://www.monacocartagena.com/"
+      ]
+    },
+    "8_estado_obra": {
+      "hallazgo": "Monaco: 'en obras' segun censo; fecha de entrega oficial y avance real: no encontrados. Ferrat: preventa, book de ventas de 2025; club de playa 'entregado por etapas' y compartido con otros proyectos de la constructora.",
+      "fuentes": [
+        "https://www.araujoysegovia.com/proyectos/cartagena/ferrat-by-monaco-etapa-1-punta-canoa-cartagena/"
+      ]
+    },
+    "9_servicios": {
+      "hallazgo": "Ferrat: 'red de agua potable' (fuente/operador no indicado), aguas residuales por PTAR propia para 266 viviendas (220 m3/dia), energia Afinia con punto cero por lote. Gas: no indicado. Monaco: no especificado.",
+      "fuentes": [
+        "https://media.araujoysegovia.com/projects/67f61a88-192c-4539-b97a-4c7328456329/specification/8d77e4da-91a0-4fc8-81a3-f666131cdb50/Especificaciones%20Tecnicas%20Proyecto%20Ferrat%202025%2019%20agosto.pdf"
+      ]
+    },
+    "10_administracion": {
+      "hallazgo": "Administracion: no publicada; Ferrat preve 'cuota extraordinaria' a la entrega para dotar las zonas sociales. A 600 m de la playa (ensenada 'Playa Bonita/Playa Monaco' entre dos morros) con via privada a club de playa. Riesgo: erosion costera en Punta Canoa (feb-2026); lotes interiores a 600 m con menos exposicion.",
+      "fuentes": [
+        "https://www.eluniversal.com.co/informe-empresarial/2024/01/15/conoce-playa-monaco-un-nuevo-tesoro-por-descubrir-en-cartagena/",
+        "https://media.araujoysegovia.com/projects/67f61a88-192c-4539-b97a-4c7328456329/presentation/676f0b9e-bf97-490b-a43b-1d3b2b35832a/BOOK%20DIGITAL%20FERRAT%20BY%20MONACO.pdf"
+      ]
+    },
+    "11_renta_corta": {
+      "hallazgo": "Anunciada: El Universal (ene-2024) 'posibilidad de rentar por cortas estadias'; Ferrat: 'posibilidad de rentas por estadias cortas'. Reglamento: no visto.",
+      "fuentes": [
+        "https://www.eluniversal.com.co/informe-empresarial/2024/01/15/conoce-playa-monaco-un-nuevo-tesoro-por-descubrir-en-cartagena/"
+      ]
+    },
+    "12_ubicacion_ruta": {
+      "hallazgo": "Ubicacion exacta no publicada (los enlaces de Google Maps de Araujo & Segovia apuntan a sus oficinas). Punto aproximado: pueblo de Punta de Canoa 10.5564595,-75.500267. OSRM: 45,4 km, 52,7 min sin trafico por Via Punta de Canoa > Via al Mar > Via a Pontezuela > Cordialidad > Variante > Mamonal; hora pico estimada 69-84 min. Antes del Peaje Marahuaco: si (acceso por la Via Punta de Canoa, que sale ~1,7 km antes del peaje; la ruta no lo cruza).",
+      "fuentes": [
+        "https://router.project-osrm.org/route/v1/driving/-75.500267,10.5564595;-75.5076226,10.3264994?overview=false",
+        "https://api.openstreetmap.org/api/0.6/node/60098193 (Peaje Marahuaco, 10.5745457,-75.4507194)"
+      ]
+    }
+  },
+  "rubrica": {
+    "fiducia": "no_encontrado",
+    "licencia": "no_encontrado",
+    "estado": "preventa",
+    "escritura": "incierta",
+    "constructor_trayectoria": "nueva_o_desconocida",
+    "servicios": "parcial_o_alternativo",
+    "uso": "mixto",
+    "renta_corta": "anunciada",
+    "precio_confirmado_cop": 291469672,
+    "area_m2": 221,
+    "precio_m2_cop": 1318867,
+    "administracion_cop": null,
+    "ruta_km": 45.4,
+    "ruta_min_sin_trafico": 52.7
+  },
+  "estimacion_costo_total": {
+    "supuesto": "Casa de 2 pisos de 100-120 m2 a 3.000.000 COP/m2 + 30% de extras (diseno, licencia, conexiones, cerramiento, imprevistos) = 390-468 M COP; no incluye administracion durante la obra ni gastos notariales/registro (~1,5-2% del lote).",
+    "lote_cop": [
+      265200000,
+      303973600
+    ],
+    "casa_cop": [
+      390000000,
+      468000000
+    ],
+    "total_cop": [
+      655200000,
+      771973600
+    ],
+    "dentro_presupuesto_480_620M": false
+  },
+  "alertas": [
+    "Monaco esta agotado (Larvotto 72/72, Montecarlo 42/43); lo que se vende es Ferrat by Monaco en preventa",
+    "Sin fiducia (banco de recaudo BBVA, credito directo del constructor)",
+    "Licencia no encontrada; promotora sin NIT",
+    "Agua sin operador y PTAR propia",
+    "Total con casa ~694-733 M: fuera de presupuesto; trayecto 69-84 min en pico"
+  ],
+  "dudas_para_el_comprador": [
+    "NIT de Vivienda y Paisajismo S.A.S. y licencias de Monaco y Ferrat",
+    "Estado de entrega y escrituracion de Larvotto (preguntar a compradores)",
+    "Buscar reventas de lotes de Larvotto/Montecarlo con escritura"
+  ],
+  "veredicto": "riesgoso",
+  "resumen": "Las etapas Larvotto y Montecarlo de Monaco estan vendidas; hoy solo hay preventa de Ferrat by Monaco (lotes de 200-221 m2 a 265-304 M) sin fiducia ni licencia encontrada. Las reglas son claras (2 pisos, max ~110 m2 en 220 m2, PTAR propia), pero el total con casa ronda 694-733 M y el trayecto es de 53 min sin trafico."
+}

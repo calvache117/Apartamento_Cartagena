@@ -1,0 +1,131 @@
+{
+  "slug": "aleros-del-country",
+  "nombre": "Urbanizacion / Condominio Campestre Aleros del Country (Km 12, Zona Norte)",
+  "verificado_el": "2026-12-08",
+  "puntos": {
+    "1_promotora": {
+      "hallazgo": "Desarrollador, razon social y NIT: NO ENCONTRADOS (busquedas web, Megalotes, Domus, fincaraiz). Comercializan Megalotes ('MEGALOTES ALEROS DEL COUNTRY', vende lotes de 1.000 m2 y menciona 'Aleros del Norte'), Domus Inmobiliaria Cartagena, Inmobiliaria Rosario Hernandez y el agente Ronald Carvajal Cabrales. Topp Create (arq. Daniel Manotas) diseno una casa en 2020, no es el desarrollador.",
+      "fuentes": [
+        "https://megalotes.co/Proyectos/Details/lote-terreno-venta-norte-cartagena-de-indias-8983974",
+        "https://domusinmobiliaria.co/lote-terreno-venta-aleros-del-country-cartagena-de-indias/2822512",
+        "https://toppcreate.com/portfolio/casa-aleros-del-country/"
+      ]
+    },
+    "2_historial": {
+      "hallazgo": "Urbanizacion consolidada con casas habitadas (casa de diseno 2020, casas de 420-650 m2 a 1.500-3.100 M) y otras en construccion (casa 10 con entrega 2026). Quejas o demandas: no encontradas.",
+      "fuentes": [
+        "https://toppcreate.com/portfolio/casa-aleros-del-country/",
+        "https://www.fincaraiz.com.co/casa-en-venta-en-cartagena-de-indias-cartagena/193750157"
+      ]
+    },
+    "3_fiducia": {
+      "hallazgo": "No aplica para reventa. Un anuncio de Mitula (snippet) habla de separacion con 1 M, cuota inicial 25% y cuotas, lo que sugiere venta directa del desarrollador sin fiducia; Megalotes: 'entregar el 30% y el saldo se financia a traves de una entidad bancaria'. Fiduciaria: no encontrada.",
+      "fuentes": [
+        "https://megalotes.co/Proyectos/Details/lote-terreno-venta-norte-cartagena-de-indias-8983974"
+      ]
+    },
+    "4_licencias": {
+      "hallazgo": "Numero de licencia de parcelacion/urbanismo y curaduria: NO ENCONTRADOS (busqueda en seguimientopot.cartagena.gov.co por snippets). Clase de suelo no confirmada; por ubicacion (Km 12 Anillo Vial/via a Pontezuela, fuera de Serena del Mar) es probablemente rural o suburbano (inferencia). Uso residencial campestre (anuncios).",
+      "fuentes": [
+        "https://www.metrocuadrado.com/inmueble/venta-lote-cartagena-de-indias-aleros-del-country/24043-M7068316"
+      ]
+    },
+    "5_terreno": {
+      "hallazgo": "Matriculas individuales: no publicadas. Que Megalotes ofrezca financiacion del saldo con banco y que haya casas vendidas sugiere titulo individual, pero no verificado. Gravamenes: sin datos.",
+      "fuentes": [
+        "https://megalotes.co/Proyectos/Details/lote-terreno-venta-norte-cartagena-de-indias-8983974"
+      ]
+    },
+    "6_producto": {
+      "hallazgo": "Lotes de 1.000-1.250 m2 (algun anuncio 'desde 315 m2', 1.441 m2). Precios abiertos: Metrocuadrado/Domus 1.000 m2 a 450 M (admin 457.000, 'estado en construccion', 'calles de tosca'); Megalotes 'desde 450 M', 370.000/m2 publicitario, admin 400.000; Doomos/Rosario Hernandez 1.000 m2 a 650 M (ago-2026); inmo.co 450 M. Rango 400-650 M = 400.000-650.000 COP/m2. Costo total con casa 100-120 m2: 840-918 M (lote 450 M), muy por encima de 620 M.",
+      "fuentes": [
+        "https://www.metrocuadrado.com/inmueble/venta-lote-cartagena-de-indias-aleros-del-country/24043-M7068316",
+        "https://megalotes.co/Proyectos/Details/lote-terreno-venta-norte-cartagena-de-indias-8983974",
+        "https://www.doomos.com.co/propiedad/aleros-del-country-lote-en-venta-en-zona-norte-cartagena-de-indias",
+        "https://domusinmobiliaria.co/lote-terreno-venta-aleros-del-country-cartagena-de-indias/2822512"
+      ]
+    },
+    "7_reglas_construccion": {
+      "hallazgo": "Reglamento no publicado. Anuncios: 'espacio para construir casa de dos pisos de aproximadamente 400 m2', perimetro en limoncillo; una casa de 1 planta de 110 m2 en lote de 1.000 m2 con 'posibilidad de construir una segunda casa'. Aislamientos, ocupacion maxima, plazo, disenos aprobados: no encontrados.",
+      "fuentes": [
+        "https://www.doomos.com.co/propiedad/aleros-del-country-lote-en-venta-en-zona-norte-cartagena-de-indias",
+        "https://www.fincaraiz.com.co/casa-en-venta-en-cartagena-de-indias-cartagena/193750157"
+      ]
+    },
+    "8_estado_obra": {
+      "hallazgo": "Condominio existente con casas; Domus marca 'en construccion' y 'calles de tosca' (vias internas no pavimentadas) mientras Megalotes dice 'vias internas asfaltadas (via principal)' y un snippet de Mitula 'la via principal estara asfaltada': urbanismo incompleto. Fecha de entrega oficial: no encontrada.",
+      "fuentes": [
+        "https://domusinmobiliaria.co/lote-terreno-venta-aleros-del-country-cartagena-de-indias/2822512",
+        "https://megalotes.co/Proyectos/Details/lote-terreno-venta-norte-cartagena-de-indias-8983974"
+      ]
+    },
+    "9_servicios": {
+      "hallazgo": "Megalotes: agua, energia, gas natural; Mitula (OG Realty): 'agua y electricidad'. Alcantarillado: NO mencionado (zona sin alcantarillado publico; probable pozo septico). Fuente del agua no indicada; la casa en venta tiene tanque de 500 L. Sin recibos.",
+      "fuentes": [
+        "https://megalotes.co/Proyectos/Details/lote-terreno-venta-norte-cartagena-de-indias-8983974",
+        "https://www.fincaraiz.com.co/casa-en-venta-en-cartagena-de-indias-cartagena/193750157"
+      ]
+    },
+    "10_administracion": {
+      "hallazgo": "400.000-457.000 COP/mes por lote (Megalotes, Metrocuadrado); casas 441.000-620.000. Sin mar (cerca de Manzanillo en carro). 32,5 ha. Riesgo de inundacion: no encontrado.",
+      "fuentes": [
+        "https://www.metrocuadrado.com/inmueble/venta-lote-cartagena-de-indias-aleros-del-country/24043-M7068316",
+        "https://www.fincaraiz.com.co/casa-en-venta-en-cartagena-de-indias-cartagena/193750157"
+      ]
+    },
+    "11_renta_corta": {
+      "hallazgo": "No encontrada.",
+      "fuentes": []
+    },
+    "12_ubicacion_ruta": {
+      "hallazgo": "Pin Metrocuadrado 10.538699,-75.45453; pin fincaraiz casa 10 10.539796,-75.455754 (Km 12, junto a Baia Kristal/Puerta de las Americas). OSRM: 39,3 km, 42,6 min sin trafico, por Via al Mar > Via a Pontezuela > Via Pontezuela-Bayunca > Cordialidad > Variante > Mamonal. Hora pico estimada 55-68 min (x1,3-1,6). Antes del Peaje Marahuaco: si (ruta a 1,9 km del peaje, no lo cruza).",
+      "fuentes": [
+        "https://router.project-osrm.org/route/v1/driving/-75.455753803253,10.539795919848;-75.5076226,10.3264994?overview=false",
+        "https://api.openstreetmap.org/api/0.6/node/60098193 (Peaje Marahuaco, 10.5745457,-75.4507194)"
+      ]
+    }
+  },
+  "rubrica": {
+    "fiducia": "no_encontrado",
+    "licencia": "no_encontrado",
+    "estado": "entregado",
+    "escritura": "incierta",
+    "constructor_trayectoria": "nueva_o_desconocida",
+    "servicios": "parcial_o_alternativo",
+    "uso": "vivienda",
+    "renta_corta": "no_encontrado",
+    "precio_confirmado_cop": 450000000,
+    "area_m2": 1000,
+    "precio_m2_cop": 450000,
+    "administracion_cop": 457000,
+    "ruta_km": 39.3,
+    "ruta_min_sin_trafico": 42.6
+  },
+  "estimacion_costo_total": {
+    "supuesto": "Casa de 2 pisos de 100-120 m2 a 3.000.000 COP/m2 + 30% de extras (diseno, licencia, conexiones, cerramiento, imprevistos) = 390-468 M COP; no incluye administracion durante la obra ni gastos notariales/registro (~1,5-2% del lote).",
+    "lote_cop": [
+      400000000,
+      650000000
+    ],
+    "casa_cop": [
+      390000000,
+      468000000
+    ],
+    "total_cop": [
+      790000000,
+      1118000000
+    ],
+    "dentro_presupuesto_480_620M": false
+  },
+  "alertas": [
+    "Fuera de presupuesto: solo hay lotes de 1.000 m2 a 400-650 M; con casa el total pasa de 790 M",
+    "Desarrollador, licencia y reglamento no encontrados",
+    "Vias internas en tosca segun un anuncio; alcantarillado no mencionado",
+    "Precios muy dispersos (400-650 M por el mismo tamano)"
+  ],
+  "dudas_para_el_comprador": [
+    "Solo si aparece un lote pequeno (315 m2) por menos de 230 M: pedir certificado de tradicion, licencia de parcelacion y reglamento"
+  ],
+  "veredicto": "descartar",
+  "resumen": "Condominio campestre existente pero sin desarrollador, licencia ni reglamento identificables. Los lotes son de 1.000 m2 y cuestan 400-650 M, asi que lote + casa supera 790 M. Trayecto 42,6 min OSRM (55-68 en pico): peor que Brisas y mas caro."
+}

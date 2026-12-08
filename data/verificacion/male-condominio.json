@@ -1,0 +1,142 @@
+{
+  "slug": "male-condominio",
+  "nombre": "Male Condominio (Etapa 1) y Male Beach, Km 4,5 via Punta Canoa",
+  "verificado_el": "2026-12-08",
+  "puntos": {
+    "1_promotora": {
+      "hallazgo": "PROMOTORA ALIANZA MALE S.A.S. (campo companyName del anuncio de Metrocuadrado, perfil de constructora 14950; pie de pagina 'Copyright Promotora Alianza Male' en promotoraalianzamale.com). NIT, fecha de constitucion y representante legal: NO ENCONTRADOS (busquedas einforma/RUES/datacredito por snippets sin resultado). Aliados segun malecartagena.com: gerencia de ventas Renza Real Estate, gerencia juridica 'Soluciones Juridicas', constructora 'CS Construcciones' (sin razon social ni NIT encontrados), operador turistico aliado. Telefono comercial 310 852 4793.",
+      "fuentes": [
+        "https://www.metrocuadrado.com/proyecto/male-condominio/24366-C0001",
+        "https://promotoraalianzamale.com/",
+        "https://malecartagena.com/male-cartagena-2/"
+      ]
+    },
+    "2_historial": {
+      "hallazgo": "Primer proyecto identificado de esta promotora; no se encontraron proyectos entregados ni quejas/demandas/resenas (busqueda web). El precio subio de 231 M (Negociamos, lotes 350-1.000 m2) y 314 M (Edifika) a 329,9 M (Metrocuadrado/malecartagena).",
+      "fuentes": [
+        "https://negociamos.com/male-condominio/",
+        "https://inmobiliariaedifika.com/male-condominio/",
+        "https://malecartagena.com/"
+      ]
+    },
+    "3_fiducia": {
+      "hallazgo": "No hay fiducia mencionada: 'financiacion directa con nosotros' 36-42 meses sin intereses (separacion 3 M, 20% en 6 meses, 80% en 30 meses). Los pagos van a la promotora. Sin fiduciaria nombrada.",
+      "fuentes": [
+        "https://promotoraalianzamale.com/",
+        "https://www.metrocuadrado.com/proyecto/male-condominio/24366-C0001"
+      ]
+    },
+    "4_licencias": {
+      "hallazgo": "Metrocuadrado: 'Licencia de uso mixto que permite renta corta'; malecartagena: 'licencias, viabilidad de servicios y permisos ya otorgados'. Numero de licencia, curaduria y fecha: NO ENCONTRADOS (busqueda en seguimientopot por snippets; no aparece resolucion a nombre de Male). Los planos de villas del promotor (AutoCAD, jun-2025) se titulan 'MALE - CONDOMINIO TURISTICO'. Suelo probablemente suburbano: un oficio distrital de 2025 clasifica predios de Punta Canoa (Promotora Wales Garden) como suelo suburbano (inferencia por vecindad).",
+      "fuentes": [
+        "https://www.metrocuadrado.com/proyecto/male-condominio/24366-C0001",
+        "https://promotoraalianzamale.com/wp-content/uploads/2025/06/251024-VILLAS-TIPO-CONDOMINIO-MALE-01.VILLA-TIPO-1.pdf",
+        "https://seguimientopot.cartagena.gov.co/sites/default/files/documentos/normativa/2025-09/Oficio%20AMC-OFI-0029338-2025.pdf (snippet)"
+      ]
+    },
+    "5_terreno": {
+      "hallazgo": "Propietario y matricula del lote matriz: no publicados. 'Escrituracion inmediata en compras de contado' (Metrocuadrado) y 'permiso para escriturar con el pago del 50%' (promotora), lo que implica que la promotora ya puede transferir lotes, pero ningun folio individual fue encontrado.",
+      "fuentes": [
+        "https://www.metrocuadrado.com/proyecto/male-condominio/24366-C0001",
+        "https://promotoraalianzamale.com/"
+      ]
+    },
+    "6_producto": {
+      "hallazgo": "Etapa 1: 10 ha, lotes 253-320,7 m2, desde 329.898.844 COP (~1,30 M/m2), estrato 4 (Metrocuadrado 2026-12-08). Male Beach: 39 macrolotes 393-797 m2 frente al mar, desde 825,3 M, entrega 31-01-2028, servicios aun en obra. Villas tipo del promotor: 134 m2 (3 hab), 117 m2, 72 m2, 65 m2. Amenidades: piscinas, tenis, padel, gimnasio, coworking, turco, zona comercial de 24 locales, club de playa con 6.000 m2 de playa concesionada. Costo total con casa 100-120 m2: 704-798 M.",
+      "fuentes": [
+        "https://www.metrocuadrado.com/proyecto/male-condominio/24366-C0001",
+        "https://www.metrocuadrado.com/proyecto/male-beach/24366-C0002",
+        "https://promotoraalianzamale.com/"
+      ]
+    },
+    "7_reglas_construccion": {
+      "hallazgo": "Etapa 1: 'construccion guiada: fachadas definidas y diseno interior personalizable'; 4-5 villas tipo del promotor. Male Beach: 'construccion libre de un piso mas altillo' con paleta de colores. Aislamientos, area maxima, plazo y constructor obligatorio: no encontrados.",
+      "fuentes": [
+        "https://www.metrocuadrado.com/proyecto/male-condominio/24366-C0001",
+        "https://www.metrocuadrado.com/proyecto/male-beach/24366-C0002"
+      ]
+    },
+    "8_estado_obra": {
+      "hallazgo": "En construccion: entrega estimada 30-06-2027 (Etapa 1) y 31-01-2028 (Male Beach). La promotora dice 'portería operativa, urbanismo avanzado, amenidades en ejecucion'. Sin fotos fechadas independientes.",
+      "fuentes": [
+        "https://www.metrocuadrado.com/proyecto/male-condominio/24366-C0001",
+        "https://malecartagena.com/male-cartagena-2/"
+      ]
+    },
+    "9_servicios": {
+      "hallazgo": "Anuncio: 'servicios publicos instalados (agua, gas, energia y alcantarillado)'; malecartagena: 'alcantarillado directo de Cartagena'. Operador del agua no indicado; en Male Beach 'avanzan los trabajos para llevar los servicios'. El Distrito reconoce deficit de agua en Punta Canoa (proyecto de conduccion de nov-2026). Sin recibos.",
+      "fuentes": [
+        "https://www.metrocuadrado.com/proyecto/male-condominio/24366-C0001",
+        "https://malecartagena.com/male-cartagena-2/",
+        "https://www.eluniversal.com.co/cartagena/2026/11/03/dumek-turbay-anuncia-nuevos-proyectos-para-la-zona-norte-de-cartagena/"
+      ]
+    },
+    "10_administracion": {
+      "hallazgo": "Administracion: no publicada (adminPrice null en Metrocuadrado). Mar: club de playa propio a ~2 km por via interna (plano general); Etapa 1 no esta frente al mar. Riesgo: erosion costera y mar de leva documentados en Punta Canoa (feb-2026) afectan el club de playa, no los lotes interiores.",
+      "fuentes": [
+        "https://promotoraalianzamale.com/wp-content/uploads/2025/02/Male-condominio-plano-general.pdf"
+      ]
+    },
+    "11_renta_corta": {
+      "hallazgo": "Anunciada: 'licencia de uso mixto que permite renta corta, con operador turistico opcional'; promotora: 'villas turisticas'. Comision del operador: no publicada.",
+      "fuentes": [
+        "https://www.metrocuadrado.com/proyecto/male-condominio/24366-C0001"
+      ]
+    },
+    "12_ubicacion_ruta": {
+      "hallazgo": "Coordenada del proyecto en Metrocuadrado 10.556307,-75.49092 (Male Beach 10.575571,-75.490166). OSRM: 44,3 km, 50,7 min sin trafico, por Via Punta de Canoa (4,4 km) > Via al Mar > Via a Pontezuela > Cordialidad > Variante > Mamonal. Hora pico estimada 66-81 min. Antes del Peaje Marahuaco: SI; la Via Punta de Canoa sale de la Via al Mar en 10.5595,-75.4556, unos 1,7 km al sur del peaje, y la ruta no lo cruza.",
+      "fuentes": [
+        "https://router.project-osrm.org/route/v1/driving/-75.49092,10.556307;-75.5076226,10.3264994?overview=false",
+        "https://api.openstreetmap.org/api/0.6/node/60098193 (Peaje Marahuaco, 10.5745457,-75.4507194)",
+        "https://www.metrocuadrado.com/proyecto/male-condominio/24366-C0001"
+      ]
+    }
+  },
+  "rubrica": {
+    "fiducia": "no",
+    "licencia": "mencionada_sin_numero",
+    "estado": "en_construccion",
+    "escritura": "a_la_entrega",
+    "constructor_trayectoria": "nueva_o_desconocida",
+    "servicios": "parcial_o_alternativo",
+    "uso": "mixto",
+    "renta_corta": "anunciada",
+    "precio_confirmado_cop": 329898844,
+    "area_m2": 253,
+    "precio_m2_cop": 1303948,
+    "administracion_cop": null,
+    "ruta_km": 44.3,
+    "ruta_min_sin_trafico": 50.7
+  },
+  "estimacion_costo_total": {
+    "supuesto": "Casa de 2 pisos de 100-120 m2 a 3.000.000 COP/m2 + 30% de extras (diseno, licencia, conexiones, cerramiento, imprevistos) = 390-468 M COP; no incluye administracion durante la obra ni gastos notariales/registro (~1,5-2% del lote).",
+    "lote_cop": [
+      314189568,
+      329898844
+    ],
+    "casa_cop": [
+      390000000,
+      468000000
+    ],
+    "total_cop": [
+      704189568,
+      797898844
+    ],
+    "dentro_presupuesto_480_620M": false
+  },
+  "alertas": [
+    "Pagos directos a la promotora, sin fiducia",
+    "Licencia sin numero; planos titulados 'condominio turistico': uso mixto/turistico puede no servir para cesantias Caja Honor (exigen vivienda)",
+    "Promotora sin NIT encontrado y sin historial de entregas",
+    "Total con casa 704-798 M: fuera de presupuesto",
+    "Trayecto 66-81 min en pico"
+  ],
+  "dudas_para_el_comprador": [
+    "Numero de licencia de parcelacion y uso del suelo (vivienda o turistico)",
+    "NIT y certificado de existencia de Promotora Alianza Male S.A.S.",
+    "Matricula del lote matriz y gravamenes",
+    "Administracion prevista y comision del operador turistico"
+  ],
+  "veredicto": "riesgoso",
+  "resumen": "Preventa en obra (entrega jun-2027) de Promotora Alianza Male S.A.S., sin fiducia ni licencia numerada, con uso 'turistico/mixto'. El lote de 253 m2 cuesta 330 M y lote + casa da 704-798 M, por encima del presupuesto. Esta antes del peaje, pero a 51 min sin trafico (66-81 en pico)."
+}
