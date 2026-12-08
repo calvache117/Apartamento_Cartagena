@@ -1,0 +1,181 @@
+<title>Catálogo Zona Norte</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday, a personal tool to learn every project by heart
+   IDEA a property feed like a social app, one project per screen, swipe up for the next, sideways for photos
+   PICTURE the project photo itself, full width on top of each card, with its logo stamped on it
+   COLOUR white or night ground, Caribbean teal lead, price bands teal to raspberry, verdict colours
+   TYPE Libre Caslon Text for project names + Inter for data
+   LAYOUT one-screen app, slim top bar, centred card column up to 520px on laptop, full screen on phone */
+:root{color-scheme:light dark;--bg:light-dark(#f2f5f6,#0b1114);--card:light-dark(#ffffff,#121b20);--ink:light-dark(#13181b,#e9eff1);--mute:light-dark(#5a666d,#94a5ad);--rule:light-dark(#dfe6e9,#22323a);--teal:light-dark(#0b5d63,#62bcc2);--p1:light-dark(#0f7a6c,#4fd1bd);--p2:light-dark(#1d5fa8,#7cb4f0);--p3:light-dark(#6b3fa0,#b796e6);--p4:light-dark(#b3124e,#f06292);--ok:light-dark(#1b7f4b,#5fd394);--acc:light-dark(#0b5d63,#62bcc2);--warn:light-dark(#8a6d00,#e0c34a);--bad:light-dark(#b3124e,#f06292);--none:light-dark(#6d7a80,#8a9aa1)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--ink);font:15px/1.45 Inter,system-ui,sans-serif;overflow:hidden;display:flex;flex-direction:column}
+.top{flex:none;display:flex;align-items:center;gap:10px;padding:10px max(4vw,16px,env(safe-area-inset-right,0px)) 10px max(4vw,16px,env(safe-area-inset-left,0px));border-bottom:1px solid var(--rule);background:var(--card)}
+.top h1{font:700 20px/1.1 "Libre Caslon Text",Georgia,serif;margin:0;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.count{font-size:13px;color:var(--mute);white-space:nowrap}
+button,select,input{font:inherit;font-size:15px;color:var(--ink);background:var(--card);border:1px solid var(--rule);border-radius:999px;padding:7px 12px;cursor:pointer}
+button.on{background:var(--teal);color:var(--card);border-color:var(--teal)}
+.panel{flex:none;display:flex;flex-wrap:wrap;gap:8px;padding:10px max(4vw,16px);border-bottom:1px solid var(--rule);background:var(--card)}
+.panel label{display:flex;align-items:center;gap:6px;font-size:14px;color:var(--mute)}
+.panel input[type=search]{border-radius:10px;flex:1 1 160px}
+.feed{flex:1;overflow-y:auto;scroll-snap-type:y mandatory;overscroll-behavior:contain}
+.card{scroll-snap-align:start;height:100%;display:flex;justify-content:center;padding:12px max(3vw,10px)}
+.in{width:100%;max-width:520px;height:100%;background:var(--card);border:1px solid var(--rule);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.pics{position:relative;flex:0 0 46%;background:#0b1114}
+.strip{display:flex;height:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.strip::-webkit-scrollbar{display:none}
+.strip img{flex:0 0 100%;width:100%;height:100%;object-fit:cover;scroll-snap-align:center}
+.nopic{flex:0 0 100%;display:grid;place-items:center;color:#9fb3ba;font-size:14px}
+.logo{position:absolute;left:10px;top:10px;background:#fff;border-radius:10px;padding:5px 8px;max-width:42%;height:46px;display:flex;align-items:center;box-shadow:0 1px 4px rgba(0,0,0,.25)}
+.logo img{max-height:36px;max-width:100%;object-fit:contain}
+.verd{position:absolute;right:10px;top:10px;color:#fff;font-weight:600;font-size:13px;padding:5px 10px;border-radius:999px}
+.dots{position:absolute;bottom:8px;left:0;right:0;display:flex;justify-content:center;gap:5px}
+.dots i{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.5)}
+.dots i.on{background:#fff}
+.arrow{position:absolute;top:50%;transform:translateY(-50%);background:rgba(0,0,0,.45);color:#fff;border:none;width:34px;height:34px;padding:0;font-size:18px}
+.arrow.l{left:8px}.arrow.r{right:8px}
+.fav{position:absolute;right:10px;bottom:10px;background:rgba(0,0,0,.45);border:none;color:#fff;font-size:20px;width:40px;height:40px;padding:0}
+.fav.on{color:#ff8fb1}
+.body{flex:1;overflow-y:auto;padding:12px 16px 14px}
+.name{font:700 23px/1.12 "Libre Caslon Text",Georgia,serif;margin:0}
+.dev{color:var(--mute);font-size:13px;margin:3px 0 8px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.chip{font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;border:1.5px solid currentColor;white-space:nowrap}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px 10px;margin-bottom:10px}
+.m b{display:block;font-size:17px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.m span{font-size:12px;color:var(--mute)}
+.score{display:flex;align-items:center;gap:10px;margin:4px 0 10px;font-size:13px;color:var(--mute)}
+.bar{flex:1;height:8px;border-radius:5px;background:var(--rule);overflow:hidden}
+.bar i{display:block;height:100%;background:var(--teal)}
+.score b{color:var(--ink);font-size:16px}
+ul.al{margin:0 0 8px;padding-left:18px;font-size:13.5px}
+ul.al li{margin:3px 0}
+details{font-size:13.5px;margin-top:4px}
+summary{cursor:pointer;font-weight:600;color:var(--teal)}
+.links a{color:var(--teal);font-size:13px;margin-right:10px;overflow-wrap:anywhere}
+.side{position:fixed;right:max(2vw,8px);bottom:calc(16px + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;gap:8px}
+.side button{width:44px;height:44px;padding:0;font-size:18px;box-shadow:0 1px 4px rgba(0,0,0,.2)}
+.empty{height:100%;display:grid;place-items:center;color:var(--mute);padding:20px;text-align:center}
+@media(max-width:600px){.card{padding:0}.in{border-radius:0;border:none;max-width:none}.side{display:none}.name{font-size:21px}}
+</style>
+
+<div class="top">
+  <h1>Catálogo Zona Norte</h1>
+  <span class="count" id="count">Cargando…</span>
+  <button id="btnF" aria-expanded="false">Filtros</button>
+</div>
+<div class="panel" id="panel" hidden>
+  <select id="fTipo"><option value="">Todos los tipos</option><option value="casa">Casas</option><option value="lote">Lotes</option><option value="apto_planos">Apartamentos sobre planos</option><option value="apto_terminado">Apartamentos terminados</option></select>
+  <select id="fVer"><option value="">Todos los veredictos</option><option value="buenos">Recomendables y aceptables</option><option value="sin">Sin verificar</option><option value="malos">Riesgosos y descartados</option></select>
+  <select id="fPrecio"><option value="">Cualquier precio</option><option value="500">Hasta 500 M</option><option value="650" selected>Hasta 650 M</option><option value="800">Hasta 800 M</option></select>
+  <select id="fOrden"><option value="puntaje">Orden por veredicto y puntaje</option><option value="precio">Orden por precio</option><option value="ruta">Orden por trayecto</option></select>
+  <label><input type="checkbox" id="fLim" checked> Antes del peaje</label>
+  <label><input type="checkbox" id="fFav"> Solo favoritos</label>
+  <input type="search" id="fQ" placeholder="Buscar por nombre o constructora">
+</div>
+<div class="feed" id="feed"><div class="empty">Cargando proyectos…</div></div>
+<div class="side"><button id="up" aria-label="Proyecto anterior">↑</button><button id="down" aria-label="Proyecto siguiente">↓</button></div>
+
+<script>
+{
+const VER={recomendable:["Recomendable","var(--ok)"],aceptable_con_verificaciones:["Aceptable con verificaciones","var(--acc)"],riesgoso:["Riesgoso","var(--warn)"],descartar:["Descartar","var(--bad)"]};
+const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
+const safe=u=>typeof u==="string"&&u.startsWith("https://")?u:null;
+const M=v=>v==null?"?":v>=1e9?(v/1e9).toFixed(2).replace(".",",")+" mil M":Math.round(v/1e6)+" M";
+const band=v=>v==null?["Sin precio","var(--none)"]:v<=480e6?["Hasta 480 M","var(--p1)"]:v<=620e6?["480 a 620 M","var(--p2)"]:v<=800e6?["620 a 800 M","var(--p3)"]:["Más de 800 M","var(--p4)"];
+const fid=s=>{s=(s||"").toLowerCase();return !s||s.startsWith("no")||s.includes("no encontr")?"No confirmada":"Sí"};
+const $=id=>document.getElementById(id);
+let all=[],list=[],favs=new Set();
+try{favs=new Set(JSON.parse(localStorage.getItem("favsZN")||"[]"))}catch(e){}
+const saveFav=()=>{try{localStorage.setItem("favsZN",JSON.stringify([...favs]))}catch(e){}};
+
+function filtrar(){
+  const t=$("fTipo").value,v=$("fVer").value,p=+$("fPrecio").value||0,q=$("fQ").value.trim().toLowerCase(),o=$("fOrden").value;
+  list=all.filter(x=>(!t||x.tipo===t||(t==="lote"&&x.segmentos.includes("lotes"))||(t==="casa"&&x.segmentos.includes("casas")))
+    &&(!v||(v==="buenos"&&["recomendable","aceptable_con_verificaciones"].includes(x.veredicto))||(v==="sin"&&!x.veredicto)||(v==="malos"&&["riesgoso","descartar"].includes(x.veredicto)))
+    &&(!p||(x.precio_desde!=null&&x.precio_desde<=p*1e6))
+    &&(!$("fLim").checked||x.antes_del_peaje!==false)
+    &&(!$("fFav").checked||favs.has(x.slug))
+    &&(!q||(x.nombre+" "+(x.desarrollador||"")+" "+(x.macroproyecto||"")).toLowerCase().includes(q)));
+  if(o==="precio")list.sort((a,b)=>(a.precio_desde??9e12)-(b.precio_desde??9e12));
+  else if(o==="ruta")list.sort((a,b)=>(a.ruta_min??999)-(b.ruta_min??999));
+  render();
+}
+
+function card(x,i){
+  const [vt,vc]=VER[x.veredicto]||["Sin verificar","var(--none)"];
+  const [bt,bc]=band(x.precio_desde);
+  const fotos=x.fotos.length?x.fotos.map(f=>`<img loading="${i<2?"eager":"lazy"}" src="${esc(f.src)}" alt="${esc(f.desc||x.nombre)}">`).join(""):`<div class="nopic">Sin fotos disponibles</div>`;
+  const area=x.area_desde?`${Math.round(x.area_desde)}${x.area_hasta&&x.area_hasta!==x.area_desde?"–"+Math.round(x.area_hasta):""} m²`:"?";
+  const m2=x.precio_m2?(x.precio_m2/1e6).toFixed(2).replace(".",",")+" M":(x.precio_desde&&x.area_desde?(x.precio_desde/x.area_desde/1e6).toFixed(2).replace(".",",")+" M":"?");
+  const pico=x.ruta_min?`${Math.round(x.ruta_min)} min`:"?";
+  const web=safe(x.sitio_web);
+  const links=[web&&`<a href="${esc(web)}" target="_blank" rel="noopener">Sitio oficial</a>`,...(x.fuentes||[]).map(safe).filter(Boolean).slice(0,3).map((u,k)=>`<a href="${esc(u)}" target="_blank" rel="noopener">Fuente ${k+1}</a>`)].filter(Boolean).join("");
+  return `<section class="card" data-i="${i}"><div class="in">
+   <div class="pics"><div class="strip">${fotos}</div>
+    ${x.logo?`<div class="logo"><img src="${esc(x.logo)}" alt="Logo ${esc(x.nombre)}"></div>`:""}
+    <span class="verd" style="background:${vc}">${esc(vt)}</span>
+    ${x.fotos.length>1?`<button class="arrow l" data-d="-1" aria-label="Foto anterior">‹</button><button class="arrow r" data-d="1" aria-label="Foto siguiente">›</button><div class="dots">${x.fotos.map((_,k)=>`<i class="${k?"":"on"}"></i>`).join("")}</div>`:""}
+    <button class="fav ${favs.has(x.slug)?"on":""}" data-s="${esc(x.slug)}" aria-label="Favorito">♥</button>
+   </div>
+   <div class="body">
+    <h2 class="name">${esc(x.nombre)}</h2>
+    <div class="dev">${esc(x.desarrollador||"Constructora no identificada")}${x.macroproyecto&&x.macroproyecto!=="ninguno"?" · "+esc(x.macroproyecto):""}</div>
+    <div class="chips"><span class="chip" style="color:var(--teal)">${esc(x.tipo_txt)}</span><span class="chip" style="color:var(--mute)">${esc(x.estado||"estado ?")}</span><span class="chip" style="color:${bc}">${esc(bt)}</span>${x.antes_del_peaje===false?`<span class="chip" style="color:var(--bad)">Después del peaje</span>`:""}</div>
+    <div class="grid">
+     <div class="m"><b style="color:${bc}">${esc(M(x.precio_desde))}</b><span>Precio desde</span></div>
+     <div class="m"><b>${esc(area)}</b><span>Área</span></div>
+     <div class="m"><b>${esc(m2)}</b><span>Precio por m²</span></div>
+     <div class="m"><b>${esc(pico)}</b><span>A COTECMAR sin tráfico</span></div>
+     <div class="m"><b>${esc(fid(x.fiducia))}</b><span>Fiducia</span></div>
+     <div class="m"><b>${x.administracion?esc(Math.round(x.administracion/1000)+" mil"):"?"}</b><span>Administración</span></div>
+    </div>
+    <div class="score"><span>Puntaje</span><div class="bar"><i style="width:${x.puntaje}%"></i></div><b>${x.puntaje}</b></div>
+    ${x.resumen?`<p style="margin:0 0 8px;font-size:14px">${esc(x.resumen)}</p>`:""}
+    ${(x.alertas||[]).length?`<ul class="al">${x.alertas.slice(0,3).map(a=>`<li>${esc(a)}</li>`).join("")}</ul>`:""}
+    <details><summary>Dudas y detalle</summary>
+     ${(x.dudas||[]).length?`<ul class="al">${x.dudas.map(a=>`<li>${esc(a)}</li>`).join("")}</ul>`:"<p>Sin dudas registradas.</p>"}
+     <p>Entrega ${esc(x.entrega||"?")}. Renta corta ${esc(x.renta_corta||"?")}. Licencia ${esc(x.licencia||"?")}. Fiducia ${esc(x.fiducia||"?")}.</p>
+     <p>Puntaje = legal ${x.detalle.legal}/40, precio ${x.detalle.precio}/25, trayecto ${x.detalle.ruta}/15, tipo ${x.detalle.producto}/10, información ${x.detalle.informacion}/10.</p>
+     <p>${esc(x.ubicacion||"")}${x.distancia_mar?". Mar "+esc(x.distancia_mar):""}</p>
+    </details>
+    <div class="links">${links}</div>
+   </div></div></section>`;
+}
+
+function render(){
+  $("count").textContent=`${list.length} de ${all.length} proyectos`;
+  $("feed").innerHTML=list.length?list.map(card).join(""):`<div class="empty">Ningún proyecto con estos filtros.</div>`;
+  $("feed").scrollTop=0;
+}
+
+$("feed").addEventListener("click",e=>{
+  const f=e.target.closest(".fav");
+  if(f){const s=f.dataset.s;favs.has(s)?favs.delete(s):favs.add(s);f.classList.toggle("on");saveFav();return}
+  const a=e.target.closest(".arrow");
+  if(a){const st=a.closest(".pics").querySelector(".strip");st.scrollBy({left:st.clientWidth*(+a.dataset.d),behavior:"smooth"})}
+});
+$("feed").addEventListener("scroll",e=>{
+  const st=e.target;if(!st.classList||!st.classList.contains("strip"))return;
+  const k=Math.round(st.scrollLeft/st.clientWidth);st.parentElement.querySelectorAll(".dots i").forEach((d,j)=>d.classList.toggle("on",j===k));
+},true);
+const step=d=>{const f=$("feed");f.scrollBy({top:f.clientHeight*d,behavior:"smooth"})};
+$("up").onclick=()=>step(-1);$("down").onclick=()=>step(1);
+document.addEventListener("keydown",e=>{
+  if(e.target.matches("input,select"))return;
+  if(e.key==="ArrowDown"){e.preventDefault();step(1)}
+  if(e.key==="ArrowUp"){e.preventDefault();step(-1)}
+  if(e.key==="ArrowRight"||e.key==="ArrowLeft"){const f=$("feed"),i=Math.round(f.scrollTop/f.clientHeight),st=f.querySelectorAll(".strip")[i];if(st)st.scrollBy({left:st.clientWidth*(e.key==="ArrowRight"?1:-1),behavior:"smooth"})}
+});
+$("btnF").onclick=()=>{const p=$("panel");p.hidden=!p.hidden;$("btnF").classList.toggle("on",!p.hidden);$("btnF").setAttribute("aria-expanded",String(!p.hidden))};
+["fTipo","fVer","fPrecio","fOrden","fLim","fFav"].forEach(id=>$(id).addEventListener("change",filtrar));
+$("fQ").addEventListener("input",filtrar);
+
+fetch("catalogo.json").then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{all=d;filtrar()}).catch(()=>{$("feed").innerHTML=`<div class="empty">No se pudo cargar el catálogo.</div>`;$("count").textContent=""});
+}
+</script>

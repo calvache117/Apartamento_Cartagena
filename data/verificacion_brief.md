@@ -31,3 +31,28 @@ Varios proyectos de lotes de la Zona Norte (Altorena, Veranorte, Vantto, LOOM) v
 - Citar la URL de cada dato. Varios sitios bloquean bots; usar busqueda y fragmentos, y seguir.
 - Leer el archivo justo antes de escribir, cambiar solo la entrada del proyecto, mantener JSON valido con indentacion de 2 espacios.
 - No hacer git commit.
+
+## Fase 2 del censo (2026-12-08)
+Limite geografico confirmado: Peaje Marahuaco (OSM node 60098193, 10.5745, -75.4507, ~Km 16 Via al Mar). Trayecto aceptable hasta ~1 hora.
+Los datos base de cada proyecto estan en /home/user/apartamento_cartagena/data/censo/*.json (buscar por slug) y en data/raw/proyectos_comparados.json.
+
+Salida de la verificacion. Un archivo por proyecto en /home/user/apartamento_cartagena/data/verificacion/<slug>.json con:
+{
+ "slug": "", "nombre": "", "verificado_el": "2026-12-08",
+ "puntos": { "1_promotora": {"hallazgo": "", "fuentes": []}, "...": "uno por cada uno de los 12 puntos" },
+ "rubrica": {
+   "fiducia": "si_nombrada | dice_tener_sin_nombre | no | no_encontrado",
+   "licencia": "numero_verificado | mencionada_sin_numero | solo_macrolote | no_encontrado",
+   "estado": "entregado | terminado | en_construccion | sobre_planos | preventa",
+   "escritura": "inmediata | a_la_entrega | incierta",
+   "constructor_trayectoria": "grande_con_entregas | mediana_con_entregas | nueva_o_desconocida",
+   "servicios": "acueducto_y_alcantarillado | parcial_o_alternativo | no_encontrado",
+   "uso": "vivienda | turistico | mixto | no_encontrado",
+   "renta_corta": "permitida_en_reglamento | anunciada | prohibida | no_encontrado",
+   "precio_confirmado_cop": null, "area_m2": null, "precio_m2_cop": null, "administracion_cop": null,
+   "ruta_km": null, "ruta_min_sin_trafico": null
+ },
+ "alertas": [], "dudas_para_el_comprador": [],
+ "veredicto": "recomendable | aceptable_con_verificaciones | riesgoso | descartar",
+ "resumen": "3 lineas"
+}
