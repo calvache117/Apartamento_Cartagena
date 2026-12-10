@@ -27,8 +27,8 @@ button.on{background:var(--teal);color:var(--card);border-color:var(--teal)}
 .panel input[type=search]{border-radius:10px;flex:1 1 160px}
 .feed{flex:1;overflow-y:auto;scroll-snap-type:y mandatory;overscroll-behavior:contain}
 .card{scroll-snap-align:start;height:100%;display:flex;justify-content:center;padding:12px max(3vw,10px)}
-.in{width:100%;max-width:520px;height:100%;background:var(--card);border:1px solid var(--rule);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
-.pics{position:relative;flex:0 0 44%;background:#0b1114}
+.in{width:100%;max-width:520px;height:100%;background:var(--card);border:1px solid var(--rule);border-radius:16px;overflow-x:hidden;overflow-y:auto;display:flex;flex-direction:column;overscroll-behavior-y:auto}
+.pics{position:relative;flex:none;height:clamp(180px,38%,360px);background:#0b1114}
 .strip{display:flex;height:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
 .strip::-webkit-scrollbar{display:none}
 .strip img{flex:0 0 100%;width:100%;height:100%;object-fit:cover;scroll-snap-align:center}
@@ -45,7 +45,8 @@ button.on{background:var(--teal);color:var(--card);border-color:var(--teal)}
 .acts button{background:rgba(0,0,0,.5);border:none;color:#fff;width:46px;height:46px;padding:0;font-size:20px;display:grid;place-items:center;line-height:1}
 .acts small{display:block;font-size:11px;margin-top:-2px}
 .fav.on{color:#ff8fb1}
-.body{flex:1;overflow-y:auto;padding:12px 16px 14px}
+.body{flex:none;padding:12px 16px 18px}
+.more{position:sticky;bottom:0;text-align:center;font-size:12px;color:var(--mute);background:linear-gradient(transparent,var(--card) 60%);padding:10px 0 4px;pointer-events:none}
 .name{font:700 23px/1.12 "Libre Caslon Text",Georgia,serif;margin:0}
 .dev{color:var(--mute);font-size:13px;margin:3px 0 8px}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
@@ -127,7 +128,7 @@ const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&
 const safe=u=>typeof u==="string"&&(u.startsWith("https://")||u.startsWith("/_blob/"))?u:null;
 const M=v=>v==null?"?":v>=1e9?(v/1e9).toFixed(2).replace(".",",")+" mil M":Math.round(v/1e6)+" M";
 const band=v=>v==null?["Sin precio","var(--none)"]:v<=480e6?["Hasta 480 M","var(--p1)"]:v<=620e6?["480 a 620 M","var(--p2)"]:v<=800e6?["620 a 800 M","var(--p3)"]:["Más de 800 M","var(--p4)"];
-const fid=s=>{s=(s||"").toLowerCase();return !s||s.startsWith("no")||s.includes("no encontr")?"No confirmada":"Sí"};
+const fid=s=>{s=(s||"").toLowerCase();return s.includes("no aplica")?"No aplica":!s||s.startsWith("no")||s.includes("no encontr")?"No confirmada":"Sí"};
 const fecha=t=>{try{return new Date(t).toLocaleString("es-CO",{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"})}catch(e){return ""}};
 const $=id=>document.getElementById(id);
 let base=[],all=[],list=[],favs=new Set(),fichas={},coms={},db=null,user=null,sample=null,uid=null,canWrite=true,sheetSlug=null,profs={};
