@@ -25,10 +25,10 @@ button.on{background:var(--teal);color:var(--card);border-color:var(--teal)}
 .panel{flex:none;display:flex;flex-wrap:wrap;gap:8px;padding:10px max(4vw,16px);border-bottom:1px solid var(--rule);background:var(--card)}
 .panel label{display:flex;align-items:center;gap:6px;font-size:14px;color:var(--mute)}
 .panel input[type=search]{border-radius:10px;flex:1 1 160px}
-.feed{flex:1;overflow-y:auto;scroll-snap-type:y mandatory;overscroll-behavior:contain}
-.card{scroll-snap-align:start;height:100%;display:flex;justify-content:center;padding:12px max(3vw,10px)}
-.in{width:100%;max-width:520px;height:100%;background:var(--card);border:1px solid var(--rule);border-radius:16px;overflow-x:hidden;overflow-y:auto;display:flex;flex-direction:column;overscroll-behavior-y:auto}
-.pics{position:relative;flex:none;height:clamp(180px,38%,360px);background:#0b1114}
+.feed{flex:1;overflow-y:auto;scroll-snap-type:y proximity;overscroll-behavior:contain}
+.card{scroll-snap-align:start;display:flex;justify-content:center;padding:12px max(3vw,10px)}
+.in{width:100%;max-width:520px;background:var(--card);border:1px solid var(--rule);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.pics{position:relative;flex:none;height:clamp(220px,46svh,420px);background:#0b1114}
 .strip{display:flex;height:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
 .strip::-webkit-scrollbar{display:none}
 .strip img{flex:0 0 100%;width:100%;height:100%;object-fit:cover;scroll-snap-align:center}
@@ -85,7 +85,7 @@ summary{cursor:pointer;font-weight:600;color:var(--teal)}
 .compose .row{display:flex;gap:8px;align-items:center;justify-content:space-between;flex-wrap:wrap}
 .compose label{font-size:13.5px;color:var(--mute);display:flex;gap:6px;align-items:center}
 .hint{font-size:12.5px;color:var(--mute)}
-@media(max-width:600px){.card{padding:0}.in{border-radius:0;border:none;max-width:none}.side{display:none}.name{font-size:21px}.who{display:none}}
+@media(max-width:600px){.card{padding:0 0 10px}.in{border-radius:0;border:none;max-width:none}.side{display:none}.name{font-size:21px}.who{display:none}}
 </style>
 
 <div class="top">
@@ -261,14 +261,15 @@ $("feed").addEventListener("scroll",e=>{
   const st=e.target;if(!st.classList||!st.classList.contains("strip"))return;
   const k=Math.round(st.scrollLeft/st.clientWidth);st.parentElement.querySelectorAll(".dots i").forEach((d,j)=>d.classList.toggle("on",j===k));
 },true);
-const step=d=>{const f=$("feed");f.scrollBy({top:f.clientHeight*d,behavior:"smooth"})};
+const actual=()=>{const f=$("feed"),cs=[...f.querySelectorAll(".card")];let i=0;cs.forEach((c,k)=>{if(c.offsetTop-f.offsetTop<=f.scrollTop+40)i=k});return {f,cs,i}};
+const step=d=>{const {f,cs,i}=actual();const c=cs[Math.max(0,Math.min(cs.length-1,i+d))];if(c)f.scrollTo({top:c.offsetTop-f.offsetTop,behavior:"smooth"})};
 $("up").onclick=()=>step(-1);$("down").onclick=()=>step(1);
 document.addEventListener("keydown",e=>{
   if(e.target.matches("input,select,textarea"))return;
   if(e.key==="Escape"&&!$("sheet").hidden){$("sheet").hidden=true;sheetSlug=null;return}
   if(e.key==="ArrowDown"){e.preventDefault();step(1)}
   if(e.key==="ArrowUp"){e.preventDefault();step(-1)}
-  if(e.key==="ArrowRight"||e.key==="ArrowLeft"){const f=$("feed"),i=Math.round(f.scrollTop/f.clientHeight),st=f.querySelectorAll(".strip")[i];if(st)st.scrollBy({left:st.clientWidth*(e.key==="ArrowRight"?1:-1),behavior:"smooth"})}
+  if(e.key==="ArrowRight"||e.key==="ArrowLeft"){const {cs,i}=actual(),st=cs[i]&&cs[i].querySelector(".strip");if(st)st.scrollBy({left:st.clientWidth*(e.key==="ArrowRight"?1:-1),behavior:"smooth"})}
 });
 $("btnF").onclick=()=>{const p=$("panel");p.hidden=!p.hidden;$("btnF").classList.toggle("on",!p.hidden);$("btnF").setAttribute("aria-expanded",String(!p.hidden))};
 ["fTipo","fVer","fPrecio","fOrden","fLim","fFav"].forEach(id=>$(id).addEventListener("change",filtrar));
