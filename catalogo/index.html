@@ -3,13 +3,13 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-/* VOICE everyday, a personal tool to learn every project by heart
-   IDEA a property feed like a social app, one project per screen, swipe up for the next, sideways for photos
+/* VOICE everyday, a shared tool to learn every project by heart and discuss it
+   IDEA a property feed like a social app, one project per screen, hearts and a comment thread per post
    PICTURE the project photo itself, full width on top of each card, with its logo stamped on it
    COLOUR white or night ground, Caribbean teal lead, price bands teal to raspberry, verdict colours
    TYPE Libre Caslon Text for project names + Inter for data
-   LAYOUT one-screen app, slim top bar, centred card column up to 520px on laptop, full screen on phone */
-:root{color-scheme:light dark;--bg:light-dark(#f2f5f6,#0b1114);--card:light-dark(#ffffff,#121b20);--ink:light-dark(#13181b,#e9eff1);--mute:light-dark(#5a666d,#94a5ad);--rule:light-dark(#dfe6e9,#22323a);--teal:light-dark(#0b5d63,#62bcc2);--p1:light-dark(#0f7a6c,#4fd1bd);--p2:light-dark(#1d5fa8,#7cb4f0);--p3:light-dark(#6b3fa0,#b796e6);--p4:light-dark(#b3124e,#f06292);--ok:light-dark(#1b7f4b,#5fd394);--acc:light-dark(#0b5d63,#62bcc2);--warn:light-dark(#8a6d00,#e0c34a);--bad:light-dark(#b3124e,#f06292);--none:light-dark(#6d7a80,#8a9aa1)}
+   LAYOUT one-screen app, slim top bar, centred card column up to 520px, comments as a bottom sheet */
+:root{color-scheme:light dark;--bg:light-dark(#f2f5f6,#0b1114);--card:light-dark(#ffffff,#121b20);--ink:light-dark(#13181b,#e9eff1);--mute:light-dark(#5a666d,#94a5ad);--rule:light-dark(#dfe6e9,#22323a);--soft:light-dark(#eef4f5,#18252b);--teal:light-dark(#0b5d63,#62bcc2);--p1:light-dark(#0f7a6c,#4fd1bd);--p2:light-dark(#1d5fa8,#7cb4f0);--p3:light-dark(#6b3fa0,#b796e6);--p4:light-dark(#b3124e,#f06292);--ok:light-dark(#1b7f4b,#5fd394);--acc:light-dark(#0b5d63,#62bcc2);--warn:light-dark(#8a6d00,#e0c34a);--bad:light-dark(#b3124e,#f06292);--none:light-dark(#6d7a80,#8a9aa1)}
 :root[data-theme=light]{color-scheme:light}
 :root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -18,7 +18,9 @@ body{background:var(--bg);color:var(--ink);font:15px/1.45 Inter,system-ui,sans-s
 .top{flex:none;display:flex;align-items:center;gap:10px;padding:10px max(4vw,16px,env(safe-area-inset-right,0px)) 10px max(4vw,16px,env(safe-area-inset-left,0px));border-bottom:1px solid var(--rule);background:var(--card)}
 .top h1{font:700 20px/1.1 "Libre Caslon Text",Georgia,serif;margin:0;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .count{font-size:13px;color:var(--mute);white-space:nowrap}
-button,select,input{font:inherit;font-size:15px;color:var(--ink);background:var(--card);border:1px solid var(--rule);border-radius:999px;padding:7px 12px;cursor:pointer}
+.who{font-size:13px;color:var(--mute);white-space:nowrap;max-width:30%;overflow:hidden;text-overflow:ellipsis}
+button,select,input,textarea{font:inherit;font-size:15px;color:var(--ink);background:var(--card);border:1px solid var(--rule);border-radius:999px;padding:7px 12px;cursor:pointer}
+textarea{border-radius:12px;cursor:text;resize:none;font-size:16px}
 button.on{background:var(--teal);color:var(--card);border-color:var(--teal)}
 .panel{flex:none;display:flex;flex-wrap:wrap;gap:8px;padding:10px max(4vw,16px);border-bottom:1px solid var(--rule);background:var(--card)}
 .panel label{display:flex;align-items:center;gap:6px;font-size:14px;color:var(--mute)}
@@ -26,7 +28,7 @@ button.on{background:var(--teal);color:var(--card);border-color:var(--teal)}
 .feed{flex:1;overflow-y:auto;scroll-snap-type:y mandatory;overscroll-behavior:contain}
 .card{scroll-snap-align:start;height:100%;display:flex;justify-content:center;padding:12px max(3vw,10px)}
 .in{width:100%;max-width:520px;height:100%;background:var(--card);border:1px solid var(--rule);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
-.pics{position:relative;flex:0 0 46%;background:#0b1114}
+.pics{position:relative;flex:0 0 44%;background:#0b1114}
 .strip{display:flex;height:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
 .strip::-webkit-scrollbar{display:none}
 .strip img{flex:0 0 100%;width:100%;height:100%;object-fit:cover;scroll-snap-align:center}
@@ -39,7 +41,9 @@ button.on{background:var(--teal);color:var(--card);border-color:var(--teal)}
 .dots i.on{background:#fff}
 .arrow{position:absolute;top:50%;transform:translateY(-50%);background:rgba(0,0,0,.45);color:#fff;border:none;width:34px;height:34px;padding:0;font-size:18px}
 .arrow.l{left:8px}.arrow.r{right:8px}
-.fav{position:absolute;right:10px;bottom:10px;background:rgba(0,0,0,.45);border:none;color:#fff;font-size:20px;width:40px;height:40px;padding:0}
+.acts{position:absolute;right:10px;bottom:10px;display:flex;flex-direction:column;gap:8px;align-items:center}
+.acts button{background:rgba(0,0,0,.5);border:none;color:#fff;width:46px;height:46px;padding:0;font-size:20px;display:grid;place-items:center;line-height:1}
+.acts small{display:block;font-size:11px;margin-top:-2px}
 .fav.on{color:#ff8fb1}
 .body{flex:1;overflow-y:auto;padding:12px 16px 14px}
 .name{font:700 23px/1.12 "Libre Caslon Text",Georgia,serif;margin:0}
@@ -53,19 +57,39 @@ button.on{background:var(--teal);color:var(--card);border-color:var(--teal)}
 .bar{flex:1;height:8px;border-radius:5px;background:var(--rule);overflow:hidden}
 .bar i{display:block;height:100%;background:var(--teal)}
 .score b{color:var(--ink);font-size:16px}
+.note{background:var(--soft);border-left:3px solid var(--teal);padding:8px 10px;border-radius:6px;font-size:13.5px;margin:0 0 10px}
 ul.al{margin:0 0 8px;padding-left:18px;font-size:13.5px}
 ul.al li{margin:3px 0}
 details{font-size:13.5px;margin-top:4px}
 summary{cursor:pointer;font-weight:600;color:var(--teal)}
 .links a{color:var(--teal);font-size:13px;margin-right:10px;overflow-wrap:anywhere}
+.lastc{font-size:13px;color:var(--mute);margin-top:8px;cursor:pointer}
 .side{position:fixed;right:max(2vw,8px);bottom:calc(16px + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;gap:8px}
 .side button{width:44px;height:44px;padding:0;font-size:18px;box-shadow:0 1px 4px rgba(0,0,0,.2)}
 .empty{height:100%;display:grid;place-items:center;color:var(--mute);padding:20px;text-align:center}
-@media(max-width:600px){.card{padding:0}.in{border-radius:0;border:none;max-width:none}.side{display:none}.name{font-size:21px}}
+.sheet{position:fixed;inset:0;background:rgba(0,0,0,.45);display:flex;align-items:flex-end;justify-content:center;z-index:5}
+.sh{width:100%;max-width:560px;max-height:80%;background:var(--card);border-radius:18px 18px 0 0;display:flex;flex-direction:column;padding-bottom:env(safe-area-inset-bottom,0px)}
+.shh{display:flex;align-items:center;gap:10px;padding:12px 16px;border-bottom:1px solid var(--rule)}
+.shh h3{margin:0;font:700 18px/1.2 "Libre Caslon Text",serif;flex:1}
+.thread{flex:1;overflow-y:auto;padding:10px 16px}
+.msg{display:flex;gap:9px;margin:10px 0}
+.av{flex:none;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:700;font-size:13px;background:var(--none);overflow:hidden}
+.av img{width:100%;height:100%;object-fit:cover}
+.bub{background:var(--soft);border-radius:4px 14px 14px 14px;padding:7px 11px;font-size:14.5px;white-space:pre-wrap;overflow-wrap:anywhere}
+.bub b{font-size:13px}
+.bub time{display:block;font-size:11.5px;color:var(--mute);margin-top:2px}
+.msg.claude .bub{background:color-mix(in srgb,var(--teal) 14%,var(--card))}
+.msg.auto .bub{background:color-mix(in srgb,var(--p2) 10%,var(--card))}
+.compose{display:flex;flex-direction:column;gap:8px;padding:10px 16px 14px;border-top:1px solid var(--rule)}
+.compose .row{display:flex;gap:8px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.compose label{font-size:13.5px;color:var(--mute);display:flex;gap:6px;align-items:center}
+.hint{font-size:12.5px;color:var(--mute)}
+@media(max-width:600px){.card{padding:0}.in{border-radius:0;border:none;max-width:none}.side{display:none}.name{font-size:21px}.who{display:none}}
 </style>
 
 <div class="top">
   <h1>Catálogo Zona Norte</h1>
+  <span class="who" id="who"></span>
   <span class="count" id="count">Cargando…</span>
   <button id="btnF" aria-expanded="false">Filtros</button>
 </div>
@@ -73,26 +97,46 @@ summary{cursor:pointer;font-weight:600;color:var(--teal)}
   <select id="fTipo"><option value="">Todos los tipos</option><option value="casa">Casas</option><option value="lote">Lotes</option><option value="apto_planos">Apartamentos sobre planos</option><option value="apto_terminado">Apartamentos terminados</option></select>
   <select id="fVer"><option value="">Todos los veredictos</option><option value="buenos">Recomendables y aceptables</option><option value="sin">Sin verificar</option><option value="malos">Riesgosos y descartados</option></select>
   <select id="fPrecio"><option value="">Cualquier precio</option><option value="500">Hasta 500 M</option><option value="650" selected>Hasta 650 M</option><option value="800">Hasta 800 M</option></select>
-  <select id="fOrden"><option value="puntaje">Orden por veredicto y puntaje</option><option value="precio">Orden por precio</option><option value="ruta">Orden por trayecto</option></select>
+  <select id="fOrden"><option value="puntaje">Orden por veredicto y puntaje</option><option value="precio">Orden por precio</option><option value="ruta">Orden por trayecto</option><option value="coment">Con comentarios recientes</option></select>
   <label><input type="checkbox" id="fLim" checked> Antes del peaje</label>
-  <label><input type="checkbox" id="fFav"> Solo favoritos</label>
+  <label><input type="checkbox" id="fFav"> Mis favoritos</label>
   <input type="search" id="fQ" placeholder="Buscar por nombre o constructora">
 </div>
 <div class="feed" id="feed"><div class="empty">Cargando proyectos…</div></div>
 <div class="side"><button id="up" aria-label="Proyecto anterior">↑</button><button id="down" aria-label="Proyecto siguiente">↓</button></div>
 
+<div class="sheet" id="sheet" hidden>
+  <div class="sh" role="dialog" aria-labelledby="shT">
+    <div class="shh"><h3 id="shT">Comentarios</h3><button id="shX" aria-label="Cerrar">Cerrar</button></div>
+    <div class="thread" id="thread"></div>
+    <form class="compose" id="cForm">
+      <textarea id="cText" rows="2" placeholder="Escribe una pregunta o comentario sobre este proyecto"></textarea>
+      <div class="row">
+        <label><input type="checkbox" id="cAuto" checked> Respuesta automática con los datos de la ficha</label>
+        <button class="on" id="cSend">Publicar</button>
+      </div>
+      <div class="hint" id="cHint">Claude revisa las preguntas en la sesión del proyecto, responde aquí y puede actualizar la ficha.</div>
+    </form>
+  </div>
+</div>
+
 <script>
 {
 const VER={recomendable:["Recomendable","var(--ok)"],aceptable_con_verificaciones:["Aceptable con verificaciones","var(--acc)"],riesgoso:["Riesgoso","var(--warn)"],descartar:["Descartar","var(--bad)"]};
 const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
-const safe=u=>typeof u==="string"&&u.startsWith("https://")?u:null;
+const safe=u=>typeof u==="string"&&(u.startsWith("https://")||u.startsWith("/_blob/"))?u:null;
 const M=v=>v==null?"?":v>=1e9?(v/1e9).toFixed(2).replace(".",",")+" mil M":Math.round(v/1e6)+" M";
 const band=v=>v==null?["Sin precio","var(--none)"]:v<=480e6?["Hasta 480 M","var(--p1)"]:v<=620e6?["480 a 620 M","var(--p2)"]:v<=800e6?["620 a 800 M","var(--p3)"]:["Más de 800 M","var(--p4)"];
 const fid=s=>{s=(s||"").toLowerCase();return !s||s.startsWith("no")||s.includes("no encontr")?"No confirmada":"Sí"};
+const fecha=t=>{try{return new Date(t).toLocaleString("es-CO",{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"})}catch(e){return ""}};
 const $=id=>document.getElementById(id);
-let all=[],list=[],favs=new Set();
+let base=[],all=[],list=[],favs=new Set(),fichas={},coms={},db=null,user=null,sample=null,uid=null,canWrite=true,sheetSlug=null,profs={};
 try{favs=new Set(JSON.parse(localStorage.getItem("favsZN")||"[]"))}catch(e){}
-const saveFav=()=>{try{localStorage.setItem("favsZN",JSON.stringify([...favs]))}catch(e){}};
+
+/* datos de la ficha con los cambios que Claude guarda en la base */
+function aplicar(){
+  all=base.map(x=>{const f=fichas[x.slug];if(!f)return x;const y={...x,...(f.campos||{})};y.nota=f.nota||"";y.actualizado=f.actualizado||null;return y});
+}
 
 function filtrar(){
   const t=$("fTipo").value,v=$("fVer").value,p=+$("fPrecio").value||0,q=$("fQ").value.trim().toLowerCase(),o=$("fOrden").value;
@@ -104,34 +148,36 @@ function filtrar(){
     &&(!q||(x.nombre+" "+(x.desarrollador||"")+" "+(x.macroproyecto||"")).toLowerCase().includes(q)));
   if(o==="precio")list.sort((a,b)=>(a.precio_desde??9e12)-(b.precio_desde??9e12));
   else if(o==="ruta")list.sort((a,b)=>(a.ruta_min??999)-(b.ruta_min??999));
+  else if(o==="coment")list.sort((a,b)=>ultimo(b.slug)-ultimo(a.slug));
   render();
 }
+const ultimo=s=>(coms[s]||[]).reduce((m,c)=>Math.max(m,c.ts||0),0);
 
-function card(x,i){
+function inner(x,i){
   const [vt,vc]=VER[x.veredicto]||["Sin verificar","var(--none)"];
   const [bt,bc]=band(x.precio_desde);
   const fotos=x.fotos.length?x.fotos.map(f=>`<img loading="${i<2?"eager":"lazy"}" src="${esc(f.src)}" alt="${esc(f.desc||x.nombre)}">`).join(""):`<div class="nopic">Sin fotos disponibles</div>`;
   const area=x.area_desde?`${Math.round(x.area_desde)}${x.area_hasta&&x.area_hasta!==x.area_desde?"–"+Math.round(x.area_hasta):""} m²`:"?";
   const m2=x.precio_m2?(x.precio_m2/1e6).toFixed(2).replace(".",",")+" M":(x.precio_desde&&x.area_desde?(x.precio_desde/x.area_desde/1e6).toFixed(2).replace(".",",")+" M":"?");
-  const pico=x.ruta_min?`${Math.round(x.ruta_min)} min`:"?";
   const web=safe(x.sitio_web);
   const links=[web&&`<a href="${esc(web)}" target="_blank" rel="noopener">Sitio oficial</a>`,...(x.fuentes||[]).map(safe).filter(Boolean).slice(0,3).map((u,k)=>`<a href="${esc(u)}" target="_blank" rel="noopener">Fuente ${k+1}</a>`)].filter(Boolean).join("");
-  return `<section class="card" data-i="${i}"><div class="in">
-   <div class="pics"><div class="strip">${fotos}</div>
+  const n=(coms[x.slug]||[]).length,last=(coms[x.slug]||[]).slice(-1)[0];
+  return `<div class="pics"><div class="strip">${fotos}</div>
     ${x.logo?`<div class="logo"><img src="${esc(x.logo)}" alt="Logo ${esc(x.nombre)}"></div>`:""}
     <span class="verd" style="background:${vc}">${esc(vt)}</span>
     ${x.fotos.length>1?`<button class="arrow l" data-d="-1" aria-label="Foto anterior">‹</button><button class="arrow r" data-d="1" aria-label="Foto siguiente">›</button><div class="dots">${x.fotos.map((_,k)=>`<i class="${k?"":"on"}"></i>`).join("")}</div>`:""}
-    <button class="fav ${favs.has(x.slug)?"on":""}" data-s="${esc(x.slug)}" aria-label="Favorito">♥</button>
+    <div class="acts"><button class="fav ${favs.has(x.slug)?"on":""}" data-s="${esc(x.slug)}" aria-label="Favorito">♥</button><button class="com" data-s="${esc(x.slug)}" aria-label="Comentarios"><span>✎<small>${n}</small></span></button></div>
    </div>
    <div class="body">
     <h2 class="name">${esc(x.nombre)}</h2>
     <div class="dev">${esc(x.desarrollador||"Constructora no identificada")}${x.macroproyecto&&x.macroproyecto!=="ninguno"?" · "+esc(x.macroproyecto):""}</div>
     <div class="chips"><span class="chip" style="color:var(--teal)">${esc(x.tipo_txt)}</span><span class="chip" style="color:var(--mute)">${esc(x.estado||"estado ?")}</span><span class="chip" style="color:${bc}">${esc(bt)}</span>${x.antes_del_peaje===false?`<span class="chip" style="color:var(--bad)">Después del peaje</span>`:""}</div>
+    ${x.nota?`<p class="note"><b>Nota de Claude${x.actualizado?" · "+esc(fecha(x.actualizado)):""}</b><br>${esc(x.nota)}</p>`:""}
     <div class="grid">
      <div class="m"><b style="color:${bc}">${esc(M(x.precio_desde))}</b><span>Precio desde</span></div>
      <div class="m"><b>${esc(area)}</b><span>Área</span></div>
      <div class="m"><b>${esc(m2)}</b><span>Precio por m²</span></div>
-     <div class="m"><b>${esc(pico)}</b><span>A COTECMAR sin tráfico</span></div>
+     <div class="m"><b>${x.ruta_min?esc(Math.round(x.ruta_min)+" min"):"?"}</b><span>A COTECMAR sin tráfico</span></div>
      <div class="m"><b>${esc(fid(x.fiducia))}</b><span>Fiducia</span></div>
      <div class="m"><b>${x.administracion?esc(Math.round(x.administracion/1000)+" mil"):"?"}</b><span>Administración</span></div>
     </div>
@@ -145,18 +191,68 @@ function card(x,i){
      <p>${esc(x.ubicacion||"")}${x.distancia_mar?". Mar "+esc(x.distancia_mar):""}</p>
     </details>
     <div class="links">${links}</div>
-   </div></div></section>`;
+    <div class="lastc" data-s="${esc(x.slug)}">${n?`${n} comentario${n>1?"s":""}. Último: ${esc((last.texto||"").slice(0,80))}${(last.texto||"").length>80?"…":""}`:"Sin comentarios. Toca ✎ para preguntar."}</div>
+   </div>`;
 }
 
 function render(){
-  $("count").textContent=`${list.length} de ${all.length} proyectos`;
-  $("feed").innerHTML=list.length?list.map(card).join(""):`<div class="empty">Ningún proyecto con estos filtros.</div>`;
+  $("count").textContent=`${list.length} de ${all.length}`;
+  $("feed").innerHTML=list.length?list.map((x,i)=>`<section class="card" data-slug="${esc(x.slug)}"><div class="in">${inner(x,i)}</div></section>`).join(""):`<div class="empty">Ningún proyecto con estos filtros.</div>`;
   $("feed").scrollTop=0;
 }
+function refrescar(slug){
+  const x=all.find(y=>y.slug===slug);if(!x)return;
+  document.querySelectorAll(".card").forEach(c=>{if(c.dataset.slug===slug){const st=c.querySelector(".strip"),sl=st?st.scrollLeft:0;c.querySelector(".in").innerHTML=inner(x,9);const n=c.querySelector(".strip");if(n)n.scrollLeft=sl}});
+}
+
+/* favoritos: privados de cada usuario */
+async function guardarFavs(){
+  try{localStorage.setItem("favsZN",JSON.stringify([...favs]))}catch(e){}
+  if(db&&uid){try{await db.collection("data/users/"+uid).doc("favoritos").set({slugs:[...favs],ts:Date.now()})}catch(e){}}
+}
+
+/* comentarios */
+function nombre(c){if(c.autor==="claude")return "Claude";if(c.autor==="auto")return "Respuesta automática";const p=profs[c.uid];return (p&&p.name)||"Usuario"}
+function avatar(c){if(c.autor==="claude")return `<div class="av" style="background:var(--teal)">C</div>`;if(c.autor==="auto")return `<div class="av" style="background:var(--p2)">A</div>`;const p=profs[c.uid];const u=p&&safe(p.avatarUrl);return `<div class="av" style="background:${esc((p&&p.color)||"var(--none)")}">${u?`<img src="${esc(u)}" alt="">`:esc((nombre(c)[0]||"U").toUpperCase())}</div>`}
+async function cargarPerfiles(){
+  if(!user)return;const ids=[...new Set(Object.values(coms).flat().map(c=>c.uid).filter(Boolean))];if(!ids.length)return;
+  try{profs=await user.profiles(ids)}catch(e){}
+}
+function pintarHilo(){
+  if(!sheetSlug)return;const cs=coms[sheetSlug]||[];
+  $("thread").innerHTML=cs.length?cs.map(c=>`<div class="msg ${c.autor==="claude"?"claude":c.autor==="auto"?"auto":""}">${avatar(c)}<div class="bub"><b>${esc(nombre(c))}</b><br>${esc(c.texto)}<time>${esc(fecha(c.ts))}</time></div></div>`).join(""):`<p class="hint">Todavía no hay comentarios. Pregunta lo que quieras sobre este proyecto.</p>`;
+  $("thread").scrollTop=$("thread").scrollHeight;
+}
+function abrir(slug){
+  sheetSlug=slug;const x=all.find(y=>y.slug===slug);$("shT").textContent=x?x.nombre:"Comentarios";
+  $("sheet").hidden=false;pintarHilo();
+  const ok=db&&canWrite;$("cText").disabled=!ok;$("cSend").disabled=!ok;
+  $("cHint").textContent=!db?"Abre el catálogo en claude.ai con tu cuenta para comentar.":!canWrite?"Tu acceso es de solo lectura. Pide acceso de editor para comentar.":(sample?"La respuesta automática usa solo los datos de la ficha. Claude revisa las preguntas en la sesión del proyecto, responde aquí y puede actualizar la ficha.":"Claude revisa las preguntas en la sesión del proyecto, responde aquí y puede actualizar la ficha.");
+  $("cAuto").parentElement.hidden=!sample;
+}
+$("shX").onclick=()=>{$("sheet").hidden=true;sheetSlug=null};
+$("sheet").addEventListener("click",e=>{if(e.target===$("sheet")){$("sheet").hidden=true;sheetSlug=null}});
+$("cForm").addEventListener("submit",async e=>{
+  e.preventDefault();const t=$("cText").value.trim();if(!t||!db||!sheetSlug)return;
+  const slug=sheetSlug;$("cSend").disabled=true;
+  try{
+    await db.collection("comentarios").add({slug,uid,autor:"usuario",texto:t.slice(0,2000),ts:Date.now(),respondido:false});
+    $("cText").value="";
+    if(sample&&$("cAuto").checked){
+      const x=all.find(y=>y.slug===slug);
+      const ficha=JSON.stringify({nombre:x.nombre,tipo:x.tipo_txt,desarrollador:x.desarrollador,estado:x.estado,entrega:x.entrega,precio_desde_cop:x.precio_desde,precio_hasta_cop:x.precio_hasta,area_m2:[x.area_desde,x.area_hasta],precio_m2:x.precio_m2,fiducia:x.fiducia,licencia:x.licencia,renta_corta:x.renta_corta,administracion:x.administracion,ruta_min_sin_trafico:x.ruta_min,ubicacion:x.ubicacion,distancia_mar:x.distancia_mar,amenidades:x.amenidades,veredicto:x.veredicto,resumen:x.resumen,alertas:x.alertas,dudas:x.dudas,nota:x.nota||""});
+      const prompt=`Eres un asesor inmobiliario prudente. Responde en español, en máximo 5 frases claras, la pregunta de un comprador sobre un proyecto de vivienda en la Zona Norte de Cartagena, usando SOLO estos datos de la ficha. Si la ficha no tiene el dato, dilo y sugiere qué pedirle al vendedor. No inventes cifras. No uses punto y coma ni dos puntos.\n\nFICHA: ${ficha}\n\nPREGUNTA: ${t}`;
+      const r=await sample(prompt,{modelTier:"quick"});
+      if(r&&r.text)await db.collection("comentarios").add({slug,uid:null,autor:"auto",texto:r.text.slice(0,2000),ts:Date.now()});
+    }
+  }catch(err){$("cHint").textContent=err&&err.code==="invalid_argument"?"No tienes permiso para comentar.":"No se pudo publicar. Intenta de nuevo."}
+  $("cSend").disabled=false;
+});
 
 $("feed").addEventListener("click",e=>{
   const f=e.target.closest(".fav");
-  if(f){const s=f.dataset.s;favs.has(s)?favs.delete(s):favs.add(s);f.classList.toggle("on");saveFav();return}
+  if(f){const s=f.dataset.s;favs.has(s)?favs.delete(s):favs.add(s);f.classList.toggle("on");guardarFavs();return}
+  const c=e.target.closest(".com,.lastc");if(c){abrir(c.dataset.s);return}
   const a=e.target.closest(".arrow");
   if(a){const st=a.closest(".pics").querySelector(".strip");st.scrollBy({left:st.clientWidth*(+a.dataset.d),behavior:"smooth"})}
 });
@@ -167,7 +263,8 @@ $("feed").addEventListener("scroll",e=>{
 const step=d=>{const f=$("feed");f.scrollBy({top:f.clientHeight*d,behavior:"smooth"})};
 $("up").onclick=()=>step(-1);$("down").onclick=()=>step(1);
 document.addEventListener("keydown",e=>{
-  if(e.target.matches("input,select"))return;
+  if(e.target.matches("input,select,textarea"))return;
+  if(e.key==="Escape"&&!$("sheet").hidden){$("sheet").hidden=true;sheetSlug=null;return}
   if(e.key==="ArrowDown"){e.preventDefault();step(1)}
   if(e.key==="ArrowUp"){e.preventDefault();step(-1)}
   if(e.key==="ArrowRight"||e.key==="ArrowLeft"){const f=$("feed"),i=Math.round(f.scrollTop/f.clientHeight),st=f.querySelectorAll(".strip")[i];if(st)st.scrollBy({left:st.clientWidth*(e.key==="ArrowRight"?1:-1),behavior:"smooth"})}
@@ -176,6 +273,26 @@ $("btnF").onclick=()=>{const p=$("panel");p.hidden=!p.hidden;$("btnF").classList
 ["fTipo","fVer","fPrecio","fOrden","fLim","fFav"].forEach(id=>$(id).addEventListener("change",filtrar));
 $("fQ").addEventListener("input",filtrar);
 
-fetch("catalogo.json").then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{all=d;filtrar()}).catch(()=>{$("feed").innerHTML=`<div class="empty">No se pudo cargar el catálogo.</div>`;$("count").textContent=""});
+async function conectar(){
+  db=await window.claude?.use?.("db");
+  user=await window.claude?.use?.("user");
+  if(user){try{uid=await user.id();const me=await user.me();$("who").textContent=me&&me.name?me.name:"";const c=await user.can("data.write");if(c===false)canWrite=false}catch(e){}}
+  if(!db)return;
+  if(uid){try{const d=await db.collection("data/users/"+uid).doc("favoritos").get();if(d.exists){favs=new Set((d.data().slugs)||[])}else if(favs.size){guardarFavs()}}catch(e){}
+    document.querySelectorAll(".fav").forEach(b=>b.classList.toggle("on",favs.has(b.dataset.s)))}
+  db.collection("fichas").onSnapshot(s=>{
+    const prev=fichas;fichas={};s.docs.forEach(d=>fichas[d.id]=d.data());aplicar();
+    Object.keys({...prev,...fichas}).forEach(k=>{if(JSON.stringify(prev[k])!==JSON.stringify(fichas[k]))refrescar(k)});
+  },()=>{});
+  db.collection("comentarios").onSnapshot(async s=>{
+    const nuevo={};s.docs.forEach(d=>{const c=d.data();if(!c||!c.slug)return;(nuevo[c.slug]=nuevo[c.slug]||[]).push({...c,id:d.id})});
+    Object.values(nuevo).forEach(a=>a.sort((x,y)=>(x.ts||0)-(y.ts||0)));
+    const cambiados=new Set([...Object.keys(coms),...Object.keys(nuevo)].filter(k=>JSON.stringify((coms[k]||[]).map(c=>c.id))!==JSON.stringify((nuevo[k]||[]).map(c=>c.id))));
+    coms=nuevo;await cargarPerfiles();cambiados.forEach(refrescar);pintarHilo();
+  },()=>{});
+  sample=await window.claude?.use?.("sample");
+}
+
+fetch("catalogo.json").then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{base=d;aplicar();filtrar();conectar()}).catch(()=>{$("feed").innerHTML=`<div class="empty">No se pudo cargar el catálogo.</div>`;$("count").textContent=""});
 }
 </script>
