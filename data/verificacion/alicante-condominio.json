@@ -1,0 +1,157 @@
+{
+  "slug": "alicante-condominio",
+  "nombre": "Alicante Condominio (lotes y casa opcional, EGP Ingenieria & Construcciones S.A.S.), junto a Serena del Mar / 'La Reserva'",
+  "verificado_el": "2026-12-11",
+  "puntos": {
+    "1_promotora": {
+      "hallazgo": "Desarrollador, vendedor y financiador: EGP Ingenieria & Construcciones S.A.S. ('Desarrollador' en el brochure; '© 2026 EGP Ingenieria & Construcciones S.A.S.' en el portal). NIT 9019354527 = 901.935.452-7 (informacolombia; el brochure EGP 2025 da el mismo). Domicilio: Bocagrande, Cra 4 # 5-122, C.C. Las Ramblas local 511 (web EGP); informacolombia dice Cra 4 # 5-67. Actividad: construccion de edificios residenciales; SAS. Fecha de constitucion, capital, tamano y representante legal: NO ENCONTRADOS (informacolombia los oculta tras registro; RUES/einforma no accesibles; la web de EGP no publica NIT ni representante). Por la serie del NIT, constituida ~2025 (estimado). El brochure de Alicante no menciona aliados ni a San Martin Group (solo el brochure corporativo EGP 2025). Comercializa tambien Terra Area Inmobiliaria (habla de una 'sociedad promotora' sin nombrarla).",
+      "fuentes": [
+        "https://egpiconstrucciones.com/assets/uploads/2026/11/alicante-brochure.pdf",
+        "https://proyectos.egpiconstrucciones.com/alicante/cliente",
+        "https://egpiconstrucciones.com/",
+        "https://www.informacolombia.com/directorio-empresas/informacion-empresa/egp-ingenieria-construcciones-sas",
+        "https://www.islabarucondominio.co/wp-content/uploads/2025/07/BROCHURE-EGP-CONSTRUCTORA.pdf",
+        "https://terraarea.com.co/proyectos/alicante"
+      ]
+    },
+    "2_historial": {
+      "hallazgo": "EGP afirma '15+ anos', '10+ proyectos' y '3.000+ lotes comercializados' y lista 9 proyectos en venta (Alicante, Marvento, Covenas Beach Club, El Nogal Santa Rosa, Baru Beach, Isla Baru, Palma de Mallorca, Las Palmas, Prado Norte), pero NINGUNO aparece como entregado o escriturado. No se encontro evidencia de entregas con escritura individual. Quejas, demandas o noticias negativas contra EGP y empresas relacionadas: no encontradas (busqueda web). Antecedente ya conocido: ejecutivo de 43 M en 2022 contra 'Promotora Las Palmas Cartagena S.A.S.' (posible homonima, terminado por pago). Alicante se lanzo en nov-2026 (brochure creado 20-nov-2026).",
+      "fuentes": [
+        "https://egpiconstrucciones.com/",
+        "https://www.islabarucondominio.co/wp-content/uploads/2025/07/BROCHURE-EGP-CONSTRUCTORA.pdf",
+        "/home/user/apartamento_cartagena/data/raw/lotes_verificados.json"
+      ]
+    },
+    "3_fiducia": {
+      "hallazgo": "NO hay fiducia. Web, brochure, portal y Terra Area solo hablan de 'financiacion directa' de EGP: separacion 2 M, 20% inicial, 70% en 52 cuotas fijas sin intereses, 10% en la ultima cuota; los pagos van a la constructora. Ninguna garantia (poliza, encargo fiduciario, patrimonio autonomo) mencionada.",
+      "fuentes": [
+        "https://egpiconstrucciones.com/alicante/",
+        "https://egpiconstrucciones.com/assets/uploads/2026/11/alicante-brochure.pdf",
+        "https://terraarea.com.co/proyectos/alicante",
+        "https://egpiconstrucciones.com/"
+      ]
+    },
+    "4_licencias": {
+      "hallazgo": "Licencia propia de urbanismo/parcelacion/subdivision de Alicante: NO ENCONTRADA (web, brochure, portal y busqueda en seguimientopot.cartagena.gov.co). Unica licencia conocida del masterplan: Res. 0392 de 07-nov-2025, Curaduria 2, parcelacion 'La Reserva' (Lote 3 y Lote B, Bayunca, 4.302.642,71 m2, 43 parcelas de 16.000-297.000 m2, suelo suburbano, vigencia 36 meses ~fin 2028), titulares Colinas San Simeon / Pulsus Group / Inversiones Basari, Fideicomiso La Muela. Esa licencia NO crea lotes de 120 m2: dividir una parcela en 628 lotes de 120-460 m2 exigiria otra licencia (y la densidad de 120 m2 es atipica en suelo suburbano). EGP dice 'en La Reserva' y el brochure rotula 'Via principal de La Reserva', pero no dice que parcela de las 43 ocupa. Uso anunciado: vivienda (casa propia). PDF de la 0392 bloqueado por Cloudflare (403).",
+      "fuentes": [
+        "https://egpiconstrucciones.com/alicante/",
+        "https://egpiconstrucciones.com/assets/uploads/2026/11/alicante-brochure.pdf",
+        "https://seguimientopot.cartagena.gov.co/sites/default/files/documentos/normativa/2026-03/licencia_0392_000100010260000940.pdf",
+        "https://seguimientopot.cartagena.gov.co (busqueda)"
+      ]
+    },
+    "5_terreno": {
+      "hallazgo": "Propietario del predio de Alicante, matricula inmobiliaria y gravamenes: NO ENCONTRADOS. EGP no publica contrato o autorizacion con los titulares de La Reserva (Colinas San Simeon, Pulsus Group, Inversiones Basari / Fideicomiso La Muela), ni quien firmara la escritura. Como la escritura llega solo al final del plan de 52 meses, el comprador paga ~90% sin saber si el vendedor sera EGP o el fideicomiso propietario. Plano de loteo lamina U-01 (nov-2026), 628 lotes residenciales en 13 manzanas + 8 comerciales C1-C8 = 636 en el sistema; 11,7 ha.",
+      "fuentes": [
+        "https://proyectos.egpiconstrucciones.com/alicante/cliente",
+        "https://proyectos.egpiconstrucciones.com/proyectos/alicante/loteo.js",
+        "https://egpiconstrucciones.com/assets/uploads/2026/11/alicante-brochure.pdf"
+      ]
+    },
+    "6_producto": {
+      "hallazgo": "API publica descargada una vez (2026-12-11): 636 lotes, 623 disponibles, 5 vendidos, 3 reservados, 5 bloqueados. Precio: 120 m2 a 1,18 M/m2 (421 lotes de 120 m2 a 141,6 M) y el resto a 1,25 M/m2 (124 lotes, incl. 6 de 120 m2 a 150 M). Por tamano (disponibles): <150 m2: 552 (141,6-187,5 M); 150-199 m2: 55 (188,4-244,3 M; casi todos 152 m2 a 190 M); 200-249 m2: 11 (205,7 m2 257,1 M ... 235,3 m2 294,1 M; 4 lotes de 216,3 m2 a 270,4 M); 250-299: 1 (281,4 m2 351,8 M); 300-399: 3 (300,5 m2 375,7 M; 324,7 m2 405,9 M; 373,2 m2 466,5 M); 459,9 m2: 574,9 M. Total >=200 m2 disponibles: 16, de 257,1 a 574,9 M. Ninguno >=200 m2 cabe en 200-250 M; por 250 M solo hay lotes de ~152-200 m2. Amenidades: porteria, casa club 707 m2, piscina 170 m2, BBQ, padel, cancha multiple, parques; zona social 3.163 m2. CASA (anuncio 'desde 355.500.000'): casa de 2 pisos, 87,9 m2 (36,0 m2 piso 1 + 51,9 m2 piso 2), 3 alcobas, 2 banos + bano de visita, lamina CT-04, SOBRE LOTE DE 120 m2 (8x15). El precio INCLUYE el lote: brochure 'Casa en obra gris desde $355.500.000 - 87,9 m2 construidos, 120 m2 de lote'; obra blanca desde 493,2 M. Descomposicion (calculo propio): lote 141,6 M + construccion 213,9 M (2,433 M/m2) = 355,5 M; obra blanca 141,6 + 87,9 x 4,0 M/m2 = 493,2 M exacto. Coincide con la hipotesis (cotizador EGP de Palma de Mallorca: 2,426 M/m2 gris y 4,0 M/m2 blanca). Obra gris = 'sin acabados, mobiliario ni elementos decorativos'; obra blanca = 'sin elementos decorativos, piscina, muebles ni BBQ' (la piscina/espejo de agua y BBQ del render no estan incluidos). Solo aplica a los 421 lotes de 120 m2 a 141,6 M; en un lote de 150 M o mayor el total sube.",
+      "fuentes": [
+        "https://proyectos.egpiconstrucciones.com/api/lotes/public?project_name=alicante",
+        "https://egpiconstrucciones.com/assets/uploads/2026/11/alicante-brochure.pdf",
+        "https://egpiconstrucciones.com/alicante/",
+        "https://terraarea.com.co/proyectos/alicante",
+        "https://egpiconstrucciones.com/mallorca/"
+      ]
+    },
+    "7_reglas_construccion": {
+      "hallazgo": "Reglamento de construccion: NO PUBLICADO (pisos maximos, aislamientos, indice de ocupacion, plazo para construir, constructor obligatorio). Indicio: la unica casa tipo es de 2 pisos (CT-04) en lote de 120 m2, y el portal muestra la casa 'con altillo/sin altillo', asi que EGP vende 2 pisos como estandar; no hay norma escrita que lo confirme. Si el comprador puede construir con su propio constructor/arquitecto o debe contratar a EGP: no encontrado. Constructor de la casa: EGP (la casa se compra a EGP). Plan de pago de la casa en Alicante: no publicado (en Las Palmas/Mallorca EGP usa 5 cuotas del 20% durante la obra). Precio de la casa NO es fijo: 'El valor de la construccion podra ser ajustado anualmente conforme al IPC... durante la vigencia del negocio y/o ejecucion' y 'valores... sujetos a cambios sin previo aviso'. Plazo de obra / entrega de la casa: no publicado (cotizador de Mallorca hablaba de 36-72 meses).",
+      "fuentes": [
+        "https://egpiconstrucciones.com/assets/uploads/2026/11/alicante-brochure.pdf",
+        "https://proyectos.egpiconstrucciones.com/alicante/cliente",
+        "/home/user/apartamento_cartagena/data/raw/lotes_verificados.json"
+      ]
+    },
+    "8_estado_obra": {
+      "hallazgo": "PREVENTA/lanzamiento: brochure de 20-nov-2026, 13 unidades no disponibles de 636. Fecha de entrega de lotes o urbanismo: NO PUBLICADA (web, brochure, portal, Terra Area). Imagenes = 'representaciones artisticas de un diseno en desarrollo' y 'fotomontaje sobre foto de dron'; zona social 'en desarrollo' (B04 Arquitectura). Fotos fechadas de obra, noticias o avance real: no encontradas. Satelite: el portal usa Esri World Imagery como fondo (sin fecha); no se verifico movimiento de tierra.",
+      "fuentes": [
+        "https://egpiconstrucciones.com/assets/uploads/2026/11/alicante-brochure.pdf",
+        "https://proyectos.egpiconstrucciones.com/alicante/cliente"
+      ]
+    },
+    "9_servicios": {
+      "hallazgo": "Alicante no menciona agua, alcantarillado, energia ni gas. Si esta en La Reserva: agua solo con carta de factibilidad FA-179-24 (2024) de Aguas de Cartagena, alcantarillado con solucion alternativa aprobada por CARDIQUE y aguas residuales recogidas por carrotanques; ~20% del macrolote afectado por rondas hidricas. Para 628 lotes de 120 m2 eso es una densidad alta para un sistema alternativo. Energia (Afinia) y vias: no encontrado.",
+      "fuentes": [
+        "https://egpiconstrucciones.com/alicante/",
+        "https://egpiconstrucciones.com/assets/uploads/2026/11/alicante-brochure.pdf",
+        "/home/user/apartamento_cartagena/data/verificacion_brief.md (contexto La Reserva provisto por el coordinador)"
+      ]
+    },
+    "10_administracion": {
+      "hallazgo": "Administracion mensual: no publicada. Zonas comunes: 3.163 m2 (casa club 707 m2, piscina 170 m2, padel 20x10, cancha 28x15, parques, BBQ, 17 parqueaderos de visitantes). Sin playa: 17 min en carro a Manzanillo segun EGP; ~4,5 km en linea recta al mar.",
+      "fuentes": [
+        "https://egpiconstrucciones.com/assets/uploads/2026/11/alicante-brochure.pdf",
+        "https://proyectos.egpiconstrucciones.com/alicante/cliente"
+      ]
+    },
+    "11_renta_corta": {
+      "hallazgo": "No encontrado. Ni reglamento de PH ni mencion de renta corta; el producto se vende como 'casa propia'.",
+      "fuentes": [
+        "https://egpiconstrucciones.com/alicante/",
+        "https://egpiconstrucciones.com/assets/uploads/2026/11/alicante-brochure.pdf"
+      ]
+    },
+    "12_ubicacion_ruta": {
+      "hallazgo": "Coordenadas obtenidas del plano de loteo georreferenciado del portal (META z17 x0 38057 y0 61685; centroide de los 636 lotes): 10.507395, -75.457755; extension 10.5055-10.5087 N, -75.4617 a -75.4554 W (~690 x 350 m). Queda al oriente de Serena del Mar, contigua por el oriente a Palma de Mallorca y Las Palmas (EGP), 1,5 km del futuro Kristal Malls. El censo usaba 10.49,-75.455 (aproximada): corregido. OSRM a COTECMAR: 34,6 km, 36,6 min sin trafico (ruta Transversal Via al Mar-Cordialidad -> Via Cartagena-Bayunca (Ruta 90) -> Variante de Cartagena -> Variante Mamonal-Gambote -> Via Mamonal). Hora pico 6:00-7:30 estimada x1,3-1,6 = 48-59 min (supuesto: congestion en Variante/entrada a Mamonal; no medido, sin datos publicos de trafico). Dentro del limite de 40-50 min solo sin trafico pesado.",
+      "fuentes": [
+        "https://proyectos.egpiconstrucciones.com/proyectos/alicante/loteo.js",
+        "https://proyectos.egpiconstrucciones.com/alicante/cliente",
+        "https://router.project-osrm.org/route/v1/driving/-75.457755,10.507395;-75.5076226,10.3264994?overview=false"
+      ]
+    }
+  },
+  "rubrica": {
+    "fiducia": "no",
+    "licencia": "solo_macrolote",
+    "estado": "preventa",
+    "escritura": "incierta",
+    "constructor_trayectoria": "nueva_o_desconocida",
+    "servicios": "parcial_o_alternativo",
+    "uso": "vivienda",
+    "renta_corta": "no_encontrado",
+    "precio_confirmado_cop": 270375000,
+    "area_m2": 216.3,
+    "precio_m2_cop": 1250000,
+    "administracion_cop": null,
+    "ruta_km": 34.6,
+    "ruta_min_sin_trafico": 36.6
+  },
+  "precio_nota": "Precio de rubrica: lote disponible de 216,3 m2 (4 iguales) a 270.375.000 en la API 2026-12-11. Lote minimo 120 m2: 141.600.000 (1,18 M/m2). Casa+lote 120 m2: 355,5 M gris / 493,2 M blanca.",
+  "comparacion": {
+    "brisas_de_cartagena": "Reventa entregada, parcelacion verificada Res. 0136/2015, 500 m2 por 200 M (0,4 M/m2), escritura inmediata, 32,8 km / 33,5 min. Alicante cobra 1,25 M/m2 (3x) por lotes >=200 m2 (257-294 M por 206-235 m2), sin licencia propia, sin fiducia, escritura en ~4,5 anos y 3 min mas lejos. Brisas es claramente mejor para el perfil del comprador.",
+    "palma_de_mallorca_egp": "Mismo desarrollador, mismo esquema (sin fiducia, financiacion directa, licencia sin numero), mismo 1,18 M/m2 base, 48 cuotas, lotes 161-407 m2 (61 disponibles, 310 vendidos al 2026-12-08), 35,0 km / 37,7 min; es vecino inmediato de Alicante. Mallorca tiene mas lotes >=200 m2 al precio base pero comparte todos los riesgos de EGP; Alicante esta mas atras (lanzamiento nov-2026) y es mas denso (lotes de 120 m2)."
+  },
+  "alertas": [
+    "Sin fiducia: ~90% del precio (20% + 52 cuotas) se paga directo a EGP antes de la escritura",
+    "Sin licencia propia; la unica licencia de La Reserva es de parcelacion en 43 parcelas grandes, no de 628 lotes de 120 m2",
+    "No se sabe en que parcela esta ni que contrato tiene EGP con Colinas San Simeon / Pulsus / Basari / Fideicomiso La Muela, ni quien firma la escritura",
+    "EGP: sociedad de ~2025 sin representante legal publico y sin proyectos entregados/escriturados comprobados; 9 proyectos en venta a la vez",
+    "Agua solo con factibilidad de 2024 y alcantarillado por carrotanques (contexto La Reserva); Alicante no publica plan de servicios",
+    "Lotes >=200 m2 cuestan 257-575 M (1,25 M/m2): fuera del rango de 200-250 M para el lote",
+    "Casa 'desde 355,5 M' = lote 120 m2 (141,6 M) + obra gris 213,9 M; precio de construccion ajustable por IPC y sujeto a cambios; obra blanca 493,2 M sin piscina ni BBQ",
+    "Cesantias Caja Honor y credito hipotecario/constructor exigen titulo a nombre del comprador: imposible hasta terminar las 52 cuotas",
+    "Fecha de entrega de urbanismo y de casa no publicada; todo son renders y fotomontajes",
+    "Portal: texto fijo '325 lotes en 12 manzanas, 74.351 m2, lote minimo 156,60 m2' que no corresponde a Alicante (plantilla de otro proyecto); el portal de cliente no publica promesa ni contrato"
+  ],
+  "dudas_para_el_comprador": [
+    "Envie el certificado de existencia y representacion legal de EGP Ingenieria & Construcciones S.A.S. (NIT 901.935.452-7), con capital y representante legal.",
+    "Cual de las 43 parcelas de la Res. 0392/2025 (Curaduria 2) ocupa Alicante? Envie el folio de matricula inmobiliaria y el certificado de tradicion y libertad.",
+    "Que contrato tiene EGP con el propietario (Colinas San Simeon / Pulsus Group / Inversiones Basari / Fideicomiso La Muela)? Envie copia de la autorizacion o el contrato de desarrollo/compraventa.",
+    "Quien firmara la escritura de mi lote y cuando? Se puede escriturar antes de terminar las 52 cuotas (para usar cesantias de Caja Honor y credito)?",
+    "Numero, fecha y curaduria de la licencia de urbanismo/subdivision que crea los 628 lotes. Si no existe, cuando se radica?",
+    "A que cuenta van los pagos? Hay fiducia, encargo fiduciario o poliza de cumplimiento? Que pasa con mi dinero si no se obtiene la licencia?",
+    "Fecha contractual de entrega del urbanismo y penalidad para EGP por atraso.",
+    "Plan de servicios: agua (Aguas de Cartagena, contrato o solo factibilidad FA-179-24?), alcantarillado (red o carrotanques), energia Afinia, gas. Quien paga las redes?",
+    "Reglamento de construccion: pisos maximos, aislamientos, indice de ocupacion, plazo para construir, puedo usar mi propio constructor?",
+    "Envie el modelo de promesa de compraventa: penalidad por desistimiento, resolucion unilateral, penalidad del vendedor, cesion, devolucion de dineros.",
+    "Casa 355,5 M: confirme que incluye el lote de 120 m2, el plan de pago de la casa, plazo de obra, fecha de entrega, y si el precio se congela al firmar (el brochure dice ajuste anual por IPC).",
+    "Precio y disponibilidad hoy de los lotes de 205-235 m2 (p. ej. 216,3 m2 a 270,4 M) y si hay descuento de contado.",
+    "Administracion mensual estimada y si la renta corta estara permitida en el reglamento."
+  ],
+  "veredicto": "riesgoso",
+  "resumen": "Preventa recien lanzada (nov-2026) de EGP, sociedad de ~2025 sin entregas comprobadas, sin fiducia y sin licencia propia: solo la parcelacion del macrolote La Reserva, sin parcela, contrato con el propietario ni firmante de la escritura identificados, y servicios por factibilidad/carrotanque. Lotes >=200 m2 cuestan 257-575 M (1,25 M/m2, 16 disponibles), por encima del presupuesto de lote, y la casa 'desde 355,5 M' es lote de 120 m2 + obra gris con precio ajustable por IPC. Ruta 34,6 km / 36,6 min (48-59 en pico); Brisas de Cartagena (entregado, 0,4 M/m2, escritura inmediata) es muy superior."
+}
