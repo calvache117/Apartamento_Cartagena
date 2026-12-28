@@ -1,0 +1,385 @@
+{
+  "actualizado_el": "2026-12-28",
+  "nota_feria": "La feria del Museo Naval del 2-3 de enero de 2027 es la 'Feria Fincaraiz Cartagena' (10:00-19:00, registro gratis). La pagina no publica expositores, por eso todos los proyectos quedan 'no encontrado'. Fuente: https://amp.fincaraiz.com.co/fincaraiz-feria-de-cartagena/amp",
+  "nota_la_reserva": "No se encontro ninguna licencia de Curaduria 1 o 2 posterior a nov-2025 que subdivida las 43 parcelas de la Res. 0392/2025 (https://seguimientopot.cartagena.gov.co/sites/default/files/documentos/normativa/2026-03/licencia_0392_000100010260000940.pdf). Nuevo proyecto en La Reserva: Weston North (Promotora Weston S.A.S., 2026). Fuente: https://www.portafolio.co/contenido-patrocinado/weston-north-un-modelo-de-florida-en-cartagena-508357",
+  "proyectos": [
+    {
+      "slug": "alicante-condominio",
+      "nombre": "Alicante Condominio (EGP, La Reserva)",
+      "cambios": [
+        {
+          "campo": "inventario",
+          "antes": "2026-12-08: 620 disponibles, 8 reservados, 3 vendidos, 5 bloqueados de 636",
+          "ahora": "2026-12-28: 615 disponibles, 6 reservados, 9 vendidos, 6 bloqueados de 636",
+          "fuente": "https://proyectos.egpiconstrucciones.com/api/lotes/public?project_name=alicante"
+        }
+      ],
+      "precio_actual": "Sin cambio de lista: lotes 141,6-574,9 M (1,18-1,25 M/m2); 452 de los disponibles son de ~120 m2; solo 16 disponibles >=200 m2, desde 257,1 M. Casa Alicante 87,9 m2 en lote 120 m2: desde 355,5 M obra gris / 493,2 M obra blanca, lote incluido (egpiconstrucciones.com/alicante). Plan: separacion 2 M, 20% inicial, 70% en 52 cuotas sin interes, 10% en la ultima cuota.",
+      "disponibilidad": "615 de 636 disponibles; ventas lentas (9 vendidos en ~7 semanas desde el lanzamiento).",
+      "novedades_legales": "Sin licencia nueva encontrada: busquedas en seguimientopot.cartagena.gov.co (Curaduria 1 y 2) solo devuelven la Res. 0392 de 07-nov-2025 (parcelacion La Reserva, 43 parcelas, Colinas San Simeon / Pulsus Group / Inversiones Basari). El indice de la Curaduria 2 respondio 403 y no se pudo revisar completo. Sin alertas de Superintendencias ni noticias negativas encontradas. La queja de El Universal del 22-dic-2026 en Bayunca es de 'Brisas de Mokana' (Km 18 via Pontezuela-Bayunca), no de este proyecto. La pagina de Alicante sigue sin numero de licencia, sin fiducia y sin parcela/matricula.",
+      "avance_obra": "No encontrado. Ninguna foto de obra ni fecha de entrega publicada.",
+      "en_feria": "no encontrado",
+      "dudas_resueltas": [],
+      "dudas_abiertas": [
+        "Parcela de la Res. 0392 y folio de matricula",
+        "Contrato de EGP con Colinas San Simeon / Pulsus / Basari / Fideicomiso La Muela",
+        "Licencia de urbanismo o subdivision de los 628-636 lotes",
+        "Quien firma la escritura y cuando",
+        "Fiducia o patrimonio autonomo"
+      ],
+      "preguntas_feria": [
+        "En que parcela de la Res. 0392/2025 esta Alicante? Entregueme folio de matricula y certificado de tradicion; quien es hoy el propietario inscrito?",
+        "Que numero y fecha tiene la licencia de urbanismo/subdivision que crea los lotes de 120 m2 y la licencia de construccion de la casa? Si no existe, en que fecha se radica?",
+        "Por que no hay fiducia? Aceptan que mis pagos vayan a un encargo fiduciario y que la escritura se firme antes de la cuota 52 para usar cesantias de Caja Honor y credito?",
+        "El precio de 355,5 M de la casa en obra gris es fijo o se ajusta por IPC? Que incluye exactamente y cual es la fecha de entrega con penalidad por atraso?"
+      ],
+      "veredicto_actualizado": "riesgoso",
+      "comentario": "Nada nuevo cambia el veredicto. Mismo esquema de La Reserva (sin fiducia, sin licencia propia). Ojo: en La Reserva aparecio otro proyecto, Weston North (Promotora Weston S.A.S., constituida en 2026; 240 lotes desde 250 m2, desde 225 M, 20% + 80% en 56 meses; articulo patrocinado del 15-dic-2026): mas competencia por las mismas 43 parcelas y mismas preguntas legales. Fuente: https://www.portafolio.co/contenido-patrocinado/weston-north-un-modelo-de-florida-en-cartagena-508357"
+    },
+    {
+      "slug": "palma-de-mallorca",
+      "nombre": "Palma de Mallorca Condominio (EGP)",
+      "cambios": [
+        {
+          "campo": "inventario",
+          "antes": "2026-12-08: 310 vendidos, 61 disponibles, 4 reservados, 9 bloqueados de 384",
+          "ahora": "2026-12-28: 314 vendidos, 52 disponibles, 6 reservados, 12 bloqueados de 384",
+          "fuente": "https://proyectos.egpiconstrucciones.com/api/lotes/public?project_name=mallorca"
+        },
+        {
+          "campo": "lotes >=200 m2 disponibles",
+          "antes": "no calculado",
+          "ahora": "43 disponibles >=200 m2 (207-221 m2), desde 244,3 M hasta 273,8 M",
+          "fuente": "https://proyectos.egpiconstrucciones.com/api/lotes/public?project_name=mallorca"
+        }
+      ],
+      "precio_actual": "Lotes disponibles 190,0-273,8 M (161-221 m2; 1,18-1,24 M/m2, sin cambio de lista). Base anunciada 1.180.000 COP/m2 (mallorca.laspalmasctg.com). Casa Tipo 1 (101 m2, 3 hab) y Tipo 2 (137 m2, 4 hab) sin precio publicado hoy; la casa se paga en 5 cuotas de 20% (egpiconstrucciones.com/mallorca). Dato previo del estudio: casa tipo 1 obra blanca ~404 M + lote.",
+      "disponibilidad": "52 disponibles de 384 (82% vendido); los lotes grandes de 389 m2 y varios de 220 m2 ya vendidos.",
+      "novedades_legales": "Sigue sin fiducia. El sitio dice 'licencia urbanistica vigente' sin numero ni fecha. No es parte de La Reserva. Sin noticias, quejas ni alertas encontradas.",
+      "avance_obra": "No encontrado. El sitio habla de 'urbanizacion entregada' y 'entrega garantizada' de casas sin fecha; no hay fotos de obra fechadas.",
+      "en_feria": "no encontrado",
+      "dudas_resueltas": [],
+      "dudas_abiertas": [
+        "Numero de licencia y curaduria",
+        "Matricula del lote matriz y propietario",
+        "Fecha de entrega del urbanismo",
+        "Precio actual de la casa tipo 1 y 2"
+      ],
+      "preguntas_feria": [
+        "Numero, fecha y curaduria de la 'licencia urbanistica vigente' de Mallorca, y folio de matricula del predio: a nombre de quien esta?",
+        "Fecha de entrega del urbanismo (vias, agua de Aguas de Cartagena, alcantarillado, energia) y cuando se escritura cada lote; se puede escriturar antes de la cuota 49 para usar cesantias?",
+        "Precio hoy de la casa Tipo 1 y Tipo 2 en obra gris y blanca, que incluye, y si el precio queda fijo al firmar; hay descuento de feria por pago de contado?",
+        "Puedo pagar a un encargo fiduciario en vez de a EGP?"
+      ],
+      "veredicto_actualizado": "riesgoso",
+      "comentario": "Es el proyecto EGP con mas traccion (82% vendido) y queda a ~35 km / 38 min de COTECMAR, pero sigue sin fiducia ni licencia numerada. Frente a Windsor Villas: Mallorca es mucho mas barato (lote 207-221 m2 por 244-274 M) y encaja en el presupuesto; Windsor solo publica precio de casa (511,7-932,0 M sin lote) y no tiene NIT. Fuentes: https://proyectos.egpiconstrucciones.com/api/lotes/public?project_name=mallorca , https://mallorca.laspalmasctg.com/"
+    },
+    {
+      "slug": "windsor-villas",
+      "nombre": "Windsor Villas",
+      "cambios": [
+        {
+          "campo": "precio publicado",
+          "antes": "2026-12-07: York 511,74 M, Oxford 847,44 M, Cambridge 932,04 M (solo casa)",
+          "ahora": "2026-12-28: mismos precios 'Precio fijo' (York 511.740.000, 75,29 m2 + 51,80 m2 terrazas)",
+          "fuente": "https://windsorvillas.com.co/villa/york"
+        }
+      ],
+      "precio_actual": "Solo casa: York 511,74 M (75,29 m2 + 51,80 terrazas, 2 hab), Oxford 847,44 M, Cambridge 932,04 M. Precio del lote por villa: NO PUBLICADO (sitio, mapa interactivo y brochure 'ENTREGA 5' de abr-2026 sin cifras). Esquema: lote financiado 100% sin intereses directo con la promotora y casa a 'precio fijo'.",
+      "disponibilidad": "68 villas; disponibilidad no visible (el mapa interactivo carga desde una base externa que no se consulto).",
+      "novedades_legales": "Politica de privacidad sigue con 'NIT: Por confirmar' y sin razon social; promotora 'Windsor Villas', desarrollador Grupo ADOS, comercializa Coletta & Fazzi. Sin fiducia, licencia ni fecha de entrega publicadas. No se encontro NIT de Grupo ADOS. Sin quejas ni noticias.",
+      "avance_obra": "No encontrado (preventa).",
+      "en_feria": "no encontrado",
+      "dudas_resueltas": [],
+      "dudas_abiertas": [
+        "Razon social y NIT",
+        "Precio del lote por villa",
+        "Fiducia",
+        "Licencia de parcelacion/urbanismo y construccion",
+        "Fecha de entrega",
+        "Matricula y propietario del terreno"
+      ],
+      "preguntas_feria": [
+        "Cual es la razon social y NIT de la sociedad con la que firmo, y quien es el propietario inscrito del terreno (matricula)?",
+        "Cuanto cuesta el lote de cada villa (m2 y precio) y cual es el total lote + casa York? En que fecha se entrega la casa?",
+        "Hay fiducia o patrimonio autonomo? Numero y curaduria de la licencia de parcelacion/urbanismo y de la licencia de construccion de las villas.",
+        "Que pasa si la obra no arranca: devolucion, penalidad, garantia?"
+      ],
+      "veredicto_actualizado": "riesgoso",
+      "comentario": "Ningun avance en transparencia desde el 7-dic: promotora sin NIT, lote sin precio. Con York a 511,7 M solo la casa, el total con lote probablemente supera el tope de 620 M (inferencia: el lote no tiene precio publicado). Frente a Palma de Mallorca, Windsor es mas caro y menos documentado; ninguno tiene fiducia. Fuentes: https://windsorvillas.com.co/proyecto , https://windsorvillas.com.co/politicas-privacidad"
+    },
+    {
+      "slug": "szenza",
+      "nombre": "Szenza (Promotora Inverterra Group S.A.S.)",
+      "cambios": [],
+      "precio_actual": "Sin dato nuevo: ultimo precio conocido brochure mayo-2026, Tipo 1 200-220 m2 desde 189 M, Tipo 2 230 m2 desde 207 M, Tipo 3 240 m2 desde 216 M (~0,9 M/m2). El sitio szenzacartagena.com respondio con pantalla de verificacion anti-bot el 2026-12-28.",
+      "disponibilidad": "no encontrado",
+      "novedades_legales": "NIT 902025345-6 (dato del caso): ninguna fuente publica en la web (busqueda por NIT y por 'Inverterra'); el prefijo 902 indica sociedad registrada en 2025-2026. Licencia especifica de Szenza: no encontrada en seguimientopot. Sin licencia nueva encontrada: busquedas en seguimientopot.cartagena.gov.co (Curaduria 1 y 2) solo devuelven la Res. 0392 de 07-nov-2025 (parcelacion La Reserva, 43 parcelas, Colinas San Simeon / Pulsus Group / Inversiones Basari). El indice de la Curaduria 2 respondio 403 y no se pudo revisar completo. Sin alertas de Superintendencias ni noticias negativas encontradas. La queja de El Universal del 22-dic-2026 en Bayunca es de 'Brisas de Mokana' (Km 18 via Pontezuela-Bayunca), no de este proyecto.",
+      "avance_obra": "No encontrado.",
+      "en_feria": "no encontrado",
+      "dudas_resueltas": [],
+      "dudas_abiertas": [
+        "Si esta dentro de La Reserva y en que parcela",
+        "Licencia propia",
+        "Fiducia (solo banco de recaudo Bancolombia)",
+        "Representante legal y capital de Inverterra Group"
+      ],
+      "preguntas_feria": [
+        "Szenza esta dentro de La Reserva? En que parcela de la Res. 0392/2025 y con que contrato con el propietario (Colinas San Simeon / Pulsus / Basari)?",
+        "Numero y curaduria de la licencia de urbanismo o subdivision de Szenza; si no existe, fecha de radicacion.",
+        "Certificado de existencia de Promotora Inverterra Group S.A.S. (NIT 902025345-6): fecha de constitucion, capital, proyectos entregados.",
+        "Los pagos van a cuenta propia de la promotora en Bancolombia o a una fiducia? Cuando y quien escritura?"
+      ],
+      "veredicto_actualizado": "riesgoso",
+      "comentario": "Sin cambios. Sociedad muy nueva, sin licencia propia ni fiducia."
+    },
+    {
+      "slug": "altorena",
+      "nombre": "Altorena Condominio",
+      "cambios": [],
+      "precio_actual": "Sin dato nuevo de diciembre: ultimo anuncio 206,8 M (229,73 m2, ~0,9 M/m2); 'desde 210-213 M' en prensa patrocinada. El sitio altorenacartagena.com no publica precios.",
+      "disponibilidad": "no encontrado (dato previo: etapa 1 de 234 lotes, ~30% vendida a sep-2026).",
+      "novedades_legales": "Sin licencia nueva encontrada: busquedas en seguimientopot.cartagena.gov.co (Curaduria 1 y 2) solo devuelven la Res. 0392 de 07-nov-2025 (parcelacion La Reserva, 43 parcelas, Colinas San Simeon / Pulsus Group / Inversiones Basari). El indice de la Curaduria 2 respondio 403 y no se pudo revisar completo. Sin alertas de Superintendencias ni noticias negativas encontradas. La queja de El Universal del 22-dic-2026 en Bayunca es de 'Brisas de Mokana' (Km 18 via Pontezuela-Bayunca), no de este proyecto. El sitio muestra la etiqueta 'MIEMBROS DE CAMACOL' sin nombre de empresa (no verificado).",
+      "avance_obra": "No encontrado. Entrega estimada 2030-2031 segun datos previos.",
+      "en_feria": "no encontrado",
+      "dudas_resueltas": [],
+      "dudas_abiertas": [
+        "Parcela de La Reserva y folio matriz",
+        "Licencia de urbanismo propia",
+        "Fiducia",
+        "Fecha de entrega con penalidad"
+      ],
+      "preguntas_feria": [
+        "En que parcela de la Res. 0392/2025 esta Altorena y que contrato tiene la Promotora Altorena Condominio S.A.S. (NIT 902006925) con Colinas San Simeon?",
+        "Hay licencia de urbanismo de Altorena radicada o expedida? Numero, curaduria y fecha.",
+        "Aceptan pagos a fiducia y escritura antes de 2030 si pago de contado o con cesantias?",
+        "Cual es la membresia real en Camacol y que proyectos ha entregado San Martin Group S.A.S. con escritura?"
+      ],
+      "veredicto_actualizado": "riesgoso",
+      "comentario": "Sin cambios. Competidor nuevo en La Reserva: Weston North (desde 225 M por 250 m2, 56 meses). Fuente: https://www.portafolio.co/contenido-patrocinado/weston-north-un-modelo-de-florida-en-cartagena-508357"
+    },
+    {
+      "slug": "vantto-residences",
+      "nombre": "VANTTO Residences",
+      "cambios": [
+        {
+          "campo": "disponibilidad",
+          "antes": "75 de 177 vendidos (lista 27-oct-2026)",
+          "ahora": "'96 lotes disponibles ahora mismo, de 177 en la Etapa 1' (81 no disponibles: vendidos o reservados)",
+          "fuente": "https://www.vanttoresidences.com/"
+        }
+      ],
+      "precio_actual": "Desde 890.000 COP/m2; lote 271 (250 m2 medianero) 222,5 M (sin cambio). Financiacion directa sin intereses.",
+      "disponibilidad": "96 de 177 disponibles en la etapa 1 (Origen Collection).",
+      "novedades_legales": "El sitio sigue sin razon social, NIT, licencia ni fiducia. Sin licencia nueva encontrada: busquedas en seguimientopot.cartagena.gov.co (Curaduria 1 y 2) solo devuelven la Res. 0392 de 07-nov-2025 (parcelacion La Reserva, 43 parcelas, Colinas San Simeon / Pulsus Group / Inversiones Basari). El indice de la Curaduria 2 respondio 403 y no se pudo revisar completo. Sin alertas de Superintendencias ni noticias negativas encontradas. La queja de El Universal del 22-dic-2026 en Bayunca es de 'Brisas de Mokana' (Km 18 via Pontezuela-Bayunca), no de este proyecto.",
+      "avance_obra": "No encontrado.",
+      "en_feria": "no encontrado",
+      "dudas_resueltas": [],
+      "dudas_abiertas": [
+        "Promotora y NIT",
+        "Propietario del predio",
+        "Licencia",
+        "Fiducia",
+        "Fecha de escritura (~55 meses)"
+      ],
+      "preguntas_feria": [
+        "Razon social y NIT de quien vende Vantto, y certificado de tradicion del predio: esta dentro de La Reserva?",
+        "Numero de licencia de urbanismo o subdivision; si solo existe la parcelacion 0392/2025, cuando se tramita la propia?",
+        "Hay fiducia? A que cuenta van los pagos y que garantia de devolucion existe si no se obtiene licencia?"
+      ],
+      "veredicto_actualizado": "riesgoso",
+      "comentario": "Sin cambios materiales; sigue siendo el menos identificado de La Reserva (ni promotora publica)."
+    },
+    {
+      "slug": "veranorte",
+      "nombre": "Veranorte Condominio Campestre",
+      "cambios": [],
+      "precio_actual": "Solo cesiones de derechos: lote 200 m2 a 100 M (valor constructora 130 M, 22 M abonados, entrega 2028-2029) y esquinero 428,14 m2 a 150 M. Sin oferta oficial.",
+      "disponibilidad": "no encontrado (sin sitio oficial).",
+      "novedades_legales": "Sin promotora, NIT, licencia ni fiducia publicadas. Sin noticias. La queja publicada el 22-dic-2026 sobre la via Pontezuela-Bayunca corresponde a Brisas de Mokana, no a Veranorte (https://www.eluniversal.com.co/cartagena/2026/12/22/denuncian-presunta-estafa-en-proyecto-inmobiliario-en-bayunca-constructora-se-pronuncia/). Ese caso muestra el riesgo del modelo: pagos directos, licencia solo para parte de las casas y arbitraje obligatorio.",
+      "avance_obra": "No encontrado.",
+      "en_feria": "no encontrado",
+      "dudas_resueltas": [],
+      "dudas_abiertas": [
+        "Promotora y NIT",
+        "Licencia",
+        "Como se aprueba la cesion de la promesa"
+      ],
+      "preguntas_feria": [
+        "Quien es la promotora (razon social, NIT) y la licencia de parcelacion de Veranorte?",
+        "Que cobra la constructora por aprobar una cesion de derechos y que saldo queda por pagar?",
+        "Fecha real de entrega y quien escritura?"
+      ],
+      "veredicto_actualizado": "descartar",
+      "comentario": "Sin cambios. Solo cesiones de promesas sin promotora identificada."
+    },
+    {
+      "slug": "kanora-bay",
+      "nombre": "AKEN MIND Kanora Bay Residences",
+      "cambios": [
+        {
+          "campo": "equipo promotor",
+          "antes": "desarrollador no confirmado (LaHaus: MORROGRANDE SAS)",
+          "ahora": "El sitio muestra 'Comercializa: Coletta & Fazzi'; logos sin texto de Gerencia y Construye (nombres de archivo sugieren 'Urban' y 'Bermont', no confirmado); operador AKEN Hotels & Resorts",
+          "fuente": "https://kanorabay.com/"
+        }
+      ],
+      "precio_actual": "No publicado en el sitio. Dato previo: lote 180 m2 + suite 44-55 m2 desde 508 M (LaHaus, sin fecha).",
+      "disponibilidad": "no encontrado",
+      "novedades_legales": "Sin NIT, licencia ni fiducia en el sitio. Sin noticias.",
+      "avance_obra": "No encontrado; solo mapa de 'etapa 1'.",
+      "en_feria": "no encontrado",
+      "dudas_resueltas": [],
+      "dudas_abiertas": [
+        "Razon social y NIT del promotor",
+        "Licencia y uso (hotelero)",
+        "Titulacion de lote + suite"
+      ],
+      "preguntas_feria": [
+        "Quien es el promotor legal (NIT) y la constructora, y hay fiducia?",
+        "Licencia y uso del suelo: es vivienda o servicio hotelero? Sirve para cesantias Caja Honor?",
+        "Contrato con AKEN: comision, uso propio permitido y que se escritura exactamente."
+      ],
+      "veredicto_actualizado": "descartar",
+      "comentario": "Producto hotelero, no sirve para casa familiar de 2 pisos; mismo comercializador que Windsor."
+    },
+    {
+      "slug": "doral-west",
+      "nombre": "Doral West (lotes)",
+      "cambios": [],
+      "precio_actual": "Sin dato nuevo: lote 256 m2 en cesion 320 M vs 332 M constructora (Fincaraiz 193984247); casas de 100 m2 575-590 M. El sitio doralcartagena.com respondio con verificacion anti-bot.",
+      "disponibilidad": "no encontrado",
+      "novedades_legales": "Doral West S.A.S. NIT 901.641.288; sin fiducia ni licencia encontradas. Sin noticias.",
+      "avance_obra": "El anuncio prometia entrega de lotes en dic-2026; no se encontro confirmacion de entrega a 2026-12-28.",
+      "en_feria": "no encontrado",
+      "dudas_resueltas": [],
+      "dudas_abiertas": [
+        "Si los lotes se entregaron en diciembre de 2026",
+        "Licencia",
+        "Escritura"
+      ],
+      "preguntas_feria": [
+        "Ya se entregaron lotes con escritura en Doral West? Puedo ver un certificado de tradicion de un lote entregado?",
+        "Numero de licencia de parcelacion y de construccion.",
+        "Precio hoy de lote 256-288 m2 y descuento de contado."
+      ],
+      "veredicto_actualizado": "aceptable_con_verificaciones",
+      "comentario": "Si se confirma la entrega con escritura, sube su atractivo (obra visible, 40 km / 45 min). Precio 320-333 M esta por encima del lote ideal. Veredicto inicial de este grupo, sin archivo de verificacion previo."
+    },
+    {
+      "slug": "male-condominio",
+      "nombre": "Male Condominio",
+      "cambios": [],
+      "precio_actual": "Desde 329.898.844 (253-320,7 m2); financiacion directa 42 meses sin intereses, separacion 3 M (sin cambio).",
+      "disponibilidad": "no encontrado",
+      "novedades_legales": "Sigue 'licencia de uso mixto que permite renta corta' sin numero; sin fiducia ni NIT.",
+      "avance_obra": "Entrega 30-06-2027 (Metrocuadrado), sin cambio.",
+      "en_feria": "no encontrado",
+      "dudas_resueltas": [],
+      "dudas_abiertas": [
+        "Numero de licencia y uso",
+        "NIT de Promotora Alianza Male S.A.S."
+      ],
+      "preguntas_feria": [
+        "Numero de licencia y uso exacto (vivienda o turistico): sirve para cesantias Caja Honor?",
+        "NIT de Promotora Alianza Male S.A.S. y matricula del lote matriz.",
+        "Estado de obra hoy y garantia si no se entrega en jun-2027."
+      ],
+      "veredicto_actualizado": "riesgoso",
+      "comentario": "Sin cambios. Fuente: https://www.metrocuadrado.com/proyecto/male-condominio/24366-C0001"
+    },
+    {
+      "slug": "vista-kanoa",
+      "nombre": "Vista Kanoa",
+      "cambios": [],
+      "precio_actual": "134,64 M (136 m2) y 148,5 M (150 m2), 990.000 COP/m2 (sin cambio).",
+      "disponibilidad": "API 2026-12-28: 36 disponibles, 25 vendidos, 30 no liberados (etapa 3) de 91 (igual que el 8-dic).",
+      "novedades_legales": "Licencia de parcelacion Res. 0222 de 18-jun-2025 (Curaduria 2) sigue siendo la unica; promotora sin razon social; sin fiducia.",
+      "avance_obra": "No encontrado.",
+      "en_feria": "no encontrado",
+      "dudas_resueltas": [],
+      "dudas_abiertas": [
+        "Razon social de la promotora",
+        "Agua y alcantarillado"
+      ],
+      "preguntas_feria": [
+        "Razon social y NIT de la promotora 'El fin del Afan' y titular del Lote 3.",
+        "Fuente de agua y sistema de alcantarillado; costo de administracion.",
+        "Altura y area maxima construible en un lote de 150 m2."
+      ],
+      "veredicto_actualizado": "riesgoso",
+      "comentario": "Sin ventas nuevas en 3 semanas. Fuente: https://patrimofy.com/api/lots/vista-kanoa"
+    },
+    {
+      "slug": "monaco-condominio-de-playa",
+      "nombre": "Monaco - Ferrat by Monaco",
+      "cambios": [],
+      "precio_actual": "Ferrat Etapa 2: lote 221 m2, rango 265.200.000-449.792.250; 'La constructora aun no lo libera' (preventa). Etapa 1: 291,5-304,0 M (dato previo).",
+      "disponibilidad": "Etapa 2 sin liberar (Araujo y Segovia).",
+      "novedades_legales": "Sin licencia ni fiducia encontradas; Vivienda y Paisajismo S.A.S. sin NIT publico. Sitio monacocartagena.com con verificacion anti-bot.",
+      "avance_obra": "No encontrado para Ferrat; Larvotto/Montecarlo agotados.",
+      "en_feria": "no encontrado (Araujo y Segovia, que comercializa, organiza ferias propias; participacion en la del Museo Naval no confirmada)",
+      "dudas_resueltas": [],
+      "dudas_abiertas": [
+        "Licencia de Ferrat",
+        "NIT del promotor",
+        "Estado de escrituracion de Larvotto"
+      ],
+      "preguntas_feria": [
+        "Larvotto ya entrego y escrituro lotes? Puedo hablar con un propietario o ver un certificado de tradicion?",
+        "Numero de licencia de parcelacion de Ferrat y NIT de Vivienda y Paisajismo S.A.S.",
+        "Precio y fecha de liberacion de la Etapa 2 de Ferrat; hay fiducia?"
+      ],
+      "veredicto_actualizado": "riesgoso",
+      "comentario": "Sin cambios. Fuente: https://www.araujoysegovia.com/proyectos/cartagena/ferrat-by-monaco-etapa-2-punta-canoa-cartagena/"
+    },
+    {
+      "slug": "prado-verde-le-perle",
+      "nombre": "Prado Verde Le Perle",
+      "cambios": [],
+      "precio_actual": "Reventa villa 280 m2: 2.550 M (Fincaraiz 193848596, publicado 6-jun-2026).",
+      "disponibilidad": "Solo reventas.",
+      "novedades_legales": "Sin novedades.",
+      "avance_obra": "Terminado y habitado.",
+      "en_feria": "no encontrado",
+      "dudas_resueltas": [],
+      "dudas_abiertas": [],
+      "preguntas_feria": [
+        "Coletta & Fazzi tiene villas o lotes de Le Perle por debajo de 800 M?",
+        "Administracion actual (dato previo 1,1 M/mes)."
+      ],
+      "veredicto_actualizado": "descartar",
+      "comentario": "Fuera de presupuesto (4 veces el tope). Fuente: https://www.fincaraiz.com.co/casa-en-venta-en-cartagena/193848596"
+    },
+    {
+      "slug": "las-palmas-condominio",
+      "nombre": "Las Palmas Condominio (EGP)",
+      "cambios": [
+        {
+          "campo": "inventario",
+          "antes": "2026-12-08: 228 vendidos, 82 disponibles, 2 bloqueados de 312",
+          "ahora": "2026-12-28 API: 228 vendidos, 76 disponibles, 2 reservados, 6 bloqueados (la pagina muestra 83/2/227)",
+          "fuente": "https://proyectos.egpiconstrucciones.com/api/lotes/public?project_name=palmas"
+        }
+      ],
+      "precio_actual": "Lotes 220,8-467,6 M (225-464 m2), desde 960.000 COP/m2; separacion 1 M, 20% inicial, saldo hasta 48 cuotas sin interes. Sin cambio de precio.",
+      "disponibilidad": "76 de 312 disponibles; todos >=225 m2.",
+      "novedades_legales": "Sin fiducia ni licencia numerada; NIT de la promotora no publicado (solo 'EGP Ingenieria y Construcciones S.A.S.'). Sin noticias.",
+      "avance_obra": "La pagina dice 'acceso a vias en desarrollo'; club house solo en imagenes ilustrativas.",
+      "en_feria": "no encontrado",
+      "dudas_resueltas": [],
+      "dudas_abiertas": [
+        "Licencia",
+        "Promotora Las Palmas S.A.S. vs EGP",
+        "Fecha de entrega"
+      ],
+      "preguntas_feria": [
+        "Numero de licencia y con que sociedad firmo (EGP o Promotora Las Palmas S.A.S.)?",
+        "Que obras de urbanismo estan hechas hoy y fecha de entrega con escritura?",
+        "Lote de 230 m2 a ~221 M: hay descuento por contado en la feria?"
+      ],
+      "veredicto_actualizado": "riesgoso",
+      "comentario": "El lote mas barato por m2 de EGP (0,96 M/m2) y dentro del rango ideal, con los mismos riesgos de EGP. Fuente: https://laspalmasctg.com/"
+    }
+  ]
+}

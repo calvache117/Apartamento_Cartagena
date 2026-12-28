@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Guía de ferias enero</title>
+<meta name="claude:search" content="Guía personal para visitar dos ferias inmobiliarias en Cartagena en enero de 2027. Muestra qué stands visitar, en qué orden, las mejores opciones de vivienda de la Zona Norte con su precio, y preguntas para hacer en cada stand. Se ve como una hoja de ruta con tarjetas por feria y una lista de verificación.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1114);--ink:light-dark(#13181b,#e9eff1);--mute:light-dark(#5a666d,#94a5ad);--rule:light-dark(#dfe6e9,#22323a);--soft:light-dark(#eef5f5,#132026);--teal:light-dark(#0b5d63,#62bcc2);--ok:light-dark(#1b7f4b,#5fd394);--warn:light-dark(#8a6d00,#e0c34a);--bad:light-dark(#b3124e,#f06292)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(22px,4vw,48px) max(5vw,16px);max-width:1080px;margin:0 auto}
+.hero{background:var(--teal);color:#fff}
+.hero .band{padding-top:calc(env(safe-area-inset-top,0px) + 28px)}
+h1{font:700 clamp(32px,5vw,50px)/1.05 "Libre Caslon Text",Georgia,serif;margin:0 0 10px;letter-spacing:-.01em}
+h2{font:700 24px/1.2 "Libre Caslon Text",Georgia,serif;margin:30px 0 12px}
+h3{font:700 18px/1.25 "Libre Caslon Text",Georgia,serif;margin:0 0 6px}
+p{margin:6px 0}
+.lead{font-size:18px;max-width:62ch;opacity:.95}
+.fairs{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px;margin-top:20px}
+.fair{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);border-radius:14px;padding:16px}
+.fair b{font-size:15px}
+.fair a{color:#fff;font-weight:600}
+.day{font:700 28px/1 "Libre Caslon Text",serif;margin-bottom:6px}
+.plan{counter-reset:p;display:grid;gap:12px}
+.step{display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;border:1px solid var(--rule);border-radius:14px;padding:14px}
+.step::before{counter-increment:p;content:counter(p);width:44px;height:44px;border-radius:50%;background:var(--teal);color:var(--bg);display:grid;place-items:center;font:700 20px "Libre Caslon Text",serif}
+.price{font-weight:700;color:var(--teal);white-space:nowrap}
+.tag{display:inline-block;font-size:12.5px;font-weight:600;border:1.5px solid currentColor;border-radius:999px;padding:1px 9px;margin:2px 4px 2px 0}
+.ok{color:var(--ok)}.warn{color:var(--warn)}.bad{color:var(--bad)}
+a{color:var(--teal)}
+.links a{margin-right:12px;font-size:14px;white-space:nowrap}
+.stands{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px}
+.stand{border:1px solid var(--rule);border-radius:14px;padding:14px;background:var(--soft)}
+.stand ul,.check{margin:6px 0 0;padding-left:20px}
+.stand li,.check li{margin:4px 0;font-size:15px}
+.check{list-style:none;padding:0}
+.check li{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid var(--rule)}
+.check input{width:22px;height:22px;flex:none;margin-top:2px;accent-color:var(--teal)}
+.skip{display:flex;flex-wrap:wrap;gap:6px}
+.note{color:var(--mute);font-size:14px}
+.warnbox{border-left:4px solid var(--bad);background:var(--soft);padding:12px 14px;border-radius:8px;margin-top:10px}
+</style>
+</head>
+<body>
+<section class="hero"><div class="band">
+  <h1>Guía para las ferias de enero</h1>
+  <p class="lead">Las constructoras grandes estarán en Home Caribe. La feria del Museo Naval es de Fincaraíz y todavía no publica expositores. Ve a las dos con esta lista y no pagues separación sin ver los documentos.</p>
+  <div class="fairs">
+    <div class="fair"><div class="day">2 y 3 de enero</div><b>Feria Fincaraíz, Museo Naval del Caribe</b><p>Calle San Juan de Dios #3-62, Centro Histórico. 10 am a 7 pm según Fincaraíz (un expositor dice 9 am a 6 pm). Gratis con registro.</p><p><a href="https://amp.fincaraiz.com.co/fincaraiz-feria-de-cartagena/amp">Registrarse</a></p><p>Confirmado Mar de Kairos, stand 8. Revisa el Instagram de Fincaraíz el 1 de enero para ver la lista final.</p></div>
+    <div class="fair"><div class="day">4 al 6 de enero</div><b>Home Caribe 2027, El Universal</b><p>Claustro de las Ánimas, entrada por el Centro de Convenciones. 10 am a 7 pm. Gratis con pase.</p><p><a href="https://feriahomecaribe.com">Sacar el pase</a></p><p>Expositores. Amarilo, Mejía Villegas, Araújo y Segovia, Serena del Mar, Conaltura, San Martín Group y Mareiwa.</p></div>
+  </div>
+</div></section>
+
+<div class="band">
+  <h2>Tus cinco opciones, en orden</h2>
+  <div class="plan">
+    <div class="step"><div><h3>Casa usada en Doral Cartagena <span class="tag ok">Recomendable</span></h3><p><span class="price">490 a 600 M</span> por casas de 2 pisos y 3 habitaciones de 88 a 112 m². Conjunto entregado, con escritura. 43 min sin tráfico.</p><p class="note">Llama antes de la feria. Dos casas de 550 M se vendieron el 16 de diciembre.</p><p class="links"><a href="https://www.fincaraiz.com.co/casa-en-venta-en-manzanillo-cartagena/192634929">Mz F casa 07, 550 M</a><a href="https://www.fincaraiz.com.co/casa-en-venta-en-cartagena-de-indias-cartagena/194743670">Zona K03, 550 M</a><a href="https://www.fincaraiz.com.co/casa-en-venta-en-cartagena-de-indias-cartagena/194429971">Oportunidad 490 M</a></p></div></div>
+    <div class="step"><div><h3>Lote 42E en Brisas de Cartagena <span class="tag ok">Aceptable</span></h3><p><span class="price">200 M</span> por 500 m², condominio entregado, la ruta más corta (34 min). Con casa de 100 m² queda en unos 590 M.</p><p class="note">No es Brisas de Mokaná, el proyecto denunciado por estafa en Bayunca.</p><p class="links"><a href="https://www.fincaraiz.com.co/lote-en-venta-en-cartagena-de-indias-cartagena/191487382">Ver el lote</a></p></div></div>
+    <div class="step"><div><h3>Apartamento en Puerta de las Américas <span class="tag ok">Aceptable</span></h3><p><span class="price">410 a 580 M</span> por 2 o 3 habitaciones de 63 a 105 m². Entregado, sirve para Caja Honor. 43 min.</p></div></div>
+    <div class="step"><div><h3>Apartamento en Castelo, Zinnia o Trevi <span class="tag ok">Aceptable</span></h3><p><span class="price">415 a 600 M</span> por 2 habitaciones en Serena del Mar. Constructoras sólidas y entregados. 45 a 51 min. Castelo es el que más anuncia renta corta.</p><p class="links"><a href="https://www.fincaraiz.com.co/apartamento-en-venta-en-serena-del-mar-cartagena/194662925">Castelo 69 m², 490 M</a></p></div></div>
+    <div class="step"><div><h3>Reserva 90 NUO, sobre planos <span class="tag ok">Aceptable</span></h3><p><span class="price">280 M + 40 M</span> de parqueadero. VIS de Mejía Villegas con Alianza Fiduciaria. 36 min. Falta licencia y fecha de entrega. Stand de Mejía Villegas en Home Caribe.</p></div></div>
+  </div>
+
+  <h2>Qué preguntar en cada stand</h2>
+  <div class="stands">
+    <div class="stand"><h3>Mejía Villegas, Home Caribe</h3><p class="note">Reserva 90 NUO y Zinnia</p><ul><li>Qué sociedad firma la promesa de NUO, con NIT, y el número de licencia</li><li>Tipo de encargo con Alianza y punto de equilibrio</li><li>Si el precio queda fijo en pesos y si el parqueadero tiene folio propio</li><li>Precio de feria del Tipo 2 de Zinnia (76 m²) por debajo de 620 M</li></ul></div>
+    <div class="stand"><h3>Amarilo, Home Caribe</h3><p class="note">Torrechiara y San Marco</p><ul><li>Si quedan unidades de Torrechiara y a qué precio</li><li>Si un descuento deja el 76 m² de San Marco bajo 620 M</li><li>Qué fiduciaria maneja San Marco</li></ul></div>
+    <div class="stand"><h3>Araújo y Segovia, Home Caribe</h3><p class="note">Sunno Blue y Mónaco Ferrat</p><ul><li>Número de licencia de Sunno Blue y si el uso es vivienda o turístico</li><li>Si el operador de renta es obligatorio y su comisión</li><li>Si Mónaco Larvotto ya escrituró lotes</li></ul></div>
+    <div class="stand"><h3>Serena del Mar, Home Caribe</h3><p class="note">Botanika, Castelo, Trevi, Zinnia</p><ul><li>Quién opera el agua y el alcantarillado y si hubo nuevas alertas</li><li>Si la etapa 1 de Botanika ya se entregó y escrituró</li><li>Qué conjuntos permiten renta corta en su reglamento</li></ul></div>
+    <div class="stand"><h3>San Martín Group, Home Caribe</h3><p class="note">Altorena y Veranorte</p><ul><li>Qué proyectos han entregado con escritura</li><li>Si Altorena tiene licencia propia y acepta pagos a fiducia</li></ul><p class="note">Escucha, pero no separes.</p></div>
+    <div class="stand"><h3>Mar de Kairos, Museo Naval stand 8</h3><p class="note">Lotes en Punta Canoa desde 250 M</p><ul><li>Razón social, NIT y dueño del terreno</li><li>Número de licencia y si hay fiducia</li><li>Agua, alcantarillado y fecha de entrega con escritura</li></ul></div>
+  </div>
+
+  <h2>Antes de separar cualquier cosa</h2>
+  <ul class="check" id="chk">
+    <li><input type="checkbox" id="c1"><label for="c1">Razón social y NIT de quien firma, verificado en el certificado de Cámara de Comercio</label></li>
+    <li><input type="checkbox" id="c2"><label for="c2">Número de licencia y Curaduría, que cree las unidades que te venden</label></li>
+    <li><input type="checkbox" id="c3"><label for="c3">Fiducia con nombre y número de encargo, no una cuenta de recaudo</label></li>
+    <li><input type="checkbox" id="c4"><label for="c4">Folio de matrícula y certificado de tradición del terreno</label></li>
+    <li><input type="checkbox" id="c5"><label for="c5">Fecha de entrega escrita en la promesa y penalidad si se atrasan</label></li>
+    <li><input type="checkbox" id="c6"><label for="c6">De dónde viene el agua y cómo se manejan las aguas residuales</label></li>
+    <li><input type="checkbox" id="c7"><label for="c7">Uso vivienda, para poder usar cesantías y crédito de Caja Honor</label></li>
+    <li><input type="checkbox" id="c8"><label for="c8">Cotización escrita y fechada, con lo que incluye el precio y si es fijo</label></li>
+  </ul>
+
+  <h2>Pasa de largo</h2>
+  <div class="skip"><span class="tag bad">Coralia Nativa, licencia turística</span><span class="tag bad">Kanora Bay, producto hotelero</span><span class="tag bad">Veranorte, solo cesiones</span><span class="tag warn">Altorena, Vantto, Szenza, Alicante y Weston North, lotes en La Reserva sin fiducia</span><span class="tag warn">Windsor, sin NIT ni precio de lote</span><span class="tag warn">Palma de Mallorca y Las Palmas, sin fiducia</span><span class="tag bad">LOOM y Luwana, después del peaje</span></div>
+  <div class="warnbox">Si en la feria te ofrecen un descuento por separar ese mismo día, pide que te lo dejen por escrito con validez de una semana. Así tienes tiempo de revisar los documentos.</div>
+  <p class="note" style="margin-top:18px">Datos al 28 de diciembre de 2026. Precios de anuncios y constructoras, que pueden cambiar. Fichas completas en el <a href="https://claude.ai/artifact/E6Q9jbVr4edQ3ndmpjoC6t">Catálogo Zona Norte</a>.</p>
+</div>
+<script>
+{
+  const k="checkFeria";let s={};try{s=JSON.parse(localStorage.getItem(k)||"{}")}catch(e){}
+  document.querySelectorAll("#chk input").forEach(i=>{i.checked=!!s[i.id];i.addEventListener("change",()=>{s[i.id]=i.checked;try{localStorage.setItem(k,JSON.stringify(s))}catch(e){}})});
+}
+</script>
+</body>
+</html>

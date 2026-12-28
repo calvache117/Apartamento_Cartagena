@@ -1,0 +1,928 @@
+{
+ "actualizado_el": "2026-12-28",
+ "grupo": "terminados",
+ "metodo": "Fincaraiz: re-apertura de cada URL conocida (JSON __NEXT_DATA__) y barridos por franjas de precio (casas Cartagena 380-1.000 M, lotes 140-340 M, apartamentos de los barrios Serena del Mar 250-720 M y Puerta de las Americas). Web: El Universal, MinCIT, Mejia Villegas, Amarilo, Prodesa, corredores. Feria del Museo Naval 2-3 ene-2027: no se encontro anuncio ni lista de expositores; la edicion de ene-2025 en el Museo Naval ('Cartagena Living Fest') la organizo Fincaraiz (https://www.eluniversal.com.co/informe-empresarial/2024/12/23/cartagena-living-fest-oportunidades-inmobiliarias-en-colombia-y-el-extranjero/).",
+ "proyectos": [
+  {
+   "slug": "doral-cartagena-dc",
+   "nombre": "Doral Cartagena (Doral D.C., Doral Este I-II R.P.H., Doral West)",
+   "cambios": [
+    {
+     "campo": "rev-06 Casa 14 Bloque A (550 M)",
+     "antes": "activo",
+     "ahora": "retirado ('No disponible', 16-dic-2026)",
+     "fuente": "https://www.fincaraiz.com.co/casa-en-venta-en-la-boquilla-cartagena/192041606"
+    },
+    {
+     "campo": "rev-07 Casa 4B (550 M)",
+     "antes": "activo",
+     "ahora": "retirado ('No disponible', 16-dic-2026)",
+     "fuente": "https://www.fincaraiz.com.co/casa-en-venta-en-la-boquilla-cartagena/194070873"
+    },
+    {
+     "campo": "rev-10 casa 85 m2 (500 M)",
+     "antes": "activo",
+     "ahora": "anuncio eliminado (redirige a busqueda 'addeletedid')",
+     "fuente": "https://www.fincaraiz.com.co/casa-en-venta-en-cartagena-de-indias-cartagena/193700938"
+    },
+    {
+     "campo": "rev-05 G14 area construida en ficha",
+     "antes": "110 m2",
+     "ahora": "90 m2 construidos / 112 m2 lote, precio igual 560 M",
+     "fuente": "https://www.fincaraiz.com.co/casa-en-venta-en-cartagena-de-indias-cartagena/194385771"
+    },
+    {
+     "campo": "Nuevo anuncio Doral Zona K 03",
+     "antes": "no existia",
+     "ahora": "550 M, 90 m2 / lote 128, 3 alc, adm 515.000 (14-dic-2026)",
+     "fuente": "https://www.fincaraiz.com.co/casa-en-venta-en-cartagena-de-indias-cartagena/194743670"
+    },
+    {
+     "campo": "Nuevo anuncio Doral 'precio fijo de oportunidad'",
+     "antes": "no estaba en el estudio",
+     "ahora": "490 M, 88 m2, 2-3 alc, adm 590.000",
+     "fuente": "https://www.fincaraiz.com.co/casa-en-venta-en-punta-canoa-cartagena/194429971"
+    },
+    {
+     "campo": "Doral West nuevos",
+     "antes": "620-630 M (2 anuncios)",
+     "ahora": "tambien 630 M (128 m2) y 700 M (Casa #17)",
+     "fuente": "https://www.fincaraiz.com.co/casa-en-venta-en-cartagena-de-indias-cartagena/194759508"
+    },
+    {
+     "campo": "Casas sin condominio nombrado con pin cerca de Doral",
+     "antes": "no existian",
+     "ahora": "3 anuncios de Casa 360 (520, 590, 620 M; 112-160 m2; adm 510.000) titulados 'Serena del Mar'",
+     "fuente": "https://www.fincaraiz.com.co/casa-en-venta-en-serena-del-mar-cartagena/194731142"
+    }
+   ],
+   "precio_actual": "Casas usadas de 3 alcobas dentro del presupuesto: 490 M (88 m2, nueva oportunidad) a 600 M; grueso en 545-560 M (90-112 m2). Doral West para estrenar 575-630 M (100-128 m2), hasta 700 M. Lote Doral West 256 m2 a 320 M.",
+   "disponibilidad": "De los 14 anuncios del 7-dic: 11 siguen activos, 2 retirados (rev-06, rev-07) y 1 eliminado (rev-10). Nuevos: 1 en Doral (K03, 550 M), 1 en Doral a 490 M, 3 en Doral West (630-700 M), 1 Doral 4 alc 700 M, y 3 casas de Casa 360 sin condominio nombrado. 24 anuncios en 'listados'. Barrido de fincaraiz por franjas de precio de 380 a 1.000 M el 28-dic (una franja en 650 M tenia 22 resultados y se vieron 21).",
+   "novedades_legales": "Sin quejas, demandas ni noticias negativas de Doral (busqueda web 28-dic). OJO con el nombre: El Universal (22-dic-2026) publico una denuncia de presunta estafa en 'Brisas de Mokana / Mokana House', km 18 via Pontezuela-Bayunca (Promotora Brisas de Mokana; compradores sin casa desde 2023, licencias solo para 22 de 106 casas segun un comprador). No es Doral ni Brisas de Cartagena, pero esta en el mismo corredor: https://www.eluniversal.com.co/cartagena/2026/12/22/denuncian-presunta-estafa-en-proyecto-inmobiliario-en-bayunca-constructora-se-pronuncia/",
+   "avance_obra": "Doral y Doral Este: entregados. Doral West: casas para estrenar en venta; lotes de la etapa con entrega anunciada para dic-2026 (anuncio 193984247 actualizado 15-dic sin cambio). No hay fotos fechadas ni anuncio de entrega publicados.",
+   "en_feria": "no encontrado",
+   "dudas_resueltas": [],
+   "dudas_abiertas": [
+    "Agua: ningun anuncio nuevo declara operador ni recibos de Acuacar; tampoco se encontro la nota de nov-2026 sobre conexiones negadas en la Zona Norte. Pedir recibo de agua del vendedor.",
+    "Alcantarillado: si el conjunto tiene PTAR propia o conexion; la obra publica de Bayunca-Pontezuela sigue atrasada segun MinVivienda (hsbnoticias, sin fecha leida).",
+    "Renta corta: ningun anuncio de Doral la menciona; reglamento de PH no publico.",
+    "Administracion real: los anuncios van de 320.000 a 600.000; pedir cuota por coeficiente.",
+    "Titulo: certificado de tradicion de cada casa (solo rev-09 muestra formato registral R.P.H.).",
+    "Identidad de las 3 casas de Casa 360 rotuladas 'Serena del Mar'."
+   ],
+   "preguntas_feria": [
+    "Si DC Doral Cartagena S.A.S. o Doral West S.A.S. tienen stand: cual es la lista de precios de Doral West para enero 2027 y la fecha real de entrega de la etapa de lotes.",
+    "Quien presta el agua y el alcantarillado en Doral y Doral West (Acuacar o sistema propio), y si las casas nuevas ya tienen acometida y contador individual.",
+    "El reglamento de PH permite arriendo turistico?",
+    "Cuanto es la administracion por tipo de casa y si hay cuotas extraordinarias aprobadas.",
+    "A los corredores (Habitar Caribe, Nicanor Carazo, Inverfin): numero de manzana y casa, matricula inmobiliaria y precio minimo."
+   ],
+   "veredicto_actualizado": "aceptable_con_verificaciones",
+   "comentario": "Sigue siendo la opcion de casa mas solida dentro del presupuesto: conjunto entregado, 545-560 M por 90-112 m2 y un nuevo anuncio a 490 M. Dos casas a 550 M salieron del mercado el 16-dic. El riesgo sigue siendo el agua y el alcantarillado, que nadie declara.",
+   "listados": [
+    {
+     "id_previo": "rev-01",
+     "condominio": "Doral D.C. Mz I Casa Lote 16",
+     "url": "https://www.fincaraiz.com.co/casa-en-venta-en-punta-canoa-cartagena/194040809",
+     "precio_cop": 650000000,
+     "construido_m2": 90,
+     "lote_m2": 145,
+     "alcobas": 3,
+     "banos": "2 (ficha) / 3 (texto)",
+     "administracion_cop": 420000,
+     "publicado": "2026-07-27",
+     "actualizado_portal": "2026-11-30",
+     "fecha_visto": "2026-12-28",
+     "estado_vs_anterior": "activo, sin cambio de precio",
+     "nota": "Esquinera; la mas cara por m2 (7,2 M/m2)."
+    },
+    {
+     "id_previo": "rev-02",
+     "condominio": "Doral D.C. Mz F Casa Lote 07",
+     "url": "https://www.fincaraiz.com.co/casa-en-venta-en-manzanillo-cartagena/192634929",
+     "precio_cop": 550000000,
+     "construido_m2": 112,
+     "lote_m2": "112 (ficha; dato dudoso, 88 m2 privados)",
+     "alcobas": 3,
+     "banos": 3,
+     "administracion_cop": 420000,
+     "publicado": "2025-07-14",
+     "actualizado_portal": "2026-11-30",
+     "fecha_visto": "2026-12-28",
+     "estado_vs_anterior": "activo, sin cambio de precio",
+     "nota": "Publicada desde jul-2025: margen de negociacion. Codigo alterno FRAW7CB69."
+    },
+    {
+     "id_previo": "rev-03",
+     "condominio": "Doral Zona F7",
+     "url": "https://www.fincaraiz.com.co/casa-en-venta-en-cartagena-de-indias-cartagena/193535265",
+     "precio_cop": 550000000,
+     "construido_m2": 100,
+     "lote_m2": 125,
+     "alcobas": 3,
+     "banos": "2 + 1 social",
+     "administracion_cop": 515000,
+     "publicado": "2026-03-18",
+     "actualizado_portal": "2026-12-15",
+     "fecha_visto": "2026-12-28",
+     "estado_vs_anterior": "activo, sin cambio de precio (portal actualizado 15-dic)",
+     "nota": "Acepta permuta."
+    },
+    {
+     "id_previo": "rev-04",
+     "condominio": "Doral J2",
+     "url": "https://www.fincaraiz.com.co/casa-en-venta-en-cartagena-de-indias-cartagena/193638686",
+     "precio_cop": 545000000,
+     "construido_m2": 90,
+     "lote_m2": "no indicado",
+     "alcobas": 3,
+     "banos": 3,
+     "administracion_cop": 418000,
+     "publicado": "2026-04-16",
+     "actualizado_portal": "2026-06-13",
+     "fecha_visto": "2026-12-28",
+     "estado_vs_anterior": "activo, sin cambio; anuncio quieto desde 13-jun-2026",
+     "nota": "Duplicado: https://www.fincaraiz.com.co/casa-en-venta-en-cartagena-de-indias-cartagena/193709527 (activo, 545 M). Confirmar que siga disponible."
+    },
+    {
+     "id_previo": "rev-05",
+     "condominio": "Doral G14",
+     "url": "https://www.fincaraiz.com.co/casa-en-venta-en-cartagena-de-indias-cartagena/194385771",
+     "precio_cop": 560000000,
+     "construido_m2": 90,
+     "lote_m2": 112,
+     "alcobas": 3,
+     "banos": 2,
+     "administracion_cop": 550000,
+     "publicado": "2026-10-10",
+     "actualizado_portal": "2026-12-14",
+     "fecha_visto": "2026-12-28",
+     "estado_vs_anterior": "activo, mismo precio; la ficha ahora dice 90 m2 construidos y 112 de lote (antes 110 m2 construidos)",
+     "nota": "Mismo anuncio la ofrece en arriendo a 3 M/mes."
+    },
+    {
+     "id_previo": "rev-06",
+     "condominio": "Doral Casa 14 Bloque A",
+     "url": "https://www.fincaraiz.com.co/casa-en-venta-en-la-boquilla-cartagena/192041606",
+     "precio_cop": 550000000,
+     "construido_m2": 110,
+     "lote_m2": "no indicado",
+     "alcobas": 3,
+     "banos": 2,
+     "administracion_cop": "no indicado",
+     "publicado": "2025-02-19",
+     "actualizado_portal": "2026-12-16",
+     "fecha_visto": "2026-12-28",
+     "estado_vs_anterior": "RETIRADO: el portal la marca '[No disponible]' (desactivada 16-dic-2026; sold=false, no consta venta)",
+     "nota": "Era la de administracion 210.000."
+    },
+    {
+     "id_previo": "rev-07",
+     "condominio": "Doral Casa 4B",
+     "url": "https://www.fincaraiz.com.co/casa-en-venta-en-la-boquilla-cartagena/194070873",
+     "precio_cop": 550000000,
+     "construido_m2": 112,
+     "lote_m2": "no indicado",
+     "alcobas": 3,
+     "banos": 2,
+     "administracion_cop": "no indicado",
+     "publicado": "2026-08-04",
+     "actualizado_portal": "2026-12-16",
+     "fecha_visto": "2026-12-28",
+     "estado_vs_anterior": "RETIRADO: '[No disponible]' (desactivada 16-dic-2026; sold=false)",
+     "nota": "Mismo vendedor que rev-06; ambos retirados el mismo dia."
+    },
+    {
+     "id_previo": "rev-08",
+     "condominio": "Doral",
+     "url": "https://www.fincaraiz.com.co/casa-en-venta-en-serena-del-mar-cartagena/193014812",
+     "precio_cop": 590000000,
+     "construido_m2": 90,
+     "lote_m2": "128 (texto)",
+     "alcobas": 3,
+     "banos": "3 (texto) / 2 (ficha)",
+     "administracion_cop": "no indicado",
+     "publicado": "2025-10-22",
+     "actualizado_portal": "2026-09-25",
+     "fecha_visto": "2026-12-28",
+     "estado_vs_anterior": "activo, sin cambio",
+     "nota": "Codigo alterno FRSG6EDA0."
+    },
+    {
+     "id_previo": "rev-09",
+     "condominio": "Doral Este 2a etapa R.P.H. Mz J Casa 15",
+     "url": "https://www.fincaraiz.com.co/casa-en-venta-en-arroyo-de-piedra-cartagena/194084298",
+     "precio_cop": 600000000,
+     "construido_m2": "128 (ficha; 90 privados)",
+     "lote_m2": "no indicado",
+     "alcobas": 3,
+     "banos": 2,
+     "administracion_cop": 500000,
+     "publicado": "2026-08-06",
+     "actualizado_portal": "2026-09-01",
+     "fecha_visto": "2026-12-28",
+     "estado_vs_anterior": "activo, sin cambio",
+     "nota": "Formato registral en la direccion: indicio de folio individual."
+    },
+    {
+     "id_previo": "rev-10",
+     "condominio": "Doral (construida 2025)",
+     "url": "https://www.fincaraiz.com.co/casa-en-venta-en-cartagena-de-indias-cartagena/193700938",
+     "precio_cop": 500000000,
+     "construido_m2": 85,
+     "lote_m2": 101,
+     "alcobas": 3,
+     "banos": 2,
+     "administracion_cop": 520000,
+     "publicado": null,
+     "actualizado_portal": null,
+     "fecha_visto": "2026-12-28",
+     "estado_vs_anterior": "ELIMINADO: la URL redirige a la busqueda con 'addeletedid=193700938'",
+     "nota": "Probablemente vendida o retirada; no consta."
+    },
+    {
+     "id_previo": "rev-11",
+     "condominio": "Doral West (para estrenar)",
+     "url": "https://www.fincaraiz.com.co/casa-en-venta-en-serena-del-mar-cartagena/194478292",
+     "precio_cop": 620000000,
+     "construido_m2": 100,
+     "lote_m2": "no indicado",
+     "alcobas": 3,
+     "banos": 3,
+     "administracion_cop": 320000,
+     "publicado": "2026-10-29",
+     "actualizado_portal": "2026-12-02",
+     "fecha_visto": "2026-12-28",
+     "estado_vs_anterior": "activo, sin cambio",
+     "nota": ""
+    },
+    {
+     "id_previo": "rev-12",
+     "condominio": "Doral West (para estrenar)",
+     "url": "https://www.fincaraiz.com.co/casa-en-venta-en-arroyo-de-piedra-cartagena/194463058",
+     "precio_cop": 630000000,
+     "construido_m2": 100,
+     "lote_m2": "128 ('area')",
+     "alcobas": 3,
+     "banos": 3,
+     "administracion_cop": "no indicado",
+     "publicado": "2026-10-27",
+     "actualizado_portal": "2026-10-27",
+     "fecha_visto": "2026-12-28",
+     "estado_vs_anterior": "activo, sin cambio",
+     "nota": ""
+    },
+    {
+     "id_previo": "rev-13",
+     "condominio": "Doral West (entrega inmediata)",
+     "url": "https://www.fincaraiz.com.co/casa-en-venta-en-cartagena-de-indias-cartagena/11074394",
+     "precio_cop": 575000000,
+     "construido_m2": 100,
+     "lote_m2": "no indicado",
+     "alcobas": 3,
+     "banos": 3,
+     "administracion_cop": 600000,
+     "publicado": "2024-07-27",
+     "actualizado_portal": "2026-06-13",
+     "fecha_visto": "2026-12-28",
+     "estado_vs_anterior": "activo, sin cambio; anuncio quieto desde jun-2026",
+     "nota": "El texto dice que la constructora vende en 590 M con entrega a finales del ano siguiente (fecha del texto no conocida)."
+    },
+    {
+     "id_previo": "rev-14",
+     "condominio": "Urbanizacion cerrada sin nombre en Punta Canoa (no confirmado que sea Doral)",
+     "url": "https://www.fincaraiz.com.co/casa-en-venta-en-punta-canoa-cartagena/10760516",
+     "precio_cop": 490000000,
+     "construido_m2": 128,
+     "lote_m2": "no indicado",
+     "alcobas": 3,
+     "banos": 2,
+     "administracion_cop": 600000,
+     "publicado": "2024-04-09",
+     "actualizado_portal": "2026-09-29",
+     "fecha_visto": "2026-12-28",
+     "estado_vs_anterior": "activo, sin cambio",
+     "nota": "Trayecto pico 70-86 min en el estudio previo."
+    },
+    {
+     "id_previo": "nuevo",
+     "condominio": "Doral Zona K 03",
+     "url": "https://www.fincaraiz.com.co/casa-en-venta-en-cartagena-de-indias-cartagena/194743670",
+     "precio_cop": 550000000,
+     "construido_m2": 90,
+     "lote_m2": 128,
+     "alcobas": 3,
+     "banos": "2 + 1 social",
+     "administracion_cop": 515000,
+     "publicado": "2026-12-14",
+     "actualizado_portal": "2026-12-16",
+     "fecha_visto": "2026-12-28",
+     "estado_vs_anterior": "NUEVO (publicado 14-dic-2026)",
+     "nota": "Habitar Caribe SAS (mismo corredor y mismo pin que rev-03)."
+    },
+    {
+     "id_previo": "nuevo",
+     "condominio": "Doral ('Casa en venta en El Doral', Km 13)",
+     "url": "https://www.fincaraiz.com.co/casa-en-venta-en-punta-canoa-cartagena/194429971",
+     "precio_cop": 490000000,
+     "construido_m2": 88,
+     "lote_m2": "88 (ficha)",
+     "alcobas": "2 (ficha) / 3 (texto)",
+     "banos": 2,
+     "administracion_cop": 590000,
+     "publicado": "2026-10-20",
+     "actualizado_portal": "2026-12-11",
+     "fecha_visto": "2026-12-28",
+     "estado_vs_anterior": "NUEVO en el estudio (publicado 20-oct-2026, no estaba en la lista de 14)",
+     "nota": "'Precio fijo de oportunidad', para estrenar. La mas barata de Doral, pero ficha incoherente (2 vs 3 alcobas) y pin fuera del conjunto (10.5667,-75.4999). Inmobiliaria Inverfin SAS."
+    },
+    {
+     "id_previo": "nuevo",
+     "condominio": "Doral West",
+     "url": "https://www.fincaraiz.com.co/casa-en-venta-en-serena-del-mar-cartagena/194731109",
+     "precio_cop": 630000000,
+     "construido_m2": 128,
+     "lote_m2": 128,
+     "alcobas": 3,
+     "banos": 3,
+     "administracion_cop": "no indicado",
+     "publicado": "2026-12-10",
+     "actualizado_portal": "2026-12-18",
+     "fecha_visto": "2026-12-28",
+     "estado_vs_anterior": "NUEVO (publicado 10-dic-2026)",
+     "nota": "Corredor Casa 360; descripcion generica."
+    },
+    {
+     "id_previo": "nuevo",
+     "condominio": "Sin nombre: direccion 'Serena del Mar', pin 10.5384,-75.4600 (entre Puerta de las Americas y Doral)",
+     "url": "https://www.fincaraiz.com.co/casa-en-venta-en-serena-del-mar-cartagena/194731142",
+     "precio_cop": 520000000,
+     "construido_m2": 112,
+     "lote_m2": 130,
+     "alcobas": 3,
+     "banos": 3,
+     "administracion_cop": 510000,
+     "publicado": "2026-12-10",
+     "actualizado_portal": "2026-12-18",
+     "fecha_visto": "2026-12-28",
+     "estado_vs_anterior": "NUEVO (10-dic-2026); condominio NO identificado",
+     "nota": "Casa 360. Una casa de 112 m2 a 520 M no existe en Serena del Mar; por pin y administracion (510.000) podria ser Doral: preguntar el conjunto antes de contarla."
+    },
+    {
+     "id_previo": "nuevo",
+     "condominio": "Sin nombre (mismo pin y corredor que 194731142)",
+     "url": "https://www.fincaraiz.com.co/casa-en-venta-en-serena-del-mar-cartagena/194731141",
+     "precio_cop": 590000000,
+     "construido_m2": 112,
+     "lote_m2": 160,
+     "alcobas": 3,
+     "banos": 3,
+     "administracion_cop": 510000,
+     "publicado": "2026-12-10",
+     "actualizado_portal": "2026-12-18",
+     "fecha_visto": "2026-12-28",
+     "estado_vs_anterior": "NUEVO (10-dic-2026); condominio NO identificado",
+     "nota": "Lote de 160 m2 si se confirma."
+    },
+    {
+     "id_previo": "nuevo",
+     "condominio": "Sin nombre (direccion 'SERENA DEL MAR', pin generico de la ciudad)",
+     "url": "https://www.fincaraiz.com.co/casa-en-venta-en-cartagena-de-indias-cartagena/194662507",
+     "precio_cop": 620000000,
+     "construido_m2": 160,
+     "lote_m2": 160,
+     "alcobas": 3,
+     "banos": 3,
+     "administracion_cop": 510000,
+     "publicado": "2026-11-25",
+     "actualizado_portal": "2026-12-18",
+     "fecha_visto": "2026-12-28",
+     "estado_vs_anterior": "NUEVO (25-nov-2026); condominio NO identificado",
+     "nota": "Casa 360."
+    },
+    {
+     "id_previo": "nuevo",
+     "condominio": "Doral West Casa #17",
+     "url": "https://www.fincaraiz.com.co/casa-en-venta-en-cartagena-de-indias-cartagena/194759508",
+     "precio_cop": 700000000,
+     "construido_m2": 100,
+     "lote_m2": 128,
+     "alcobas": 3,
+     "banos": 3,
+     "administracion_cop": "no indicado",
+     "publicado": "2026-12-17",
+     "actualizado_portal": "2026-12-22",
+     "fecha_visto": "2026-12-28",
+     "estado_vs_anterior": "NUEVO (17-dic-2026); sobre el tope de 620-650 M",
+     "nota": "BR Solutions SAS."
+    },
+    {
+     "id_previo": "nuevo",
+     "condominio": "Doral West",
+     "url": "https://www.fincaraiz.com.co/casa-en-venta-en-manzanillo-cartagena/193651643",
+     "precio_cop": 700000000,
+     "construido_m2": 100,
+     "lote_m2": 128,
+     "alcobas": 3,
+     "banos": 2,
+     "administracion_cop": 550000,
+     "publicado": "2026-04-19",
+     "actualizado_portal": "2026-11-30",
+     "fecha_visto": "2026-12-28",
+     "estado_vs_anterior": "no estaba en la lista (publicado abr-2026, sobre el tope)",
+     "nota": "Nicanor Carazo."
+    },
+    {
+     "id_previo": "nuevo",
+     "condominio": "Doral (4 alcobas)",
+     "url": "https://www.fincaraiz.com.co/casa-en-venta-en-cartagena-de-indias-cartagena/194410984",
+     "precio_cop": 700000000,
+     "construido_m2": 170,
+     "lote_m2": 170,
+     "alcobas": 4,
+     "banos": 4,
+     "administracion_cop": 510000,
+     "publicado": "2026-10-16",
+     "actualizado_portal": "2026-12-17",
+     "fecha_visto": "2026-12-28",
+     "estado_vs_anterior": "no estaba en la lista (publicado 16-oct-2026, sobre el tope)",
+     "nota": "Pin generico."
+    },
+    {
+     "id_previo": "descartado-previo",
+     "condominio": "Doral H22",
+     "url": "https://www.fincaraiz.com.co/casa-en-venta-en-arroyo-de-piedra-cartagena/192451401",
+     "precio_cop": 690000000,
+     "construido_m2": 138,
+     "lote_m2": 148,
+     "alcobas": 3,
+     "banos": 4,
+     "administracion_cop": 350000,
+     "publicado": "2025-05-26",
+     "actualizado_portal": "2026-12-15",
+     "fecha_visto": "2026-12-28",
+     "estado_vs_anterior": "activo, sin cambio (sobre el tope)",
+     "nota": ""
+    },
+    {
+     "id_previo": "lote-previo",
+     "condominio": "Doral West, lote (preventa, entrega dic-2026)",
+     "url": "https://www.fincaraiz.com.co/lote-en-venta-en-cartagena-de-indias-cartagena/193984247",
+     "precio_cop": 320000000,
+     "construido_m2": 0,
+     "lote_m2": 256,
+     "alcobas": 0,
+     "banos": 0,
+     "administracion_cop": "no indicado",
+     "publicado": "2026-07-13",
+     "actualizado_portal": "2026-12-15",
+     "fecha_visto": "2026-12-28",
+     "estado_vs_anterior": "activo, mismo precio (actualizado 15-dic)",
+     "nota": "Dice permitir hasta 269 m2 construidos; 12 M bajo precio de constructora (332 M)."
+    }
+   ]
+  },
+  {
+   "slug": "brisas-de-cartagena",
+   "nombre": "Condominio Campestre Brisas de Cartagena P.H. ('Club del Nogal'), Pontezuela",
+   "cambios": [
+    {
+     "campo": "Lote 42E Mz 3",
+     "antes": "200 M, activo (actualizado 30-nov-2026)",
+     "ahora": "200 M, activo, sin cambio; Nicanor Carazo lo sigue mostrando 'NOVIEMBRE 2026 - DISPONIBLE'",
+     "fuente": "https://www.fincaraiz.com.co/lote-en-venta-en-cartagena-de-indias-cartagena/191487382"
+    },
+    {
+     "campo": "Casas en reventa en Brisas",
+     "antes": "no encontradas",
+     "ahora": "siguen sin aparecer en fincaraiz (barrido 380-1.000 M); solo la ficha de feria de Xyon 'desde 705 M'",
+     "fuente": "https://portales.eluniversal.com.co/feriadevivienda/proyectos/no-vis/brisas-de-cartagena"
+    }
+   ],
+   "precio_actual": "Lote 500 m2 a 200 M (400.000/m2), administracion 350.000. Otro anuncio sin area a 215 M. Casa nueva de Xyon 'desde 705 M' (130-205 m2), fuera del presupuesto.",
+   "disponibilidad": "Lote 42E activo. No aparecieron lotes ni casas nuevas de Brisas en fincaraiz el 28-dic. El anuncio de acrinmobiliaria sigue VENDIDO.",
+   "novedades_legales": "Nada nuevo sobre Brisas (Res. 0136/2015 y 0216/2025 siguen siendo lo unico). No confundir con 'Brisas de Mokana' (km 18 Pontezuela-Bayunca), denunciada por presunta estafa el 22-dic-2026: https://www.eluniversal.com.co/cartagena/2026/12/22/denuncian-presunta-estafa-en-proyecto-inmobiliario-en-bayunca-constructora-se-pronuncia/ . Xyon Constructora: NIT aun no encontrado.",
+   "avance_obra": "Condominio entregado (vias, club house). Sin novedades.",
+   "en_feria": "no encontrado",
+   "dudas_resueltas": [],
+   "dudas_abiertas": [
+    "Agua de pozo o Acuacar: sin dato publico nuevo; el proyecto distrital de agua para Pontezuela no tiene noticia nueva localizada.",
+    "Alcantarillado de Pontezuela: MinVivienda dice que la obra va 'mucho mas lenta de lo que deberia' (https://hsbnoticias.com/noticias/minvivienda-bocachica-tendra-agua-potable-bayunca-y-pontezuela-alcantarillado); el sistema actual del condominio sigue siendo propio.",
+    "Reglamento de PH y normas de construccion: no publicados.",
+    "Si el lote 42E tiene la 'afectacion de uso publico' del folio 060-304980.",
+    "Suelo rural: si Caja Honor/FNA financian la construccion."
+   ],
+   "preguntas_feria": [
+    "A Xyon Constructora (si va): NIT, reglamento de PH, plazo obligatorio para construir y precio de casa de 130 m2 sobre lote propio.",
+    "Origen del agua (pozo/Acuacar) y quien opera la planta de aguas residuales; pedir recibos.",
+    "Precio minimo del lote 42E tras 2 anos publicado y si el vendedor entrega certificado de tradicion y paz y salvo.",
+    "Si Caja Honor o FNA han financiado construcciones dentro del condominio."
+   ],
+   "veredicto_actualizado": "aceptable_con_verificaciones",
+   "comentario": "El lote 42E sigue disponible a 200 M y es la ruta mas corta a COTECMAR (33,5 min OSRM). No hay mas oferta visible. Agua, alcantarillado y suelo rural siguen sin aclarar. La noticia de Brisas de Mokana no lo afecta, pero hay que confirmar que el vendedor no la confunda.",
+   "listados": [
+    {
+     "id_previo": "rev-15",
+     "condominio": "Brisas de Cartagena / 'Club del Nogal' - Lote No 6, Mz 3, Lote 42E",
+     "url": "https://www.fincaraiz.com.co/lote-en-venta-en-cartagena-de-indias-cartagena/191487382",
+     "precio_cop": 200000000,
+     "construido_m2": 0,
+     "lote_m2": 500,
+     "alcobas": 0,
+     "banos": 0,
+     "administracion_cop": 350000,
+     "publicado": "2024-09-26",
+     "actualizado_portal": "2026-11-30",
+     "fecha_visto": "2026-12-28",
+     "estado_vs_anterior": "activo, sin cambio de precio (actualizado 30-nov-2026)",
+     "nota": "Tambien en https://nicanorcarazorealtor.com/lote-terreno-venta-zona-norte-via-anillo-vial-cartagena-barranquilla-cartagena-de-indias/6068266 ('NOVIEMBRE 2026 - INMUEBLE DISPONIBLE', 200 M). 2 anos y 3 meses publicado: negociar."
+    },
+    {
+     "id_previo": "rev-16",
+     "condominio": "Brisas de Cartagena (segun anuncio, 'Via al Mar km 19')",
+     "url": "https://www.fincaraiz.com.co/lote-en-venta/10616299",
+     "precio_cop": 215000000,
+     "construido_m2": 0,
+     "lote_m2": "no indicado",
+     "alcobas": 0,
+     "banos": 0,
+     "administracion_cop": "no indicado",
+     "publicado": "2024-02-21",
+     "actualizado_portal": "2026-06-13",
+     "fecha_visto": "2026-12-28",
+     "estado_vs_anterior": "activo, sin cambio; quieto desde jun-2026",
+     "nota": "Sin area ni coordenadas."
+    },
+    {
+     "id_previo": "rev-17",
+     "condominio": "Urbanizacion de 22 lotes km 14 Via al Mar-Bayunca (NO confirmado que sea Brisas)",
+     "url": "https://www.fincaraiz.com.co/lote-en-venta-en-pontezuela-cartagena/191670460",
+     "precio_cop": 210000000,
+     "construido_m2": 0,
+     "lote_m2": "1000 (busqueda; ficha sin dato)",
+     "alcobas": 0,
+     "banos": 0,
+     "administracion_cop": "no indicado",
+     "publicado": "2024-11-11",
+     "actualizado_portal": "2026-09-25",
+     "fecha_visto": "2026-12-28",
+     "estado_vs_anterior": "activo, sin cambio",
+     "nota": "Corredor Commodity Asesorias S.A.S."
+    },
+    {
+     "id_previo": null,
+     "condominio": "Brisas de Cartagena",
+     "url": "https://acrinmobiliaria.com/lote-en-venta-en-pontezuela-cartagena-colombia-26102.asp",
+     "precio_cop": "VENDIDO",
+     "construido_m2": 0,
+     "lote_m2": 500,
+     "alcobas": 0,
+     "banos": 0,
+     "administracion_cop": "no indicado",
+     "publicado": "",
+     "actualizado_portal": "",
+     "fecha_visto": "2026-12-28",
+     "estado_vs_anterior": "sigue marcado VENDIDO",
+     "nota": ""
+    }
+   ]
+  },
+  {
+   "slug": "puerta-de-las-americas",
+   "nombre": "Conjunto Puerta de las Americas (apartamentos)",
+   "cambios": [
+    {
+     "campo": "2 alc. mas barato",
+     "antes": "450 M (71 m2)",
+     "ahora": "410 M (63 m2, piso 2, 1 bano + 1 con hidromasaje); publicado may-2026, no estaba en el estudio",
+     "fuente": "https://www.fincaraiz.com.co/apartamento-en-venta-en-bahia-kristal-cartagena/193793599"
+    },
+    {
+     "campo": "3 alc.",
+     "antes": "550-580 M (105 m2)",
+     "ahora": "580 M (105 m2, adm 709.000) y 580 M (90 m2, Grupo Arenas, 'Km 12 Via al Mar', mismo barrio en el portal)",
+     "fuente": "https://www.fincaraiz.com.co/apartamento-en-venta-en-pontezuela-cartagena/194177645"
+    }
+   ],
+   "precio_actual": "2 alc.: 410 M (63 m2), 450 M (71 m2, adm 370.000), 485 M (75 m2, dos anuncios), 550 M (80 m2). 3 alc.: 580 M (90-105 m2), 685 M (107 m2).",
+   "disponibilidad": "17 anuncios de venta en el barrio en fincaraiz el 28-dic (incluye Baia Kristal); 6 de 2 alc. y 3 de 3 alc. del conjunto.",
+   "novedades_legales": "no encontrado (constructora original sigue sin identificar).",
+   "avance_obra": "Entregado y habitado.",
+   "en_feria": "no encontrado",
+   "dudas_resueltas": [],
+   "dudas_abiertas": [
+    "Renta corta: ninguno de los 17 anuncios la ofrece.",
+    "Administracion real (341.000 a 709.000 en anuncios).",
+    "Estado de ascensores e impermeabilizacion; cuotas extraordinarias.",
+    "Proveedor de agua y alcantarillado."
+   ],
+   "preguntas_feria": [
+    "A Habitar Caribe o Inmobiliaria Cartagena: acta de la ultima asamblea y cuotas extraordinarias.",
+    "El reglamento de PH permite arriendo turistico?",
+    "Precio minimo del 71 m2 de la torre 11 (publicado desde nov-2024)."
+   ],
+   "veredicto_actualizado": "aceptable_con_verificaciones",
+   "comentario": "El apartamento de 2 alcobas mas barato del grupo (410-485 M) y el mas cercano a COTECMAR entre los aptos (43 min OSRM), pero sin renta corta y con edificios de 9-30 anos.",
+   "listados": [
+    {
+     "id_previo": null,
+     "condominio": "Puerta de las Americas",
+     "url": "https://www.fincaraiz.com.co/apartamento-en-venta-en-bahia-kristal-cartagena/193793599",
+     "precio_cop": 410000000,
+     "construido_m2": 63,
+     "lote_m2": null,
+     "alcobas": 2,
+     "banos": "1 + 1 hidromasaje",
+     "administracion_cop": "no indicado",
+     "publicado": "2026-05-25",
+     "actualizado_portal": "2026-06-11",
+     "fecha_visto": "2026-12-28",
+     "estado_vs_anterior": "nuevo en el estudio",
+     "nota": "Mi Inmobiliaria"
+    },
+    {
+     "id_previo": null,
+     "condominio": "Puerta de las Americas Torre 11",
+     "url": "https://www.fincaraiz.com.co/apartamento-en-venta-en-puerta-de-las-americas-cartagena/191744199",
+     "precio_cop": 450000000,
+     "construido_m2": 71,
+     "lote_m2": null,
+     "alcobas": 2,
+     "banos": 2,
+     "administracion_cop": 370000,
+     "publicado": "2024-11-29",
+     "actualizado_portal": "2026-07-06",
+     "fecha_visto": "2026-12-28",
+     "estado_vs_anterior": "activo, sin cambio",
+     "nota": "Habitar Caribe"
+    },
+    {
+     "id_previo": null,
+     "condominio": "Puerta de las Americas",
+     "url": "https://www.fincaraiz.com.co/apartamento-en-venta-en-puerta-de-las-americas-cartagena/10166097",
+     "precio_cop": 485000000,
+     "construido_m2": 75,
+     "lote_m2": null,
+     "alcobas": 2,
+     "banos": 2,
+     "administracion_cop": 341000,
+     "publicado": "2023-07-24",
+     "actualizado_portal": "2026-10-22",
+     "fecha_visto": "2026-12-28",
+     "estado_vs_anterior": "activo",
+     "nota": ""
+    },
+    {
+     "id_previo": null,
+     "condominio": "Puerta de las Americas",
+     "url": "https://www.fincaraiz.com.co/apartamento-en-venta-en-puerta-de-las-americas-cartagena/194220829",
+     "precio_cop": 485000000,
+     "construido_m2": 75,
+     "lote_m2": null,
+     "alcobas": 2,
+     "banos": 2,
+     "administracion_cop": "no indicado",
+     "publicado": "2026-09-07",
+     "actualizado_portal": "2026-09-08",
+     "fecha_visto": "2026-12-28",
+     "estado_vs_anterior": "activo",
+     "nota": "Inmobiliaria Cartagena"
+    },
+    {
+     "id_previo": null,
+     "condominio": "Puerta de las Americas",
+     "url": "https://www.fincaraiz.com.co/apartamento-en-venta-en-puerta-de-las-americas-cartagena/194030349",
+     "precio_cop": 550000000,
+     "construido_m2": 80,
+     "lote_m2": null,
+     "alcobas": 2,
+     "banos": 2,
+     "administracion_cop": "no indicado",
+     "publicado": "2026-07-24",
+     "actualizado_portal": "2026-10-07",
+     "fecha_visto": "2026-12-28",
+     "estado_vs_anterior": "activo",
+     "nota": ""
+    },
+    {
+     "id_previo": null,
+     "condominio": "Puerta de las Americas",
+     "url": "https://www.fincaraiz.com.co/apartamento-en-venta-en-cartagena-de-indias-cartagena/193704222",
+     "precio_cop": 580000000,
+     "construido_m2": 105,
+     "lote_m2": null,
+     "alcobas": 3,
+     "banos": 2,
+     "administracion_cop": 709000,
+     "publicado": "2026-05-04",
+     "actualizado_portal": "2026-07-16",
+     "fecha_visto": "2026-12-28",
+     "estado_vs_anterior": "activo",
+     "nota": ""
+    },
+    {
+     "id_previo": null,
+     "condominio": "Km 12 Via al Mar (barrio Puerta de las Americas en el portal; conjunto no nombrado)",
+     "url": "https://www.fincaraiz.com.co/apartamento-en-venta-en-pontezuela-cartagena/194177645",
+     "precio_cop": 580000000,
+     "construido_m2": 90,
+     "lote_m2": null,
+     "alcobas": 3,
+     "banos": 2,
+     "administracion_cop": 564000,
+     "publicado": "2026-08-28",
+     "actualizado_portal": "2026-08-28",
+     "fecha_visto": "2026-12-28",
+     "estado_vs_anterior": "nuevo en el estudio",
+     "nota": "Grupo Arenas"
+    }
+   ]
+  },
+  {
+   "slug": "castelo",
+   "nombre": "Conjunto Residencial Castelo (Prodesa, Serena del Mar)",
+   "cambios": [
+    {
+     "campo": "2 alc. mas barato",
+     "antes": "490 M (69 m2)",
+     "ahora": "490 M (69 m2), anuncio nuevo de Llave Maestra del 25-nov-2026",
+     "fuente": "https://www.fincaraiz.com.co/apartamento-en-venta-en-serena-del-mar-cartagena/194662925"
+    },
+    {
+     "campo": "oferta 2 alc.",
+     "antes": "490-550 M",
+     "ahora": "490-630 M en 13 anuncios; nuevo 600 M (65 m2, adm 500.000, Casa 360)",
+     "fuente": "https://www.fincaraiz.com.co/apartamento-en-venta-en-serena-del-mar-cartagena/194668677"
+    }
+   ],
+   "precio_actual": "2 alc.: 490 M (69 m2), 520 M (62 m2), 550 M (63-64 m2, 4 anuncios), 560 M (72 m2, adm 465.000), 570 M (69 m2), 600-630 M. 1 alc.: 430-620 M.",
+   "disponibilidad": "19 anuncios con 'Castelo/Castello' entre 430 y 680 M en fincaraiz (barrido de Serena del Mar 250-720 M, 28-dic).",
+   "novedades_legales": "No encontrado. Renta corta (regla nacional): sigue vigente el Decreto 1836/2021; el reglamento de PH debe autorizarla expresamente. MinCIT publico en 2026 un borrador que exigiria probarlo con el reglamento o una certificacion del administrador y RNT individual a nombre del propietario; segun El Universal (10-jul-2026) era un borrador, no expedido: https://www.eluniversal.com.co/cartagena/2026/07/10/que-pasara-con-los-airbnb-el-nuevo-decreto-que-alerta-a-los-gremios-turisticos-en-cartagena/ ; https://www.mincit.gov.co/normatividad/proyectos-de-normatividad/proyectos-de-decreto-2026/01-07-2026-mj-pd-rnt.aspx",
+   "avance_obra": "Entregado.",
+   "en_feria": "no encontrado",
+   "dudas_resueltas": [
+    "Renta corta: 4 anuncios la afirman ('permite rentas cortas', 'permiso para alquiler turistico via Airbnb y Booking' en https://www.fincaraiz.com.co/apartamento-en-venta-en-serena-del-mar-cartagena/192601655 ). Sigue siendo afirmacion del vendedor, no el reglamento."
+   ],
+   "dudas_abiertas": [
+    "Reglamento de PH con la clausula de vivienda turistica.",
+    "Agua en Serena del Mar: no se encontro ninguna alerta nueva en 2026 (los cortes de Acuacar del 21-23 dic-2026 fueron en otros barrios); Acuacar declaro superado el incidente de mayo-2025 el 5-jun-2025: https://www.eluniversal.com.co/cartagena/2025/06/05/incidente-en-serena-del-mar-fue-superado-aguas-de-cartagena/",
+    "Licencia de construccion: no encontrada."
+   ],
+   "preguntas_feria": [
+    "Pedir copia del reglamento de PH registrado o certificacion del administrador sobre vivienda turistica.",
+    "Administracion por coeficiente (anuncios 337.000-680.000).",
+    "Parqueadero con folio propio o asignado.",
+    "Si Prodesa va a la feria: queda alguna unidad nueva y a que precio."
+   ],
+   "veredicto_actualizado": "aceptable_con_verificaciones",
+   "comentario": "Precios estables (2 alc. desde 490 M). La renta corta es lo que mas anuncian los vendedores en Castelo. Trayecto ~45 min OSRM."
+  },
+  {
+   "slug": "zinnia",
+   "nombre": "Zinnia Club House (Mejia Villegas, Serena del Mar)",
+   "cambios": [
+    {
+     "campo": "Lista oficial",
+     "antes": "Tipo 1 563.805.000; Torre 8 en comercializacion",
+     "ahora": "igual (web MV 28-dic): desde 563.805.000; Torre 8 comercializacion, Torre 7 en construccion, Etapa 2 entrega inmediata",
+     "fuente": "https://mejiavillegas.com/proyectos/zinnia-club-house/"
+    },
+    {
+     "campo": "Reventa 2 alc. 83 m2",
+     "antes": "480-600 M",
+     "ahora": "540 M (adm 718.000), 550 M (nuevo 17-dic), 580 M (Torre 6 601B, nuevo 26-nov), 590 M, 600 M",
+     "fuente": "https://www.fincaraiz.com.co/apartamento-en-venta-en-serena-del-mar-cartagena/194758786"
+    }
+   ],
+   "precio_actual": "Reventa 2 alc.: 460 M (92 m2, dato dudoso), 480 M (76 m2, anuncio de 2023), 540-600 M (76-83 m2). 3 alc. 96 m2: 650 M (nuevo 17-dic). Nuevo de constructora: Tipo 1 563,8 M; Tipo 2 628,65 M.",
+   "disponibilidad": "10 anuncios de reventa entre 460 y 700 M; 2 nuevos de Llave Maestra el 17-dic.",
+   "novedades_legales": "No encontrado. Renta corta (regla nacional): sigue vigente el Decreto 1836/2021; el reglamento de PH debe autorizarla expresamente. MinCIT publico en 2026 un borrador que exigiria probarlo con el reglamento o una certificacion del administrador y RNT individual a nombre del propietario; segun El Universal (10-jul-2026) era un borrador, no expedido: https://www.eluniversal.com.co/cartagena/2026/07/10/que-pasara-con-los-airbnb-el-nuevo-decreto-que-alerta-a-los-gremios-turisticos-en-cartagena/ ; https://www.mincit.gov.co/normatividad/proyectos-de-normatividad/proyectos-de-decreto-2026/01-07-2026-mj-pd-rnt.aspx",
+   "avance_obra": "Etapa 2 entrega inmediata; Torre 7 en obra; Torre 8 en venta (sin fechas publicadas).",
+   "en_feria": "no encontrado",
+   "dudas_resueltas": [
+    "Agua en Serena del Mar: no se encontro ninguna alerta nueva en 2026 (los cortes de Acuacar del 21-23 dic-2026 fueron en otros barrios); Acuacar declaro superado el incidente de mayo-2025 el 5-jun-2025: https://www.eluniversal.com.co/cartagena/2025/06/05/incidente-en-serena-del-mar-fue-superado-aguas-de-cartagena/ No hay noticia nueva sobre Zinnia en 2026."
+   ],
+   "dudas_abiertas": [
+    "Informe de calidad de agua y limpieza de tanques posterior a may-2025.",
+    "Reglamento de PH y vivienda turistica (hay anuncios en Airbnb, ninguno de los 10 de venta lo dice).",
+    "Administracion alta (653.000-800.000)."
+   ],
+   "preguntas_feria": [
+    "A Mejia Villegas: precio de feria de Tipo 2 (76 m2) por debajo de 620 M y fecha de entrega de Torre 7.",
+    "Informe de calidad de agua del conjunto en 2026.",
+    "Clausula de vivienda turistica del reglamento.",
+    "Certificado sin hipoteca de mayor extension."
+   ],
+   "veredicto_actualizado": "aceptable_con_verificaciones",
+   "comentario": "Sin cambios relevantes. Reventas de 83 m2 a 540-580 M son el mejor tamano por precio en Serena del Mar, pero la administracion (~718.000) y el antecedente del agua pesan."
+  },
+  {
+   "slug": "trevi",
+   "nombre": "Trevi (Prodesa, Serena del Mar)",
+   "cambios": [
+    {
+     "campo": "2 alc. mas barato",
+     "antes": "395 M (reventa)",
+     "ahora": "415 M (54 m2, actualizado 19-dic) y 419 M (57 m2, adm 676.000)",
+     "fuente": "https://www.fincaraiz.com.co/apartamento-en-venta-en-serena-del-mar-cartagena/194429369"
+    },
+    {
+     "campo": "Nuevos anuncios dic-2026",
+     "antes": "-",
+     "ahora": "450 M 2 alc 49,46 m2 (Torre G 404) y 420 M 1 alc (Torre A 303), Inmobiliaria Cartagena, 7-dic",
+     "fuente": "https://www.fincaraiz.com.co/apartamento-en-venta-en-serena-del-mar-cartagena/194717761"
+    }
+   ],
+   "precio_actual": "2 alc.: 415-540 M (49-67 m2); mayoria 470-500 M por 58 m2. 1 alc.: 350-480 M.",
+   "disponibilidad": "20 anuncios con 'Trevi' entre 350 y 700 M el 28-dic.",
+   "novedades_legales": "No encontrado. Renta corta (regla nacional): sigue vigente el Decreto 1836/2021; el reglamento de PH debe autorizarla expresamente. MinCIT publico en 2026 un borrador que exigiria probarlo con el reglamento o una certificacion del administrador y RNT individual a nombre del propietario; segun El Universal (10-jul-2026) era un borrador, no expedido: https://www.eluniversal.com.co/cartagena/2026/07/10/que-pasara-con-los-airbnb-el-nuevo-decreto-que-alerta-a-los-gremios-turisticos-en-cartagena/ ; https://www.mincit.gov.co/normatividad/proyectos-de-normatividad/proyectos-de-decreto-2026/01-07-2026-mj-pd-rnt.aspx",
+   "avance_obra": "Entregado 100% (Prodesa).",
+   "en_feria": "no encontrado",
+   "dudas_resueltas": [
+    "Renta corta: 5 anuncios la afirman; uno condiciona 'sujeto a las disposiciones del reglamento de propiedad horizontal' (https://www.fincaraiz.com.co/apartamento-en-venta-en-serena-del-mar-cartagena/194630668 )."
+   ],
+   "dudas_abiertas": [
+    "Reglamento de PH sobre vivienda turistica.",
+    "Administracion muy dispersa (274.000-676.000).",
+    "Agua en Serena del Mar: no se encontro ninguna alerta nueva en 2026 (los cortes de Acuacar del 21-23 dic-2026 fueron en otros barrios); Acuacar declaro superado el incidente de mayo-2025 el 5-jun-2025: https://www.eluniversal.com.co/cartagena/2025/06/05/incidente-en-serena-del-mar-fue-superado-aguas-de-cartagena/"
+   ],
+   "preguntas_feria": [
+    "Pedir el reglamento o la certificacion del administrador sobre vivienda turistica.",
+    "Cuota de administracion real por coeficiente.",
+    "Parqueadero escriturado.",
+    "Si Prodesa tiene inventario nuevo de Trevi."
+   ],
+   "veredicto_actualizado": "aceptable_con_verificaciones",
+   "comentario": "Precios a la baja respecto a la lista de constructora (2 alc. 58 m2 ~470-500 M). Unidades chicas y trayecto 51 min OSRM."
+  },
+  {
+   "slug": "torrechiara",
+   "nombre": "Torrechiara Serena del Mar (Amarilo)",
+   "cambios": [
+    {
+     "campo": "Pagina de Amarilo",
+     "antes": "'Ultimas unidades', lista 460-695 M",
+     "ahora": "amarilo.com.co/proyecto/torrechiara responde 404 el 28-dic (no se confirma si se agoto)",
+     "fuente": "https://amarilo.com.co/proyecto/torrechiara"
+    },
+    {
+     "campo": "Reventa 2 alc.",
+     "antes": "510 M (60 m2)",
+     "ahora": "510 M (60 m2, adm 500.000); 77 m2 a 590 M (2 anuncios) y 650 M (Torre 3 Apto 304)",
+     "fuente": "https://www.fincaraiz.com.co/apartamento-en-venta-en-serena-del-mar-cartagena/194135854"
+    }
+   ],
+   "precio_actual": "2 alc.: 510 M (60 m2), 590-650 M (77 m2). 1 alc.: 320-435 M.",
+   "disponibilidad": "9 anuncios entre 320 y 650 M el 28-dic.",
+   "novedades_legales": "No encontrado. Renta corta (regla nacional): sigue vigente el Decreto 1836/2021; el reglamento de PH debe autorizarla expresamente. MinCIT publico en 2026 un borrador que exigiria probarlo con el reglamento o una certificacion del administrador y RNT individual a nombre del propietario; segun El Universal (10-jul-2026) era un borrador, no expedido: https://www.eluniversal.com.co/cartagena/2026/07/10/que-pasara-con-los-airbnb-el-nuevo-decreto-que-alerta-a-los-gremios-turisticos-en-cartagena/ ; https://www.mincit.gov.co/normatividad/proyectos-de-normatividad/proyectos-de-decreto-2026/01-07-2026-mj-pd-rnt.aspx",
+   "avance_obra": "Entregado.",
+   "en_feria": "no encontrado",
+   "dudas_resueltas": [],
+   "dudas_abiertas": [
+    "Renta corta: ninguno de los 9 anuncios la menciona.",
+    "Si Amarilo aun tiene unidades nuevas (pagina 404).",
+    "Agua en Serena del Mar: no se encontro ninguna alerta nueva en 2026 (los cortes de Acuacar del 21-23 dic-2026 fueron en otros barrios); Acuacar declaro superado el incidente de mayo-2025 el 5-jun-2025: https://www.eluniversal.com.co/cartagena/2025/06/05/incidente-en-serena-del-mar-fue-superado-aguas-de-cartagena/"
+   ],
+   "preguntas_feria": [
+    "Si Amarilo va a la feria: quedan unidades y a que precio.",
+    "Reglamento de PH sobre vivienda turistica.",
+    "Parqueadero en edificio: folio propio o asignacion."
+   ],
+   "veredicto_actualizado": "aceptable_con_verificaciones",
+   "comentario": "Bueno para vivir (Amarilo, administracion baja, ~47 min OSRM), debil para renta corta. Sin cambios de precio."
+  },
+  {
+   "slug": "capriella",
+   "nombre": "Conjunto Residencial Capriella (Prodesa, Serena del Mar)",
+   "cambios": [
+    {
+     "campo": "Nuevo anuncio barato",
+     "antes": "350 M era el minimo",
+     "ahora": "350 M sigue activo; nuevo 360 M (58 m2, adm 361.900, 'Disponible rentas cortas y Airbnb', 29-nov-2026)",
+     "fuente": "https://www.fincaraiz.com.co/apartamento-en-venta-en-serena-del-mar-cartagena/194679879"
+    }
+   ],
+   "precio_actual": "2 alc. 58 m2: 350-420 M; 72 m2: 490-590 M.",
+   "disponibilidad": "14 anuncios entre 350 y 590 M el 28-dic.",
+   "novedades_legales": "No encontrado. Renta corta (regla nacional): sigue vigente el Decreto 1836/2021; el reglamento de PH debe autorizarla expresamente. MinCIT publico en 2026 un borrador que exigiria probarlo con el reglamento o una certificacion del administrador y RNT individual a nombre del propietario; segun El Universal (10-jul-2026) era un borrador, no expedido: https://www.eluniversal.com.co/cartagena/2026/07/10/que-pasara-con-los-airbnb-el-nuevo-decreto-que-alerta-a-los-gremios-turisticos-en-cartagena/ ; https://www.mincit.gov.co/normatividad/proyectos-de-normatividad/proyectos-de-decreto-2026/01-07-2026-mj-pd-rnt.aspx",
+   "avance_obra": "Etapa 1 entregada segun anuncios; sin dato nuevo de las demas etapas.",
+   "en_feria": "no encontrado",
+   "dudas_resueltas": [
+    "Renta corta: 7 de 14 anuncios la afirman (p. ej. 'PERMITE LAS RENTAS CORTAS', 'el condominio permite rentas cortas'); sigue sin verse el reglamento."
+   ],
+   "dudas_abiertas": [
+    "Reglamento de PH.",
+    "Etapas y zonas comunes pendientes.",
+    "Ascensor en torres de 4 pisos.",
+    "Agua en Serena del Mar: no se encontro ninguna alerta nueva en 2026 (los cortes de Acuacar del 21-23 dic-2026 fueron en otros barrios); Acuacar declaro superado el incidente de mayo-2025 el 5-jun-2025: https://www.eluniversal.com.co/cartagena/2025/06/05/incidente-en-serena-del-mar-fue-superado-aguas-de-cartagena/"
+   ],
+   "preguntas_feria": [
+    "Reglamento de PH o certificacion del administrador sobre vivienda turistica.",
+    "Que etapas faltan y cuando.",
+    "Si las torres tienen ascensor."
+   ],
+   "veredicto_actualizado": "aceptable_con_verificaciones",
+   "comentario": "El mas barato (350-360 M por 2 alc.) y el que mas anuncia renta corta, pero el trayecto (53 min OSRM, 69-85 en pico) esta fuera del limite."
+  }
+ ]
+}

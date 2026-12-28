@@ -1,0 +1,325 @@
+{
+  "actualizado_el": "2026-12-28",
+  "proyectos": [
+    {
+      "slug": "reserva-90-nuo",
+      "nombre": "Reserva 90 NUO (Mejia Villegas, Via 90A)",
+      "cambios": [
+        {
+          "campo": "tope VIS aplicable",
+          "antes": "150 SMMLV 2026 = 262.635.750 COP, por debajo del 'desde 280 M' anunciado",
+          "ahora": "SMMLV 2027 = 1.927.746 COP (Decreto 1985 de 23-dic-2026, segun prensa); tope VIS 150 SMMLV 2027 = 289.161.900 COP. Cartagena esta entre las aglomeraciones con tope de 150 SMMLV. El precio de 280 M ya cabe bajo el tope; con escrituracion en 2028 el tope subira otra vez",
+          "fuente": "https://www.ciencuadras.com/blog/guia-para-comprar-vivienda/topes-vivienda-vis-2027-en-colombia-precios-y-smml"
+        },
+        {
+          "campo": "regla VIS en tramite",
+          "antes": "no registrado",
+          "ahora": "MinVivienda publico para comentarios un proyecto de decreto que fijaria la VIS en pesos sin indexacion automatica al salario minimo y unificaria el tope general en 135 SMMLV. Al 16-dic-2026 seguia siendo borrador",
+          "fuente": "https://www.elcolombiano.com/negocios/vivienda-vis-2027-nuevo-salario-minimo-precios-cuota-inicial-GI44911788"
+        },
+        {
+          "campo": "estructura de la promotora",
+          "antes": "Mejia Villegas Constructores S.A. como promotora",
+          "ahora": "El pie de pagina de mejiavillegas.com dice que Mejia Villegas es una marca autorizada que respalda proyectos, pero que cada proyecto lo ejecuta una sociedad responsable distinta. La sociedad que firma NUO no esta publicada",
+          "fuente": "https://www.mejiavillegas.com/"
+        },
+        {
+          "campo": "feria",
+          "antes": "no registrado",
+          "ahora": "Mejia Villegas Constructores expone en Home Caribe (4-6 ene 2027), no confirmado en el Museo Naval",
+          "fuente": "https://feriahomecaribe.com/"
+        }
+      ],
+      "precio_actual": "Desde 280.000.000 COP + parqueadero privado 40.000.000 COP (reserva90.com/nuo, consultado 2026-12-28; sin lista fechada). mejiavillegas.com sigue mostrando Reserva 90 'desde 320.000.000', 60,88 m2, 3 alcobas.",
+      "disponibilidad": "'NUEVO LANZAMIENTO' con registro en lista exclusiva (preventa). Fase 1 de Reserva 90 vendida. Unidades disponibles: no publicadas.",
+      "novedades_legales": "Sin licencia publicada todavia (no aparece en buscadores ni en la web). La web muestra la seccion 'Fiducia' con logo (Alianza Fiduciaria en la verificacion previa), sin tipo de contrato. Nuevo: Mejia Villegas aclara que actua como marca y que cada proyecto lo ejecuta otra sociedad, asi que hay que identificar la promotora real. Tope VIS 2027 = 289,16 M.",
+      "avance_obra": "No encontrado (sin fotos ni fecha de entrega publicadas).",
+      "en_feria": "no encontrado",
+      "dudas_resueltas": [
+        "Tope VIS: con el SMMLV 2027 (1.927.746) el tope de 150 SMMLV es 289.161.900 COP, mayor que los 280 M anunciados, asi que el precio pactado ya no queda por encima del tope."
+      ],
+      "dudas_abiertas": [
+        "Numero de licencia de construccion, curaduria y fecha.",
+        "Razon social y NIT de la sociedad promotora de NUO, distinta de la marca Mejia Villegas.",
+        "Contrato con Alianza Fiduciaria: tipo (encargo de preventa o patrimonio autonomo), punto de equilibrio y cuenta de recaudo.",
+        "Fecha de entrega y plan de pagos.",
+        "Si el parqueadero de 40 M se escritura aparte (fuera del tope VIS) y si califica con cesantias.",
+        "Factibilidad de Aguas de Cartagena y alcantarillado."
+      ],
+      "preguntas_feria": [
+        "¿Que sociedad (razon social y NIT) firma la promesa de NUO, y tiene ya licencia de construccion? Pidan numero y curaduria.",
+        "¿El encargo de Alianza Fiduciaria es de preventa? ¿Cual es el punto de equilibrio y en que cuenta consigno la separacion?",
+        "¿Fecha de entrega en la promesa, plan de pagos (separacion, cuota inicial, cuotas) y hay precio de feria en enero?",
+        "¿El precio queda fijo en pesos o sube con el SMMLV hasta 150 SMMLV a la escritura? ¿El parqueadero de 40 M tiene folio propio y se paga aparte?",
+        "¿Tienen factibilidad de Aguas de Cartagena y conexion a alcantarillado por escrito?"
+      ],
+      "veredicto_actualizado": "aceptable_con_verificaciones",
+      "comentario": "Mejora leve: el tope VIS 2027 (289 M) ya cubre los 280 M anunciados. Sigue sin licencia, entrega ni plan de pago publicados, y ahora consta que Mejia Villegas es solo la marca. Mejia Villegas expone en Home Caribe (4-6 ene), no confirmado en el Museo Naval. La feria del Museo Naval (Fincaraiz, 2 y 3 de enero de 2027, 10 am a 7 pm) solo anuncia 'descuentos exclusivos' en 'proyectos seleccionados' y no publica lista de expositores (https://amp.fincaraiz.com.co/fincaraiz-feria-de-cartagena/amp). Aparte, la Feria Home Caribe de El Universal (4 al 6 de enero de 2027, Claustro de las Animas, Centro de Convenciones) lista como expositores a Mareiwa Beach Club, Amarilo, Conaltura, San Martin Group, Mejia Villegas Constructores, Araujo y Segovia y Serena del Mar (https://feriahomecaribe.com/)."
+    },
+    {
+      "slug": "verdenzza",
+      "nombre": "Verdenzza Club Residencial (Etapa 1 Colinas de Verdenzza)",
+      "cambios": [
+        {
+          "campo": "sitio web",
+          "antes": "verdenzza.com propio",
+          "ahora": "verdenzza.com redirige (301) a verdenzza.conasel.com: el sitio lo aloja Conasel. La pagina ya no muestra precio ('Consultar precios y disponibilidad')",
+          "fuente": "https://verdenzza.conasel.com/es-co/"
+        },
+        {
+          "campo": "trayectoria de Conasel",
+          "antes": "empresa de ingenieria electrica sin vivienda entregada verificable",
+          "ahora": "El Universal (13-may-2025) nombra a Conasel S.A.S. entre cuatro constructoras con credito constructor del FNA para proyectos VIS en Cartagena y Turbaco. En Fincaraiz, Conasel Ingenieria S.A.S. publica tambien 'Vittoria VIS' (Canapote, desde 262 M). Ninguna entrega terminada documentada",
+          "fuente": "https://www.eluniversal.com.co/economica/2025/05/13/credito-constructor-del-fna-financia-cuatro-proyectos-vis-en-bolivar/"
+        }
+      ],
+      "precio_actual": "Desde 346.750.000 COP, 55 m2, 2 alcobas, 2 banos (Fincaraiz, publicado por Conasel Ingenieria S.A.S. hace ~5 meses; https://www.fincaraiz.com.co/proyectos-vivienda/verdenzza-club-residencial-de-la-zona-norte-de-cartagena-apartamentos-en-venta-en-cartagena/15018661). La web oficial ya no publica precio. Lista de diciembre 2026 o enero 2027: no encontrada.",
+      "disponibilidad": "Web: '80% de la Etapa 1 ya tiene dueno' y 'El proyecto alcanzo su punto de equilibrio'; 7 torres, 336 aptos. Futuras etapas sin detalle.",
+      "novedades_legales": "Licencia de construccion: sigue sin aparecer en seguimientopot ni en buscadores. Fiducia: la web sigue diciendo Fiduciaria Bogota con logo de Aval Fiduciaria. EFEL: sigue sin identificar.",
+      "avance_obra": "No encontrado (la web no publica fotos de obra; entrega anunciada 2S-2028 segun la verificacion previa).",
+      "en_feria": "no encontrado",
+      "dudas_resueltas": [
+        "Conasel es quien aloja y comercializa el proyecto (subdominio conasel.com) y tiene al menos un credito constructor VIS del FNA (2025), aunque sin entregas documentadas."
+      ],
+      "dudas_abiertas": [
+        "Numero de licencia de construccion y uso (vivienda) de las torres residenciales.",
+        "Agua y alcantarillado: factibilidad de Aguas de Cartagena o PTAR. Sin novedades; Acuacar avanza al 30% la conduccion Policarpa-Bellavista, que beneficiara a la Zona Norte (El Universal 5-dic-2026), pero no hay dato del proyecto.",
+        "Razon social y NIT de EFEL y proyectos entregados por los socios.",
+        "Parqueadero incluido o aparte y valor de administracion.",
+        "Nombre del fideicomiso y tipo de contrato (Fiduciaria Bogota/Aval)."
+      ],
+      "preguntas_feria": [
+        "¿Numero de licencia de construccion, curaduria y fecha? ¿Esta torre tiene licencia de uso vivienda (no la torre turistica)?",
+        "¿Me muestran la factibilidad de Aguas de Cartagena y como se conecta el alcantarillado (red o PTAR propia)?",
+        "¿Quien es EFEL (razon social y NIT) y que proyectos de vivienda han entregado Conasel o EFEL con escritura?",
+        "¿Nombre del fideicomiso en Fiduciaria Bogota/Aval, ya giraron recursos al constructor y cuando empieza la obra?",
+        "¿Precio de feria del tipo A de 55 m2, el parqueadero esta incluido y cual es la administracion estimada?"
+      ],
+      "veredicto_actualizado": "aceptable_con_verificaciones",
+      "comentario": "Sin cambio de fondo: el precio sigue en 346,75 M (ya no figura en la web oficial) y siguen faltando licencia, agua y alcantarillado, y la identidad de EFEL. Conasel aparece con credito FNA VIS, lo que mejora algo su perfil, pero sin entregas probadas. No se encontro participacion en ninguna de las dos ferias. La feria del Museo Naval (Fincaraiz, 2 y 3 de enero de 2027, 10 am a 7 pm) solo anuncia 'descuentos exclusivos' en 'proyectos seleccionados' y no publica lista de expositores (https://amp.fincaraiz.com.co/fincaraiz-feria-de-cartagena/amp). Aparte, la Feria Home Caribe de El Universal (4 al 6 de enero de 2027, Claustro de las Animas, Centro de Convenciones) lista como expositores a Mareiwa Beach Club, Amarilo, Conaltura, San Martin Group, Mejia Villegas Constructores, Araujo y Segovia y Serena del Mar (https://feriahomecaribe.com/)."
+    },
+    {
+      "slug": "botanika",
+      "nombre": "Botanika Serena del Mar (Grupo DAER / Promotora Botanika S.A.S.)",
+      "cambios": [
+        {
+          "campo": "parqueadero",
+          "antes": "contradictorio: web 'Parqueadero incluido' en el encabezado y nota (3) 'Estos precios no incluyen el valor del parqueadero'",
+          "ahora": "Sigue igual en la web oficial. LaHaus muestra 1 parqueadero en cada tipologia ('Un parqueadero por cada apartamento') sin opcion sin parqueadero. Sigue sin resolver por escrito",
+          "fuente": "https://botanikaserenadelmar.com/"
+        },
+        {
+          "campo": "plan de pagos",
+          "antes": "separacion 7 M, 30% en cuotas, 70% a la entrega",
+          "ahora": "La web anuncia 'Cuotas desde $5.990.000/mes'. LaHaus mantiene separacion 7 M y desistimiento 9% en preventa, que sube a 20% al declararse punto de equilibrio",
+          "fuente": "https://www.lahaus.com/pd/cartagena/botanika-serena-del-mar"
+        },
+        {
+          "campo": "reventa",
+          "antes": "630 M, 83 m2 (censo 2026-12-08)",
+          "ahora": "Mismo anuncio sigue activo: 630.000.000 COP, 83 m2, 2 alc, 2 banos, 1 parqueadero, administracion ~400.000 'en definicion', publicado 2-nov-2026, estado 'Usado' sin fecha de entrega ni escritura",
+          "fuente": "https://www.fincaraiz.com.co/apartamento-en-venta-en-serena-del-mar-cartagena/194492799"
+        }
+      ],
+      "precio_actual": "Web oficial: 'Desde $650 Millones COP', sin fecha, Etapa 4 en 'Lanzamiento Oficial'. LaHaus (consultado 2026-12-28, sin fecha de lista): B2 68 m2 583.152.378; B 68 m2 592.090.820; A2 71 m2 599.497.288; A 71 m2 608.931.226; F 68 m2 897.005.988; E 71 m2 915.018.746 COP. Reventa: 630 M por 83 m2. Lista de diciembre 2026 o enero 2027: no encontrada.",
+      "disponibilidad": "Etapa 4 en lanzamiento oficial. Unidades restantes no publicadas.",
+      "novedades_legales": "Sin novedades. Siguen vigentes los datos previos: licencias Curaduria 2 (Res. 0102/2024 etapas 1-2; Res. 0063/2025 etapas 3-4; PH etapa 1 Res. 0458 dic-2025), Alianza Fiduciaria y lote en Fideicomiso Parqueo Lote Botanika. No se encontraron quejas ni noticias nuevas.",
+      "avance_obra": "Entrega de la etapa 1 a propietarios: sigue sin confirmarse (no hay noticia, foto fechada ni anuncio de entrega de llaves). La reventa de 630 M figura como 'Usado' pero no dice si esta entregada. Etapa 4: entrega estimada dic-2027 (LaHaus).",
+      "en_feria": "no encontrado",
+      "dudas_resueltas": [],
+      "dudas_abiertas": [
+        "Si la etapa 1 ya se entrego y escrituro (fecha real).",
+        "Parqueadero incluido o no en los 583-650 M.",
+        "Lista de precios fechada de enero 2027.",
+        "Si el reglamento de PH permite renta corta (se vende como '100% residencial')."
+      ],
+      "preguntas_feria": [
+        "¿La etapa 1 ya se entrego y escrituro? ¿En que fecha, y cuantas familias viven ya ahi?",
+        "¿El precio de 583-650 M incluye el parqueadero? Necesito que lo pongan por escrito en la cotizacion.",
+        "¿Lista de precios de enero 2027 con fecha, descuento de feria y cuota mensual real (los 5,99 M/mes, a cuantos meses)?",
+        "¿Fecha contractual de entrega de la etapa 4 y penalidad si se atrasa? ¿Que dice la promesa del desistimiento (9%/20%)?",
+        "¿El reglamento de PH permite arriendo por dias?"
+      ],
+      "veredicto_actualizado": "aceptable_con_verificaciones",
+      "comentario": "Sin cambios relevantes: estructura legal solida (licencias y Alianza), pero la entrega de la etapa 1 sigue sin confirmarse y la contradiccion del parqueadero persiste. La ruta (52 min sin trafico, 68-83 en pico) excede el limite. Grupo DAER no aparece como expositor; Serena del Mar si expone en Home Caribe (4-6 ene). La feria del Museo Naval (Fincaraiz, 2 y 3 de enero de 2027, 10 am a 7 pm) solo anuncia 'descuentos exclusivos' en 'proyectos seleccionados' y no publica lista de expositores (https://amp.fincaraiz.com.co/fincaraiz-feria-de-cartagena/amp). Aparte, la Feria Home Caribe de El Universal (4 al 6 de enero de 2027, Claustro de las Animas, Centro de Convenciones) lista como expositores a Mareiwa Beach Club, Amarilo, Conaltura, San Martin Group, Mejia Villegas Constructores, Araujo y Segovia y Serena del Mar (https://feriahomecaribe.com/)."
+    },
+    {
+      "slug": "inawa",
+      "nombre": "Inawa Serena del Mar (Constructora Colpatria)",
+      "cambios": [
+        {
+          "campo": "precio portal",
+          "antes": "707.621.509 COP (API Colpatria actualizada 2026-10-23)",
+          "ahora": "El API y el micrositio siguen en 707.621.509 COP (Etapa 4, 73,17 m2; datetime 2026-10-23). Estrenarvivienda muestra 'desde' ~701.036.209 COP. No hay lista nueva",
+          "fuente": "https://www.estrenarvivienda.com/inawa/45133"
+        },
+        {
+          "campo": "reventas",
+          "antes": "570-620 M",
+          "ahora": "Anuncios de reventa entre ~615 y 750 M: 700 M (73 m2 amoblado, entregado 2026, Metrocuadrado), 720 M y 750 M amoblado (Fincaraiz)",
+          "fuente": "https://www.metrocuadrado.com/inmueble/venta-apartamento-cartagena-de-indias-na-2-habitaciones-3-banos-1-garajes/16525-M7297671"
+        }
+      ],
+      "precio_actual": "Desarrollador: desde 707.621.509 COP (Etapa 4, 73,17 m2) en el micrositio y API de Colpatria (sin cambio desde 23-oct-2026); estrenarvivienda ~701,0 M. La unica promocion visible es la de agosto ('Descuentos de hasta $30 Millones', feriaconstructoracolpatria.com), sin version de diciembre o enero. Reventas: ~615-750 M.",
+      "disponibilidad": "Etapa 4 en venta (de 6 etapas; 720 aptos). Unidades restantes no publicadas.",
+      "novedades_legales": "Sin novedades. Licencia de Inawa sigue sin localizarse. Alianza Fiduciaria (encargo de preventa) confirmada en estrenarvivienda.",
+      "avance_obra": "Etapa 4: entrega 3T-2027 (estrenarvivienda, 'puede variar'). Hay reventas descritas como entregadas en 2026 (etapas anteriores).",
+      "en_feria": "no encontrado",
+      "dudas_resueltas": [
+        "Etapas anteriores ya entregadas: hay reventas que declaran entrega en 2026 (Metrocuadrado), con lo que pasan de solo 'segun corredores' a anuncios concretos."
+      ],
+      "dudas_abiertas": [
+        "Numero de licencia de la Etapa 4.",
+        "Reglamento de PH y si permite vivienda turistica.",
+        "Reventa de 2 alcobas por 620 M o menos con escritura."
+      ],
+      "preguntas_feria": [
+        "¿Hay descuento o bono de feria en enero para la Etapa 4, como el de 30 M de agosto?",
+        "¿Numero de licencia de la Etapa 4 y certificacion de Alianza de que cumplio punto de equilibrio?",
+        "¿El reglamento de PH permite arriendo turistico (RNT)? Pidan copia.",
+        "¿Fecha de entrega contractual de la Etapa 4 y la administracion real por m2 (~3.528 COP/m2)?"
+      ],
+      "veredicto_actualizado": "aceptable_con_verificaciones",
+      "comentario": "Sin cambios: el precio del desarrollador (~701-708 M) sigue fuera del tope de 620 M y las reventas subieron a ~700-750 M, lo que empeora la opcion de reventa barata. La ruta sigue siendo la mas larga (~52 min sin trafico). Colpatria no aparece en ninguna de las dos listas de feria. La feria del Museo Naval (Fincaraiz, 2 y 3 de enero de 2027, 10 am a 7 pm) solo anuncia 'descuentos exclusivos' en 'proyectos seleccionados' y no publica lista de expositores (https://amp.fincaraiz.com.co/fincaraiz-feria-de-cartagena/amp). Aparte, la Feria Home Caribe de El Universal (4 al 6 de enero de 2027, Claustro de las Animas, Centro de Convenciones) lista como expositores a Mareiwa Beach Club, Amarilo, Conaltura, San Martin Group, Mejia Villegas Constructores, Araujo y Segovia y Serena del Mar (https://feriahomecaribe.com/)."
+    },
+    {
+      "slug": "strada",
+      "nombre": "Strada (Prodesa)",
+      "cambios": [],
+      "precio_actual": "Sin cambio frente a dic-2026 (estrenarvivienda, consultado 2026-12-28): 1 hab 42,61 m2 412 M; 1 hab 56,42 m2 549 M; 2 hab 60,34 m2 585 M; 2 hab 77,33 m2 683 M; 1 parqueadero en cada tipologia. Sin promocion publicada. prodesa.com no muestra precios.",
+      "disponibilidad": "En construccion; unidades restantes no publicadas.",
+      "novedades_legales": "Sin novedades. Fiduciaria Credicorp Capital (estrenarvivienda). Licencia de Strada: sigue sin localizarse.",
+      "avance_obra": "En construccion por etapas; prodesa.com repite que 'las areas comunes y equipamientos' se entregan de forma progresiva. Fecha final 2028-12-31 segun la verificacion previa.",
+      "en_feria": "no encontrado",
+      "dudas_resueltas": [],
+      "dudas_abiertas": [
+        "Licencia, etapa y fecha de entrega de cada unidad.",
+        "Reglamento de PH con la autorizacion de renta corta por escrito.",
+        "Giro de cesantias de Caja Honor a Credicorp Capital Fiduciaria."
+      ],
+      "preguntas_feria": [
+        "¿Precio de feria del 2 hab de 60 m2 (hoy 585 M) y el parqueadero esta incluido?",
+        "¿En que etapa esta la unidad, cual es la fecha de entrega en la promesa y que penalidad hay por retraso?",
+        "¿El reglamento de PH permite Airbnb? Pidan el articulo exacto.",
+        "¿Numero de licencia de construccion de Strada?"
+      ],
+      "veredicto_actualizado": "aceptable_con_verificaciones",
+      "comentario": "Sin cambios en precio ni en datos legales. Prodesa no aparece en las listas de feria encontradas. Solo conviene si se prioriza la renta corta. La feria del Museo Naval (Fincaraiz, 2 y 3 de enero de 2027, 10 am a 7 pm) solo anuncia 'descuentos exclusivos' en 'proyectos seleccionados' y no publica lista de expositores (https://amp.fincaraiz.com.co/fincaraiz-feria-de-cartagena/amp). Aparte, la Feria Home Caribe de El Universal (4 al 6 de enero de 2027, Claustro de las Animas, Centro de Convenciones) lista como expositores a Mareiwa Beach Club, Amarilo, Conaltura, San Martin Group, Mejia Villegas Constructores, Araujo y Segovia y Serena del Mar (https://feriahomecaribe.com/)."
+    },
+    {
+      "slug": "san-marco",
+      "nombre": "San Marco Serena del Mar (Amarilo)",
+      "cambios": [
+        {
+          "campo": "lista de precios en la web",
+          "antes": "Amarilo publicaba precios por tipologia (60 m2 558 M; 76 m2 758 M; 94 m2 926 M; 104 m2 1.030 M; 115 m2 1.100 M)",
+          "ahora": "La pagina de Amarilo ya solo muestra areas y tipologias ('Desde: 60 m2'), sin precios. Fincaraiz mantiene 'desde 558.000.000' (1 hab, 60 m2) y Ciencuadras 740 M (77 m2, sin fecha)",
+          "fuente": "https://amarilo.com.co/proyecto/san-marco-serena-del-mar"
+        },
+        {
+          "campo": "feria",
+          "antes": "no registrado",
+          "ahora": "Amarilo expone en Home Caribe (4-6 ene 2027), no confirmado en el Museo Naval",
+          "fuente": "https://feriahomecaribe.com/"
+        }
+      ],
+      "precio_actual": "No publicado en la web de Amarilo (2026-12-28). Referencias: Fincaraiz desde 558.000.000 COP (60 m2, 1 hab; https://www.fincaraiz.com.co/proyectos-vivienda/san-marco-apartamentos-en-venta-en-serena-del-mar-cartagena/10806437); Ciencuadras 740 M (77 m2).",
+      "disponibilidad": "Amarilo: 'Primer semestre de 2029 - inicio de Obra - Etapa 1 - Proximo a punto de equilibrio - Etapa 2'.",
+      "novedades_legales": "Sin novedades: licencia Res. 0119 de 3-abr-2025 (Curaduria 2). Fiduciaria sigue sin publicarse.",
+      "avance_obra": "Etapa 1 en inicio de obra; entrega primer semestre de 2029.",
+      "en_feria": "no encontrado",
+      "dudas_resueltas": [],
+      "dudas_abiertas": [
+        "Fiduciaria y tipo de encargo.",
+        "Parqueadero incluido.",
+        "Factibilidad de acueducto vigente para el lote."
+      ],
+      "preguntas_feria": [
+        "¿Que fiduciaria administra los recursos de la Etapa 2 y cual es el punto de equilibrio?",
+        "¿Precio de feria del 2 alcobas de 76 m2: baja de 620 M?",
+        "¿El parqueadero esta incluido?",
+        "¿Fecha de entrega contractual de la Etapa 2 (despues de 2029)?"
+      ],
+      "veredicto_actualizado": "descartar",
+      "comentario": "Sigue fuera del presupuesto para 2 alcobas y con entrega en 2029; ahora ni siquiera publica precios. Solo vale preguntar en el stand de Amarilo de Home Caribe (4-6 ene) si hay un descuento que deje el 76 m2 por debajo de 620 M. La feria del Museo Naval (Fincaraiz, 2 y 3 de enero de 2027, 10 am a 7 pm) solo anuncia 'descuentos exclusivos' en 'proyectos seleccionados' y no publica lista de expositores (https://amp.fincaraiz.com.co/fincaraiz-feria-de-cartagena/amp). Aparte, la Feria Home Caribe de El Universal (4 al 6 de enero de 2027, Claustro de las Animas, Centro de Convenciones) lista como expositores a Mareiwa Beach Club, Amarilo, Conaltura, San Martin Group, Mejia Villegas Constructores, Araujo y Segovia y Serena del Mar (https://feriahomecaribe.com/)."
+    },
+    {
+      "slug": "foresta-reservado",
+      "nombre": "Foresta Reservado",
+      "cambios": [
+        {
+          "campo": "web oficial",
+          "antes": "precios y avances mensuales publicados",
+          "ahora": "La web muestra 'Precios Desde $ 0 COP' (campo vacio), etapas: 1 'Exitosa', 2 'En construccion', 3 'En lanzamiento'. La linea de tiempo de obra va de dic-2025 a ago-2026, pero solo hay fotos hasta ene-2026",
+          "fuente": "https://forestareservado.com/"
+        },
+        {
+          "campo": "reventas de la etapa 1",
+          "antes": "120 m2 terminada 730-750 M",
+          "ahora": "Siguen activos dos anuncios de Habitar Caribe: 730 M (120 m2, lote 150, publicado 18-sep-2025) y 750 M (120 m2, lote 150, publicado 28-sep-2026). Ninguno dice si la casa esta escriturada ni de que etapa es (ambos figuran como 'Usado')",
+          "fuente": "https://www.fincaraiz.com.co/casa-en-venta-en-punta-canoa-cartagena/194324749"
+        }
+      ],
+      "precio_actual": "Etapa 3 sin cambio (Fincaraiz 191744007, 'Ultimas unidades disponibles'): casa 120 m2 obra gris desde 730 M, terminada desde 790 M; casa 235 m2 1.594 M obra gris, 1.660 M terminada. Plan: 10% en 6 cuotas (sep-2026 a feb-2027), 20% en obra, 70% contra entrega y escritura. Reventa 120 m2: 730-750 M. Otro anuncio de 107 m2 en 814.393.125 COP (192292602). Lista de diciembre 2026 o enero 2027: no encontrada.",
+      "disponibilidad": "Etapa 3: 'ultimas unidades' (anuncio). Etapa 1 vendida.",
+      "novedades_legales": "Sin novedades: licencia 0106 de 2026 (etapa 2) y Res. 0326/2023. Licencia de la etapa 3: sigue sin encontrarse. Fiducia Alianza. JAER Group sigue sin NIT publico.",
+      "avance_obra": "Etapa 2 en construccion; la web solo tiene fotos de avance hasta ene-2026 (la verificacion previa vio hasta ago-2026). Entregas de la etapa 3: 3-A feb-2028 y 3-B oct-2028.",
+      "en_feria": "no encontrado",
+      "dudas_resueltas": [],
+      "dudas_abiertas": [
+        "Reventa de etapa 1 con escritura: ningun anuncio la confirma.",
+        "Licencia de la etapa 3.",
+        "Agua y alcantarillado (Aguas de Cartagena o planta propia).",
+        "Razon social y NIT de JAER Group."
+      ],
+      "preguntas_feria": [
+        "¿Hay casas de 120 m2 de la etapa 1 ya escrituradas en reventa? Pidan el certificado de tradicion. Sirve para usar Caja Honor de inmediato.",
+        "¿Numero de licencia de la etapa 3 y si la Res. 0106/2026 cubre la etapa 2 completa?",
+        "¿De donde viene el agua (Aguas de Cartagena o pozo/carrotanque) y hay PTAR propia?",
+        "¿Razon social y NIT de JAER Group, y carta de Alianza con el numero de encargo?",
+        "¿Precio de feria de la casa 120 m2 en obra gris: baja de 700 M?"
+      ],
+      "veredicto_actualizado": "aceptable_con_verificaciones",
+      "comentario": "Sin cambios de precio; la web empeoro (precio en $0 y fotos de avance hasta ene-2026). Sigue siendo la unica casa de 2 pisos con licencia y fiducia en este grupo, pero por encima de 620 M. Lo comercializa Inmobiliaria Segrera Mutis (expositor previo de la Feria Tu Casa); no aparece en las listas de enero. La feria del Museo Naval (Fincaraiz, 2 y 3 de enero de 2027, 10 am a 7 pm) solo anuncia 'descuentos exclusivos' en 'proyectos seleccionados' y no publica lista de expositores (https://amp.fincaraiz.com.co/fincaraiz-feria-de-cartagena/amp). Aparte, la Feria Home Caribe de El Universal (4 al 6 de enero de 2027, Claustro de las Animas, Centro de Convenciones) lista como expositores a Mareiwa Beach Club, Amarilo, Conaltura, San Martin Group, Mejia Villegas Constructores, Araujo y Segovia y Serena del Mar (https://feriahomecaribe.com/)."
+    },
+    {
+      "slug": "sunno-blue-homes",
+      "nombre": "Sunno Blue Homes & Suites",
+      "cambios": [
+        {
+          "campo": "uso declarado",
+          "antes": "ambiguo (Ciencuadras: vivienda No VIS; web: condominio vacacional con operacion hotelera)",
+          "ahora": "Araujo y Segovia (dic-2026) lo describe como 'Vivienda vacacional' de uso residencial que se puede alternar con renta corta. Sigue sin licencia que lo confirme",
+          "fuente": "https://www.araujoysegovia.com/proyectos/cartagena/sunno-blue-homes-zona-norte-cartagena/"
+        },
+        {
+          "campo": "feria",
+          "antes": "no registrado",
+          "ahora": "Araujo y Segovia (comercializador) expone en Home Caribe (4-6 ene 2027), no confirmado en el Museo Naval",
+          "fuente": "https://feriahomecaribe.com/"
+        }
+      ],
+      "precio_actual": "684.166.248 a 1.176.000.000 COP, areas 79,5-148,9 m2 (Araujo y Segovia, consultado 2026-12-28; sin cambio). Plan de pagos y lista por unidad: no publicados.",
+      "disponibilidad": "Etapa 1 (92 casas) en venta; unidades restantes no publicadas.",
+      "novedades_legales": "Licencia y uso de suelo: siguen sin encontrarse (busqueda en seguimientopot y buscadores, 2026-12-28). Alianza Fiduciaria sin cambios.",
+      "avance_obra": "La web tiene fotos de avance mensuales hasta noviembre de 2026 (19 fotos), sin porcentaje. Entrega: no publicada en la web (30-mar-2028 segun Ciencuadras 2024).",
+      "en_feria": "no encontrado",
+      "dudas_resueltas": [],
+      "dudas_abiertas": [
+        "Numero de licencia, curaduria y uso (vivienda o turistico/hotelero).",
+        "Si el reglamento obliga a un operador de renta unico y su comision.",
+        "Agua y alcantarillado.",
+        "Razon social y NIT de Ikon Constructora y de la promotora."
+      ],
+      "preguntas_feria": [
+        "¿Numero de licencia de construccion y que uso dice (vivienda o hotelero/turistico)? Sin uso vivienda no sirven las cesantias de Caja Honor.",
+        "¿El reglamento obliga a usar un operador de renta? ¿Cual y con que comision?",
+        "¿Lista de precios de enero, plan de pagos y si alguna casa de 3 alcobas baja de 620 M?",
+        "¿Fecha de entrega en la promesa y fuente de agua y alcantarillado?",
+        "¿Razon social y NIT de la promotora y de Ikon Constructora?"
+      ],
+      "veredicto_actualizado": "riesgoso",
+      "comentario": "Sin cambios de fondo: la obra avanza (fotos de nov-2026), pero la licencia y el uso siguen sin verificarse y el precio de entrada (684 M) supera el tope. Si va a Home Caribe, el stand de Araujo y Segovia es donde pedir la licencia. La feria del Museo Naval (Fincaraiz, 2 y 3 de enero de 2027, 10 am a 7 pm) solo anuncia 'descuentos exclusivos' en 'proyectos seleccionados' y no publica lista de expositores (https://amp.fincaraiz.com.co/fincaraiz-feria-de-cartagena/amp). Aparte, la Feria Home Caribe de El Universal (4 al 6 de enero de 2027, Claustro de las Animas, Centro de Convenciones) lista como expositores a Mareiwa Beach Club, Amarilo, Conaltura, San Martin Group, Mejia Villegas Constructores, Araujo y Segovia y Serena del Mar (https://feriahomecaribe.com/)."
+    }
+  ]
+}

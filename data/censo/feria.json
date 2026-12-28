@@ -1,0 +1,111 @@
+{
+  "generated_at": "2026-12-28",
+  "proyectos": [
+    {
+      "slug": "mar-de-kairos",
+      "nombre": "Mar de Kairos",
+      "variantes_nombre": [
+        "Mar de Kairos Cartagena",
+        "MDK",
+        "Kairos Beach Club"
+      ],
+      "tipo": "lote",
+      "desarrollador": "no encontrado (la web solo muestra el logo \"Palmarés\" bajo el rótulo \"Promotora\")",
+      "promotora": "Palmarés (solo logo; razón social no encontrada)",
+      "constructora": "no encontrado",
+      "nit": null,
+      "macroproyecto": "ninguno",
+      "ubicacion": "Punta Canoa, Zona Norte de Cartagena, frente al mar. Sala de ventas: Carrera 3 # 8-52, piso 2, Bocagrande.",
+      "lat": 10.5719722,
+      "lon": -75.497,
+      "fuente_coordenadas": "Enlace Waze del sitio oficial mardekairos.com; Nominatim lo ubica en Punta de Canoa, Cartagena",
+      "antes_del_peaje": true,
+      "estado": "preventa",
+      "entrega": "no encontrado",
+      "lanzamiento": "no encontrado (brochure fechado 2025-11; web activa en 2026)",
+      "unidades_total": null,
+      "precio_desde_cop": 250000000,
+      "precio_hasta_cop": null,
+      "fecha_precio": "2026 (web mardekairoscartagena.com dice desde 250 M y en otro bloque desde 260 M; mardekairos.com dice desde 260 M; el formulario ofrece rangos hasta 500 M)",
+      "area_desde_m2": 200,
+      "area_hasta_m2": 552,
+      "precio_m2_cop": 1250000,
+      "habitaciones": "n/a (lote)",
+      "tipologias": [
+        "lote urbanizado aterrazado frente al mar 200-552 m2"
+      ],
+      "forma_pago": "Separación desde 5 M COP; financiación propia con la promotora en cuotas flexibles (\"negociación que se adapta a tu realidad\"). Sin crédito bancario ni fiducia mencionados.",
+      "fiducia": "no encontrado",
+      "licencia": "no encontrado",
+      "amenidades": [
+        "Kairos Beach Club con acceso directo a playa",
+        "Kairos Social Center (BBQ, bar social, cine al aire libre)",
+        "Vital Kairos (zona de bienestar, zona zen, gimnasio)",
+        "4 piscinas",
+        "canchas",
+        "zonas infantiles",
+        "más de 20 amenidades anunciadas"
+      ],
+      "distancia_mar": "0 m (primera línea de playa según la promotora)",
+      "renta_corta": "si",
+      "administracion_cop": null,
+      "sitio_web": "https://mardekairos.com/",
+      "instagram": "https://www.instagram.com/mardekairos/",
+      "fuentes": [
+        "https://mardekairos.com/",
+        "https://mardekairoscartagena.com/",
+        "https://mardekairos.com/wp-content/uploads/2025/11/MAR-DE-KAIROS-BROCHURE-UPD.pdf",
+        "https://cartagena.events/evento/2956/que-hacer-en-cartagena-feria-de-vivienda-y-finca-raiz-showroom-de-propiedades-evento-cultural-2027-01-eventos-cartagena",
+        "https://conurbano.co/proyecto/mar-de-kairos/ (indexada en buscador como comercializadora VIVE CU / Conurbano; no se pudo abrir desde esta sesión)"
+      ],
+      "ruta_cotecmar": {
+        "km": 45.8,
+        "min_sin_trafico": 54,
+        "min_hora_pico_estimado": "75-90 (cruza Anillo Vial, Crespo/centro y Mamonal)"
+      },
+      "alertas": [
+        "Mismo patrón que Altorena, Veranorte, Vantto y LOOM: lotes sobre planos con pago directo a la promotora, sin fiducia ni licencia publicadas.",
+        "La promotora no se identifica con razón social ni NIT en ninguna página oficial; solo un logo \"Palmarés\".",
+        "Lote solo: las cesantías de Caja Honor exigen uso de vivienda; para lote se necesitaría luego un crédito de construcción.",
+        "Trayecto ~54 min sin tráfico a COTECMAR: en el límite superior del rango aceptable (40-50 min); en hora pico probablemente supera 1 hora.",
+        "Lote frente al mar: verificar franja de bajamar y playa (bien de uso público, DIMAR) y retiro costero; verificar el riesgo de erosión costera en Punta Canoa."
+      ],
+      "dudas": [
+        "Razón social y NIT de la promotora \"Palmarés\"; representante legal; fecha de constitución (RUES).",
+        "Fiducia de preventa o encargo fiduciario: ¿existe? ¿Con qué entidad?",
+        "Licencia de urbanismo o parcelación (número, curaduría, fecha) y folio de matrícula del predio madre.",
+        "Número total de lotes: el masterplan (render) numera aproximadamente 270 lotes; no confirmado en texto.",
+        "Fecha de entrega de las obras de urbanismo y del beach club; ¿lote escriturable individualmente?",
+        "Diferencia de precio 250 M vs 260 M entre las dos webs y precio real de lotes de primera línea.",
+        "Si las obras de urbanismo y el reglamento permiten construir casa de 2 pisos y renta corta."
+      ],
+      "imagenes": [
+        {
+          "archivo": "assets/proyectos/mar-de-kairos/logo.png",
+          "tipo": "logo",
+          "url_origen": "https://mardekairoscartagena.com/wp-content/uploads/2026/08/Logo-color-MK-New-1024x169.png",
+          "descripcion": "Logo a color de Mar de Kairos"
+        },
+        {
+          "archivo": "assets/proyectos/mar-de-kairos/foto1.jpg",
+          "tipo": "zona_comun",
+          "url_origen": "https://mardekairoscartagena.com/wp-content/uploads/2026/10/Kairos-Beach-Club.jpg",
+          "descripcion": "Render del Kairos Beach Club"
+        },
+        {
+          "archivo": "assets/proyectos/mar-de-kairos/foto2.jpg",
+          "tipo": "render",
+          "url_origen": "https://mardekairoscartagena.com/wp-content/uploads/2026/08/Mar-de-kairos.webp",
+          "descripcion": "Render aéreo al atardecer: club de playa, piscinas y villas en terrazas"
+        },
+        {
+          "archivo": "assets/proyectos/mar-de-kairos/foto3.jpg",
+          "tipo": "plano",
+          "url_origen": "https://mardekairos.com/wp-content/uploads/2025/07/MAR-DE-KAIROS-IMPLANTACION-NUEVA-CASAS.jpg",
+          "descripcion": "Implantación / masterplan de lotes numerados frente a la playa"
+        }
+      ],
+      "ya_en_base": false
+    }
+  ]
+}

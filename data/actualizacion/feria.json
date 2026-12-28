@@ -1,0 +1,161 @@
+{
+  "actualizado_el": "2026-12-28",
+  "feria": {
+    "nombre": "Feria Fincaraíz Cartagena – Museo Naval (marca en piezas: \"Feria Fincaraiz – Showroom de propiedades\"; los expositores la anuncian como \"Feria de Vivienda y Finca Raíz\")",
+    "fechas": "sábado 2 y domingo 3 de enero de 2027",
+    "horario": "10:00 a.m. a 7:00 p.m. según Fincaraíz (página de registro y post de Instagram). El stand de Mar de Kairos anuncia 9:00 a.m. a 6:00 p.m.: hay discrepancia, confirmar.",
+    "lugar": "Museo Naval del Caribe, Centro Histórico, Cartagena de Indias. Dirección publicada: Calle San Juan de Dios #3-62 (agenda cartagena.events); la edición de enero de 2025 de Fincaraíz en la misma sede citaba Calle 31 #3-26 (El Universal). Salón o piso no publicado.",
+    "organizador": "Fincaraíz (portal inmobiliario). La página de registro no nombra una razón social organizadora; la pieza oficial lleva solo la marca Fincaraíz. Antecedente: Fincaraíz hizo el \"Cartagena Living Fest\" en el Museo Naval del 3 al 5 de enero de 2025.",
+    "entrada": "Gratuita con registro previo (formulario: nombre, correo, teléfono y autorización de datos para contacto comercial). Registro: https://amp.fincaraiz.com.co/fincaraiz-feria-de-cartagena/amp",
+    "fuentes": [
+      "https://amp.fincaraiz.com.co/fincaraiz-feria-de-cartagena/amp",
+      "https://www.fincaraiz.com.co/blog/ (feed de Instagram de Fincaraíz con el post de la feria, publicado ~23-dic-2026)",
+      "https://cartagena.events/evento/2956/que-hacer-en-cartagena-feria-de-vivienda-y-finca-raiz-showroom-de-propiedades-evento-cultural-2027-01-eventos-cartagena",
+      "https://www.eluniversal.com.co/informe-empresarial/2024/12/23/cartagena-living-fest-oportunidades-inmobiliarias-en-colombia-y-el-extranjero/"
+    ]
+  },
+  "expositores": [
+    {
+      "nombre": "Mar de Kairos",
+      "tipo": "proyecto",
+      "slug_catalogo": null,
+      "zona": "Punta Canoa, Zona Norte (antes del Peaje Marahuaco)",
+      "notas": "Stand Nº 8. Lotes urbanizados y aterrazados frente al mar, 200 a 552 m2, desde 250-260 M COP, separación desde 5 M COP, financiación directa con la promotora. Promotora mostrada solo con el logo \"Palmarés\"; razón social, NIT, fiducia y licencia no publicadas. Proyecto NUEVO para el catálogo (ver proyectos_nuevos).",
+      "fuente": "https://cartagena.events/evento/2956/que-hacer-en-cartagena-feria-de-vivienda-y-finca-raiz-showroom-de-propiedades-evento-cultural-2027-01-eventos-cartagena"
+    },
+    {
+      "nombre": "Fincaraíz (organizador; asesoría y \"proyectos seleccionados\")",
+      "tipo": "entidad",
+      "slug_catalogo": null,
+      "zona": "n/a",
+      "notas": "Promete \"descuentos exclusivos solo disponibles durante la feria\", \"proyectos seleccionados con alto potencial de valorización\" y asesoría personalizada, sin nombrar proyectos, montos ni porcentajes.",
+      "fuente": "https://amp.fincaraiz.com.co/fincaraiz-feria-de-cartagena/amp"
+    }
+  ],
+  "proyectos_nuevos": [
+    {
+      "slug": "mar-de-kairos",
+      "nombre": "Mar de Kairos",
+      "variantes_nombre": ["Mar de Kairos Cartagena", "MDK", "Kairos Beach Club"],
+      "tipo": "lote",
+      "desarrollador": "no encontrado (la web solo muestra el logo \"Palmarés\" bajo el rótulo \"Promotora\")",
+      "promotora": "Palmarés (solo logo; razón social no encontrada)",
+      "constructora": "no encontrado",
+      "nit": null,
+      "macroproyecto": "ninguno",
+      "ubicacion": "Punta Canoa, Zona Norte de Cartagena, frente al mar. Sala de ventas: Carrera 3 # 8-52, piso 2, Bocagrande.",
+      "lat": 10.5719722,
+      "lon": -75.497,
+      "fuente_coordenadas": "Enlace Waze del sitio oficial mardekairos.com; Nominatim lo ubica en Punta de Canoa, Cartagena",
+      "antes_del_peaje": true,
+      "estado": "preventa",
+      "entrega": "no encontrado",
+      "lanzamiento": "no encontrado (brochure fechado 2025-11; web activa en 2026)",
+      "unidades_total": null,
+      "precio_desde_cop": 250000000,
+      "precio_hasta_cop": null,
+      "fecha_precio": "2026 (web mardekairoscartagena.com dice desde 250 M y en otro bloque desde 260 M; mardekairos.com dice desde 260 M; el formulario ofrece rangos hasta 500 M)",
+      "area_desde_m2": 200,
+      "area_hasta_m2": 552,
+      "precio_m2_cop": 1250000,
+      "habitaciones": "n/a (lote)",
+      "tipologias": ["lote urbanizado aterrazado frente al mar 200-552 m2"],
+      "forma_pago": "Separación desde 5 M COP; financiación propia con la promotora en cuotas flexibles (\"negociación que se adapta a tu realidad\"). Sin crédito bancario ni fiducia mencionados.",
+      "fiducia": "no encontrado",
+      "licencia": "no encontrado",
+      "amenidades": ["Kairos Beach Club con acceso directo a playa", "Kairos Social Center (BBQ, bar social, cine al aire libre)", "Vital Kairos (zona de bienestar, zona zen, gimnasio)", "4 piscinas", "canchas", "zonas infantiles", "más de 20 amenidades anunciadas"],
+      "distancia_mar": "0 m (primera línea de playa según la promotora)",
+      "renta_corta": "si",
+      "administracion_cop": null,
+      "sitio_web": "https://mardekairos.com/",
+      "instagram": "https://www.instagram.com/mardekairos/",
+      "fuentes": [
+        "https://mardekairos.com/",
+        "https://mardekairoscartagena.com/",
+        "https://mardekairos.com/wp-content/uploads/2025/11/MAR-DE-KAIROS-BROCHURE-UPD.pdf",
+        "https://cartagena.events/evento/2956/que-hacer-en-cartagena-feria-de-vivienda-y-finca-raiz-showroom-de-propiedades-evento-cultural-2027-01-eventos-cartagena",
+        "https://conurbano.co/proyecto/mar-de-kairos/ (indexada en buscador como comercializadora VIVE CU / Conurbano; no se pudo abrir desde esta sesión)"
+      ],
+      "ruta_cotecmar": {"km": 45.8, "min_sin_trafico": 54, "min_hora_pico_estimado": "75-90 (cruza Anillo Vial, Crespo/centro y Mamonal)"},
+      "alertas": [
+        "Mismo patrón que Altorena, Veranorte, Vantto y LOOM: lotes sobre planos con pago directo a la promotora, sin fiducia ni licencia publicadas.",
+        "La promotora no se identifica con razón social ni NIT en ninguna página oficial; solo un logo \"Palmarés\".",
+        "Lote solo: las cesantías de Caja Honor exigen uso de vivienda; para lote se necesitaría luego un crédito de construcción.",
+        "Trayecto ~54 min sin tráfico a COTECMAR: en el límite superior del rango aceptable (40-50 min); en hora pico probablemente supera 1 hora.",
+        "Lote frente al mar: verificar franja de bajamar y playa (bien de uso público, DIMAR) y retiro costero; verificar el riesgo de erosión costera en Punta Canoa."
+      ],
+      "dudas": [
+        "Razón social y NIT de la promotora \"Palmarés\"; representante legal; fecha de constitución (RUES).",
+        "Fiducia de preventa o encargo fiduciario: ¿existe? ¿Con qué entidad?",
+        "Licencia de urbanismo o parcelación (número, curaduría, fecha) y folio de matrícula del predio madre.",
+        "Número total de lotes: el masterplan (render) numera aproximadamente 270 lotes; no confirmado en texto.",
+        "Fecha de entrega de las obras de urbanismo y del beach club; ¿lote escriturable individualmente?",
+        "Diferencia de precio 250 M vs 260 M entre las dos webs y precio real de lotes de primera línea.",
+        "Si las obras de urbanismo y el reglamento permiten construir casa de 2 pisos y renta corta."
+      ],
+      "imagenes": [
+        {"archivo": "assets/proyectos/mar-de-kairos/logo.png", "tipo": "logo", "url_origen": "https://mardekairoscartagena.com/wp-content/uploads/2026/08/Logo-color-MK-New-1024x169.png", "descripcion": "Logo a color de Mar de Kairos"},
+        {"archivo": "assets/proyectos/mar-de-kairos/foto1.jpg", "tipo": "zona_comun", "url_origen": "https://mardekairoscartagena.com/wp-content/uploads/2026/10/Kairos-Beach-Club.jpg", "descripcion": "Render del Kairos Beach Club"},
+        {"archivo": "assets/proyectos/mar-de-kairos/foto2.jpg", "tipo": "render", "url_origen": "https://mardekairoscartagena.com/wp-content/uploads/2026/08/Mar-de-kairos.webp", "descripcion": "Render aéreo al atardecer: club de playa, piscinas y villas en terrazas"},
+        {"archivo": "assets/proyectos/mar-de-kairos/foto3.jpg", "tipo": "plano", "url_origen": "https://mardekairos.com/wp-content/uploads/2025/07/MAR-DE-KAIROS-IMPLANTACION-NUEVA-CASAS.jpg", "descripcion": "Implantación / masterplan de lotes numerados frente a la playa"}
+      ],
+      "ya_en_base": false
+    }
+  ],
+  "financiacion": [
+    {
+      "entidad": "Caja Promotora de Vivienda Militar y de Policía (Caja Honor)",
+      "presencia_en_feria": "no encontrado",
+      "notas": "No aparece en ningún anuncio de la feria. Para el comprador: crédito ~9% EA y cesantías (~80 M) que exigen uso de vivienda y título a su nombre; para un lote solo, preguntar en los stands si el proyecto acepta pagos de Caja Honor o leasing, y si la promotora puede escriturar con licencia de construcción.",
+      "fuente": "https://amp.fincaraiz.com.co/fincaraiz-feria-de-cartagena/amp"
+    },
+    {
+      "entidad": "Fondo Nacional del Ahorro (FNA)",
+      "presencia_en_feria": "no encontrado",
+      "notas": "No anunciado para esta feria. Sí participó como expositor en la Feria Tu Casa 2026 (Camacol Bolívar / El Universal) en abril (Caribe Plaza) y agosto (Gran Manzana), con crédito hipotecario de hasta 90% del valor del inmueble.",
+      "fuente": "https://www.eluniversal.com.co/cartagena/2026/08/21/feria-tu-casa-2026-en-gran-manzana-vivienda-vis-y-no-vis-desde-153-millones/"
+    },
+    {
+      "entidad": "Bancos comerciales",
+      "presencia_en_feria": "no encontrado",
+      "notas": "Ningún banco ni tasa de feria publicados en la página de registro ni en el post de Fincaraíz.",
+      "fuente": "https://amp.fincaraiz.com.co/fincaraiz-feria-de-cartagena/amp"
+    },
+    {
+      "entidad": "Financiación directa Mar de Kairos (promotora)",
+      "presencia_en_feria": "si (stand 8)",
+      "notas": "Separación desde 5 M COP y cuotas flexibles con la promotora. Exigir fiducia/encargo fiduciario antes de pagar.",
+      "fuente": "https://mardekairoscartagena.com/"
+    }
+  ],
+  "eventos_relacionados": [
+    {
+      "nombre": "Home Caribe 2027 (3ª edición, feria de vivienda e inversión de lujo)",
+      "fechas": "4 al 6 de enero de 2027, 10:00 a.m. a 7:00 p.m.",
+      "lugar": "Claustro de las Ánimas, por la puerta principal del Centro de Convenciones, Centro Histórico",
+      "organizador": "El Universal",
+      "entrada": "Gratis con registro previo (Pase Home Caribe) en feriahomecaribe.com",
+      "notas": "Feria distinta, justo después de la del Museo Naval. Expositores no publicados. Más probable que estén allí los desarrolladores de lujo de la Zona Norte.",
+      "fuente": "https://www.eluniversal.com.co/cartagena/2026/12/27/home-caribe-2027-feria-de-vivienda-e-inversion-en-cartagena/"
+    },
+    {
+      "nombre": "Expociudad (SCA Bolívar)",
+      "fechas": "sin edición 2027 encontrada",
+      "lugar": "históricamente en el Museo Naval del Caribe",
+      "organizador": "Sociedad Colombiana de Arquitectos, Regional Bolívar",
+      "entrada": "n/a",
+      "notas": "La edición de 2026 fue virtual (6-8 ene 2026). No confundir con la feria Fincaraíz.",
+      "fuente": "https://www.eluniversal.com.co/economica/2026/01/01/vuelve-expociudad-la-feria-inmobiliaria-de-cartagena-en-version-virtual/"
+    }
+  ],
+  "vacios": [
+    "No hay lista oficial de expositores publicada por Fincaraíz; solo se confirmó Mar de Kairos (stand 8) por su propio anuncio. Ningún proyecto del catálogo aparece confirmado.",
+    "Por la numeración de stands (Nº 8) hay al menos 8 expositores; los demás no se encontraron en web, prensa ni agenda de eventos.",
+    "Caja Honor, FNA y bancos: sin presencia confirmada ni tasas de feria publicadas.",
+    "Descuentos de feria: anunciados genéricamente, sin montos ni proyectos.",
+    "Horario contradictorio (10-19 h según Fincaraíz vs 9-18 h según Mar de Kairos).",
+    "Salón/piso exacto dentro del Museo Naval no publicado.",
+    "conurbano.co (posible comercializadora de Mar de Kairos) no accesible desde la red de esta sesión.",
+    "Las cuentas de Instagram de Fincaraíz y de los desarrolladores no se pudieron consultar directamente; conviene revisar @fincaraiz.com.co e historias el 1 de enero para ver la lista final de stands."
+  ]
+}

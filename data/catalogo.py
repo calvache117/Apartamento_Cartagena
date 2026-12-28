@@ -25,7 +25,7 @@ PREVIOS = {
     "veranorte": "descartar", "alicante-condominio": "descartar", "kanora-bay": "riesgoso",
     "heritage-karibana": "riesgoso", "las-palmas-condominio": "riesgoso",
     "prado-verde-le-perle": "riesgoso", "lagos-de-mozambique": "riesgoso",
-    "playa-escondida": "riesgoso", "brisas-de-cartagena": "aceptable_con_verificaciones",
+    "playa-escondida": "riesgoso", "mar-de-kairos": "riesgoso", "brisas-de-cartagena": "aceptable_con_verificaciones",
 }
 
 
