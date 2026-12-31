@@ -1,0 +1,1239 @@
+{
+ "generado": "2026-12-31",
+ "fuentes_revisadas": [
+  {
+   "fuente": "Fincaraiz",
+   "resultado": "Leída por HTML (__NEXT_DATA__). Recorridas las 60 páginas de apartamentos en arriendo en Cartagena (1.243 anuncios; la URL por barrio no filtra). 16 mencionan Parque Heredia y se revisaron 7 más a menos de 1,3 km. Se abrieron 23 fichas."
+  },
+  {
+   "fuente": "Metrocuadrado",
+   "resultado": "Leída por HTML. Barrio Parque Heredia: 5 resultados. Ternera: 17 resultados. También El Recreo, Providencia, La Carolina, Villa Rosita y San Fernando. Se abrieron 24 fichas. La lista general de Cartagena (1.148) no pagina por URL; para el resto se usaron los filtros por barrio. Las fichas no muestran fecha de publicación."
+  },
+  {
+   "fuente": "Ciencuadras",
+   "resultado": "La URL del barrio no filtra. Se recorrieron con Chromium headless las 64 páginas de apartamentos en arriendo en Cartagena (1.239 anuncios), se filtraron por coordenadas y barrio, y se abrieron 28 fichas."
+  },
+  {
+   "fuente": "Properati",
+   "resultado": "NO LEÍDA: responde 401/403 \"Access Denied\" con curl, WebFetch y Chromium headless, incluso en la página de inicio."
+  }
+ ],
+ "anuncios": [
+  {
+   "id": "fr-194156905",
+   "titulo": "Apto 2 hab en Conjunto Residencial Celeste, Parque Heredia (Arenas)",
+   "conjunto": "Celeste",
+   "barrio": "Parque Heredia (Ternera)",
+   "borde": false,
+   "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-ternera-cartagena/194156905",
+   "fuente": "Fincaraiz",
+   "canon": 1200000,
+   "administracion": 218000,
+   "admin_incluida": false,
+   "total_mes": 1418000,
+   "habitaciones": 2,
+   "banos": 1,
+   "area_m2": 56,
+   "piso": "10",
+   "ascensor": null,
+   "parqueadero": "comunal (según descripción)",
+   "amoblado": false,
+   "piscina": true,
+   "estrato": 3,
+   "plazo_minimo": "no indicado",
+   "disponible_desde": "no indicado",
+   "publicado": "2026-08-24 (en Ciencuadras desde 2026-01-26)",
+   "inmobiliaria": "Arenas S.A.",
+   "telefono": "3104736731",
+   "lat": 10.3862286,
+   "lon": -75.4665511,
+   "ruta_km": 11.0,
+   "ruta_min_libre": 17,
+   "ruta_min_pico": "22-27",
+   "pros": [
+    "Total 1.418.000 con administración",
+    "Parqueadero comunal mencionado",
+    "Piscina, senderos, cancha, BBQ, vigilancia 24 h",
+    "Ruta de 17 min sin tráfico"
+   ],
+   "contras": [
+    "Anuncio de hace más de 4 meses (posible baja rotación o ya arrendado)",
+    "1 baño, cocina sencilla"
+   ],
+   "dudas": [
+    "Confirmar que sigue disponible",
+    "Parqueadero comunal: confirmar cupo"
+   ],
+   "puntaje": 84,
+   "otras_urls": [
+    "https://www.metrocuadrado.com/inmueble/arriendo-apartamento-cartagena-de-indias-ternera-2-habitaciones-1-banos/671-M5493439",
+    "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-villa-del-sol-cartagena-3606779"
+   ]
+  },
+  {
+   "id": "fr-194442067",
+   "titulo": "Apto 2 hab en Conjunto Caracolí T7, Parque Heredia",
+   "conjunto": "Caracolí",
+   "barrio": "Parque Heredia (Ternera)",
+   "borde": false,
+   "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-ternera-cartagena/194442067",
+   "fuente": "Fincaraiz",
+   "canon": 1360000,
+   "administracion": 0,
+   "admin_incluida": true,
+   "total_mes": 1360000,
+   "habitaciones": 2,
+   "banos": 2,
+   "area_m2": 58,
+   "piso": "7",
+   "ascensor": true,
+   "parqueadero": "no indicado",
+   "amoblado": false,
+   "piscina": true,
+   "estrato": 3,
+   "plazo_minimo": "no indicado",
+   "disponible_desde": "no indicado",
+   "publicado": "2026-10-22 (actualizado 2026-12-14)",
+   "inmobiliaria": "Araújo y Segovia",
+   "telefono": "3232540699",
+   "lat": 10.387532,
+   "lon": -75.4643313,
+   "ruta_km": 11.1,
+   "ruta_min_libre": 17,
+   "ruta_min_pico": "22-27",
+   "pros": [
+    "Administración incluida: 1.360.000 en total",
+    "Estudio además de las 2 alcobas",
+    "Piscina adultos y niños, cancha, a un paso del C.C. Parque Heredia",
+    "Ruta de 17 min sin tráfico"
+   ],
+   "contras": [],
+   "dudas": [
+    "Parqueadero no indicado"
+   ],
+   "puntaje": 83,
+   "otras_urls": [
+    "https://www.metrocuadrado.com/inmueble/arriendo-apartamento-cartagena-de-indias-ternera-2-habitaciones-2-banos/411-M5284074",
+    "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-ternera-cartagena-3920966"
+   ]
+  },
+  {
+   "id": "fr-194518843",
+   "titulo": "Apto 3 hab en conjunto La Princesa, primer piso, con parqueadero privado (Asesorar)",
+   "conjunto": "Torres de La Princesa",
+   "barrio": "La Princesa (Ternera) (borde, a unos 1.0 km del centro de Parque Heredia)",
+   "borde": true,
+   "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-ternera-cartagena/194518843",
+   "fuente": "Fincaraiz",
+   "canon": 1300000,
+   "administracion": 0,
+   "admin_incluida": true,
+   "total_mes": 1300000,
+   "habitaciones": 3,
+   "banos": 2,
+   "area_m2": 70,
+   "piso": "1",
+   "ascensor": null,
+   "parqueadero": "privado (según descripción)",
+   "amoblado": false,
+   "piscina": true,
+   "estrato": 3,
+   "plazo_minimo": "no indicado",
+   "disponible_desde": "no indicado",
+   "publicado": "2026-11-07 (actualizado 2026-12-11)",
+   "inmobiliaria": "Asesorar Inmobiliaria de Colombia S.A.S.",
+   "telefono": "3103950927",
+   "lat": 10.3814053,
+   "lon": -75.4645418,
+   "ruta_km": 10.7,
+   "ruta_min_libre": 17,
+   "ruta_min_pico": "22-27",
+   "pros": [
+    "Cumple todo de forma explícita: administración incluida y parqueadero privado",
+    "70 m²",
+    "1.300.000 en total",
+    "Ruta de 17 min sin tráfico"
+   ],
+   "contras": [
+    "Fuera de Parque Heredia, a unos 1,0 km al sur",
+    "Edificio de más de 30 años",
+    "La 3.ª alcoba es tipo estudio"
+   ],
+   "dudas": [],
+   "puntaje": 83,
+   "otras_urls": [
+    "https://www.metrocuadrado.com/inmueble/arriendo-apartamento-cartagena-de-indias-torres-de-la-princesa-3-habitaciones-2-banos-1-garajes/3967-M7226221",
+    "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-ternera-cartagena-3939468"
+   ]
+  },
+  {
+   "id": "fr-194800516",
+   "titulo": "Apto 3 hab en edificio de 11 pisos, Cra 83B #36B-145, Parque Heredia (Arenas)",
+   "conjunto": "no indicado (Cra 83B #36B-145)",
+   "barrio": "Parque Heredia (Ternera)",
+   "borde": false,
+   "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-ternera-cartagena/194800516",
+   "fuente": "Fincaraiz",
+   "canon": 1300000,
+   "administracion": 200000,
+   "admin_incluida": false,
+   "total_mes": 1500000,
+   "habitaciones": 3,
+   "banos": 2,
+   "area_m2": 58,
+   "piso": "7",
+   "ascensor": true,
+   "parqueadero": "comunal (según descripción)",
+   "amoblado": false,
+   "piscina": true,
+   "estrato": 3,
+   "plazo_minimo": "no indicado",
+   "disponible_desde": "no indicado",
+   "publicado": "2026-12-30",
+   "inmobiliaria": "Arenas S.A.",
+   "telefono": "3104736731",
+   "lat": 10.391054898616,
+   "lon": -75.463768449297,
+   "ruta_km": 11.6,
+   "ruta_min_libre": 19,
+   "ruta_min_pico": "25-30",
+   "pros": [
+    "Total 1.500.000 con administración",
+    "3 alcobas y 2 baños en 58 m²",
+    "Parqueaderos comunales, varias piscinas, BBQ, planta eléctrica, CCTV",
+    "Publicado hace 1 día"
+   ],
+   "contras": [],
+   "dudas": [
+    "Nombre del conjunto no indicado",
+    "Parqueadero comunal: confirmar cupo"
+   ],
+   "puntaje": 82,
+   "otras_urls": [
+    "https://www.metrocuadrado.com/inmueble/arriendo-apartamento-cartagena-de-indias-ternera-3-habitaciones-2-banos/671-M7305551",
+    "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-otros-cartagena-3992057"
+   ]
+  },
+  {
+   "id": "cc-3926098",
+   "titulo": "Apto en Conjunto Coral, Parque Heredia (SKC SuCasa)",
+   "conjunto": "Coral",
+   "barrio": "Parque Heredia (portal: El Recreo / Ternera)",
+   "borde": false,
+   "url": "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-o-venta-en-el-recreo-cartagena-3926098",
+   "fuente": "Ciencuadras",
+   "canon": 981800,
+   "administracion": 218200,
+   "admin_incluida": false,
+   "total_mes": 1200000,
+   "habitaciones": 3,
+   "banos": 2,
+   "area_m2": 51,
+   "piso": "no indicado",
+   "ascensor": null,
+   "parqueadero": "comunal (según descripción)",
+   "amoblado": null,
+   "piscina": true,
+   "estrato": 3,
+   "plazo_minimo": "no indicado",
+   "disponible_desde": "no indicado",
+   "publicado": "2026-10-26",
+   "inmobiliaria": "SKC SuCasa Inmobiliaria",
+   "telefono": "3114186049",
+   "lat": 10.3903883,
+   "lon": -75.4645383,
+   "ruta_km": 11.6,
+   "ruta_min_libre": 19,
+   "ruta_min_pico": "25-30",
+   "pros": [
+    "Total más bajo del grupo: 1.200.000 con administración",
+    "Dirección del conjunto Coral (Dg. 36B #80M-224)",
+    "Piscina, salón social, vigilancia 24 h"
+   ],
+   "contras": [
+    "Área pequeña (51 m²)",
+    "Anuncio poco detallado"
+   ],
+   "dudas": [
+    "La ficha dice 3 habitaciones pero la descripción dice dos alcobas: confirmar",
+    "Parqueadero comunal: confirmar si hay cupo",
+    "El anuncio es de arriendo o venta"
+   ],
+   "puntaje": 81,
+   "otras_urls": []
+  },
+  {
+   "id": "fr-193392943",
+   "titulo": "Apto 3 hab en Conjunto Caracolí T4, Parque Heredia",
+   "conjunto": "Caracolí",
+   "barrio": "Parque Heredia (Ternera)",
+   "borde": false,
+   "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-ternera-cartagena/193392943",
+   "fuente": "Fincaraiz",
+   "canon": 1400000,
+   "administracion": 0,
+   "admin_incluida": true,
+   "total_mes": 1400000,
+   "habitaciones": 3,
+   "banos": 2,
+   "area_m2": 58,
+   "piso": "3 (apto 304 según dirección)",
+   "ascensor": true,
+   "parqueadero": "no indicado",
+   "amoblado": false,
+   "piscina": true,
+   "estrato": 3,
+   "plazo_minimo": "no indicado",
+   "disponible_desde": "no indicado",
+   "publicado": "2026-02-13 (actualizado 2026-09-07)",
+   "inmobiliaria": "Araújo y Segovia",
+   "telefono": "3232540699",
+   "lat": 10.387532,
+   "lon": -75.4643313,
+   "ruta_km": 11.1,
+   "ruta_min_libre": 17,
+   "ruta_min_pico": "22-27",
+   "pros": [
+    "Administración incluida",
+    "Buenos acabados (vidrio templado, pantry en mármol)",
+    "Ruta corta a Mamonal (17 min sin tráfico)"
+   ],
+   "contras": [
+    "Anuncio antiguo: publicado en febrero y actualizado hace unos 115 días"
+   ],
+   "dudas": [
+    "Parqueadero no indicado",
+    "Confirmar que sigue disponible"
+   ],
+   "puntaje": 80,
+   "otras_urls": [
+    "https://www.metrocuadrado.com/inmueble/arriendo-apartamento-cartagena-de-indias-ternera-3-habitaciones-2-banos/411-M6083069",
+    "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-ternera-cartagena-3734486"
+   ]
+  },
+  {
+   "id": "cc-3992311",
+   "titulo": "Apto en Conjunto Salamandra T4, Parque Heredia (SKC SuCasa)",
+   "conjunto": "Salamandra",
+   "barrio": "Parque Heredia (portal: El Recreo / Ternera)",
+   "borde": false,
+   "url": "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-el-recreo-cartagena-3992311",
+   "fuente": "Ciencuadras",
+   "canon": 1150000,
+   "administracion": 250000,
+   "admin_incluida": false,
+   "total_mes": 1400000,
+   "habitaciones": 2,
+   "banos": 2,
+   "area_m2": 51,
+   "piso": "8 (apto 802)",
+   "ascensor": null,
+   "parqueadero": "comunal dentro del conjunto (según descripción)",
+   "amoblado": false,
+   "piscina": null,
+   "estrato": 3,
+   "plazo_minimo": "no indicado",
+   "disponible_desde": "no indicado",
+   "publicado": "2026-12-30",
+   "inmobiliaria": "SKC SuCasa Inmobiliaria",
+   "telefono": "3114186049",
+   "lat": 10.390455,
+   "lon": -75.463932,
+   "ruta_km": 11.6,
+   "ruta_min_libre": 19,
+   "ruta_min_pico": "25-30",
+   "pros": [
+    "Total 1.400.000 con administración",
+    "Parqueadero comunal mencionado",
+    "Cortinas blackout, cocina integral, balcón",
+    "Publicado ayer"
+   ],
+   "contras": [
+    "Área pequeña (51 m²)"
+   ],
+   "dudas": [
+    "La ficha dice 3 habitaciones pero la descripción dice dos alcobas: confirmar",
+    "Parqueadero comunal: confirmar si hay cupo"
+   ],
+   "puntaje": 79,
+   "otras_urls": []
+  },
+  {
+   "id": "fr-194478250",
+   "titulo": "Apto 3 hab en Conjunto Barlovento T4, Parque Heredia",
+   "conjunto": "Barlovento",
+   "barrio": "Parque Heredia (Ternera)",
+   "borde": false,
+   "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-ternera-cartagena/194478250",
+   "fuente": "Fincaraiz",
+   "canon": 1500000,
+   "administracion": 0,
+   "admin_incluida": true,
+   "total_mes": 1500000,
+   "habitaciones": 3,
+   "banos": 1,
+   "area_m2": 60,
+   "piso": "5",
+   "ascensor": true,
+   "parqueadero": "no indicado",
+   "amoblado": false,
+   "piscina": true,
+   "estrato": 3,
+   "plazo_minimo": "no indicado",
+   "disponible_desde": "no indicado",
+   "publicado": "2026-10-29 (actualizado 2026-12-01)",
+   "inmobiliaria": "Araújo y Segovia",
+   "telefono": "3232540699",
+   "lat": 10.3918452,
+   "lon": -75.4575861,
+   "ruta_km": 13.6,
+   "ruta_min_libre": 20,
+   "ruta_min_pico": "26-32",
+   "pros": [
+    "Administración incluida",
+    "Excelente estado según el portal",
+    "60 m²"
+   ],
+   "contras": [
+    "Solo 1 baño"
+   ],
+   "dudas": [
+    "Parqueadero no indicado"
+   ],
+   "puntaje": 79,
+   "otras_urls": [
+    "https://www.metrocuadrado.com/inmueble/arriendo-apartamento-cartagena-de-indias-ternera-3-habitaciones-1-banos/411-M7199481",
+    "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-san-jose-de-los-campanos-sector-campanitas-cartagena-3930404"
+   ]
+  },
+  {
+   "id": "fr-194224458",
+   "titulo": "Apto 3 hab en Conjunto Jardín Laurel (La Carolina)",
+   "conjunto": "Jardín Laurel",
+   "barrio": "La Carolina (borde, a unos 1.1 km del centro de Parque Heredia)",
+   "borde": true,
+   "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-la-carolina-cartagena/194224458",
+   "fuente": "Fincaraiz",
+   "canon": 1300000,
+   "administracion": 0,
+   "admin_incluida": true,
+   "total_mes": 1300000,
+   "habitaciones": 3,
+   "banos": 2,
+   "area_m2": 63,
+   "piso": "9 (apto 904 según dirección)",
+   "ascensor": true,
+   "parqueadero": "zona de parqueo común (según descripción)",
+   "amoblado": false,
+   "piscina": null,
+   "estrato": 3,
+   "plazo_minimo": "no indicado",
+   "disponible_desde": "no indicado",
+   "publicado": "2026-09-08 (actualizado 2026-09-17)",
+   "inmobiliaria": "Araújo y Segovia",
+   "telefono": "3232540699",
+   "lat": 10.3943175,
+   "lon": -75.4550443,
+   "ruta_km": 12.0,
+   "ruta_min_libre": 17,
+   "ruta_min_pico": "22-27",
+   "pros": [
+    "Administración incluida, 1.300.000",
+    "63 m²",
+    "Parqueo comunal mencionado"
+   ],
+   "contras": [
+    "Fuera de Parque Heredia, a unos 1,1 km",
+    "Actualizado hace más de 100 días"
+   ],
+   "dudas": [
+    "Confirmar que sigue disponible"
+   ],
+   "puntaje": 79,
+   "otras_urls": [
+    "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-providencia-cartagena-3867801"
+   ]
+  },
+  {
+   "id": "fr-194463714",
+   "titulo": "Apto 3 hab en Conjunto Malibú II, Parque Heredia",
+   "conjunto": "Malibú II",
+   "barrio": "Parque Heredia (Ternera)",
+   "borde": false,
+   "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-ternera-cartagena/194463714",
+   "fuente": "Fincaraiz",
+   "canon": 1400000,
+   "administracion": 0,
+   "admin_incluida": true,
+   "total_mes": 1400000,
+   "habitaciones": 3,
+   "banos": 2,
+   "area_m2": 50,
+   "piso": "2",
+   "ascensor": true,
+   "parqueadero": "no indicado",
+   "amoblado": false,
+   "piscina": true,
+   "estrato": 3,
+   "plazo_minimo": "no indicado",
+   "disponible_desde": "no indicado",
+   "publicado": "2026-10-27 (actualizado 2026-12-22)",
+   "inmobiliaria": "Araújo y Segovia",
+   "telefono": "3232540699",
+   "lat": 10.3907306,
+   "lon": -75.4694477,
+   "ruta_km": 11.6,
+   "ruta_min_libre": 19,
+   "ruta_min_pico": "25-30",
+   "pros": [
+    "Administración incluida",
+    "Piscina, canchas de baloncesto y fútbol, vigilancia 24 h"
+   ],
+   "contras": [
+    "50 m² para 3 alcobas",
+    "Piso 2"
+   ],
+   "dudas": [
+    "Parqueadero no indicado"
+   ],
+   "puntaje": 78,
+   "otras_urls": [
+    "https://www.metrocuadrado.com/inmueble/arriendo-apartamento-cartagena-de-indias-ternera-3-habitaciones-2-banos/411-M5024972",
+    "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-otros-cartagena-3986483"
+   ]
+  },
+  {
+   "id": "fr-194121927",
+   "titulo": "Apto 3 hab en Torres del Jardín, primer piso con patio (La Carolina)",
+   "conjunto": "Torres del Jardín",
+   "barrio": "La Carolina (borde, a unos 0.8 km del centro de Parque Heredia)",
+   "borde": true,
+   "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-la-carolina-cartagena/194121927",
+   "fuente": "Fincaraiz",
+   "canon": 950000,
+   "administracion": 250000,
+   "admin_incluida": false,
+   "total_mes": 1200000,
+   "habitaciones": 3,
+   "banos": 2,
+   "area_m2": 54,
+   "piso": "1",
+   "ascensor": null,
+   "parqueadero": "comunal (según descripción)",
+   "amoblado": false,
+   "piscina": true,
+   "estrato": 4,
+   "plazo_minimo": "no indicado",
+   "disponible_desde": "no indicado",
+   "publicado": "2026-08-15 (actualizado 2026-11-19)",
+   "inmobiliaria": "Soluciones Comerciales y Constructivas S.A.S.",
+   "telefono": "no indicado",
+   "lat": 10.3974762,
+   "lon": -75.4629634,
+   "ruta_km": 12.9,
+   "ruta_min_libre": 18,
+   "ruta_min_pico": "23-29",
+   "pros": [
+    "Total 1.200.000 con administración",
+    "Patio techado"
+   ],
+   "contras": [
+    "Fuera de Parque Heredia, a unos 0,8 km",
+    "Primer piso"
+   ],
+   "dudas": [
+    "Parqueadero comunal: confirmar cupo"
+   ],
+   "puntaje": 78,
+   "otras_urls": []
+  },
+  {
+   "id": "fr-194682358",
+   "titulo": "Apto 2 hab en Conjunto Residencial Coral, Parque Heredia",
+   "conjunto": "Coral",
+   "barrio": "Parque Heredia (Ternera)",
+   "borde": false,
+   "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-ternera-cartagena/194682358",
+   "fuente": "Fincaraiz",
+   "canon": 1600000,
+   "administracion": 0,
+   "admin_incluida": true,
+   "total_mes": 1600000,
+   "habitaciones": 2,
+   "banos": 2,
+   "area_m2": 52,
+   "piso": "no indicado (torre 2, apto 11-04 según dirección)",
+   "ascensor": true,
+   "parqueadero": "no indicado en el anuncio (el conjunto Coral tiene parqueadero comunal según otro anuncio del mismo conjunto)",
+   "amoblado": false,
+   "piscina": true,
+   "estrato": 3,
+   "plazo_minimo": "no indicado",
+   "disponible_desde": "no indicado",
+   "publicado": "2026-11-30",
+   "inmobiliaria": "Araújo y Segovia",
+   "telefono": "3232540699",
+   "lat": 10.3903883,
+   "lon": -75.4645383,
+   "ruta_km": 11.6,
+   "ruta_min_libre": 19,
+   "ruta_min_pico": "25-30",
+   "pros": [
+    "Administración incluida en el canon",
+    "Excelente estado según el portal",
+    "Piscina adultos y niños, BBQ, cancha, planta eléctrica para ascensores, vigilancia 24 h",
+    "Dentro de Parque Heredia, cerca del C.C. Parque Heredia y la U. San Buenaventura"
+   ],
+   "contras": [
+    "Área pequeña (52 m²)"
+   ],
+   "dudas": [
+    "Parqueadero no indicado: confirmar si hay cupo comunal asignado"
+   ],
+   "puntaje": 77,
+   "otras_urls": [
+    "https://www.metrocuadrado.com/inmueble/arriendo-apartamento-cartagena-de-indias-ternera-2-habitaciones-2-banos/411-M7265473",
+    "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-otros-cartagena-3963465"
+   ]
+  },
+  {
+   "id": "fr-194505045",
+   "titulo": "Apto 2 hab en Conjunto Báltico T1, Parque Heredia",
+   "conjunto": "Báltico",
+   "barrio": "Parque Heredia (Ternera)",
+   "borde": false,
+   "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-ternera-cartagena/194505045",
+   "fuente": "Fincaraiz",
+   "canon": 1600000,
+   "administracion": 0,
+   "admin_incluida": true,
+   "total_mes": 1600000,
+   "habitaciones": 2,
+   "banos": 2,
+   "area_m2": 50,
+   "piso": "11 (apto 11-04 según dirección)",
+   "ascensor": true,
+   "parqueadero": "no indicado",
+   "amoblado": false,
+   "piscina": true,
+   "estrato": 4,
+   "plazo_minimo": "no indicado",
+   "disponible_desde": "no indicado",
+   "publicado": "2026-11-04 (actualizado 2026-11-06)",
+   "inmobiliaria": "Araújo y Segovia",
+   "telefono": "3232540699",
+   "lat": 10.3899252,
+   "lon": -75.4639889,
+   "ruta_km": 11.6,
+   "ruta_min_libre": 19,
+   "ruta_min_pico": "25-30",
+   "pros": [
+    "Administración incluida",
+    "Excelente estado, con aires acondicionados y closets completos",
+    "Piscinas, BBQ, planta eléctrica para ascensores, tanque de reserva de agua"
+   ],
+   "contras": [
+    "Área pequeña (50 m²)"
+   ],
+   "dudas": [
+    "Parqueadero no indicado"
+   ],
+   "puntaje": 77,
+   "otras_urls": [
+    "https://www.metrocuadrado.com/inmueble/arriendo-apartamento-cartagena-de-indias-ternera-2-habitaciones-2-banos/411-M7216374",
+    "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-cr-llano-verde-cartagena-3935664"
+   ]
+  },
+  {
+   "id": "cc-3986056",
+   "titulo": "Apto 3 hab en Conjunto Coral T9, Parque Heredia (SKC SuCasa)",
+   "conjunto": "Coral (según descripción)",
+   "barrio": "Parque Heredia (portal: El Recreo / Ternera)",
+   "borde": false,
+   "url": "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-o-venta-en-el-recreo-cartagena-3986056",
+   "fuente": "Ciencuadras",
+   "canon": 1040000,
+   "administracion": 260000,
+   "admin_incluida": false,
+   "total_mes": 1300000,
+   "habitaciones": 3,
+   "banos": 2,
+   "area_m2": 51,
+   "piso": "9 (apto 902)",
+   "ascensor": null,
+   "parqueadero": "no indicado",
+   "amoblado": null,
+   "piscina": null,
+   "estrato": 3,
+   "plazo_minimo": "no indicado",
+   "disponible_desde": "no indicado",
+   "publicado": "2026-12-21",
+   "inmobiliaria": "SKC SuCasa Inmobiliaria",
+   "telefono": "3114186049",
+   "lat": 10.3903883,
+   "lon": -75.4645383,
+   "ruta_km": 11.6,
+   "ruta_min_libre": 19,
+   "ruta_min_pico": "25-30",
+   "pros": [
+    "Total 1.300.000 con administración",
+    "Publicado hace 10 días"
+   ],
+   "contras": [
+    "Área pequeña (51 m²)"
+   ],
+   "dudas": [
+    "Parqueadero no indicado",
+    "La dirección (D 32 80 966) no coincide con la de Coral (Dg 36B #80M-224); confirmar el conjunto",
+    "Anuncio de arriendo o venta"
+   ],
+   "puntaje": 70,
+   "otras_urls": []
+  },
+  {
+   "id": "fr-194636971",
+   "titulo": "Apto 2 hab con estudio en Conjunto Territorio Mío, piso 16",
+   "conjunto": "Territorio Mío",
+   "barrio": "Villa Rosita (borde, a unos 1.0 km del centro de Parque Heredia)",
+   "borde": true,
+   "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-villa-rosita-cartagena/194636971",
+   "fuente": "Fincaraiz",
+   "canon": 1300000,
+   "administracion": 160000,
+   "admin_incluida": true,
+   "total_mes": 1300000,
+   "habitaciones": 2,
+   "banos": 2,
+   "area_m2": 60,
+   "piso": "16",
+   "ascensor": true,
+   "parqueadero": "no indicado (solo menciona parqueadero de visitantes)",
+   "amoblado": false,
+   "piscina": null,
+   "estrato": 3,
+   "plazo_minimo": "1 año (póliza)",
+   "disponible_desde": "no indicado",
+   "publicado": "2026-11-20 (actualizado 2026-12-11)",
+   "inmobiliaria": "particular",
+   "telefono": "no indicado",
+   "lat": 10.3957606,
+   "lon": -75.4706129,
+   "ruta_km": 12.3,
+   "ruta_min_libre": 20,
+   "ruta_min_pico": "26-32",
+   "pros": [
+    "Administración incluida (160.000 dentro de 1.300.000)",
+    "Mejoras en enchapes, pintura y cocina",
+    "Cerca de Transcaribe y La Cordialidad"
+   ],
+   "contras": [
+    "Fuera de Parque Heredia, a 1,0 km",
+    "Requiere póliza a 1 año"
+   ],
+   "dudas": [
+    "Parqueadero para residentes no indicado"
+   ],
+   "puntaje": 69,
+   "otras_urls": []
+  },
+  {
+   "id": "fr-194652626",
+   "titulo": "Apto 3 hab en Conjunto Salamandra, Parque Heredia (Coninsa)",
+   "conjunto": "Salamandra",
+   "barrio": "Parque Heredia (Ternera)",
+   "borde": false,
+   "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-ternera-cartagena/194652626",
+   "fuente": "Fincaraiz",
+   "canon": 1400000,
+   "administracion": 0,
+   "admin_incluida": null,
+   "total_mes": 1400000,
+   "habitaciones": 3,
+   "banos": 2,
+   "area_m2": 56,
+   "piso": "7 (apto 703 según dirección)",
+   "ascensor": true,
+   "parqueadero": "no indicado",
+   "amoblado": null,
+   "piscina": true,
+   "estrato": 3,
+   "plazo_minimo": "no indicado",
+   "disponible_desde": "no indicado",
+   "publicado": "2026-11-24",
+   "inmobiliaria": "Coninsa Inmobiliaria",
+   "telefono": "3241000082",
+   "lat": 10.390455,
+   "lon": -75.463932,
+   "ruta_km": 11.6,
+   "ruta_min_libre": 19,
+   "ruta_min_pico": "25-30",
+   "pros": [
+    "Canon 1.400.000; aun sumando una administración típica de la zona (200.000 a 260.000) queda bajo 1.700.000",
+    "Ascensor, piscina, parque infantil, vigilancia",
+    "Coninsa: inmobiliaria grande, trámite formal"
+   ],
+   "contras": [],
+   "dudas": [
+    "No dice si la administración está incluida",
+    "Parqueadero no indicado"
+   ],
+   "puntaje": 67,
+   "otras_urls": [
+    "https://www.metrocuadrado.com/inmueble/arriendo-apartamento-cartagena-de-indias-ternera-3-habitaciones-2-banos/13957-M7000584",
+    "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-cr-llano-verde-cartagena-3857106"
+   ]
+  },
+  {
+   "id": "cc-3954392",
+   "titulo": "Apto 3 hab con garaje privado, Dg 38 #83-198 (Coninsa)",
+   "conjunto": "Primavera II",
+   "barrio": "Ternera / La Carolina (borde, a unos 0.9 km del centro de Parque Heredia)",
+   "borde": true,
+   "url": "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-cr-primavera-ii-cartagena-3954392",
+   "fuente": "Ciencuadras",
+   "canon": 1500000,
+   "administracion": 0,
+   "admin_incluida": null,
+   "total_mes": 1500000,
+   "habitaciones": 3,
+   "banos": 2,
+   "area_m2": 54,
+   "piso": "10 (apto 1012 según dirección)",
+   "ascensor": true,
+   "parqueadero": "privado (garaje privado según descripción)",
+   "amoblado": false,
+   "piscina": true,
+   "estrato": 3,
+   "plazo_minimo": "no indicado",
+   "disponible_desde": "no indicado",
+   "publicado": "2026-11-20",
+   "inmobiliaria": "Coninsa S.A.S.",
+   "telefono": "3241000075",
+   "lat": 10.395628,
+   "lon": -75.458064,
+   "ruta_km": 12.4,
+   "ruta_min_libre": 17,
+   "ruta_min_pico": "22-27",
+   "pros": [
+    "Garaje privado",
+    "Ascensor, piscina, vigilancia 24 h"
+   ],
+   "contras": [
+    "Fuera de Parque Heredia, a unos 0,9 km"
+   ],
+   "dudas": [
+    "Administración no indicada"
+   ],
+   "puntaje": 67,
+   "otras_urls": []
+  },
+  {
+   "id": "fr-193906798",
+   "titulo": "Apto 3 hab amoblado en Conjunto Caracolí T5, Parque Heredia",
+   "conjunto": "Caracolí",
+   "barrio": "Parque Heredia (Ternera)",
+   "borde": false,
+   "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-ternera-cartagena/193906798",
+   "fuente": "Fincaraiz",
+   "canon": 1800000,
+   "administracion": 0,
+   "admin_incluida": true,
+   "total_mes": 1800000,
+   "habitaciones": 3,
+   "banos": 2,
+   "area_m2": 51,
+   "piso": "6",
+   "ascensor": true,
+   "parqueadero": "no indicado",
+   "amoblado": true,
+   "piscina": true,
+   "estrato": 3,
+   "plazo_minimo": "no indicado",
+   "disponible_desde": "no indicado",
+   "publicado": "2026-06-23 (actualizado 2026-12-03)",
+   "inmobiliaria": "Araújo y Segovia",
+   "telefono": "3232540699",
+   "lat": 10.3911833,
+   "lon": -75.4596175,
+   "ruta_km": 13.4,
+   "ruta_min_libre": 19,
+   "ruta_min_pico": "25-30",
+   "pros": [
+    "Administración incluida",
+    "Amoblado (según Metrocuadrado)",
+    "Piscina, BBQ, canchas, senderos, vista panorámica"
+   ],
+   "contras": [
+    "1.800.000: por encima del objetivo de 1.700.000",
+    "51 m² para 3 alcobas"
+   ],
+   "dudas": [
+    "Parqueadero no indicado"
+   ],
+   "puntaje": 66,
+   "otras_urls": [
+    "https://www.metrocuadrado.com/inmueble/arriendo-apartamento-cartagena-de-indias-ternera-3-habitaciones-2-banos/411-M5316769",
+    "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-br-san-jose-de-los-campanos-sector-revivir-cartagena-3776049"
+   ]
+  },
+  {
+   "id": "fr-194671656",
+   "titulo": "Apto 3 hab remodelado en Villa Rosita, junto al portal de Transcaribe (Toro)",
+   "conjunto": "no indicado",
+   "barrio": "Villa Rosita (borde, a unos 1.0 km del centro de Parque Heredia)",
+   "borde": true,
+   "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-villa-rosita-cartagena/194671656",
+   "fuente": "Fincaraiz",
+   "canon": 1200000,
+   "administracion": 0,
+   "admin_incluida": null,
+   "total_mes": 1200000,
+   "habitaciones": 3,
+   "banos": 1,
+   "area_m2": 60,
+   "piso": "no indicado",
+   "ascensor": true,
+   "parqueadero": "comunal por orden de llegada (no asignado)",
+   "amoblado": false,
+   "piscina": null,
+   "estrato": 3,
+   "plazo_minimo": "no indicado",
+   "disponible_desde": "no indicado",
+   "publicado": "2026-11-27",
+   "inmobiliaria": "Inmobiliaria Toro International S.A.S.",
+   "telefono": "3014336147",
+   "lat": 10.3958018,
+   "lon": -75.4657876,
+   "ruta_km": 14.6,
+   "ruta_min_libre": 20,
+   "ruta_min_pico": "26-32",
+   "pros": [
+    "Canon 1.200.000",
+    "Recién remodelado, 2 balcones",
+    "Junto al portal de Transcaribe"
+   ],
+   "contras": [
+    "Fuera de Parque Heredia, a 1,0 km",
+    "Parqueadero no asignado",
+    "1 baño"
+   ],
+   "dudas": [
+    "Administración no indicada"
+   ],
+   "puntaje": 66,
+   "otras_urls": [
+    "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-br-villa-rosita-cartagena-3972697"
+   ]
+  },
+  {
+   "id": "cc-3921095",
+   "titulo": "Apto 2 hab con parqueo propio en terraza, El Recreo (Arenas)",
+   "conjunto": "no aplica (edificio pequeño)",
+   "barrio": "Mallorca / El Recreo (borde, a unos 0.9 km del centro de Parque Heredia)",
+   "borde": true,
+   "url": "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-mallorca-cartagena-3921095",
+   "fuente": "Ciencuadras",
+   "canon": 1200000,
+   "administracion": 0,
+   "admin_incluida": null,
+   "total_mes": 1200000,
+   "habitaciones": 2,
+   "banos": 1,
+   "area_m2": 67,
+   "piso": "no indicado",
+   "ascensor": null,
+   "parqueadero": "propio (área de parqueo en la terraza)",
+   "amoblado": false,
+   "piscina": false,
+   "estrato": 4,
+   "plazo_minimo": "no indicado",
+   "disponible_desde": "no indicado",
+   "publicado": "2026-10-22",
+   "inmobiliaria": "Arenas S.A.",
+   "telefono": "3160232662",
+   "lat": 10.389783,
+   "lon": -75.472067,
+   "ruta_km": 11.9,
+   "ruta_min_libre": 19,
+   "ruta_min_pico": "25-30",
+   "pros": [
+    "Parqueadero propio",
+    "67 m², dos patios"
+   ],
+   "contras": [
+    "No es conjunto cerrado: sin vigilancia ni piscina indicadas",
+    "Fuera de Parque Heredia, a 0,9 km"
+   ],
+   "dudas": [
+    "Administración no indicada (posiblemente no aplica)"
+   ],
+   "puntaje": 64,
+   "otras_urls": []
+  },
+  {
+   "id": "m2-2398-M5722496",
+   "titulo": "Apto 3 hab en Parque Heredia (Inurbanas)",
+   "conjunto": "no indicado",
+   "barrio": "Parque Heredia",
+   "borde": false,
+   "url": "https://www.metrocuadrado.com/inmueble/arriendo-apartamento-cartagena-de-indias-parque-heredia-3-habitaciones-2-banos/2398-M5722496",
+   "fuente": "Metrocuadrado",
+   "canon": 1300000,
+   "administracion": 200000,
+   "admin_incluida": false,
+   "total_mes": 1500000,
+   "habitaciones": 3,
+   "banos": 2,
+   "area_m2": 50,
+   "piso": "no indicado",
+   "ascensor": null,
+   "parqueadero": "no indicado (el portal marca 0 garajes)",
+   "amoblado": null,
+   "piscina": null,
+   "estrato": 3,
+   "plazo_minimo": "no indicado",
+   "disponible_desde": "no indicado",
+   "publicado": "no indicado (activo al 2026-12-31)",
+   "inmobiliaria": "Inurbanas S.A.S.",
+   "telefono": "3158007683",
+   "lat": 10.39,
+   "lon": -75.464,
+   "ruta_km": 11.6,
+   "ruta_min_libre": 19,
+   "ruta_min_pico": "25-30",
+   "pros": [
+    "Total 1.500.000 con administración"
+   ],
+   "contras": [
+    "Descripción genérica, sin conjunto ni amenidades",
+    "Edificio de 10 a 20 años"
+   ],
+   "dudas": [
+    "Parqueadero no indicado",
+    "Fecha de publicación no indicada",
+    "Coordenadas del portal aproximadas (no ubican el conjunto)",
+    "lat/lon y ruta calculadas con el centro aproximado de Parque Heredia, no con el conjunto"
+   ],
+   "puntaje": 63,
+   "otras_urls": []
+  },
+  {
+   "id": "cc-3879987",
+   "titulo": "Apto 2 hab en Parque Heredia, Calle 32 #83-53 (Abitare)",
+   "conjunto": "no indicado (Calle 32 #83-53)",
+   "barrio": "Parque Heredia (portal: Urbanización El Edén / Ternera)",
+   "borde": false,
+   "url": "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-urbanizacion-el-eden-cartagena-3879987",
+   "fuente": "Ciencuadras",
+   "canon": 1450000,
+   "administracion": 0,
+   "admin_incluida": null,
+   "total_mes": 1450000,
+   "habitaciones": 2,
+   "banos": 2,
+   "area_m2": 51.22,
+   "piso": "no indicado",
+   "ascensor": null,
+   "parqueadero": "no indicado",
+   "amoblado": null,
+   "piscina": null,
+   "estrato": 3,
+   "plazo_minimo": "no indicado",
+   "disponible_desde": "no indicado",
+   "publicado": "2026-09-16",
+   "inmobiliaria": "Inmobiliaria Abitare Cartagena",
+   "telefono": "3246249341",
+   "lat": 10.389317,
+   "lon": -75.468314,
+   "ruta_km": 11.4,
+   "ruta_min_libre": 18,
+   "ruta_min_pico": "23-29",
+   "pros": [
+    "Canon 1.450.000"
+   ],
+   "contras": [
+    "Anuncio muy escueto",
+    "Publicado hace más de 100 días"
+   ],
+   "dudas": [
+    "Administración no indicada",
+    "Parqueadero no indicado",
+    "Conjunto no indicado"
+   ],
+   "puntaje": 58,
+   "otras_urls": []
+  },
+  {
+   "id": "fr-194745891",
+   "titulo": "Apto 3 hab amoblado en Conjunto Residencial Coral, Parque Heredia",
+   "conjunto": "Coral",
+   "barrio": "Parque Heredia (Ternera)",
+   "borde": false,
+   "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-cartagena-de-indias-cartagena/194745891",
+   "fuente": "Fincaraiz",
+   "canon": 1900000,
+   "administracion": 242600,
+   "admin_incluida": null,
+   "total_mes": 1900000,
+   "habitaciones": 3,
+   "banos": 2,
+   "area_m2": 56,
+   "piso": "8",
+   "ascensor": true,
+   "parqueadero": "comunal (según descripción)",
+   "amoblado": true,
+   "piscina": true,
+   "estrato": 3,
+   "plazo_minimo": "no indicado",
+   "disponible_desde": "2027-01-15",
+   "publicado": "2026-12-15",
+   "inmobiliaria": "Metrolineal Inmobiliaria",
+   "telefono": "no indicado",
+   "lat": 10.3903658,
+   "lon": -75.464257,
+   "ruta_km": 11.6,
+   "ruta_min_libre": 19,
+   "ruta_min_pico": "25-30",
+   "pros": [
+    "Totalmente amoblado, aire en alcoba principal",
+    "Piscinas, BBQ, mini market, ascensor y planta eléctrica, portería 24 h",
+    "Disponible desde el 15 de enero de 2027"
+   ],
+   "contras": [
+    "Si la administración se cobra aparte, el total es 2.142.600 y queda fuera del tope"
+   ],
+   "dudas": [
+    "Contradicción: la descripción dice que el canon incluye la administración, pero la ficha muestra administración de 242.600 aparte. Confirmar el total",
+    "Parqueadero comunal: confirmar si es por orden de llegada o asignado"
+   ],
+   "puntaje": 55,
+   "otras_urls": []
+  },
+  {
+   "id": "m2-18519-M7006736",
+   "titulo": "Apto 2 hab en Parque Heredia / Nuevo Paraíso (Brisas del Mar)",
+   "conjunto": "no indicado",
+   "barrio": "Parque Heredia (portal: Nuevo Paraíso)",
+   "borde": false,
+   "url": "https://www.metrocuadrado.com/inmueble/arriendo-apartamento-cartagena-de-indias-nuevo-paraiso-2-habitaciones-1-banos/18519-M7006736",
+   "fuente": "Metrocuadrado",
+   "canon": 1800000,
+   "administracion": 0,
+   "admin_incluida": null,
+   "total_mes": 1800000,
+   "habitaciones": 2,
+   "banos": 1,
+   "area_m2": 56,
+   "piso": "6",
+   "ascensor": true,
+   "parqueadero": "solo se menciona parqueadero de visitantes",
+   "amoblado": null,
+   "piscina": true,
+   "estrato": 3,
+   "plazo_minimo": "no indicado",
+   "disponible_desde": "no indicado",
+   "publicado": "no indicado (activo al 2026-12-31)",
+   "inmobiliaria": "Inmobiliaria Brisas del Mar",
+   "telefono": "3042537700",
+   "lat": 10.39,
+   "lon": -75.464,
+   "ruta_km": 11.6,
+   "ruta_min_libre": 19,
+   "ruta_min_pico": "25-30",
+   "pros": [
+    "Admite mascotas",
+    "Ascensor, piscina, gimnasio, CCTV, lobby, cancha"
+   ],
+   "contras": [
+    "1.800.000 sin administración confirmada: si se cobra aparte, probablemente supera 1.900.000",
+    "1 baño"
+   ],
+   "dudas": [
+    "Administración no indicada",
+    "Sin parqueadero propio indicado",
+    "Barrio del portal (Nuevo Paraíso) y coordenadas a unos 1,8 km: confirmar ubicación",
+    "lat/lon y ruta calculadas con el centro aproximado de Parque Heredia, no con el conjunto"
+   ],
+   "puntaje": 52,
+   "otras_urls": []
+  }
+ ],
+ "descartados": [
+  {
+   "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-ternera-cartagena/194687909",
+   "conjunto": "Parma",
+   "motivo": "2.000.000 con administración incluida: supera el tope de 1.900.000 (mismo anuncio en Metrocuadrado 411-M7124444 y Ciencuadras 3903140)"
+  },
+  {
+   "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-ternera-cartagena/194156813",
+   "conjunto": "Milán",
+   "motivo": "1.747.491 + 252.509 de administración = 2.000.000: supera el tope (también Metrocuadrado 671-M5742496 y Ciencuadras 3838234)"
+  },
+  {
+   "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-ternera-cartagena/194662418",
+   "conjunto": "Fragata",
+   "motivo": "1.834.000 + 316.000 = 2.150.000: supera el tope (también Metrocuadrado 671-M7258563 y Ciencuadras 3959570)"
+  },
+  {
+   "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-las-gaviotas-cartagena/194156237",
+   "conjunto": "Gaia",
+   "motivo": "2.050.000 + 250.000 = 2.300.000: supera el tope (también Metrocuadrado 671-M6499965 y Ciencuadras 3740749)"
+  },
+  {
+   "url": "https://www.metrocuadrado.com/inmueble/arriendo-apartamento-cartagena-de-indias-ternera-3-habitaciones-2-banos-1-garajes/671-M5979302",
+   "conjunto": "no indicado",
+   "motivo": "1.718.769 + 181.231 = 1.900.000 con parqueadero independiente, pero solo dice Ternera, con coordenadas genéricas: no se pudo confirmar que esté en Parque Heredia"
+  },
+  {
+   "url": "https://www.metrocuadrado.com/inmueble/arriendo-apartamento-cartagena-de-indias-na-2-habitaciones-2-banos-1-garajes/2398-M5553912",
+   "conjunto": "Candil",
+   "motivo": "Metrocuadrado lo rotula Parque Heredia, pero el texto dice barrio San Fernando (conjunto Candil). 1.900.000 amoblado con 1 garaje y administración no indicada; coordenadas erróneas. Si incluye administración y Candil queda junto a la U. San Buenaventura sería un caso de borde a revisar"
+  },
+  {
+   "url": "https://www.metrocuadrado.com/inmueble/arriendo-apartamento-cartagena-de-indias-nuevo-paraiso-2-habitaciones-2-banos/MC3371142",
+   "conjunto": "Candil",
+   "motivo": "Particular, 1.400.000 con administración incluida, 2 hab, 2 baños, parqueadero comunal, al lado de la U. San Buenaventura. El portal lo ubica en El Recreo/Nuevo Paraíso y no da fecha. Se deja fuera de la lista principal porque no se confirmó la ubicación; vale la pena llamar al 3148800174"
+  },
+  {
+   "url": "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-cr-llano-verde-cartagena-2637434",
+   "conjunto": "Cra 83B (Llano Verde)",
+   "motivo": "Publicado en abril de 2023: fuera de la ventana de 90 días"
+  },
+  {
+   "url": "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-ternera-cartagena-3166234",
+   "conjunto": "Calle 32 #83-53",
+   "motivo": "Amoblado, 1.600.000, publicado en noviembre de 2024 (también Metrocuadrado 2398-M5554057): antiguo y sin parqueadero indicado"
+  },
+  {
+   "url": "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-san-jose-de-los-campanos-cartagena-3614894",
+   "conjunto": "Calle 38 #86-43",
+   "motivo": "Publicado en febrero de 2026: antiguo, sin administración ni parqueadero indicados"
+  },
+  {
+   "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-el-recreo-cartagena/194717601",
+   "conjunto": "Los Abetos (El Recreo)",
+   "motivo": "Borde, 1.800.000, 98 m², a estrenar; administración y parqueadero no indicados. Se deja fuera por las dudas"
+  },
+  {
+   "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-el-recreo-cartagena/194509617",
+   "conjunto": "Calle 31D #80D-47 (El Recreo)",
+   "motivo": "Borde, 1.600.000, 3 hab, en arriendo o venta; parqueadero y administración no indicados"
+  },
+  {
+   "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-villa-rosita-cartagena/193596702",
+   "conjunto": "Territorio Mío",
+   "motivo": "Borde, 1.100.000 con administración incluida, 2 hab, 49 m²; parqueadero no indicado y actualizado en septiembre"
+  },
+  {
+   "url": "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-la-carolina-cartagena-3990366",
+   "conjunto": "Dg 38 #83B-198 (La Carolina)",
+   "motivo": "Borde, 1.500.000, 2 hab, 71 m²; administración y parqueadero no indicados"
+  }
+ ],
+ "notas": [
+  "Muchos anuncios se repiten en los tres portales (mismo código de inmobiliaria). Cada inmueble aparece una sola vez y las otras URL van en otras_urls.",
+  "Centro aproximado de Parque Heredia usado para las distancias de borde: lat 10.3900, lon -75.4640 (centroide de los conjuntos rotulados Parque Heredia).",
+  "Ruta OSRM al portón de COTECMAR Mamonal; hora pico estimada como ×1,3 a ×1,6 del tiempo sin tráfico.",
+  "Ningún anuncio de Araújo y Segovia en Parque Heredia indica el parqueadero; en esos conjuntos suele ser comunal, pero hay que confirmarlo por teléfono."
+ ]
+}

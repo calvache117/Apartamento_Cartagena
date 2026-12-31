@@ -1,0 +1,877 @@
+{
+ "generado": "2026-12-31",
+ "grupo": "locales",
+ "fuentes_revisadas": [
+  {
+   "fuente": "Mercado Libre Inmuebles",
+   "resultado": "Bloqueado: pide inicio de sesión en todas las URL de listado (curl 403; Chromium headless muestra muro de login). No se inició sesión. Búsquedas web con site: no devolvieron anuncios de Parque Heredia"
+  },
+  {
+   "fuente": "Clasificados El Universal (eluniversalclasificados.com)",
+   "resultado": "Leído con Chromium: 11 avisos de apartamentos (5 arriendos), ninguno en Parque Heredia (el más cercano, Torres de la Princesa, es Ternera-La Princesa)"
+  },
+  {
+   "fuente": "OLX Colombia",
+   "resultado": "No existe: el dominio olx.com.co no resuelve (OLX salió de Colombia)"
+  },
+  {
+   "fuente": "Araújo y Segovia",
+   "resultado": "Leído: 8 apartamentos en arriendo en Ternera, 6 en o junto a Parque Heredia (no usa el barrio Parque Heredia como filtro)"
+  },
+  {
+   "fuente": "Arenas Inmobiliaria (arenasinmobiliaria.co)",
+   "resultado": "Leído por su API pública de WordPress: 1 válido (91253), 3 descartados"
+  },
+  {
+   "fuente": "SuCasa Inmobiliaria",
+   "resultado": "Leído: filtro Parque Heredia = 0; Ternera = 1 (99132, en Parque Heredia); La Carolina = 2 (borde)"
+  },
+  {
+   "fuente": "Abitare Inmobiliaria",
+   "resultado": "Leído por su API: 1 vigente (3640), 4 de Ternera/Parque Heredia fuera de la ventana de 90 días"
+  },
+  {
+   "fuente": "Inmobiliaria Carazo (invcarazo.com)",
+   "resultado": "Leído: 27 arriendos, 1 vigente en Parque Heredia (10624894); 2 antiguos retirados"
+  },
+  {
+   "fuente": "Inmobiliaria Cartagena",
+   "resultado": "Leída la primera página (15 inmuebles, ninguno en el suroriente); el botón 'Ver más' no se pudo paginar en headless"
+  },
+  {
+   "fuente": "Habitar Caribe",
+   "resultado": "Leído: 9 arriendos, ninguno en Parque Heredia"
+  },
+  {
+   "fuente": "Inmobiliaria Bolívar / Corredores",
+   "resultado": "No se encontró una web propia con listados (dominio inexistente o sin resultados)"
+  },
+  {
+   "fuente": "Asesorar",
+   "resultado": "asesorar.com.co es una firma contable; asesorarinmobiliaria.com no tiene arriendos en Parque Heredia (solo La Princesa)"
+  },
+  {
+   "fuente": "Inmobiliaria Soluciones, SAY Cartagena, Rosario Hernández, INAB, Vivendo, Toro, Casa360, PropertiesCol",
+   "resultado": "Leídos: anuncios de Parque Heredia retirados, arrendados, antiguos o solo de venta"
+  },
+  {
+   "fuente": "Soy Parque Heredia (parqueheredia.com) y Wikipedia",
+   "resultado": "Usados para la lista de conjuntos y los límites del barrio (curl bloqueado por Mod_Security; leído con Chromium)"
+  },
+  {
+   "fuente": "Trovit / Mitula (agregadores)",
+   "resultado": "Bloqueados: 'Access Denied' también con Chromium"
+  },
+  {
+   "fuente": "Facebook Marketplace",
+   "resultado": "No revisado (requiere sesión); la búsqueda web mostró avisos de Celeste y Coral ya arrendados"
+  }
+ ],
+ "conjuntos_conocidos": [
+  {
+   "conjunto": "Fragata",
+   "administracion_aprox": "no indicada",
+   "notas": "Administra Horzontal Team SAS; Calle 37 # 82-41; tel. administración 301 716 0596; web crfragata.com. Un anuncio retirado lo ofrecía en 1.650.000 con adm incluida (2 alcobas, 66 m²)",
+   "fuente": "https://www.parqueheredia.com/ ; https://crfragata.com/"
+  },
+  {
+   "conjunto": "Báltico",
+   "administracion_aprox": "no indicada",
+   "notas": "Tope VIS, unos 352 aptos. Piscinas adultos y niños, gimnasio biosaludable, BBQ, cancha; los anuncios de venta mencionan 1 parqueadero privado por apartamento",
+   "fuente": "https://inmobiliariatoro.com/propiedades/apartamento-conjunto-baltico/"
+  },
+  {
+   "conjunto": "Barlovento",
+   "administracion_aprox": "no indicada",
+   "notas": "Listado en Soy Parque Heredia",
+   "fuente": "https://www.parqueheredia.com/"
+  },
+  {
+   "conjunto": "Cabo Alto",
+   "administracion_aprox": "no indicada",
+   "notas": "VIS, unos 396 aptos, cerca de la U. San Buenaventura",
+   "fuente": "búsqueda web (portales)"
+  },
+  {
+   "conjunto": "Candil",
+   "administracion_aprox": "130.000-180.000 (anuncios de venta)",
+   "notas": "Parqueaderos comunales",
+   "fuente": "https://dianapestanarealtor.com/apartamento-venta-parque-heredia-cartagena-de-indias/6538648 ; Metrocuadrado 223-M3051209"
+  },
+  {
+   "conjunto": "Caracolí",
+   "administracion_aprox": "183.000 (venta, 3 alcobas 51 m²)",
+   "notas": "Torres de hasta 11 pisos",
+   "fuente": "https://propertiescol.com/apartamento-venta-parque-heredia-cartagena-de-indias/9505771"
+  },
+  {
+   "conjunto": "Celeste",
+   "administracion_aprox": "220.000 (venta, construido en 2024)",
+   "notas": "",
+   "fuente": "https://inmueblescarlosdiaz.com/apartamento-venta-parque-heredia-cartagena-de-indias/10403012"
+  },
+  {
+   "conjunto": "Coral",
+   "administracion_aprox": "no indicada",
+   "notas": "Dos piscinas, vigilancia 24 h",
+   "fuente": "búsqueda web"
+  },
+  {
+   "conjunto": "Flamenco",
+   "administracion_aprox": "no indicada",
+   "notas": "Proyecto Amarilo, Cl 38B # 85-31; un arriendo de 3 hab a 2.400.000",
+   "fuente": "https://obycon.com/portfolio/parque-heredia-flamenco/"
+  },
+  {
+   "conjunto": "Gaia",
+   "administracion_aprox": "no indicada (arriendos de 1.350.000-1.400.000 con adm incluida)",
+   "notas": "Ascensor, parqueadero privado según un anuncio de 2025",
+   "fuente": "https://vivendoinmobiliaria.co/Propiedad/arriendo-apartamento-conjunto-gaia-parque-heredia-cartagena/"
+  },
+  {
+   "conjunto": "Ginger",
+   "administracion_aprox": "no indicada",
+   "notas": "Listado en Soy Parque Heredia",
+   "fuente": "https://www.parqueheredia.com/"
+  },
+  {
+   "conjunto": "Kalamarí (Calamarí)",
+   "administracion_aprox": "245.000 (venta, 3 alcobas 58 m²)",
+   "notas": "",
+   "fuente": "https://nicanorcarazorealtor.com/apartamento-venta-zona-sur-oriental-parque-heredia-cartagena-de-indias/9868347"
+  },
+  {
+   "conjunto": "Malibú I y II",
+   "administracion_aprox": "170.000-180.000",
+   "notas": "Detrás de la U. San Buenaventura; parqueadero comunal interno; proyecto Amarilo",
+   "fuente": "https://inmo.inabvirtual.com/apartamento-arrendar-alameda-la-victoria-cartagena-de-indias/3658609"
+  },
+  {
+   "conjunto": "Manatí",
+   "administracion_aprox": "no indicada",
+   "notas": "Listado en Soy Parque Heredia",
+   "fuente": "https://www.parqueheredia.com/"
+  },
+  {
+   "conjunto": "Manila",
+   "administracion_aprox": "no indicada",
+   "notas": "Parqueadero privado según un anuncio de Metrocuadrado (1.700.000)",
+   "fuente": "Metrocuadrado MC7159082"
+  },
+  {
+   "conjunto": "Salamandra",
+   "administracion_aprox": "200.000",
+   "notas": "Control de acceso, zonas sociales",
+   "fuente": "anuncio SuCasa retirado"
+  },
+  {
+   "conjunto": "Milán",
+   "administracion_aprox": "143.000 (venta, 2 alcobas + estudio, 66 m²)",
+   "notas": "Diagonal 32 # 80-699",
+   "fuente": "https://nicanorcarazorealtor.com/apartamento-venta-zona-sur-oriental-parque-heredia-cartagena-de-indias/8183527"
+  },
+  {
+   "conjunto": "Santorini",
+   "administracion_aprox": "no indicada",
+   "notas": "Mencionado en prensa (semáforo en su acceso)",
+   "fuente": "Infobae 2023"
+  },
+  {
+   "conjunto": "Bali / Tenerife",
+   "administracion_aprox": "no indicada",
+   "notas": "Proyectos Amarilo del gran desarrollo Parque Heredia o Providencia (confirmar si están dentro del barrio)",
+   "fuente": "Fincaraiz proyectos"
+  }
+ ],
+ "nota_limites": "Parque Heredia (Wikipedia): al norte La Carolina (Calle 33); al oriente y nororiente San José de los Campanos (Cra 83B / Cra 99); al sur Ternera y al suroccidente El Recreo (Diagonal 32); al occidente el patio portal de Transcaribe. Más de 15 conjuntos.",
+ "nota_puntaje": "Precio total: 35 puntos si el total es de 1.300.000 o menos, bajando de forma lineal hasta unos 10 en 1.900.000. Si la administración no se conoce, se estimó canon + 230.000 y se restaron puntos en 'requisitos'. Ruta: OSRM desde el centroide del barrio salvo que el anuncio publique coordenadas.",
+ "anuncios": [
+  {
+   "id": "sucasa-99132",
+   "titulo": "Apartamento en arriendo en Parque Heredia (ficha: Ternera, Cartagena)",
+   "conjunto": "no indicado",
+   "barrio": "Parque Heredia",
+   "borde": false,
+   "url": "https://sucasainmobiliaria.com.co/inmuebles/inmueble-99132/",
+   "fuente": "SuCasa Inmobiliaria (web propia)",
+   "canon": 1150000,
+   "administracion": 250000,
+   "admin_incluida": false,
+   "total_mes": 1400000,
+   "habitaciones": 2,
+   "banos": 2,
+   "area_m2": 51,
+   "piso": "no indicado",
+   "ascensor": null,
+   "parqueadero": "Comunal dentro del conjunto (no asignado según la descripción)",
+   "amoblado": false,
+   "piscina": true,
+   "estrato": null,
+   "plazo_minimo": "no indicado",
+   "disponible_desde": "no indicado",
+   "publicado": "2026-06-02 (actualizado 2026-12-30)",
+   "inmobiliaria": "SuCasa Inmobiliaria (Soluciones Comerciales y Constructivas S.A.S.)",
+   "telefono": "(605) 693 1981 / 311 418 6049",
+   "lat": null,
+   "lon": null,
+   "ruta_km": 13.2,
+   "ruta_min_libre": 19,
+   "ruta_min_pico": "25-30 (OSRM desde centroide de Parque Heredia 10.3914,-75.4619; ubicación exacta no publicada)",
+   "pros": [
+    "Total 1.400.000 con administración, muy por debajo del objetivo de 1.700.000",
+    "Ficha actualizada el 30 dic 2026",
+    "Conjunto con piscina adultos y niños, BBQ, canchas, salón social, planta eléctrica, control de acceso con tarjeta",
+    "Construido en 2018, blackout, cocina integral, balcón"
+   ],
+   "contras": [
+    "Parqueadero comunal, no privado",
+    "Ubicación exacta y nombre del conjunto no publicados"
+   ],
+   "dudas": [
+    "La descripción dice 2 alcobas pero los datos estructurados de la ficha dicen 3 habitaciones: confirmar",
+    "Piso y ascensor no indicados",
+    "Confirmar si el parqueadero comunal alcanza para todos los residentes o va por sorteo"
+   ],
+   "puntaje": 79
+  },
+  {
+   "id": "arenas-91253",
+   "titulo": "Apartamento en Arriendo en Ternera (sector Parque Heredia)",
+   "conjunto": "no indicado",
+   "barrio": "Parque Heredia",
+   "borde": false,
+   "url": "https://arenasinmobiliaria.co/inmuebles/apartamento-en-arriendo-en-ternera-91253/",
+   "fuente": "Arenas Inmobiliaria (web propia)",
+   "canon": 1200000,
+   "administracion": 218000,
+   "admin_incluida": false,
+   "total_mes": 1418000,
+   "habitaciones": 2,
+   "banos": 1,
+   "area_m2": 0,
+   "piso": "no indicado",
+   "ascensor": true,
+   "parqueadero": "Comunal (Parqueadero Comunitario)",
+   "amoblado": false,
+   "piscina": true,
+   "estrato": null,
+   "plazo_minimo": "no indicado",
+   "disponible_desde": "no indicado",
+   "publicado": "2026-11-23 (alta en la web; modificado 2026-12-22)",
+   "inmobiliaria": "Arenas Inmobiliaria (Grupo Arenas S.A.S.)",
+   "telefono": "605 322 7555",
+   "lat": null,
+   "lon": null,
+   "ruta_km": 13.2,
+   "ruta_min_libre": 19,
+   "ruta_min_pico": "25-30 (OSRM desde centroide de Parque Heredia 10.3914,-75.4619; ubicación exacta no publicada)",
+   "pros": [
+    "Total 1.418.000 con administración",
+    "Conjunto con piscina, zona infantil, senderos, salón social, cancha, BBQ, vigilancia 24/7, planta eléctrica",
+    "Aire acondicionado minisplit"
+   ],
+   "contras": [
+    "Solo 1 baño",
+    "Cocina sencilla",
+    "Parqueadero comunal, no privado"
+   ],
+   "dudas": [
+    "Área no indicada (no se muestra m²)",
+    "Conjunto y piso no indicados",
+    "Fecha de publicación real no visible; la web muestra fecha de carga masiva"
+   ],
+   "puntaje": 74
+  },
+  {
+   "id": "sucasa-98799",
+   "titulo": "Apartamento en arriendo en La Carolina, para estrenar",
+   "conjunto": "no indicado",
+   "barrio": "La Carolina (borde norte de Parque Heredia)",
+   "borde": true,
+   "url": "https://sucasainmobiliaria.com.co/inmuebles/inmueble-98799/",
+   "fuente": "SuCasa Inmobiliaria (web propia)",
+   "canon": 1220000,
+   "administracion": 180000,
+   "admin_incluida": false,
+   "total_mes": 1400000,
+   "habitaciones": 2,
+   "banos": 2,
+   "area_m2": 47,
+   "piso": "no indicado",
+   "ascensor": null,
+   "parqueadero": "1 parqueadero (la ficha dice 'Cantidad de parqueaderos: 1'; no dice si es privado)",
+   "amoblado": false,
+   "piscina": null,
+   "estrato": null,
+   "plazo_minimo": "no indicado",
+   "disponible_desde": "no indicado",
+   "publicado": "2026-05-28 (actualizado 2026-11-20)",
+   "inmobiliaria": "SuCasa Inmobiliaria",
+   "telefono": "(605) 693 1981 / 311 418 6049",
+   "lat": null,
+   "lon": null,
+   "ruta_km": 13.2,
+   "ruta_min_libre": 19,
+   "ruta_min_pico": "25-31 (estimado; ubicación de borde)",
+   "pros": [
+    "Total 1.400.000 con administración",
+    "Tiene 1 parqueadero en la ficha",
+    "Para estrenar, acceso por la Cordialidad, menciona conexión a Mamonal"
+   ],
+   "contras": [
+    "Barrio La Carolina, al norte de la Calle 33 (fuera de Parque Heredia)",
+    "47 m²"
+   ],
+   "dudas": [
+    "Distancia exacta a Parque Heredia no publicada",
+    "Si el parqueadero es privado o comunal asignado",
+    "Amenidades del conjunto poco detalladas"
+   ],
+   "puntaje": 62
+  },
+  {
+   "id": "invcarazo-10624894",
+   "titulo": "APARTAMENTO PARQUE HEREDIA 3 ALCOBAS EN ARRIENDO",
+   "conjunto": "no indicado",
+   "barrio": "Parque Heredia",
+   "borde": false,
+   "url": "https://invcarazo.com/apartamento-arriendo-parque-heredia-cartagena-de-indias/10624894",
+   "fuente": "Inmobiliaria Carazo (web propia, plataforma Wasi)",
+   "canon": 1800000,
+   "administracion": 0,
+   "admin_incluida": true,
+   "total_mes": 1800000,
+   "habitaciones": 3,
+   "banos": 2,
+   "area_m2": 51,
+   "piso": "no indicado",
+   "ascensor": true,
+   "parqueadero": "Comunal",
+   "amoblado": false,
+   "piscina": true,
+   "estrato": 3,
+   "plazo_minimo": "no indicado",
+   "disponible_desde": "no indicado",
+   "publicado": "Diciembre 2026 (la ficha muestra 'ENERO 2027'; código Wasi reciente)",
+   "inmobiliaria": "Inmobiliaria Carazo",
+   "telefono": "+57 315 715 0236 / +57 315 703 9656",
+   "lat": 10.3911292,
+   "lon": -75.4589689,
+   "ruta_km": 13.6,
+   "ruta_min_libre": 20,
+   "ruta_min_pico": "26-32",
+   "pros": [
+    "Administración incluida: total cerrado 1.800.000",
+    "3 alcobas, 2 baños, balcón",
+    "Piscina, ascensor, salón social, portería"
+   ],
+   "contras": [
+    "Total 1.800.000, por encima del objetivo de 1.700.000",
+    "Parqueadero comunal, no privado",
+    "51 m² para 3 alcobas"
+   ],
+   "dudas": [
+    "Conjunto no indicado",
+    "Coordenada del anuncio puede ser aproximada"
+   ],
+   "puntaje": 60
+  },
+  {
+   "id": "as-C60392",
+   "titulo": "Apartamento en Arriendo Ternera, piso 7 (dice estar a un paso del CC Parque Heredia)",
+   "conjunto": "no indicado",
+   "barrio": "Ternera (borde de Parque Heredia)",
+   "borde": true,
+   "url": "https://www.araujoysegovia.com/inmuebles/apartamento-en-arriendo-ternera-cartagena-c60392/",
+   "fuente": "Araújo y Segovia (web propia)",
+   "canon": 1360000,
+   "administracion": 0,
+   "admin_incluida": null,
+   "total_mes": null,
+   "habitaciones": 2,
+   "banos": 2,
+   "area_m2": 58,
+   "piso": "7",
+   "ascensor": true,
+   "parqueadero": "no indicado",
+   "amoblado": null,
+   "piscina": true,
+   "estrato": null,
+   "plazo_minimo": "no indicado",
+   "disponible_desde": "no indicado",
+   "publicado": "no indicado",
+   "inmobiliaria": "Araújo y Segovia",
+   "telefono": "Araújo y Segovia (chat/WhatsApp del sitio; teléfono no visible en la ficha)",
+   "lat": null,
+   "lon": null,
+   "ruta_km": 13.2,
+   "ruta_min_libre": 19,
+   "ruta_min_pico": "23-30 (estimado; ubicación de borde)",
+   "pros": [
+    "58 m², 2 habitaciones, 2 baños, estudio, balcón, aire minisplit",
+    "Canon bajo (1.360.000)",
+    "Piscina adultos y niños, cancha, senderos, portería 24 h"
+   ],
+   "contras": [
+    "El mapa del anuncio lo ubica junto a la U. San Buenaventura (~250 m) y el CC San Fernando (~280 m), en el borde suroccidental de Parque Heredia, no dentro"
+   ],
+   "dudas": [
+    "Administración no indicada",
+    "Parqueadero no indicado",
+    "Distancia exacta al conjunto más cercano de Parque Heredia no verificable (aprox. 0,5-1 km del CC Parque Heredia)"
+   ],
+   "puntaje": 60
+  },
+  {
+   "id": "sucasa-108866",
+   "titulo": "Apartamento en arriendo en La Carolina, primer piso con patio",
+   "conjunto": "no indicado",
+   "barrio": "La Carolina (borde norte de Parque Heredia)",
+   "borde": true,
+   "url": "https://sucasainmobiliaria.com.co/inmuebles/apartamento-en-arriendo-en-la-carolina/",
+   "fuente": "SuCasa Inmobiliaria (web propia)",
+   "canon": 950000,
+   "administracion": 250000,
+   "admin_incluida": false,
+   "total_mes": 1200000,
+   "habitaciones": 3,
+   "banos": 2,
+   "area_m2": 54,
+   "piso": "1",
+   "ascensor": null,
+   "parqueadero": "Parqueaderos comunales",
+   "amoblado": false,
+   "piscina": true,
+   "estrato": null,
+   "plazo_minimo": "no indicado",
+   "disponible_desde": "no indicado",
+   "publicado": "2026-08-15 (actualizado 2026-11-27)",
+   "inmobiliaria": "SuCasa Inmobiliaria",
+   "telefono": "(605) 693 1981 / 311 418 6049",
+   "lat": null,
+   "lon": null,
+   "ruta_km": 13.2,
+   "ruta_min_libre": 19,
+   "ruta_min_pico": "25-31 (estimado; ubicación de borde)",
+   "pros": [
+    "Total más bajo encontrado: 1.200.000 con administración",
+    "3 alcobas, 2 baños, patio techado",
+    "Conjunto cerrado con piscina, parque infantil, salón social, vigilancia 24/7"
+   ],
+   "contras": [
+    "Barrio vecino (La Carolina), no Parque Heredia",
+    "Primer piso (más ruido y menos privacidad)",
+    "Construido en 2014",
+    "Parqueadero comunal"
+   ],
+   "dudas": [
+    "Distancia exacta a Parque Heredia no publicada"
+   ],
+   "puntaje": 60
+  },
+  {
+   "id": "as-C63578",
+   "titulo": "Apartamento en Arriendo Ternera, dentro de Parque Heredia",
+   "conjunto": "no indicado",
+   "barrio": "Parque Heredia",
+   "borde": false,
+   "url": "https://www.araujoysegovia.com/inmuebles/apartamento-en-arriendo-ternera-cartagena-c63578/",
+   "fuente": "Araújo y Segovia (web propia)",
+   "canon": 1500000,
+   "administracion": 0,
+   "admin_incluida": null,
+   "total_mes": null,
+   "habitaciones": 3,
+   "banos": 1,
+   "area_m2": 60,
+   "piso": "no indicado",
+   "ascensor": null,
+   "parqueadero": "Bahías de parqueo del conjunto (comunal, no asignado)",
+   "amoblado": null,
+   "piscina": true,
+   "estrato": null,
+   "plazo_minimo": "no indicado",
+   "disponible_desde": "no indicado",
+   "publicado": "no indicado",
+   "inmobiliaria": "Araújo y Segovia",
+   "telefono": "Araújo y Segovia (chat/WhatsApp del sitio; teléfono no visible en la ficha)",
+   "lat": null,
+   "lon": null,
+   "ruta_km": 13.2,
+   "ruta_min_libre": 19,
+   "ruta_min_pico": "25-30 (OSRM desde centroide de Parque Heredia 10.3914,-75.4619; ubicación exacta no publicada)",
+   "pros": [
+    "60 m², 3 habitaciones",
+    "A unos 550 m del CC Parque Heredia (Olímpica)",
+    "Conjunto con piscina y portería 24 h"
+   ],
+   "contras": [
+    "1 solo baño",
+    "Parqueadero en bahías comunales"
+   ],
+   "dudas": [
+    "Administración no indicada: si supera 400.000 el total pasa de 1.900.000 (en la zona suele estar entre 180.000 y 310.000)",
+    "Fecha de publicación no visible (anuncio activo, código reciente C63xxx)",
+    "Conjunto y piso no indicados"
+   ],
+   "puntaje": 58
+  },
+  {
+   "id": "abitare-665-3640",
+   "titulo": "NUEVO APARTAMENTO EN PARQUE HEREDIA EN LA CIUDAD DE CARTAGENA - ABI665-3640",
+   "conjunto": "no indicado",
+   "barrio": "Parque Heredia",
+   "borde": false,
+   "url": "https://www.abitare.com.co/propiedad/nuevo-apartamento-en-parque-heredia-en-la-ciudad-de-cartagena-abi665-3640/",
+   "fuente": "Abitare Inmobiliaria (web propia)",
+   "canon": 1800000,
+   "administracion": 0,
+   "admin_incluida": true,
+   "total_mes": 1800000,
+   "habitaciones": 3,
+   "banos": 2,
+   "area_m2": 0,
+   "piso": "Piso alto (número no indicado)",
+   "ascensor": true,
+   "parqueadero": "Comunal",
+   "amoblado": null,
+   "piscina": null,
+   "estrato": null,
+   "plazo_minimo": "no indicado",
+   "disponible_desde": "no indicado",
+   "publicado": "2026-11-28",
+   "inmobiliaria": "Abitare Inmobiliaria",
+   "telefono": "(605) 693 1105 / 324 624 9341",
+   "lat": null,
+   "lon": null,
+   "ruta_km": 13.2,
+   "ruta_min_libre": 19,
+   "ruta_min_pico": "25-30 (OSRM desde centroide de Parque Heredia 10.3914,-75.4619; ubicación exacta no publicada)",
+   "pros": [
+    "Administración incluida: total 1.800.000",
+    "Publicado hace un mes",
+    "3 habitaciones con clósets, balcón, ascensor, piso alto"
+   ],
+   "contras": [
+    "Total por encima del objetivo de 1.700.000",
+    "Parqueadero comunal"
+   ],
+   "dudas": [
+    "Área no indicada",
+    "Conjunto no indicado",
+    "Amenidades del conjunto no detalladas"
+   ],
+   "puntaje": 55
+  },
+  {
+   "id": "as-C57955",
+   "titulo": "Apartamento en Arriendo Ternera, 3 habitaciones (zona U. San Buenaventura)",
+   "conjunto": "no indicado",
+   "barrio": "Ternera (borde de Parque Heredia)",
+   "borde": true,
+   "url": "https://www.araujoysegovia.com/inmuebles/apartamento-en-arriendo-ternera-cartagena-c57955/",
+   "fuente": "Araújo y Segovia (web propia)",
+   "canon": 1400000,
+   "administracion": 0,
+   "admin_incluida": null,
+   "total_mes": null,
+   "habitaciones": 3,
+   "banos": 2,
+   "area_m2": 56.68,
+   "piso": "no indicado",
+   "ascensor": true,
+   "parqueadero": "Zona de parqueo descubierta externa (no está claro si es asignado)",
+   "amoblado": null,
+   "piscina": true,
+   "estrato": null,
+   "plazo_minimo": "no indicado",
+   "disponible_desde": "no indicado",
+   "publicado": "no indicado",
+   "inmobiliaria": "Araújo y Segovia",
+   "telefono": "Araújo y Segovia (chat/WhatsApp del sitio; teléfono no visible en la ficha)",
+   "lat": null,
+   "lon": null,
+   "ruta_km": 13.2,
+   "ruta_min_libre": 19,
+   "ruta_min_pico": "23-30 (estimado; ubicación de borde)",
+   "pros": [
+    "Acabados de lujo, estudio, balcón",
+    "Piscina, zona infantil, salón comunal, portería 24 h"
+   ],
+   "contras": [
+    "Mismo punto de mapa que C60392 (junto a U. San Buenaventura y CC San Fernando): borde, no dentro de Parque Heredia",
+    "Parqueo descubierto externo"
+   ],
+   "dudas": [
+    "Administración no indicada",
+    "Si el parqueo externo es asignado o no",
+    "Distancia exacta a Parque Heredia (aprox. 0,5-1 km)"
+   ],
+   "puntaje": 55
+  },
+  {
+   "id": "as-C63618",
+   "titulo": "Apartamento en Arriendo Ternera (conjunto junto a Parque Las Iguanas, Parque Heredia)",
+   "conjunto": "no indicado",
+   "barrio": "Parque Heredia",
+   "borde": false,
+   "url": "https://www.araujoysegovia.com/inmuebles/apartamento-en-arriendo-ternera-cartagena-c63618/",
+   "fuente": "Araújo y Segovia (web propia)",
+   "canon": 1600000,
+   "administracion": 0,
+   "admin_incluida": null,
+   "total_mes": null,
+   "habitaciones": 2,
+   "banos": 2,
+   "area_m2": 50.16,
+   "piso": "no indicado",
+   "ascensor": true,
+   "parqueadero": "no indicado",
+   "amoblado": null,
+   "piscina": true,
+   "estrato": null,
+   "plazo_minimo": "no indicado",
+   "disponible_desde": "no indicado",
+   "publicado": "no indicado",
+   "inmobiliaria": "Araújo y Segovia",
+   "telefono": "Araújo y Segovia (chat/WhatsApp del sitio; teléfono no visible en la ficha)",
+   "lat": null,
+   "lon": null,
+   "ruta_km": 13.2,
+   "ruta_min_libre": 19,
+   "ruta_min_pico": "25-30 (OSRM desde centroide de Parque Heredia 10.3914,-75.4619; ubicación exacta no publicada)",
+   "pros": [
+    "2 habitaciones con clósets y aires acondicionados",
+    "Conjunto completo: piscina adultos y niños, BBQ, cancha, bicicleteros, planta eléctrica para ascensores, tanque de reserva",
+    "A 135 m del Parque Las Iguanas y 440 m del CC Parque Heredia"
+   ],
+   "contras": [
+    "Canon 1.600.000 sin administración: el total quedará cerca del tope"
+   ],
+   "dudas": [
+    "Administración no indicada (con ~250.000 el total sería ~1.850.000)",
+    "Parqueadero no indicado en la ficha",
+    "Fecha de publicación no visible"
+   ],
+   "puntaje": 53
+  },
+  {
+   "id": "as-C63680",
+   "titulo": "Apartamento en Arriendo Ternera (mismo conjunto que C63618, Parque Heredia)",
+   "conjunto": "no indicado",
+   "barrio": "Parque Heredia",
+   "borde": false,
+   "url": "https://www.araujoysegovia.com/inmuebles/apartamento-en-arriendo-ternera-cartagena-c63680/",
+   "fuente": "Araújo y Segovia (web propia)",
+   "canon": 1600000,
+   "administracion": 0,
+   "admin_incluida": null,
+   "total_mes": null,
+   "habitaciones": 2,
+   "banos": 2,
+   "area_m2": 52,
+   "piso": "no indicado",
+   "ascensor": true,
+   "parqueadero": "no indicado",
+   "amoblado": null,
+   "piscina": true,
+   "estrato": null,
+   "plazo_minimo": "no indicado",
+   "disponible_desde": "no indicado",
+   "publicado": "no indicado",
+   "inmobiliaria": "Araújo y Segovia",
+   "telefono": "Araújo y Segovia (chat/WhatsApp del sitio; teléfono no visible en la ficha)",
+   "lat": null,
+   "lon": null,
+   "ruta_km": 13.2,
+   "ruta_min_libre": 19,
+   "ruta_min_pico": "25-30 (OSRM desde centroide de Parque Heredia 10.3914,-75.4619; ubicación exacta no publicada)",
+   "pros": [
+    "Mismo conjunto completo que C63618 (piscinas, BBQ, cancha, planta eléctrica)",
+    "A 113 m del Parque Las Iguanas"
+   ],
+   "contras": [
+    "Canon 1.600.000 sin administración: total cerca del tope"
+   ],
+   "dudas": [
+    "Administración no indicada",
+    "Parqueadero no indicado",
+    "Fecha de publicación no visible"
+   ],
+   "puntaje": 53
+  },
+  {
+   "id": "as-C61535",
+   "titulo": "Apartamento en Arriendo Ternera (junto a Iglesia El Recreo)",
+   "conjunto": "no indicado",
+   "barrio": "El Recreo / Ternera (borde de Parque Heredia)",
+   "borde": true,
+   "url": "https://www.araujoysegovia.com/inmuebles/apartamento-en-arriendo-ternera-cartagena-c61535/",
+   "fuente": "Araújo y Segovia (web propia)",
+   "canon": 1400000,
+   "administracion": 0,
+   "admin_incluida": null,
+   "total_mes": null,
+   "habitaciones": 3,
+   "banos": 2,
+   "area_m2": 50,
+   "piso": "no indicado",
+   "ascensor": null,
+   "parqueadero": "no indicado",
+   "amoblado": null,
+   "piscina": true,
+   "estrato": null,
+   "plazo_minimo": "no indicado",
+   "disponible_desde": "no indicado",
+   "publicado": "no indicado",
+   "inmobiliaria": "Araújo y Segovia",
+   "telefono": "Araújo y Segovia (chat/WhatsApp del sitio; teléfono no visible en la ficha)",
+   "lat": null,
+   "lon": null,
+   "ruta_km": 13.2,
+   "ruta_min_libre": 19,
+   "ruta_min_pico": "23-30 (estimado; ubicación de borde)",
+   "pros": [
+    "Canon 1.400.000",
+    "Conjunto cerrado con piscina, salón social, vigilancia 24 h"
+   ],
+   "contras": [
+    "Está en El Recreo (a 110 m de la Iglesia El Recreo), barrio vecino al suroccidente de Parque Heredia"
+   ],
+   "dudas": [
+    "Administración no indicada",
+    "Parqueadero no indicado",
+    "Distancia a Parque Heredia aprox. 1 km (no verificada)"
+   ],
+   "puntaje": 45
+  },
+  {
+   "id": "as-C60762",
+   "titulo": "Apartamento en Arriendo Ternera, amoblado (a 330 m del CC Parque Heredia)",
+   "conjunto": "no indicado",
+   "barrio": "Parque Heredia",
+   "borde": false,
+   "url": "https://www.araujoysegovia.com/inmuebles/apartamento-en-arriendo-ternera-cartagena-c60762/",
+   "fuente": "Araújo y Segovia (web propia)",
+   "canon": 1800000,
+   "administracion": 0,
+   "admin_incluida": null,
+   "total_mes": null,
+   "habitaciones": 3,
+   "banos": 2,
+   "area_m2": 51,
+   "piso": "no indicado",
+   "ascensor": null,
+   "parqueadero": "no indicado",
+   "amoblado": true,
+   "piscina": true,
+   "estrato": null,
+   "plazo_minimo": "no indicado",
+   "disponible_desde": "no indicado",
+   "publicado": "no indicado",
+   "inmobiliaria": "Araújo y Segovia",
+   "telefono": "Araújo y Segovia (chat/WhatsApp del sitio; teléfono no visible en la ficha)",
+   "lat": null,
+   "lon": null,
+   "ruta_km": 13.2,
+   "ruta_min_libre": 19,
+   "ruta_min_pico": "25-30 (OSRM desde centroide de Parque Heredia 10.3914,-75.4619; ubicación exacta no publicada)",
+   "pros": [
+    "Amoblado, con aire minisplit y balcón",
+    "Conjunto con piscina, canchas, senderos, salón comunal",
+    "A 330 m del CC Parque Heredia"
+   ],
+   "contras": [
+    "Canon 1.800.000 sin administración: casi seguro supera 1.900.000 al sumarla"
+   ],
+   "dudas": [
+    "Administración no indicada: probablemente se descarta",
+    "Parqueadero no indicado",
+    "Bajó de 2.000.000 a 1.800.000 (la descripción aún dice 2 millones)"
+   ],
+   "puntaje": 39
+  }
+ ],
+ "descartados": [
+  {
+   "url": "https://www.araujoysegovia.com/inmuebles/apartamento-en-arriendo-ternera-cartagena-c63497/",
+   "motivo": "Canon 2.000.000 sin administración: supera el tope de 1.900.000 (2 hab, 58 m², para estrenar, Parque Heredia)"
+  },
+  {
+   "url": "https://arenasinmobiliaria.co/inmuebles/apartamento-en-arriendo-venta-en-parque-heredia-94138/",
+   "motivo": "Amoblado, canon 2.050.000: supera el tope"
+  },
+  {
+   "url": "https://arenasinmobiliaria.co/inmuebles/apartamento-en-arriendo-en-ternera-86686/",
+   "motivo": "Ternera zona San Fernando/Plazuela (no Parque Heredia); 1.834.000 + 316.000 adm = 2.150.000"
+  },
+  {
+   "url": "https://arenasinmobiliaria.co/inmuebles/apartamento-en-arriendo-en-ternera-92050/",
+   "motivo": "Ternera zona San Fernando/Plazuela (no Parque Heredia); 1.747.491 + 252.509 adm = 2.000.000"
+  },
+  {
+   "url": "https://www.abitare.com.co/propiedad/se-arrienda-apartamento-en-cartagena-ternera-codigo-665-3473/",
+   "motivo": "Fuera de la ventana de 90 días (publicado 2026-07-02, sin actualización). Era buena opción: Parque Heredia, piso 9, 58 m², 2 hab, 2 baños, parqueadero comunal, 1.500.000 adm incluida. Parece ser el mismo de Fincaraiz 193828065: si sigue activo allá, vale la pena llamar"
+  },
+  {
+   "url": "https://www.abitare.com.co/propiedad/se-arrienda-apartamento-en-cartagena-ternera-codigo-665-3526/",
+   "motivo": "Fuera de la ventana de 90 días (publicado 2026-07-21). 2 hab, 58 m², piso 4, para estrenar, parqueaderos comunales, 1.500.000 adm incluida; barrio exacto no indicado (Ternera)"
+  },
+  {
+   "url": "https://www.abitare.com.co/propiedad/se-arrienda-apartamento-en-cartagena-ternera/",
+   "motivo": "Publicado 2026-06-10 (>90 días); 3 hab, 52 m², 1.350.000 incluye adm de 205.000; barrio exacto no indicado"
+  },
+  {
+   "url": "https://www.abitare.com.co/propiedad/se-arrienda-apartamento-en-cartagena-ternera-2/",
+   "motivo": "Publicado 2026-06-24 (>90 días); 3 hab, 55 m², primer piso, 1.300.000 adm incluida, parqueadero comunal"
+  },
+  {
+   "url": "https://saycartagena.com.co/apartamento-alquiler-cartagena-de-indias/8608012",
+   "motivo": "Sin fecha y con código antiguo (probablemente de 2024 o antes); parqueadero propio no indicado. 2 hab, 65 m², piso 8, 1.200.000"
+  },
+  {
+   "url": "https://saycartagena.com.co/apartamento-alquiler-paque-heredia-cartagena-de-indias/9953352",
+   "motivo": "Arrendado"
+  },
+  {
+   "url": "https://saycartagena.com.co/apartamento-alquiler-recreo-cartagena-de-indias/7733621",
+   "motivo": "Amoblado 2.000.000, supera el tope; sin fecha"
+  },
+  {
+   "url": "https://vivendoinmobiliaria.co/Propiedad/arriendo-apartamento-conjunto-gaia-parque-heredia-cartagena/",
+   "motivo": "Última actualización abril 2025 (antiguo). Conjunto Gaia, 3 hab, 56 m², 1.400.000 adm incluida, parqueadero privado"
+  },
+  {
+   "url": "https://inmo.inabvirtual.com/apartamento-arrendar-alameda-la-victoria-cartagena-de-indias/3658609",
+   "motivo": "Arrendado (Edificio Malibú, 1.000.000 + 170.000 adm)"
+  },
+  {
+   "url": "https://invcarazo.com/apartamento-arriendo-parque-heredia-cartagena-de-indias/10280114",
+   "motivo": "Retirado (404). Edificio Candil"
+  },
+  {
+   "url": "https://invcarazo.com/apartamento-arriendo-parque-heredia-cartagena-de-indias/7619245",
+   "motivo": "Retirado (410)"
+  },
+  {
+   "url": "https://inmobiliariasoluciones.com.co/apartamento-arrendar-cartagena-de-indias/8262761",
+   "motivo": "Retirado ('No se encontró inmueble'). Era Conjunto Fragata, 1.650.000 adm incluida"
+  },
+  {
+   "url": "https://inmobiliariasoluciones.com.co/apartamento-arrendar-cartagena-de-indias/7354841",
+   "motivo": "Retirado o antiguo"
+  },
+  {
+   "url": "https://sucasainmobiliaria.com.co/inmuebles/inmueble-80706/",
+   "motivo": "Retirado (redirige al buscador). Era Conjunto Salamandra, 1.050.000 + 200.000 adm"
+  },
+  {
+   "url": "https://rosariohernandez.com/inmueble/7631105",
+   "motivo": "Retirado (410)"
+  },
+  {
+   "url": "https://asesorarinmobiliaria.com/inmuebles/n/ternera_/",
+   "motivo": "Su único arriendo en Ternera (código 10558752, 1.300.000 adm incluida, parqueadero privado, 3 hab) está en La Princesa, fuera de Parque Heredia y no es barrio vecino directo"
+  }
+ ]
+}
